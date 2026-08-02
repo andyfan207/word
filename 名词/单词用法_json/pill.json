@@ -1,0 +1,36 @@
+{
+  "word": "pill",
+  "grammar": {
+    "countability": "可数",
+    "note": "3条命中全部为复数 pills，未见单数 a pill 用例，属可数名词。"
+  },
+  "core_meaning": "pill 指固体压制或胶囊状、供吞服的药物或有害物质单位，即\"药片/药丸\"；泛指药物时也可指毒品。",
+  "categories": [
+    {
+      "title": "字面用法：药片/毒物",
+      "structure": "pill(s)",
+      "note": "3例分别涉及吸毒史、投毒和服药过量三个场景，均为字面意义的固体药丸，未见比喻引申义（如商业术语'poison pill'指反收购条款）。",
+      "examples": [
+        {
+          "en": "Pills, in and out of rehab.",
+          "zh": "嗑药 进了无数趟戒毒所"
+        },
+        {
+          "en": "But he put poison pills in chicken meat",
+          "zh": "但他在鸡肉里放毒药片"
+        },
+        {
+          "en": "who gave her eight pills, which left her...",
+          "zh": "就是给了她8 片药的人 这样她就"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "poison pill(s)",
+      "meaning": "毒药丸（此处为字面投毒用法，非商业'毒丸计划'的比喻义）"
+    }
+  ],
+  "sample_note": "样本量极小（仅3条），且均为复数形式，语义集中在药物/毒物字面用法，未出现其他引申义，不排除语料外该词有其他用法。"
+}

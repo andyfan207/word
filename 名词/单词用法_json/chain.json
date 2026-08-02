@@ -1,0 +1,38 @@
+{
+  "word": "chain",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"链条/项链\"本义或\"连锁店/系列\"引申义时均为可数名词，可加不定冠词(a chain)、复数(chains)、物主限定(your gold chain)。语料中未见chain作动词(如\"chain the dog\"式\"用链子拴住\")的用法。"
+  },
+  "core_meaning": "chain 本源指由一个个环节相扣而成的链状物（如项链、锁链），引申指一系列相互连接的事物或机构，如连锁店、区块链等。",
+  "categories": [
+    {
+      "title": "链状饰品本义（金链子）",
+      "structure": "a/that (gold) chain / chains",
+      "note": "剧中反复出现的梗——Dinesh的金项链，语料中此义命中数量最多",
+      "examples": [
+        {"en": "You're wearing a gold chain?", "zh": "你是戴了条金链子吗"},
+        {"en": "But instead of that, you bought a chain?", "zh": "结果你反倒买了条链子吗"},
+        {"en": "and buy some more chains.", "zh": "再买几条大金链子了"},
+        {"en": "No, Dinesh, that chain is insane.", "zh": "不 迪尼希 你的金链子才是疯了"},
+        {"en": "Hey, Dinesh, nice chain. Do you choke your mother with it", "zh": "迪尼希 好一条粗链子 你和你妈肛交的时候"},
+        {"en": "And you guys give me shit for a tiny gold chain?", "zh": "你们好意思为了条小金链子鄙视我"}
+      ]
+    },
+    {
+      "title": "连锁/系列引申义",
+      "structure": "block chain / chain of...",
+      "note": "chain 前后修饰其他名词，构成\"区块链\"\"连锁企业\"等复合概念",
+      "examples": [
+        {"phrase": "block chain", "en": "How to talk to your kids about the block chain.", "zh": "如何跟你的孩子谈论区块链"},
+        {"phrase": "chain of...", "en": "He clearly does not know that chain of ice cream concerns", "zh": "很明显他并不知道那家连锁冰淇淋店"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "gold chain", "meaning": "金项链/金链子"},
+    {"phrase": "block chain", "meaning": "区块链"},
+    {"phrase": "chain of stores/concerns", "meaning": "连锁企业"}
+  ],
+  "sample_note": "共命中16条。其中\"Later, Chain the Virgin.\"一句为剧中双关式绰号玩笑，非常规名词用法，未计入分类；另有2条(S03E04)与S03E03的\"that chain is insane\"\"nice chain\"台词高度重复（疑为重播/花絮片段的独立字幕翻译），予以保留但未作为独立分类例句重复列出。全部命中均为名词用法，未发现chain作动词的实例。"
+}

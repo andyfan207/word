@@ -1,0 +1,109 @@
+{
+  "word": "line",
+  "grammar": {
+    "countability": "可数（绝大多数用法）",
+    "note": "语料中 line 几乎全部以可数名词出现（a line / the line / lines），既可单数指某一条具体的线、某一句台词、某一通电话线路，也可复数指多行文字、多条界限等。未见明显的不可数用法；固定短语如 bottom line、out of line、in line with 中 line 前带 the 或省略冠词，属于习语化的固定搭配，不代表不可数用法。"
+  },
+  "core_meaning": "line 最原始的含义是'一条细长的线/线条'（物理意义上的一道痕迹或轨迹）。由此向多个方向抽象延伸：排成一条线的人→'队伍'；不可逾越的那条线→抽象的'界限/底线'；连接双方的线→'电话线路'；文字按行排列→'一行文字/一句台词'；赛道上的线→'终点线/球门线'；同一类别产品或职业排成一线→'行业/产品线'。",
+  "categories": [
+    {
+      "title": "抽象界限/底线",
+      "structure": "cross the line / draw the line / out of line / over the line / the line between A and B",
+      "note": "由物理的线引申为不可逾越的道德、行为或数值界限，是语料中最高频的义项。",
+      "examples": [
+        {"en": "Apparently, there is a line, and I crossed it--", "zh": "显然我破了他们的底线"},
+        {"en": "This is way over the line.", "zh": "这实在太超底线了"},
+        {"en": "The point is, if you don't draw the line in the sand", "zh": "重点是 人家都朝你车里撒尿了"},
+        {"en": "This might be out of line, but...", "zh": "这么要求可能有点过分 但是"}
+      ]
+    },
+    {
+      "title": "固定习语（bottom line / in line with / on the line 等）",
+      "note": "line 在大量固定短语中已高度习语化，含义各不相同，不便单独展开为独立分类，故合并列出。",
+      "examples": [
+        {"phrase": "bottom line", "en": "You did great, Champ, but here's the bottom line.", "zh": "你做的很好 伙计 但现在最重要的事"},
+        {"phrase": "in line with", "en": "That's more in line with...", "zh": "尽量保持与"},
+        {"phrase": "put ... on the line", "en": "of one visionary person who put it all on the line", "zh": "坚持和堪称疯狂的劲头"},
+        {"phrase": "fall in line", "en": "And we all have to fall in line, or we'll be in PR hell.", "zh": "我们都得认可他 不然就是公关噩梦"},
+        {"phrase": "silver lining", "en": "Silver lining, so that's nice.", "zh": "也算一丝慰藉 好"},
+        {"phrase": "hook, line and sinker", "en": "So... he bought it. Hook, line and sinker.", "zh": "他信了 完全信了"},
+        {"phrase": "lines of communication", "en": "need to have clearer lines of communication.", "zh": "我们需要更明确的沟通"},
+        {"phrase": "top-of-the-line", "en": "Top-of-the-line firewall protection,", "zh": "顶级防火墙保护"}
+      ]
+    },
+    {
+      "title": "物理/地理线条",
+      "structure": "a line of sight / state lines / (国家、地区间的)分界线",
+      "note": "指真实存在的、可视的线或轨迹，涵盖地理分界线、设计线条、视线等。",
+      "examples": [
+        {"en": "That's the International Date Line.", "zh": "是国际日期变更线"},
+        {"en": "across state lines for sexual purposes?", "zh": "跨州运送她们以满足我的性需求呢"},
+        {"en": "Sharp, clean lines.", "zh": "锋利而简洁的线条"},
+        {"en": "Line of sight, though.", "zh": "不过是视距传播吧"}
+      ]
+    },
+    {
+      "title": "终点线/球门线（体育竞赛）",
+      "structure": "finish line / goal line",
+      "examples": [
+        {"en": "who really pushed it over the goal line.", "zh": "促使这件事达成的"},
+        {"en": "I'll meet you a quarter mile from the finish line.", "zh": "我跟你在离终点400 米处碰头"},
+        {"en": "We are inches away from the finish line.", "zh": "我们就快要到终点线了"}
+      ]
+    },
+    {
+      "title": "排队",
+      "structure": "wait in line / cut in line",
+      "examples": [
+        {"en": "where the line is much shorter.", "zh": "排队的人少点"},
+        {"en": "and you're cutting in line.", "zh": "还有 你插队了"},
+        {"en": "Are you trying to cut in line?", "zh": "你这是要插队吗"}
+      ]
+    },
+    {
+      "title": "电话线路",
+      "structure": "on line one / the other line",
+      "examples": [
+        {"en": "Oh, shit, that's him on the other line, I gotta go.", "zh": "糟了 是他打来的 我得挂了"},
+        {"en": "Jack, Laurie Bream on line one.", "zh": "杰克 劳里·布里姆来电 在线路一"},
+        {"en": "Gavin, CJ Cantwell, line one.", "zh": "盖文 CJ·坎特维尔在线路一"}
+      ]
+    },
+    {
+      "title": "文字/代码中的一行",
+      "structure": "a line of code / the first line",
+      "examples": [
+        {"en": "every single line of code with you", "zh": "检查每一行代码"},
+        {"en": "The first line says, \"We, the undersigned,", "zh": "第一行写着 \"我们所有在下面签名的公司"}
+      ]
+    },
+    {
+      "title": "台词/搭讪语句",
+      "note": "剧本或对话中按行呈现的一句话，引申指精心设计的调情/搭讪语。",
+      "examples": [
+        {"en": "Like in a jury or \"Whose Line Is It Anyway?\"", "zh": "像陪审团或《对台词》里那样"},
+        {"en": "but I have, like, all these killer lines coming to me.", "zh": "但这些调情金句不停涌到嘴边"}
+      ]
+    },
+    {
+      "title": "行业/领域",
+      "structure": "a line of work",
+      "examples": [
+        {"en": "I'm thinking about getting in another line of work anyway.", "zh": "再说我本来也打算转行了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cross the line", "meaning": "越界、突破底线"},
+    {"phrase": "draw the line", "meaning": "划清界限、设定底线"},
+    {"phrase": "out of line / over the line", "meaning": "过分、出格"},
+    {"phrase": "bottom line", "meaning": "最终结果、关键所在（也指财务底线）"},
+    {"phrase": "in line with", "meaning": "与...一致"},
+    {"phrase": "on the line", "meaning": "（把...）置于危险境地、拿去冒险"},
+    {"phrase": "fall in line", "meaning": "服从、顺从"},
+    {"phrase": "silver lining", "meaning": "一线希望、不幸中的慰藉"},
+    {"phrase": "finish line", "meaning": "终点线"},
+    {"phrase": "line of sight", "meaning": "视线"}
+  ],
+  "sample_note": "line 是《硅谷》字幕中的高频多义词，脚本自动词形展开共命中 45 条，其中约 7 条为动词用法（line up 排队/整理、lined up 安排妥当、red-line 用红笔标记等），已按任务要求排除，仅保留 38 条名词用法用于分类。因义项极其分散，本总结拆为 9 个分类；部分分类样本仅 1-2 条（如「行业/领域」「台词/搭讪语句」），代表性有限，仅反映本剧语料中出现过的具体例句，不代表该义项的全部用法。"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "concert",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中仅见带不定冠词的单数用法“a concert”，未见复数或“in concert”等固定短语，样本过少无法进一步归纳。"
+  },
+  "core_meaning": "concert指现场音乐演出/演唱会。",
+  "categories": [
+    {
+      "title": "音乐会/演唱会（本义，唯一义项）",
+      "structure": "a concert",
+      "examples": [
+        {"en": "- So this is a rap concert? - Yep.", "zh": "-所以这是个说唱音乐会 -没错"},
+        {"en": "you're going to to a concert?", "zh": "这算一码事吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "rap concert", "meaning": "说唱音乐会"},
+    {"phrase": "go to a concert", "meaning": "去看演唱会"}
+  ],
+  "sample_note": "样本量极少（仅2条），均为字面“音乐会”义，未见“in concert”（一致行动、协同）等常见引申搭配，无法据此判断该词在本剧语料中的其他用法。"
+}

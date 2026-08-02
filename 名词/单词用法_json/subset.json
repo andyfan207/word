@@ -1,0 +1,27 @@
+{
+  "word": "subset",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中仅1条例句，为\"a subset\"，可数用法，但样本过少不足以全面判定。"
+  },
+  "core_meaning": "subset 指集合论中的\"子集\"，即某个较大集合中的一部分；日常语境中也用于表示某个较大范围内的一小类。",
+  "categories": [
+    {
+      "title": "子集（集合的一部分）",
+      "structure": "a subset (of sth)",
+      "examples": [
+        {
+          "en": "Which is a subset, so I'm not wrong.",
+          "zh": "这只是个子集 所以我没说错"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a subset of",
+      "meaning": "……的子集/一部分"
+    }
+  ],
+  "sample_note": "语料中\"subset\"及其变体仅命中1条例句，样本极少，无法覆盖该词的全部使用场景，本JSON仅供参考。"
+}

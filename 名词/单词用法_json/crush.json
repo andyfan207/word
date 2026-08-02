@@ -1,0 +1,22 @@
+{
+  "word": "crush",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中唯一的名词用例为可数单数(a little crush)，出现在固定搭配have a crush on sb中。"
+  },
+  "core_meaning": "crush 作名词时指对某人的（青春期式）暗恋、迷恋之情，与其动词义'击垮/压碎'及俚语'crush it'（表现出色/搞定）是完全不同的独立义项。",
+  "categories": [
+    {
+      "title": "暗恋/迷恋（固定搭配 have a crush on sb）",
+      "structure": "have a crush on sb",
+      "note": "与动词crush（'击垮/压垮'，或剧中高频俚语'crush it'表示'表现出色/搞定'）是完全不同的独立义项，已排除动词用法，不计入本分类。",
+      "examples": [
+        {"en": "has a little crush on you. He's shy.", "zh": "对你有好感 不过他很害羞"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a crush on sb", "meaning": "对某人有好感/暗恋某人"}
+  ],
+  "sample_note": "脚本命中crush相关例句共17条（已用grep核对原文，确认无遗漏），其中16条为动词用法（'crush sb/sth'表示'击垮/压垮'，或俚语'crush it'表示'表现出色/搞定'，如'You crushed it.'）已排除，不计入名词分类；作为名词'暗恋'义项的真实例句仅有1条，样本量极小，无法覆盖该词的更多名词用例，如实标注，不编造例句凑数。"
+}

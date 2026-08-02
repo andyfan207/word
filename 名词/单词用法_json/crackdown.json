@@ -1,0 +1,11 @@
+{
+  "word": "crackdown",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中未命中该词，无法根据本语料判断可数性。"
+  },
+  "core_meaning": "（样本不足未判定）crackdown 一般指（政府、当局对某种行为的）'强力打压、严厉取缔'，常见搭配为'a crackdown on...'；本语料中未出现该词，无法据此语料给出核心含义总结。",
+  "categories": [],
+  "collocations": [],
+  "sample_note": "已用 python3 extract_sentences_v3.py crackdown 提取，命中0条例句；用 grep -in \"crack[- ]down\" 对原始字幕文件全文核实（含连写、连字符、空格分写三种写法），同样命中0条，非提取脚本bug。因此《硅谷》全季字幕语料中不含crackdown一词，无法产出该词的分类、例句与固定搭配，categories/collocations留空，未编造例句凑数。"
+}

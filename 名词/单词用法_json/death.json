@@ -1,0 +1,57 @@
+{
+  "word": "death",
+  "grammar": {
+    "countability": "两者皆有，但以不可数（抽象概念）为主",
+    "note": "指抽象的“死亡”这一事件/状态时不可数，不加冠词或加定冠词/物主代词（his death、faking his death）；构成“a death certificate”“a fiery death”等具体化的单个事例时可加不定冠词，视为可数用法；语料中未出现复数 deaths。"
+  },
+  "core_meaning": "death 本义指生命终结的事件或状态，即“死亡”。语料中除直接指代某人/某物死亡这一事实外，最高频的用法是构成“动词/形容词 + to death”的程度补语结构（表示“……到死/……到了极点”），此外还大量固化为比喻性搭配（如 kiss of death、death spiral），用死亡意象喻指事业/公司的彻底失败或严重后果。",
+  "categories": [
+    {
+      "title": "\"to death\" 程度补语结构（动词/状态 + to death）",
+      "structure": "V/be + to death",
+      "note": "字面可指“致死”，但语料中多为夸张的口语用法，表示“极度地/彻底地”，不一定真的致命。",
+      "examples": [
+        {"en": "\"You look like someone starved a virgin to death.\"", "zh": "\"你就是个让处女饥渴到老的人\""},
+        {"en": "Essentially, I'm going to beat him to death", "zh": "说到底 我想用他的钛合金假髋骨"},
+        {"en": "unless I get fucked to death by the fairer sex.", "zh": "如果被美女操傻逼了 就不回来了"},
+        {"en": "I would've let you bleed to death in the street.", "zh": "我会任你暴死在大街上"},
+        {"en": "half to death for weeks for no pay.", "zh": "不拿工资 干到半死"},
+        {"en": "We have to shit ourselves to death.", "zh": "我们必须悲惨地弄死自己"}
+      ]
+    },
+    {
+      "title": "death 本义：死亡这一事件/状态",
+      "structure": "one's death / a death certificate / faking one's death",
+      "examples": [
+        {"en": "On a personal note, his death is very sad.", "zh": "从私人角度看 这件事令人悲伤"},
+        {"en": "this would serve as one in the case of Bachman's death,", "zh": "让这封信在巴赫曼死亡的情况下被作为遗嘱"},
+        {"en": "Do you happen to have... a death certificate", "zh": "你有没有 死亡证明"},
+        {"en": "- By faking his death. - Allegedly!", "zh": "-通过伪造他的死 -这只是传言"},
+        {"en": "It's about the death of an unpermitted Indian elephant", "zh": "是讲你司雕塑公园里"}
+      ]
+    },
+    {
+      "title": "比喻/固定搭配（借“死亡”意象喻指彻底失败、严重后果）",
+      "structure": "kiss of death / death spiral / death march / death warrant / death threat / fiery death",
+      "note": "常用于形容公司经营、职业前景等的“死定了”“万劫不复”，并非真实死亡。",
+      "examples": [
+        {"phrase": "kiss of death", "en": "It is the kiss of death for a young CEO.", "zh": "你们刚起步 这相当于判了死刑"},
+        {"phrase": "death spiral", "en": "Pied Piper is in this death spiral,", "zh": "魔笛手肯定死定了"},
+        {"phrase": "death warrant", "en": "just signed our fuckin' death warrant.", "zh": "刚刚签署了我们的死刑判决书"},
+        {"phrase": "death march", "en": "You've had us on a death march for nothing.", "zh": "你让我们拼了老命 还一无所获"},
+        {"phrase": "death threat", "en": "No, it's not a real death threat, sir.", "zh": "不 他不是真的在威胁您 先生"},
+        {"phrase": "fiery death", "en": "strap in and have a fiery death right behind him.", "zh": "系好安全带 死得轰轰烈烈"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "to death", "meaning": "……致死/……到了极点（程度补语）"},
+    {"phrase": "death certificate", "meaning": "死亡证明"},
+    {"phrase": "kiss of death", "meaning": "致命一击/催命符（喻指必然失败的因素）"},
+    {"phrase": "death spiral", "meaning": "死亡螺旋（每况愈下、无法挽回的衰败）"},
+    {"phrase": "death march", "meaning": "（喻）艰苦卓绝、毫无意义的苦役"},
+    {"phrase": "death warrant", "meaning": "死刑执行令（喻指宣判彻底完蛋）"},
+    {"phrase": "death threat", "meaning": "死亡威胁"}
+  ],
+  "sample_note": "自动匹配到19条含 death/deaths 的例句，其中1条 \"Uh, that's the song 'You Suffer' By Napalm Death.\" 经核实是乐队名 Napalm Death 的一部分（歌词/乐队名专有名词），并非 death 作为普通名词的用法，已剔除不计入分类；有效例句共18条，均已通读并分类。"
+}

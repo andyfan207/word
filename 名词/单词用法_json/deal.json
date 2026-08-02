@@ -1,0 +1,78 @@
+{
+  "word": "deal",
+  "grammar": {
+    "countability": "可数",
+    "note": "作'交易/协议'义时为可数名词，可用a deal、the deal、deals（复数）；'a big/huge deal'、'a great deal'、'done deal'、'deal breaker'等均为固定短语中的可数用法，不单独构成不可数用法。"
+  },
+  "core_meaning": "deal本义指双方达成的'交易、协议、约定'，多用于商业谈判、收购、合作等语境；由此引申出'(不)是件大事'（a big deal）、'已成定局的事'（done deal）等多个固定短语义。语料中'deal with'作动词'处理、应对'讲的用法也非常高频，但按要求已排除，仅保留名词用法。",
+  "categories": [
+    {
+      "title": "交易/协议（核心义）",
+      "structure": "a/the deal (with sb)",
+      "note": "指双方达成的商业交易、收购或合作协议，是全语料中最常见的名词用法。",
+      "examples": [
+        {"en": "Look, we shook hands on a thousand dollars. That's the deal.", "zh": "咱们当初说好的一千美元"},
+        {"en": "your boss lady gave me a call. We just did a deal.", "zh": "你的女老板给我打电话 我们刚做了笔买卖"},
+        {"en": "I just closed a 250 million dollar deal", "zh": "我刚刚谈妥了一笔2.5 亿的收购"},
+        {"en": "Okay, but Hooli had a deal with UFC", "zh": "好吧 但'互利'和终极格斗锦标赛有约"},
+        {"en": "Did the deal close?", "zh": "都达成协议了吗"}
+      ]
+    },
+    {
+      "title": "口语确认'成交'",
+      "structure": "It's a deal. / Deal? / Do we have a deal?",
+      "note": "口语中用deal单独或简短句式表示双方就某事达成一致。",
+      "examples": [
+        {"en": "- OK, you got a deal. - All right. Cool.", "zh": "-好吧 成交 -好极了"},
+        {"en": "- Shake on it. - It's a deal.", "zh": "-来握个手 -说定了"},
+        {"en": "Did you... do we have a deal or...?", "zh": "你有没有... 你同不同意"},
+        {"en": "Gavin for Richard? Deal?", "zh": "盖文的报道换理查德的 成交吗"}
+      ]
+    },
+    {
+      "title": "(不)是件大事（引申义）",
+      "structure": "(not) a big/huge deal",
+      "examples": [
+        {"en": "That's a big deal.", "zh": "这次盛况空前"},
+        {"en": "It wasn't a big deal.", "zh": "稀松平常的事"},
+        {"en": "It's a huge deal. We're done. That's it.", "zh": "问题大了 我们完了 就是这样"},
+        {"en": "It's not that big a deal.", "zh": "这没什么大不了的"}
+      ]
+    },
+    {
+      "title": "已成定局的事",
+      "structure": "a done deal",
+      "examples": [
+        {"en": "This is not a done deal.", "zh": "这个合作还没说定"},
+        {"en": "a series B is not a done deal.", "zh": "B 轮还没说定呢"}
+      ]
+    },
+    {
+      "title": "破裂点/不可接受的底线",
+      "structure": "a deal breaker",
+      "examples": [
+        {"en": "That's a deal breaker.", "zh": "否则免谈"},
+        {"en": "Okay! Deal breaker then, right?", "zh": "行了 那就没法买了 对不对"}
+      ]
+    },
+    {
+      "title": "其他低频固定搭配",
+      "examples": [
+        {"phrase": "handshake deal", "en": "No, no, no. You listen to me. OK. We had a handshake deal.", "zh": "不不 你听我说 我们握手成交过的"},
+        {"phrase": "means a great deal", "en": "What you said means a great deal.", "zh": "你说的话对我触动很大"},
+        {"phrase": "what's the deal", "en": "Hey, so what's the deal? Does the judge know or not?", "zh": "怎么样了 那个评委知道吗"},
+        {"phrase": "deal memo", "en": "This is a deal memo", "zh": "这是一份协议备忘录"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "close/sign a deal", "meaning": "达成/签订协议"},
+    {"phrase": "handshake deal", "meaning": "口头（握手）协议"},
+    {"phrase": "a done deal", "meaning": "已成定局的事"},
+    {"phrase": "a deal breaker", "meaning": "拒绝交易的底线；破裂点"},
+    {"phrase": "(not) a big deal", "meaning": "（不）是什么大事"},
+    {"phrase": "means a great deal", "meaning": "意义重大"},
+    {"phrase": "what's the deal?", "meaning": "什么情况/怎么回事"}
+  ],
+  "sample_note": "deal共命中184条，其中约15条为动词'deal with/dealing with/dealt with'（处理、应对）用法，按要求已排除；名词用法约169条，覆盖'交易/协议'核心义及多个固定短语引申义，样本充足，已通读全部命中后分类。"
+}

@@ -1,0 +1,23 @@
+{
+  "word": "hierarchies",
+  "grammar": {
+    "countability": "可数（hierarchy 的复数形式）",
+    "note": "语料中仅1例，为技术语境下的复数用法 elegant hierarchies，指可数的层级结构体系；未见单数 hierarchy 在本语料中出现。"
+  },
+  "core_meaning": "hierarchy 指按等级/层次组织起来的体系或结构，既可指社会、组织中的等级制度，也可指编程/信息组织中的层级结构（如类的继承层次）。",
+  "categories": [
+    {
+      "title": "技术/结构语境：层级结构",
+      "structure": "construct/build hierarchies",
+      "note": "语料出现在程序员讨论代码架构的语境中，指通过构建精巧的类/代码层级结构来实现代码复用与延展。",
+      "examples": [
+        {"en": "Through constructing elegant hierarchies", "zh": "方法就是为代码重复使用和代码延展"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "construct hierarchies", "meaning": "构建层级结构"},
+    {"phrase": "elegant hierarchies", "meaning": "精巧的层级结构"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极小，无法覆盖 hierarchy/hierarchies 的其他常见义项（如社会等级、组织架构等），仅如实呈现语料中实际出现的技术语境用法，不另行编造例句。"
+}

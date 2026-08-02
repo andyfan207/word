@@ -1,0 +1,43 @@
+{
+  "word": "majority",
+  "grammar": {
+    "countability": "可数（但语料中均为单数形式）",
+    "note": "语料7条命中全部是单数 majority，脚本自动词形展开出的复数 majorities 未在语料中实际出现。majority 作主语时后接介词短语 of X，谓语动词的单复数取决于 X（如 the majority of the world's problems 后接复数概念）。"
+  },
+  "core_meaning": "majority 本源指总数中占更大比例的那一部分，即\"多数、大多数\"，可指票数/股权上的过半数，也可泛指数量上占优的大部分。",
+  "categories": [
+    {
+      "title": "majority + 名词，作定语表\"占多数股权/表决权的\"",
+      "structure": "majority stakeholder(s) / majority vote / majority stake",
+      "examples": [
+        {"en": "or that we are the majority stakeholders in three companies", "zh": "还是三家专门研究隐形技术的公司的"},
+        {"en": "with a majority vote of the board. A board which I control.", "zh": "任何股份转移行为 而我掌控董事会"},
+        {"en": "Yeah, and when he gets a majority stake,", "zh": "对 而他一旦拿到股权"}
+      ]
+    },
+    {
+      "title": "a/the majority 单独作主语或表语，指票数/表决意义上的\"过半数\"",
+      "structure": "a majority / simple majority",
+      "examples": [
+        {"en": "That is a majority.", "zh": "这些票数就过半了"},
+        {"en": "Simple majority ratifies the agreement, all in favor.", "zh": "少数服从多数 同意的举手"}
+      ]
+    },
+    {
+      "title": "the (vast) majority of X，指\"...中的大多数\"",
+      "structure": "the majority of X / the vast majority of X",
+      "examples": [
+        {"en": "of the majority of the world's problems.", "zh": "绝大多数问题的源头"},
+        {"en": "Well, the vast majority of our expensive, rare earth materials", "zh": "大部分昂贵的稀土材料"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "majority stakeholder", "meaning": "控股股东/占多数股权者"},
+    {"phrase": "majority vote", "meaning": "多数票表决"},
+    {"phrase": "majority stake", "meaning": "控股权"},
+    {"phrase": "simple majority", "meaning": "简单多数（超半数即可）"},
+    {"phrase": "the vast majority of", "meaning": "绝大多数的"}
+  ],
+  "sample_note": null
+}

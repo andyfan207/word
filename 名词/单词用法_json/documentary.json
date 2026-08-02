@@ -1,0 +1,26 @@
+{
+  "word": "documentary",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中3条例句均为单数并带不定冠词或指示代词（this documentary / a documentary about Liberia），符合典型可数名词用法；脚本自动匹配的复数形式documentaries在语料中未实际出现例句。"
+  },
+  "core_meaning": "指以真实事件、人物或自然现象为题材拍摄的纪实性影片（纪录片），核心是\"记录真实\"而非虚构叙事；语料中三条例句均为该本义，未见引申用法。",
+  "categories": [
+    {
+      "title": "纪录片（影视作品）",
+      "structure": "a documentary (about sth) / this/that documentary",
+      "note": "指以真实主题为内容的纪实影片，可搭配about引出主题，也可被nature等形容词修饰限定题材。",
+      "examples": [
+        {"en": "Plus, we have this for the Pied Piper documentary", "zh": "还有 咱以后拍'魔笛手'纪录片时"},
+        {"en": "and I watched a documentary about Liberia.", "zh": "看了部讲利比亚的纪录片"},
+        {"en": "Right, I saw this nature documentary where a bison fought a lion", "zh": "我看过一个自然纪录片 讲一头野牛"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "watch a documentary", "meaning": "看一部纪录片"},
+    {"phrase": "a documentary about sth", "meaning": "关于某事的纪录片"},
+    {"phrase": "nature documentary", "meaning": "自然纪录片"}
+  ],
+  "sample_note": "语料仅命中3条例句，均为同一义项（纪实影片），样本量小，未见其他引申用法或复数形式documentaries的实际使用，无法判断更多语境下的用法。"
+}

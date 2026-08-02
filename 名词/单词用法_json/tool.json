@@ -1,0 +1,81 @@
+{
+  "word": "tool",
+  "grammar": {
+    "countability": "可数",
+    "note": "各义项均为可数名词，单复数形式规则变化（a tool / the tools / tools），语料中单复数皆有出现。"
+  },
+  "core_meaning": "本义指用来完成某项工作或达成某个目的的具体器具；由此引申为泛指的抽象手段/途径，剧中最高频的用法是转喻指代软件、程序、算法等“工具类产品”；此外还有俚语义，指代愚蠢或被人利用的人（含贬义）。",
+  "categories": [
+    {
+      "title": "具体工具/器具（字面义）",
+      "structure": "a tool / the tool(s)",
+      "note": "指实际存在的手工或机械器具。",
+      "examples": [
+        {
+          "en": "he got caught smoking opium in the tool shed,",
+          "zh": "他被抓到在工具房抽鸦片"
+        },
+        {
+          "en": "Because now you have the tools.",
+          "zh": "因为你现在有工具了"
+        }
+      ]
+    },
+    {
+      "title": "软件/程序类工具（转喻）",
+      "structure": "a(n) ... tool",
+      "note": "剧中最高频用法，凡是App、程序、算法、诊断系统等软件产品几乎都被称为tool。",
+      "examples": [
+        {
+          "en": "but using Gilfoyle's purloined NSA tools--",
+          "zh": "但用了吉尔弗约尔黑入国家安全局的程序"
+        },
+        {
+          "en": "so we coded a diagnostic tool to go through the ledger",
+          "zh": "所以我们编了一个诊断工具来检查分类账户"
+        },
+        {
+          "en": "‐ Illegal hacking tool? ‐ You wanna hear the worst part?",
+          "zh": "-非法黑客工具 -还有更糟的"
+        }
+      ]
+    },
+    {
+      "title": "抽象手段/途径",
+      "structure": "a tool for/to ...",
+      "note": "泛指用来实现某个抽象目标的方法或手段，不限于实物或软件。",
+      "examples": [
+        {
+          "en": "hate can be a tool for great change.",
+          "zh": "恨意可以作为工具 带来巨大改变"
+        }
+      ]
+    },
+    {
+      "title": "俚语：蠢货/被利用的人（贬义）",
+      "structure": "be a (complete) tool",
+      "note": "口语俚语，形容人愚蠢、没主见或被别人利用，含贬义，语料中仅1例。",
+      "examples": [
+        {
+          "en": "You're being a complete tool right now.",
+          "zh": "你现在就是一个彻头彻尾的软蛋"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "tool shed",
+      "meaning": "工具房"
+    },
+    {
+      "phrase": "analytics/diagnostic/hacking tool",
+      "meaning": "分析/诊断/黑客工具（软件类）"
+    },
+    {
+      "phrase": "be a complete tool",
+      "meaning": "（骂人）十足的蠢货/工具人"
+    }
+  ],
+  "sample_note": "语料共命中13条，全部为名词用法，无需剔除动词/其他词性干扰；“软件类工具”义项例句较多，仅挑选翻译完整、语义自洽的3条作代表（另有analytics tool等例句因原字幕译文被拆分到相邻行、单独摘出会显得译文不完整，故未采用）。"
+}

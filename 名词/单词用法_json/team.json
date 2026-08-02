@@ -1,0 +1,78 @@
+{
+  "word": "team",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，单数须搭配冠词/限定词（a/the/our team），复数直接加 -s（teams）。作为集体名词，在“Go team!”“team!”这类助威呼语和作专有名号（Team Dinesh、Team Hooli）时可不带冠词直接使用。自动匹配到的 teamed/teaming 词形在语料中未实际出现，91 条命中全部为名词 team/teams。"
+  },
+  "core_meaning": "team 本源指为共同目标协作的一群人，强调“分工合作的集体”这一核心概念；由体育竞技中的“一支队伍”自然扩展到职场中的“工作团队/部门”，是语料里最主要的用法方向。",
+  "categories": [
+    {
+      "title": "职能/工作团队（部门性质）",
+      "structure": "the engineering/marketing/sales/legal team",
+      "note": "语料中出现频率最高的一类，指公司内部按职能划分的团队或部门。",
+      "examples": [
+        {"en": "is a compression algorithm that blew our engineering team away.", "zh": "是一个甩了我们工程师团队几条街的压缩算法"},
+        {"en": "And that's enough for my sales team.", "zh": "这已经够我的营销团队宣传的了"},
+        {"en": "his legal team would uncover our malfeasance.", "zh": "他的法律团队就会发现我们的不当行为"},
+        {"en": "I lead the growth team at Stern-Taylor.", "zh": "是斯坦恩·泰勒基金成长团队的主管"}
+      ]
+    },
+    {
+      "title": "team of + 数量/描述",
+      "structure": "a team of + 数字/形容词 + 名词",
+      "note": "用来点明团队规模或构成。",
+      "examples": [
+        {"en": "It took a team of seven engineers more than a week", "zh": "最后七个工程师组成的团队花了不止一周"},
+        {"en": "and taking on a total engineering team of about, uh, 50.", "zh": "接管所有的工程师团队 大概五十人"},
+        {"en": "Well, our team of hand-picked developers", "zh": "我们精心挑选的开发人员"}
+      ]
+    },
+    {
+      "title": "团队归属/成员身份",
+      "structure": "part of/member of/join/on the team",
+      "note": "强调个人与团队的从属关系。",
+      "examples": [
+        {"en": "but we'd love to have you come play on our team.", "zh": "但我们仍很希望你能成为我们的一员"},
+        {"en": "I wouldn't want to be a part of that team.", "zh": "我可不想和这样的人组队"},
+        {"en": "Richard, would you be open to having Gilfoyle on the team?", "zh": "理查德 你介意雇吉尔弗约尔来吗"}
+      ]
+    },
+    {
+      "title": "体育/竞技队伍",
+      "structure": "sports/basketball/NBA team",
+      "examples": [
+        {"en": "We're playing the multi-channel router team in five minutes.", "zh": "我们五分钟后就要跟多频路由器队开战了"},
+        {"en": "We can talk about sports teams", "zh": "我们可以聊体育 球队"},
+        {"en": "You can run for president or buy a fuckin' basketball team,", "zh": "去竞选个总统 去买只篮球队"}
+      ]
+    },
+    {
+      "title": "助威呼语/专有队名",
+      "structure": "Go team!, Team + 人名/公司名",
+      "note": "不带冠词，作呼语或专有名号使用，比喻用体育队伍的团结感来激励士气。",
+      "examples": [
+        {"en": "Go team.", "zh": "大家加油"},
+        {"en": "Congratulations from Team Dinesh!", "zh": "来自迪尼希团队的祝贺"},
+        {"en": "Well, congratulations, Team Hooli!", "zh": "干得不错 互利团队"}
+      ]
+    },
+    {
+      "title": "特别行动/代号小组",
+      "structure": "tactical response team, red team, hacking team",
+      "examples": [
+        {"en": "I sent in for our tactical response team,", "zh": "我派出了我们的战术响应小队"},
+        {"en": "Red team, Sebastian,", "zh": "红队 塞巴斯蒂安"},
+        {"en": "of all the hacking team's best exploits.", "zh": "黑客组所有的漏洞攻击程序"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a team of + 数字/描述", "meaning": "由……组成的团队"},
+    {"phrase": "part of the team / on the team", "meaning": "团队的一员"},
+    {"phrase": "join the team", "meaning": "加入团队"},
+    {"phrase": "Go team!", "meaning": "团队加油！（助威呼语）"},
+    {"phrase": "engineering/sales/legal team", "meaning": "工程/销售/法务团队"},
+    {"phrase": "tactical response team", "meaning": "战术响应小组"},
+    {"phrase": "sports/basketball team", "meaning": "运动/篮球队"}
+  ]
+}

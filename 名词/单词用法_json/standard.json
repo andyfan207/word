@@ -1,0 +1,55 @@
+{
+  "word": "standard",
+  "grammar": {
+    "countability": "两者皆有（名词可数为主，另有形容词用法）",
+    "note": "作名词表示\"标准/水准\"时是可数名词，可加不定冠词或复数（a standard, standards, market standard, rigorous standards），语料中此用法出现频率略高于形容词用法；作形容词修饰名词时表示\"标准配置的/普通的/常规的\"（a standard hard drive, standard stuff），此时不涉及可数性；此外还有 sub-standard（不达标的）、come standard（作为标配自带）等固定搭配。"
+  },
+  "core_meaning": "standard 本义是衡量优劣、合格与否的准则或达到的水平，用作名词时可数，指具体的一条标准或一种水准（industry standard, rigorous standards）；虚化为形容词后表示\"符合一般规格、没有特别之处的\"，即\"标准的/普通的/常规的\"。",
+  "categories": [
+    {
+      "title": "名词——标准/水准（评判优劣的准则或达到的水平）",
+      "structure": "(a/the) standard / standards (of X)",
+      "note": "语料中最高频用法，涵盖行业标准、技术标准、道德准则、个人要求等多种语境。",
+      "examples": [
+        {"en": "Okay, well, Pied Piper could honestly be the global standard", "zh": "说实话 '魔笛手'将来会成为全球标准"},
+        {"en": "They have to meet our rigorous standards.", "zh": "他们必须满足我们严格的标准"},
+        {"en": "the FIPS 140-2 standard for security,", "zh": "FIPS 140-2 加密标准"},
+        {"en": "We are committed to the highest ethical standards.\"", "zh": "我们致力于体现最高的道德准则"}
+      ]
+    },
+    {
+      "title": "形容词——标准的/普通的/常规的（符合一般规格，无特别之处）",
+      "structure": "standard + 名词",
+      "note": "修饰产品、行为或事物，强调\"普通款/常规操作\"，与\"高端/特殊\"相对。",
+      "examples": [
+        {"en": "to explore a standard HooliPhone", "zh": "亲手体验了"},
+        {"en": "It just looked like a normal standard hard drive.", "zh": "就是普通硬盘的样子啊"},
+        {"en": "It's-- It's very standard stuff.", "zh": "是很常规的文件"},
+        {"en": "This is just the game, pretty standard stuff.", "zh": "这是很标准的一款游戏"}
+      ]
+    },
+    {
+      "title": "习语——come standard (on)（作为标配自带）",
+      "note": "predicate 用法，表示某功能/配件是产品的默认配置，不需要额外购买。",
+      "examples": [
+        {"en": "And it comes standard on the new Tesla Roadster.", "zh": "这是全新的特斯拉跑车的标配"}
+      ]
+    },
+    {
+      "title": "派生词——sub-standard（不达标的，低于标准的）",
+      "note": "sub- 前缀 + standard 构成复合形容词，表示低于应有水准。",
+      "examples": [
+        {"en": "showed a 20 percent incidence of sub-standard work.", "zh": "20%的员工工作不达标"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "market/global/industry standard", "meaning": "市场/全球/行业标准"},
+    {"phrase": "meet/live up to (rigorous) standards", "meaning": "达到（严格的）标准"},
+    {"phrase": "encryption standard", "meaning": "加密标准"},
+    {"phrase": "ethical standards", "meaning": "道德准则"},
+    {"phrase": "sub-standard", "meaning": "不达标的，低于标准的"},
+    {"phrase": "come standard (on)", "meaning": "作为标配自带"},
+    {"phrase": "low/high standards", "meaning": "低/高标准"}
+  ]
+}

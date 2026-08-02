@@ -1,0 +1,21 @@
+{
+  "word": "participant",
+  "grammar": {
+    "countability": "可数，样本中仅出现复数形式 participants，未命中单数 participant",
+    "note": "全季语料仅1条命中，且为复数形式，单数用法未见，不代表该词不能用单数。"
+  },
+  "core_meaning": "参加某项活动、会议或计划的人，参与者。",
+  "categories": [
+    {
+      "title": "名词：某活动/会议的参与者",
+      "structure": "the list of N participants",
+      "examples": [
+        {"en": "I... I went through the entire list of conference participants", "zh": "我整理了所有参展人员的名单"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "conference participants", "meaning": "会议/大会参与者"}
+  ],
+  "sample_note": "全季语料仅命中1条，样本极少，且只出现复数形式，语料不足以全面归纳该词的其他常见用法（如研究/实验参与者等），如实仅呈现这1条真实例句，不编造凑数。"
+}

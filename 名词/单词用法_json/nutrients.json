@@ -1,0 +1,22 @@
+{
+  "word": "nutrients",
+  "grammar": {
+    "countability": "可数，语料中仅见复数形式",
+    "note": "nutrient 本身是可数名词，但通常以复数 nutrients 泛指食物/补剂中所含的各类营养成分，很少用单数指代某一种具体营养素。语料唯一例句即为复数 nutrients，未见单数 nutrient。"
+  },
+  "core_meaning": "nutrient 指食物或补充剂中能被身体吸收利用、维持生命活动和健康所需的营养物质（如维生素、矿物质、蛋白质等）。",
+  "categories": [
+    {
+      "title": "为获取营养/养分（目的状语）",
+      "structure": "eat/take sth for the nutrients",
+      "note": "语料样本极少，仅能确认此类用法：强调食用某物是出于获取营养的目的。",
+      "examples": [
+        {"en": "I only eat it for the nutrients.", "zh": "我吃它是为了营养考虑"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "eat sth for the nutrients", "meaning": "为了营养/养分而吃某物"}
+  ],
+  "sample_note": "语料仅命中1条例句，样本量极低，不具备统计意义，分类和结论仅供参考，未编造额外例句凑数。"
+}

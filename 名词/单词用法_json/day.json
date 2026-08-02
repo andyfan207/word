@@ -1,0 +1,83 @@
+{
+  "word": "day",
+  "grammar": {
+    "countability": "可数",
+    "note": "单数 day（a day / the day / that day / first day）与复数 days（three days / a few days / these days）在语料中都极其常见，是典型的可数名词；只有在与数量词构成'每...一次'的频率结构（如 five times a day、a hundred grand a day）时，day 仍保持单数形式作状语性成分。"
+  },
+  "core_meaning": "day 的核心含义是'一天/一昼夜'这一以24小时为单位的时间段，由此引申出'白天（与夜晚相对）'、表示频率的'每天/一天...次'结构，以及泛指'某个时代/时期'的抽象用法。",
+  "categories": [
+    {
+      "title": "具体的某一天（日历意义上的一天）",
+      "structure": "a/the/this/that day; first/next/last day",
+      "note": "语料中最基础、占比最大的用法，指某个具体或特指的一天。",
+      "examples": [
+        {"en": "because Gavin called me that on my first day.", "zh": "是上班第一天盖文随口叫的"},
+        {"en": "then the next day, they walk over to the eastern half", "zh": "第二天 再一起走到东边这半"},
+        {"en": "Well, what if I told you that day is today?", "zh": "如果我告诉你那一天就是今天呢"},
+        {"en": "so that on day one,", "zh": "等到上线第一天"},
+        {"en": "Day two of orientation.", "zh": "入职培训的第二天"}
+      ]
+    },
+    {
+      "title": "白天（与'夜晚'相对的时间段）",
+      "structure": "during the day; day and night",
+      "examples": [
+        {"en": "There's really no difference between day and night down here,", "zh": "在这里其实白天黑夜并没有分别的"},
+        {"en": "We all leave the house during the day, Richard.", "zh": "我们白天都会出去 理查德"},
+        {"en": "Drinks great during the day.", "zh": "很适合白天喝"}
+      ]
+    },
+    {
+      "title": "频率/时长结构：一天...次、整天",
+      "structure": "all day; every day; N times a day",
+      "note": "day 在这类结构里表示'以一天为周期的频率单位'，常见于口语强调重复或持续。",
+      "examples": [
+        {"en": "Also people can sit around, stare at their phones all day.", "zh": "把人们闲得整天盯着电话发呆"},
+        {"en": "backup my whole system like five times a day.", "zh": "我每天都会把系统备份五次"},
+        {"en": "That's a hundred grand a day. That's...", "zh": "每天就是10 万 也就是"},
+        {"en": "Just 39 cents a day can literally", "zh": "一天39 分钱 真的就能"}
+      ]
+    },
+    {
+      "title": "泛指的时代/时期（抽象引申义）",
+      "structure": "in one's day; back in the day; these days; modern-day",
+      "note": "day 脱离具体24小时的字面义，引申指某一时代或当下这段时期。",
+      "examples": [
+        {"en": "We could be the Vikings of our day.", "zh": "我们能成为这个时代的维京海盗"},
+        {"en": "You know, nickname, I used to rock it back in the day", "zh": "就好比是昵称 我过去曾风光一时"},
+        {"en": "Already? Recruiters move fast these days.", "zh": "这么快 现在的猎头真迅速"},
+        {"en": "of all of our modern-day smartphones.", "zh": "普遍性与强大性"},
+        {"en": "But as discussed, those days are gone.", "zh": "但是我也说了 那种日子一去不复返了"}
+      ]
+    },
+    {
+      "title": "固定习语/寒暄语（低频，catch-all）",
+      "structure": "习语短语",
+      "note": "口语中围绕 day 形成的一批固定表达，各自独立成句，逐条列出。",
+      "examples": [
+        {"phrase": "call it a day", "en": "to do the bare minimum and call it a day?", "zh": "然后就下班回家吗"},
+        {"phrase": "save the day", "en": "but even then, he ended up saving the day", "zh": "但就算那次 他最后还是靠他那些冰箱"},
+        {"phrase": "make sb's day", "en": "The only thing that could make my day more miserable", "zh": "唯一能让我几天过得更惨的事就是"},
+        {"phrase": "at the end of the day", "en": "Because at the end of the day,", "zh": "因为到头来"},
+        {"phrase": "Have a good/nice day", "en": "Thank you. Have a good day.", "zh": "谢谢 祝你们愉快"},
+        {"phrase": "day-to-day", "en": "A new CEO will be brought in to manage day-to-day operations", "zh": "一个新的首席执行官回来负责公司的运行"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "all day / all day long", "meaning": "一整天"},
+    {"phrase": "every day", "meaning": "每天"},
+    {"phrase": "these days", "meaning": "现如今，最近这段时间"},
+    {"phrase": "back in the day", "meaning": "曾几何时，过去那时候"},
+    {"phrase": "day-to-day", "meaning": "日常的（工作/事务）"},
+    {"phrase": "call it a day", "meaning": "（工作等）到此为止，收工"},
+    {"phrase": "save the day", "meaning": "力挽狂澜，扭转局面"},
+    {"phrase": "make sb's day", "meaning": "让某人这一天过得开心"},
+    {"phrase": "at the end of the day", "meaning": "说到底，归根结底"},
+    {"phrase": "the other day", "meaning": "前几天，不久前的某天"},
+    {"phrase": "one day / some day", "meaning": "（将来）有一天"},
+    {"phrase": "a matter of days", "meaning": "只是几天的事，很快"},
+    {"phrase": "Good day / Have a good day", "meaning": "（正式/寒暄）日安，祝你愉快"}
+  ],
+  "sample_note": "day 是语料中命中量最大的词之一，共205条例句，已逐条通读；全部为 day/days 的真实名词用法，未发现同形误判或人名等噪音。义项高度丰富但内部一致（均由'一天'这一核心义引申而来），故按语义细分为5类，每类只挑选代表性例句，未穷尽列出全部205条原句。"
+}

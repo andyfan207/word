@@ -1,0 +1,66 @@
+{
+  "word": "error",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的一次失误时为可数名词，可用 an error/the error/errors（如 \"I made an error.\"）；在固定短语 human error 中则弱化个体指称，泛指\"人为因素导致的失误\"这一类原因，用法上更接近不可数的类别名词，通常不加冠词或复数。"
+  },
+  "core_meaning": "error 本义指错误、失误，可数时指具体的一次差错（a mistake），常见于日常口语、代码、数据等语境；在固定短语 human error 中则泛指\"人为失误\"这一类原因，不特指某一次具体错误。",
+  "categories": [
+    {
+      "title": "可数：具体的某个错误/失误",
+      "structure": "an/the error",
+      "examples": [
+        {"en": "Two-point-eight-nine. That is not an error.", "zh": "2.89 并不是评测软件出错"},
+        {"en": "I spotted an error in my math.", "zh": "我发现我的计算有误"},
+        {"en": "I made an error.", "zh": "我犯了个错"},
+        {"en": "in his place only compounded that error.", "zh": "接替他的位子 加重了错误"}
+      ]
+    },
+    {
+      "title": "可数复数：多次/系统性的错误（常见于代码审查语境）",
+      "structure": "errors",
+      "note": "常出现在\"检查代码找错误\"\"谁犯错更少\"的语境中，剧中还借此开了 less/fewer 的语法梗（fewer 才是修饰可数名词 errors 的正确用法）。",
+      "examples": [
+        {"en": "get back to work and review all the code for errors.", "zh": "回到工作状态 进行代码审查 找出错误"},
+        {"en": "Who made less errors.", "zh": "谁出的错更低"},
+        {"en": "You mean who made \"fewer\" errors?", "zh": "你是想说谁出的错更\"少\"吗"},
+        {"en": "Did his code actually have less errors than mine?", "zh": "他的代码真的比我的错短吗"}
+      ]
+    },
+    {
+      "title": "固定短语 human error（人为失误，泛指原因类别）",
+      "structure": "human error",
+      "note": "不加冠词、不加复数，指\"人为因素\"这一类导致问题的原因，而非某一次具体错误。",
+      "examples": [
+        {"en": "This was all rooted in human error,", "zh": "这是人为决策失误"},
+        {"en": "Human error.", "zh": "人为错误"}
+      ]
+    },
+    {
+      "title": "复合修饰：N + error 技术术语",
+      "structure": "error handling / syntactical error / merge error",
+      "note": "error 作中心词被限定词修饰，构成技术领域的固定术语。",
+      "examples": [
+        {"en": "you would do error handling.", "zh": "你负责错误处理"},
+        {"en": "It's a syntactical error that I could've remedied", "zh": "如果你给我说话的机会"},
+        {"en": "Fuck. We had a merge error.", "zh": "操 我们有个合并错误"}
+      ]
+    },
+    {
+      "title": "低频用法：谐音式绰号",
+      "note": "剧中角色玩笑式地把 error 当作绰号中间名使用，模仿作家 George R. R. Martin 的名字缩写，属于该角色专属的谐音梗，非常规名词用法，仅供参考。",
+      "examples": [
+        {"phrase": "George \"Error\" Martin", "en": "George \"Error\" Martin.", "zh": "乔治·查错·马丁"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make an error", "meaning": "犯错"},
+    {"phrase": "spot an error", "meaning": "发现一个错误"},
+    {"phrase": "human error", "meaning": "人为失误"},
+    {"phrase": "error handling", "meaning": "错误处理"},
+    {"phrase": "syntactical error", "meaning": "语法/句法错误"},
+    {"phrase": "merge error", "meaning": "（代码）合并错误"}
+  ],
+  "sample_note": "语料共命中19条，其中1条（\"Anything to do with 'error' sounds like your whole vibe.\"）是对该词本身的元语言提及（讨论这个词给人的感觉），未作为用法例句使用；其余按可数具体错误/复数系统性错误/human error固定短语/复合技术术语/谐音绰号共5类归纳。"
+}

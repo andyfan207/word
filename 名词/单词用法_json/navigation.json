@@ -1,0 +1,25 @@
+{
+  "word": "navigation",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中仅见单数不加冠词的用法（navigation data），指导航这一活动/技术本身，不指代具体可数的事物，未见复数形式 navigations。"
+  },
+  "core_meaning": "navigation 本源指\"确定方位、规划并引导行进路线\"这一行为，既可指船只/飞行器的传统导航，也可引申指现代GPS/自动驾驶等技术为设备提供的定位与路径信息。",
+  "categories": [
+    {
+      "title": "导航（技术/数据）",
+      "structure": "navigation data（不可数，作定语修饰名词）",
+      "note": "语料仅有一例，用于描述自动驾驶车辆所需的导航数据，属于科技语境下的常规用法。",
+      "examples": [
+        {
+          "en": "Navigation data for self-driving cars,",
+          "zh": "给自动驾驶车辆提供导航信息"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "navigation data", "meaning": "导航数据"}
+  ],
+  "sample_note": "语料库中仅命中1条例句，样本量极低，无法覆盖 navigation 的其他常见义项（如航海/航空导航本身、网页导航 navigation bar 等），此处仅如实反映语料中出现的科技数据义。"
+}

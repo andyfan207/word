@@ -1,0 +1,23 @@
+{
+  "word": "compensation",
+  "grammar": {
+    "countability": "样本不足未充分判定，倾向不可数",
+    "note": "语料中仅命中1例：\"The bulk of my compensation here would be options\"，无冠词、无复数形式，符合英语中 compensation 作'薪酬/报酬'整体概念讲时通常不可数的一般规律，但样本量太少（仅1条），未能进一步验证其可数用法（如表'具体补偿项'时的 compensations）。"
+  },
+  "core_meaning": "指因工作、服务而获得的报酬/薪酬待遇，或对损失、伤害的补偿；语料中体现的是前一义项——工作报酬。",
+  "categories": [
+    {
+      "title": "薪酬待遇（工作报酬）",
+      "structure": "my/your compensation (would be ...)",
+      "note": "指整体薪酬构成（如工资、期权等），常与 package、bulk of 等搭配。",
+      "examples": [
+        {
+          "en": "The bulk of my compensation here would be options,",
+          "zh": "我薪酬的一大部分都是期权"
+        }
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中仅命中1条，样本量极低，无法归纳出多个分类或验证'赔偿/补偿物'等其他常见义项，仅体现'薪酬待遇'这一义项。如实标注，未编造额外例句凑数。"
+}

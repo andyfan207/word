@@ -1,0 +1,36 @@
+{
+  "word": "plastic",
+  "grammar": {
+    "countability": "样本不足未判定——语料中3例 plastic 均作定语修饰名词或代词（cup / one / ones），未见其作为独立材料名词（如 made of plastic）或可数名词（a plastic）的用法，因此无法判断其作为名词时的可数性。",
+    "note": "3条命中中，plastic 全部是形容词性用法：一例直接修饰名词 cup（plastic cup），另外两例修饰代词 one/ones（承前省略的中心名词，指杯子/花环等）。语料中没有'plastic'单独作材料名词使用的例句。"
+  },
+  "core_meaning": "plastic 本义指塑料这种可塑形的合成材料；在本剧语料的实际使用中，主要以形容词形式出现，表示'塑料制的'。",
+  "categories": [
+    {
+      "title": "作定语修饰名词/代词（材质形容词用法，非独立名词）",
+      "structure": "plastic + n. / plastic one(s)",
+      "note": "3例全部如此：plastic cup 直接修饰名词；plastic one / plastic ones 中 plastic 修饰承前省略的中心名词（分别指杯子和欢迎花环 lei）。",
+      "examples": [
+        {
+          "en": "Aren't you supposed to just tip that little plastic cup part up",
+          "zh": "你把那个小塑料杯倒过来"
+        },
+        {
+          "en": "I-I don't want the plastic one.",
+          "zh": "我不要塑料的"
+        },
+        {
+          "en": "Normally, they just hand out plastic ones.",
+          "zh": "一般他们只提供塑料的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "the plastic one(s)",
+      "meaning": "塑料材质的那个/那些（承前省略中心名词）"
+    }
+  ],
+  "sample_note": "该词在本语料中仅3处命中，且全部是形容词性（材质修饰语）用法，没有出现'plastic'作为独立材料名词的真正名词用法（如'made of plastic'/'recycling plastic'）。因任务要求整理名词用法，此处如实标注：本语料中真正的名词用法样本为0，以上分类呈现的是其最贴近的实际使用形式，供参考。"
+}

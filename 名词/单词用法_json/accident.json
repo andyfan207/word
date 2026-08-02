@@ -1,0 +1,71 @@
+{
+  "word": "accident",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"意外事件/事故\"讲时是可数名词，可加不定冠词（an accident）；固定短语 by accident（无意间、偶然）中不加冠词，是介词短语中的习惯用法，不代表不可数。"
+  },
+  "core_meaning": "accident 本源指\"非计划、非故意发生的事件\"，既可指抽象的\"偶然性\"（by accident，与 on purpose 相对），也可指具体的\"意外事故\"（an accident）。",
+  "categories": [
+    {
+      "title": "固定短语：by accident（偶然、无意间）",
+      "structure": "by accident",
+      "note": "与 on purpose 相对，修饰动作是无意发生的",
+      "examples": [
+        {
+          "en": "when he took down the system by accident.",
+          "zh": "结果不小心搞糟了整个系统"
+        },
+        {
+          "en": "And he shot Peter Gregory by accident?",
+          "zh": "他不巧打中了彼得·格里高利吗"
+        },
+        {
+          "en": "I don't see how it could be by accident.",
+          "zh": "应该不是偶然跳出来的"
+        }
+      ]
+    },
+    {
+      "title": "意外事件/事故（an accident）",
+      "structure": "an accident / a total accident",
+      "note": "指具体发生的一次意外事件，常用于为某个后果开脱或掩饰真实意图",
+      "examples": [
+        {
+          "en": "As far as he knows, it's an accident.",
+          "zh": "然后告诉他这一切都是意外"
+        },
+        {
+          "en": "and he said it was an accident, but he had this look in his eyes.",
+          "zh": "他说那只是意外 不过他当时的眼神"
+        },
+        {
+          "en": "was a total accident?",
+          "zh": "其实纯属意外"
+        },
+        {
+          "en": "...was an accident?",
+          "zh": "...其实是个意外吗"
+        },
+        {
+          "en": "and it has to look like an accident,",
+          "zh": "而且必须看起来像一起事故"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "by accident",
+      "meaning": "偶然地，无意间"
+    },
+    {
+      "phrase": "it was an accident",
+      "meaning": "那是个意外"
+    },
+    {
+      "phrase": "look like an accident",
+      "meaning": "看起来像一起事故"
+    }
+  ],
+  "sample_note": "全语料共命中8条，全部为名词用法（--exact 与自动展开匹配结果一致，无动词或形容词歧义），样本量适中，两个分类划分清晰。"
+}

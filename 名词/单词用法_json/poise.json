@@ -1,0 +1,23 @@
+{
+  "word": "poise",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中两条例句均直接用 the poise / poise 作抽象名词，前面加定冠词或与 confidence 并列，没有复数形式，是典型抽象不可数名词。"
+  },
+  "core_meaning": "poise 本义指人在举止、言谈中表现出的沉着、优雅的自信状态，强调外在从容不迫的仪态与内在镇定自若的结合。",
+  "categories": [
+    {
+      "title": "举止仪态——从容自信的状态",
+      "structure": "confidence and poise / the poise",
+      "note": "语料中两条例句语境高度相似，均是描述某人展现出超乎寻常的镇定与自信气场。",
+      "examples": [
+        {"en": "with a confidence and poise that, well,", "zh": "以他们从未见过的姿态"},
+        {"en": "Look at the confidence, the poise.", "zh": "他如此自信 从容稳重"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "confidence and poise", "meaning": "自信与从容（常并列出现，形容气场）"}
+  ],
+  "sample_note": "全库仅命中 2 条例句，样本量极低，且两条语境高度相似（均为描写人物气场的\"confidence...poise\"并列结构）；语料中未出现 poised（作形容词，如 poised to do sth）或 poise 作动词的用法，也未见其他名词搭配，不能反映该词全部用法广度，速查表未额外扩充以免臆造。"
+}

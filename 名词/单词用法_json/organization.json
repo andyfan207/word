@@ -1,0 +1,27 @@
+{
+  "word": "organization",
+  "grammar": {
+    "countability": "可数（样本仅1例，仅能确认此义项）",
+    "note": "唯一例句 'in any official organization' 中作可数名词，指具体的机构/团体（受 any 修饰，暗示单数可数）。该词常见的另一义项'组织安排/条理性'（不可数）在本剧语料中未出现实例，无法验证。"
+  },
+  "core_meaning": "organization 指有组织架构的团体、机构（可数），另有'组织安排、条理性'的抽象不可数义（本剧语料中未见实例）。",
+  "categories": [
+    {
+      "title": "机构/团体",
+      "structure": "(any/an) official organization",
+      "examples": [
+        {
+          "en": "- in any official organization. - None.",
+          "zh": "-领导职位 -绝不会"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "official organization",
+      "meaning": "官方机构/组织"
+    }
+  ],
+  "sample_note": "语料中该词仅命中1条例句（'organizational' 为其形容词形式，未计入），样本极小，仅能确认'机构/团体'这一可数义项；该词常见的'组织安排/条理性'不可数义在本剧语料中未见实例，无法验证。"
+}

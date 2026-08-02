@@ -1,0 +1,27 @@
+{
+  "word": "passion",
+  "grammar": {
+    "countability": "不可数（语料中均为此用法）",
+    "note": "语料中 passion 均以不可数抽象名词形式出现（无冠词、无复数），表\"激情/热情\"这一抽象情感。通识用法中 passion 也可作可数名词，指\"某种强烈的爱好/挚爱之物\"（a passion for cooking 等），但语料未见此可数用法，样本量小（仅4条），不能排除该用法存在的可能。"
+  },
+  "core_meaning": "passion 本义指强烈的情感（尤指爱恨等剧烈情绪），引申指对某事、某立场投入的极大热情或干劲。",
+  "categories": [
+    {
+      "title": "抽象情感：激情/热情",
+      "structure": "it's all passion / with (true) passion",
+      "note": "语料中4条例句均属此类，分别表达\"强烈情感本身\"（例1）、被追问是否有激情（例2的对话片段）、\"带着激情做事\"（例3）与\"发自内心地捍卫\"（例4）。",
+      "examples": [
+        {"en": "Well, love and hate... it's all passion.", "zh": "好一出爱恨情仇 太有张力了"},
+        {"en": "- Well... passion-- - None.", "zh": "-激情 -毫无"},
+        {"en": "Look, the point is, you need to lead with passion.", "zh": "重点是你需要富有激情地带领大家"},
+        {"en": "There are very few things that I will defend with true passion:", "zh": "几乎没什么能让我发自内心地为之辩护"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "lead with passion", "meaning": "带着激情/热情去引领"},
+    {"phrase": "defend with true passion", "meaning": "满怀真挚的激情去捍卫"},
+    {"phrase": "it's all passion", "meaning": "（爱恨情仇）都是激情使然"}
+  ],
+  "sample_note": "语料中 passion 共命中4条，样本量偏小，且均集中于\"抽象情感/热情\"这一义项，未见其可数用法（如 a passion for sth），也未见 passion 作宗教语境\"受难\"（如 Passion of Christ）等特殊用法，以上结论仅基于现有4条例句。"
+}

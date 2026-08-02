@@ -1,0 +1,107 @@
+{
+  "word": "question",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"提出的问题/疑问\"讲是可数名词，单复数都常见（a question / any questions）；固定短语 in question（正在讨论的/有疑问的）中question不加冠词，是介词短语内的特殊用法，不影响其本身的可数性。"
+  },
+  "core_meaning": "question 本源指为获取信息或答案而向他人提出的疑问句；由\"有疑问、待解答\"这一核心，引申出泛指任何\"有待解决、存在争议的议题或疑点\"，以及作为punctuation义的\"question mark（问号）\"这一复合名词。",
+  "categories": [
+    {
+      "title": "提问、询问（日常对话中提出的问题）",
+      "structure": "a question / ask a question / any questions?",
+      "examples": [
+        {
+          "en": "I have a question.",
+          "zh": "我有个问题"
+        },
+        {
+          "en": "That's actually a really good question.",
+          "zh": "这是个很好的问题"
+        },
+        {
+          "en": "Can I ask you a question?",
+          "zh": "我能问你一个问题吗"
+        },
+        {
+          "en": "Any questions?",
+          "zh": "有什么问题吗",
+          "phrase": "questions"
+        }
+      ]
+    },
+    {
+      "title": "有待解决的议题、争议点、疑点",
+      "structure": "the question is... / in question / a trick question",
+      "note": "此时question不一定是口头问出来的一句话，而是泛指某个尚无定论、需要探讨或存疑的事情。",
+      "examples": [
+        {
+          "en": "The question is...",
+          "zh": "问题是"
+        },
+        {
+          "en": "Well, that is the six-million-dollar question.",
+          "zh": "这就是个价值六百万的问题了"
+        },
+        {
+          "en": "It's a trick question, right?",
+          "zh": "你这问题暗藏玄机啊"
+        },
+        {
+          "en": "and the chat data in question?",
+          "zh": "未成年人账号和聊天记录",
+          "phrase": "in question"
+        }
+      ]
+    },
+    {
+      "title": "question mark（复合名词：问号）",
+      "structure": "a question mark",
+      "note": "question单独出现时也可能是question mark的省略指代（如上文提到过\"问号\"道具后，后面直接用question代指），但典型形式仍是完整的question mark。",
+      "examples": [
+        {
+          "en": "Oh, the question mark. Sorry.",
+          "zh": "你说的是那个问号 抱歉"
+        },
+        {
+          "en": "It is a question mark made of human hair,",
+          "zh": "一个用头发做的问号"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "ask a question",
+      "meaning": "提问"
+    },
+    {
+      "phrase": "good/great question",
+      "meaning": "问得好（回应用语，常单独成句）"
+    },
+    {
+      "phrase": "in question",
+      "meaning": "正在讨论的；有疑问的（后置修饰名词，不加冠词）"
+    },
+    {
+      "phrase": "call/bring ... into question",
+      "meaning": "使……遭到质疑"
+    },
+    {
+      "phrase": "trick question",
+      "meaning": "刁钻问题、圈套问题"
+    },
+    {
+      "phrase": "question mark",
+      "meaning": "问号"
+    },
+    {
+      "phrase": "six-million-dollar question",
+      "meaning": "关键难题（俚语，字面\"价值六百万美元的问题\"）"
+    },
+    {
+      "phrase": "No further questions, Your Honor.",
+      "meaning": "法官大人，我问完了（法庭固定用语，表示讯问结束）"
+    }
+  ],
+  "sample_note": "脚本自动词形展开把'quest'误判为question的相关词形，混入3条与question无关的例句（'vision quest'\"quest for justice\"，均已核实剔除）；另有3条为动词用法（'question your leadership/loyalty'\"do not question how I choose...\"）也已剔除。剔除后共92条有效名词用法例句，已全部通读，上述分类和示例基于全部92条筛选得出。"
+}

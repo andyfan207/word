@@ -1,0 +1,28 @@
+{
+  "word": "provision",
+  "grammar": {
+    "countability": "可数（语料中仅见单数 the provision）",
+    "note": "语料中仅1条例句，“the provision”指合同/协议中的某一项具体条款，为可数名词单数形式；provision 在实际使用中也常表示“供应、预备”（不可数）或以复数 provisions 表示“物资、给养”，但语料中均未出现，暂不判定。"
+  },
+  "core_meaning": "provision 本源指合同、协议或法律文件中预先规定好的一项具体条款，强调“预先约定好的规则/条件”；由此还可引申出“供应、预备（某种需要）”之义，但语料未覆盖后者。",
+  "categories": [
+    {
+      "title": "合同/协议中的条款",
+      "structure": "the provision (that...)",
+      "note": "指合同或协议中写明的某一项具体条款/规定。",
+      "examples": [
+        {
+          "en": "That was the provision.",
+          "zh": "条款就是这么说的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "the provision (of a contract/agreement)",
+      "meaning": "合同/协议中的（某一项）条款"
+    }
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极低，只能体现“合同条款”这一种义项，无法验证 provision 表示“供应/预备”或复数 provisions 表示“物资”等其他常见用法，未出现的部分不作编造。"
+}

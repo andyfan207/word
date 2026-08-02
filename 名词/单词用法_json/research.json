@@ -1,0 +1,56 @@
+{
+  "word": "research",
+  "grammar": {
+    "countability": "不可数",
+    "note": "全部4条命中均不加不定冠词、不用复数形式（all the research、some research、market research firm、genomic research），符合 research 作名词典型的不可数用法；脚本展开出的 researched/researches/researching 等词形在本次命中的4条例句中实际均未以动词形式出现，全部为不可数名词用法。"
+  },
+  "core_meaning": "research 指系统性的调查研究、科研活动，强调探究和分析事物的过程本身，为不可数名词。",
+  "categories": [
+    {
+      "title": "系统性的调查/科学研究（活动本身）",
+      "structure": "do/go through (all the/some) research",
+      "note": "最核心的用法，指研究这项活动或过程",
+      "examples": [
+        {
+          "en": "So we've gone through all the research and all the steps.",
+          "zh": "我们对此进行了详尽而周密的研究"
+        },
+        {
+          "en": "Uh, I-I can do some research.",
+          "zh": "我...我可以了解一下"
+        },
+        {
+          "en": "students in the homework gap, refugees, genomic research.",
+          "zh": "作业遇到困难的学生 难民 基因组研究"
+        }
+      ]
+    },
+    {
+      "title": "复合名词修饰语",
+      "structure": "research firm / research + 名词",
+      "note": "research 直接前置修饰另一名词，构成固定搭配",
+      "examples": [
+        {
+          "phrase": "market research firm",
+          "en": "who runs a market research firm,",
+          "zh": "她有家市场调研公司"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "do research",
+      "meaning": "做研究/调研"
+    },
+    {
+      "phrase": "market research",
+      "meaning": "市场调研"
+    },
+    {
+      "phrase": "genomic research",
+      "meaning": "基因组研究"
+    }
+  ],
+  "sample_note": "命中样本仅4条，均为不可数名词用法，未见任何可数或动词化用法出现在命中句中，样本量偏低，分类结论仅供参考。"
+}

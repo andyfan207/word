@@ -1,0 +1,120 @@
+{
+  "word": "spot",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词。语料中全部用法均可数：单数搭配冠词/限定词（a spot, my spot, this spot），复数加 -s（spots，如 TV spots）。未见作不可数名词使用的情况。"
+  },
+  "core_meaning": "spot 本源指物体表面一小块与周围不同的\"斑点/污渍\"，由此延伸出两个方向：一是抽象化为\"某一块特定的地方\"（车位、座位、场地），二是引申为媒体/广告中一段独立的\"档期、片段\"。",
+  "categories": [
+    {
+      "title": "位置/名额",
+      "structure": "spot（占用的一块场地、车位、座位）",
+      "examples": [
+        {
+          "en": "Steve says you're welcome to take my spot on the couch",
+          "zh": "斯蒂夫说你可以顶替我睡这边的沙发上"
+        },
+        {
+          "en": "We have an extra spot on the floor at Oracle Arena.",
+          "zh": "有张多余的甲骨文球馆的票"
+        },
+        {
+          "en": "primo spot.",
+          "zh": "超好的停车位"
+        },
+        {
+          "en": "It's my spot now.",
+          "zh": "现在那是我的车位"
+        }
+      ],
+      "note": "语料中最高频用法，指被某人占据或分配的具体位置。"
+    },
+    {
+      "title": "广告位/节目片段",
+      "structure": "ad spot / TV spot",
+      "examples": [
+        {
+          "en": "It's a wonderful ad spot. Yeah. We're all just tables.",
+          "zh": "这个广告真棒，我们不过是个桌子"
+        },
+        {
+          "en": "on Mazda's new Super Bowl spot, I print money.",
+          "zh": "马自达的广告里播放时，就等着数钱吧"
+        },
+        {
+          "en": "The TV spots are already running.",
+          "zh": "电视预告片都播放了"
+        }
+      ],
+      "note": "媒体行业术语，指一段广告或节目播出档期。"
+    },
+    {
+      "title": "动词：发现、看到",
+      "structure": "spotted",
+      "examples": [
+        {
+          "en": "I spotted an error in my math.",
+          "zh": "我发现我的计算有误"
+        },
+        {
+          "en": "TechCrunch says, \"Laurie Bream spotted lunching at the Rosewood",
+          "zh": "有人在黄檀餐厅看到劳里·布里姆"
+        }
+      ]
+    },
+    {
+      "title": "斑点/污渍",
+      "structure": "本义",
+      "examples": [
+        {
+          "en": "so I got a spot on my pants,",
+          "zh": "我的裤子上就会湿一块"
+        },
+        {
+          "en": "See this little bald spot on my temple?",
+          "zh": "看见我太阳穴附近这块斑秃了吗"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：on the spot（当场）/ tough spot（困境）",
+      "structure": "",
+      "examples": [
+        {
+          "en": "Did you just make that up on the spot?",
+          "zh": "你是临场发挥的吗"
+        },
+        {
+          "en": "Guys, I know we're in a tough spot right now,",
+          "zh": "大家伙，我知道现在情况比较艰难"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on the spot",
+      "meaning": "当场、临场"
+    },
+    {
+      "phrase": "tough spot",
+      "meaning": "困境"
+    },
+    {
+      "phrase": "bald spot",
+      "meaning": "秃斑"
+    },
+    {
+      "phrase": "ad spot / TV spot",
+      "meaning": "广告档期/时段"
+    },
+    {
+      "phrase": "spot on the floor",
+      "meaning": "场边的位置"
+    },
+    {
+      "phrase": "spotted (doing)",
+      "meaning": "被发现在做某事"
+    }
+  ]
+}

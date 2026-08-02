@@ -1,0 +1,24 @@
+{
+  "word": "hallway",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料3条命中均为可数单数形式（a hallway / the hallway）。"
+  },
+  "core_meaning": "建筑物内连接各房间的走廊、过道。",
+  "categories": [
+    {
+      "title": "物理空间：走廊/过道",
+      "structure": "(down/in/out in) the hallway",
+      "examples": [
+        {"en": "Uh, this is not even a room. This is a hallway.", "zh": "这都不是个房间 就是个过道"},
+        {"en": "and I swear, if I hear you wandered down the hallway", "zh": "我发誓 如果我听说你晃到走廊"},
+        {"en": "Colin was here last night, out there in the hallway,", "zh": "科林昨晚来了 就在走廊里"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "down the hallway", "meaning": "沿着走廊"},
+    {"phrase": "out in the hallway", "meaning": "在走廊里"}
+  ],
+  "sample_note": "样本量较小，仅3条命中，但语义高度一致、无歧义。"
+}

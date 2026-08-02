@@ -1,0 +1,87 @@
+{
+  "word": "matter",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "语料中 matter 的动词用法（doesn't matter / matters，表示\"要紧、有关系\"）占绝大多数，已被剔除，仅保留真正的名词/习语用法。作\"事情、问题\"这一具体义时可数，可加冠词（a matter, this matter, a legal matter）；但语料中更常见的是一系列已固化的习语短语（no matter what/how, for that matter, a matter of, as a matter of fact），这些短语中 matter 不加冠词、不再单独作可数名词使用，已高度语法化。"
+  },
+  "core_meaning": "matter 本源指抽象的\"事情、事务\"，是需要被处理、讨论或关心的对象；由这个具体名词义出发，一方面保留为可数名词表示\"某件事/某个问题\"，另一方面在多个固定结构中虚化为让步连词（no matter）、程度短语（a matter of）或话语标记（for that matter），逐渐脱离典型名词的句法行为。",
+  "categories": [
+    {
+      "title": "无论/不管（让步状语）",
+      "structure": "no matter what/how/who",
+      "note": "matter 在此已凝固为固定让步连词短语，不再单独充当句子成分，但仍源自\"没什么大不了\"的名词义，语料中出现频率最高。",
+      "examples": [
+        {"en": "We told Richard to get her no matter what it took.", "zh": "我们跟理查德说了不惜代价留下她"},
+        {"en": "I support you, Richard, no matter how futile the effort.", "zh": "我支持你 理查德 不管这招有多没用"},
+        {"en": "No matter how repugnant their views are.", "zh": "不论他们的观点多么惹人生厌"},
+        {"en": "I mean, no matter who it is.", "zh": "不管是谁"}
+      ]
+    },
+    {
+      "title": "事情/问题（可数）",
+      "structure": "a/this/that ... matter",
+      "examples": [
+        {"en": "Pied Piper is involved in a complicated legal matter", "zh": "'魔笛手'现在深陷一起复杂的法律诉讼之中"},
+        {"en": "Because it's a very private and personal matter!", "zh": "因为这是很隐私的事"},
+        {"en": "It's not a laughing matter!", "zh": "不是个笑料"},
+        {"en": "Consider the matter resolved.", "zh": "权当此事已解决了"}
+      ]
+    },
+    {
+      "title": "仅仅是...的问题（时间/程度）",
+      "structure": "a matter of+时间/程度",
+      "examples": [
+        {"en": "Even though... it is just a matter of days.", "zh": "尽管 只是时间问题罢了"},
+        {"en": "has accomplished in a matter of days, I--", "zh": "在这几天取得的成果相比 我..."},
+        {"en": "it's just a matter of pride and, like, self-respect.", "zh": "这事关自尊心"}
+      ]
+    },
+    {
+      "title": "就此而言/顺带一提",
+      "structure": "for that matter",
+      "examples": [
+        {"en": "Or decision making, for that matter.", "zh": "在做决策上也不怎么明智"},
+        {"en": "and after Digg as well, for that matter.", "zh": "这么说起来\"掘客\"之后也有一堆没用的"}
+      ]
+    },
+    {
+      "title": "事实上",
+      "structure": "as a matter of fact",
+      "examples": [
+        {"en": "Yes, as a matter of fact, it is.", "zh": "是的 实际上 是这样"}
+      ]
+    },
+    {
+      "title": "怎么了/出什么问题了",
+      "structure": "what's the matter (with sb)",
+      "examples": [
+        {"en": "What the fuck is a matter with you?", "zh": "你他妈怎么回事"}
+      ]
+    },
+    {
+      "title": "手头的事",
+      "structure": "the matter at hand",
+      "examples": [
+        {"en": "Ah yes, to the matter at hand.", "zh": "对 要紧的事"}
+      ]
+    },
+    {
+      "title": "没关系/不要紧（单独使用）",
+      "structure": "no matter",
+      "note": "作插入语单独使用，语料中仅1例。",
+      "examples": [
+        {"en": "No matter, I'll take both,", "zh": "没关系 我两种都要"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "no matter what/how/who", "meaning": "不管，无论"},
+    {"phrase": "for that matter", "meaning": "就此而言，顺带一提"},
+    {"phrase": "a matter of time/days", "meaning": "只是时间/天数问题"},
+    {"phrase": "as a matter of fact", "meaning": "事实上"},
+    {"phrase": "what's the matter (with you)", "meaning": "你怎么了，怎么回事"},
+    {"phrase": "the matter at hand", "meaning": "手头正在处理的事"},
+    {"phrase": "no laughing matter", "meaning": "不是闹着玩的事，很严肃"},
+    {"phrase": "legal/personal matter", "meaning": "法律/私人事务"}
+  ]
+}

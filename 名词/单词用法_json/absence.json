@@ -1,0 +1,46 @@
+{
+  "word": "absence",
+  "grammar": {
+    "countability": "不可数为主",
+    "note": "作\"缺席/不在场\"或\"缺乏\"讲时均为不可数抽象名词，前面不加不定冠词，也未见复数 absences；常与物主代词（my absence）或固定短语 in the absence of 搭配。语料样本仅3条，均支持不可数，未见其他用法。"
+  },
+  "core_meaning": "absence 本源指\"某人/某物不在场、不存在的状态\"，可具体指人的缺席，也可抽象指某事物的缺乏、没有（与 presence 相对）。",
+  "categories": [
+    {
+      "title": "人的缺席、不在场",
+      "structure": "sb's absence",
+      "examples": [
+        {
+          "en": "I think my absence would be noted.",
+          "zh": "我想他们一定会注意到我的缺席"
+        }
+      ]
+    },
+    {
+      "title": "固定短语：in the absence of（在缺乏……的情况下）",
+      "structure": "in the absence of sth",
+      "note": "表示某事物不存在/缺乏时的情形，相当于 without 或 lacking",
+      "examples": [
+        {
+          "en": "that in the absence of an existing will,",
+          "zh": "缺乏现有遗嘱的情况下采取法律手段"
+        },
+        {
+          "en": "In the absence of any next of kin,",
+          "zh": "既然没有任何直系亲属"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "in the absence of",
+      "meaning": "在缺乏/没有……的情况下"
+    },
+    {
+      "phrase": "sb's absence",
+      "meaning": "某人的缺席/不在场"
+    }
+  ],
+  "sample_note": "全语料仅命中3条，样本量很小，未见 an absence / absences 等其他形式，分类结论基于有限样本，可信度一般。"
+}

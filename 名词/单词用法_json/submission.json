@@ -1,0 +1,28 @@
+{
+  "word": "submission",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中仅1例，出现在固定短语 \"in submission\" 中，作不可数抽象名词使用（屈服/顺从的状态）；该词更常见的\"提交（文件/申请）\"义项在语料中未出现，无法据此判断可数情况。"
+  },
+  "core_meaning": "submission 源自动词 submit（提交/屈服），核心含义沿两个方向展开：一是把某物\"呈交\"给他人或机构（提交行为/提交物）；二是\"屈服、顺从\"的状态或动作（如格斗运动中的降服）。语料中唯一命中的例句体现的是第二种\"屈服\"义。",
+  "categories": [
+    {
+      "title": "屈服/顺从的状态",
+      "structure": "in submission",
+      "note": "beat/keep sb in submission 是常见搭配，表示把人打服/压服。",
+      "examples": [
+        {
+          "en": "with his bare buttocks in submission.",
+          "zh": "撅着屁股跪地求饶了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "in submission",
+      "meaning": "处于屈服/顺从的状态"
+    }
+  ],
+  "sample_note": "语料中该词仅命中1条，且体现的是\"屈服\"义（in submission），并未出现更常见的\"提交（文件/申请/作品）\"义项，样本量极小，不能代表该词的完整用法全貌，仅供参考。"
+}

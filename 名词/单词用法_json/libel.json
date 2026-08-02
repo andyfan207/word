@@ -1,0 +1,25 @@
+{
+  "word": "libel",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料3条均无冠词或复数形式（sue for libel / libel laws / Forget libel），作为法律概念名词以不可数形态出现，指'诽谤（罪/行为）'这一抽象概念，未见 a libel 或 libels 的可数用法。"
+  },
+  "core_meaning": "libel 指以书面或公开发表形式对他人做出的不实、损害名誉的陈述，即'书面诽谤'，常用于法律语境中指代该项罪名或据此提起的诉讼。",
+  "categories": [
+    {
+      "title": "法律术语：诽谤（罪名/诉由）",
+      "structure": "sue sb for libel / libel laws",
+      "note": "语料全部3条例句均出自同一集（S03E06）的诉讼情节，围绕能否以诽谤罪起诉展开。",
+      "examples": [
+        {"en": "Can we sue this Cantwell woman for libel?", "zh": "能告这个叫坎特维尔的女人诽谤吗"},
+        {"en": "Gavin, libel laws don't really apply when what's written is true.", "zh": "盖文 写的内容属实时不能算诽谤"},
+        {"en": "Forget libel. What about this unnamed", "zh": "别诽谤了 那这个一直被她引用的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sue sb for libel", "meaning": "以诽谤罪起诉某人"},
+    {"phrase": "libel laws", "meaning": "诽谤法"}
+  ],
+  "sample_note": "样本量很小，全语料仅3条例句，且均出自同一集（S03E06）的同一情节，未见其他义项或搭配，语法判断仅供参考。"
+}

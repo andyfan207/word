@@ -1,0 +1,29 @@
+{
+  "word": "watch",
+  "grammar": {
+    "countability": "可数",
+    "note": "\"手表\"义（my watch）为典型可数名词，可用a watch/watches；\"职守/当班时段\"义常见于固定短语\"on someone's watch\"，此结构中watch前不加冠词，属固定表达而非泛指不可数用法。"
+  },
+  "core_meaning": "watch作名词的本源含义是\"值守、看守\"（如夜间站岗放哨），由此引申出两个主要方向：一是携带在身、方便随时查看时间的\"手表\"；二是固定短语\"on someone's watch\"，指某人当班/负责/主政的那段时期（字面即\"某人值守的时段\"）。语料中watch绝大多数情况作动词（\"看、观看、注意\"），作名词的用法非常少见。",
+  "categories": [
+    {
+      "title": "手表（计时工具）",
+      "structure": "a watch / my watch",
+      "examples": [
+        {"en": "I gave Jay my watch.", "zh": "我把手表给杰了"}
+      ]
+    },
+    {
+      "title": "某人当班/主政的时期（固定短语）",
+      "structure": "on sb's watch",
+      "note": "字面源自\"站岗值守\"，引申为\"在某人负责/主政期间（发生了某事，通常是不好的事）\"。",
+      "examples": [
+        {"en": "Richard, it happened on your watch.", "zh": "理查德 在你的监管下发生的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on sb's watch", "meaning": "在某人当班/主政期间"}
+  ],
+  "sample_note": "自动匹配\"watch/watched/watches/watching\"词形共命中64条，但watch在本语料中绝大多数（62/64）是动词用法（看、观看、watch out当心、watching进行时等）；已逐条通读甄别，真正的名词用法仅2条（\"手表\"义1条、\"on your watch\"固定短语1条），故本表分类和搭配均基于这2条样本，未覆盖watch作名词的其他常见义项（如\"守夜、看守本身\"the night watch等），样本量极小。"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "engagement",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中仅命中1条例句，为可数用法（a speaking engagement，指一场具体的活动预约）。engagement常见的其他义项（如表示“参与度”的不可数用法、表示“订婚”的可数用法）在本语料中均未出现，无法据此判断其完整的可数性规律。"
+  },
+  "core_meaning": "engagement本源指“约定好要参加的活动/事务”，语料中体现为“speaking engagement”（演讲活动/演讲邀约）这一具体、可数的用法。",
+  "categories": [
+    {
+      "title": "约定的活动/邀约",
+      "structure": "a speaking engagement",
+      "note": "指提前安排好、需要出席的具体活动或事务。",
+      "examples": [
+        {"en": "I-I did have to cancel a speaking engagement this afternoon,", "zh": "不过我确实不得不取消了今天下午"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "speaking engagement", "meaning": "演讲活动/演讲邀约"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本极少，无法覆盖engagement常见的“参与度”“订婚”等其他义项，仅如实呈现语料中出现的用法，未做推测扩展。"
+}

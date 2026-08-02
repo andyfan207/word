@@ -1,0 +1,22 @@
+{
+  "word": "expertise",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中仅命中1条例句，未见复数形式；根据词本身的通识用法，expertise 属不可数名词，无复数形式。"
+  },
+  "core_meaning": "指某人在某一领域具备的专业知识和技能（专长）。",
+  "categories": [
+    {
+      "title": "专业知识/专长",
+      "structure": "(adj) expertise",
+      "note": "唯一命中例句中 expertise 前接 spiritual，是戏谑用法（把\"灵性/精神方面的专长\"当作正经专业技能来说），但语法结构上仍是标准的\"形容词+expertise\"用法。",
+      "examples": [
+        {"en": "with the necessary spiritual expertise,", "zh": "能帮你用好光环"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "spiritual expertise", "meaning": "（戏谑用法）灵性/精神方面的专长"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极小，不足以归纳完整的用法分类，仅供参考，未编造额外例句。"
+}

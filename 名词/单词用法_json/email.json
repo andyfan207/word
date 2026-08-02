@@ -1,0 +1,110 @@
+{
+  "word": "email",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的\"一封邮件\"时可数，可加不定冠词并有复数形式（an email, emails, 15 emails）；指\"电子邮件\"这一通讯方式/媒介本身，或在\"email account\"\"email confirmation\"等定语用法中，不加冠词、无复数，视为不可数。语料中另有大量动词用法（email/emailed/emailing 表示\"发邮件\"），已在本总结中排除，只保留名词例句。"
+  },
+  "core_meaning": "email 本源指\"电子邮件\"——通过网络系统收发的书面消息，既可以指这种通讯方式/媒介本身，也可以具体化为\"一封邮件\"这个可数的实体。",
+  "categories": [
+    {
+      "title": "具体的一封邮件",
+      "structure": "an/this/your + email（可数单数）",
+      "examples": [
+        {
+          "en": "Oh, I received an email from Ron LaFlamme",
+          "zh": "我收到了一封罗恩·拉弗兰梅发来的邮件"
+        },
+        {
+          "en": "It's an email from Ron Laflamme.",
+          "zh": "是罗恩·拉弗兰梅发来的邮件"
+        },
+        {
+          "en": "I wasn't carbon copied on this particular email,",
+          "zh": "这封邮件没抄送我"
+        },
+        {
+          "en": "Did you honestly think that you could send me an email",
+          "zh": "你要发布测试版 还不给我邀请码"
+        },
+        {
+          "en": "I received your email.",
+          "zh": "我收到了你的邮件"
+        }
+      ]
+    },
+    {
+      "title": "复数：多封邮件的统称",
+      "structure": "emails（可数复数）",
+      "examples": [
+        {
+          "en": "it's mostly just printed-out emails anyway.",
+          "zh": "绝大多数都是电邮印到纸上而已"
+        },
+        {
+          "en": "I have found at least 15 emails to Nelson Bighetti",
+          "zh": "我发现了至少15 封你在去年"
+        },
+        {
+          "en": "that we're reading employees' private emails,",
+          "zh": "就会让人知道我们在阅读员工私人邮件"
+        },
+        {
+          "en": "I skimmed through all 40,000 of the staff's outgoing emails.",
+          "zh": "我查看了员工发送的四万封邮件"
+        },
+        {
+          "en": "Over seven million emails.",
+          "zh": "超过七百万封邮件"
+        }
+      ]
+    },
+    {
+      "title": "email = 邮箱地址",
+      "structure": "one's email（省略了 address）",
+      "note": "口语中 email 常直接代指\"邮箱地址\"，而非邮件本身。",
+      "examples": [
+        {
+          "en": "You don't have Russ's email.",
+          "zh": "你没有罗斯的邮箱"
+        },
+        {
+          "en": "Just shoot me his email.",
+          "zh": "把他的邮箱发给我吧"
+        }
+      ]
+    },
+    {
+      "title": "作定语，修饰其他名词",
+      "structure": "email + account/confirmation（不可数，类似形容词用法）",
+      "examples": [
+        {
+          "en": "an email account in his name,",
+          "zh": "用他的名字注册了个假邮箱"
+        },
+        {
+          "en": "Oh, I'm going to need email confirmation,",
+          "zh": "我需要你发邮件作为证明"
+        }
+      ]
+    },
+    {
+      "title": "指电子邮件这一媒介本身（不可数）",
+      "structure": "Is it email?（与其他沟通方式并列对比）",
+      "examples": [
+        {
+          "en": "I mean, what is it? Is it email? Is it a chat room?",
+          "zh": "到底是个什么公司 是电邮 还是聊天室"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "receive/get an email", "meaning": "收到一封邮件"},
+    {"phrase": "send an email", "meaning": "发一封邮件"},
+    {"phrase": "be carbon copied / CC'd on an email", "meaning": "被抄送某封邮件"},
+    {"phrase": "email account", "meaning": "邮箱账号"},
+    {"phrase": "email confirmation", "meaning": "邮件确认（作为凭证）"},
+    {"phrase": "private/outgoing emails", "meaning": "私人/发出的邮件（复数统称）"}
+  ],
+  "sample_note": "共命中32条，其中约9条为动词用法（email/emailed/emailing 表示\"发邮件\"）已排除，本总结基于剩余约23条名词例句归纳。"
+}

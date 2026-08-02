@@ -1,0 +1,68 @@
+{
+  "word": "woman",
+  "grammar": {
+    "countability": "可数",
+    "note": "单数woman、不规则复数women均高频出现，语料中未见不可数用法。"
+  },
+  "core_meaning": "woman指成年女性个体，是man的对应词。语料中绝大多数是日常语境下直接指代某个具体女性的普通用法，另有相当一部分用复数women泛指女性这一群体，常出现在职场性别、女权议题的语境中；此外还有两类特殊用法：字幕里用\"WOMAN:\"标记未具名女性角色的台词，以及作为电影片名《风月俏佳人》（Pretty Woman）的专名引用。",
+  "categories": [
+    {
+      "title": "泛指某个具体的女性（单数，日常指人）",
+      "structure": "a/the woman (+ 修饰语/定语从句)",
+      "examples": [
+        {"en": "It gives you the location of a woman with erect nipples.", "zh": "可以告诉你哪里有发情的女人"},
+        {"en": "I may have found the perfect woman.", "zh": "我貌似找到真命天女了"},
+        {"en": "Some woman that Wajeed is fucking.", "zh": "正跟瓦基德有一腿的女人"},
+        {"en": "I read that the woman who started Pegg'd", "zh": "我曾读到过'快约'的创始人"}
+      ]
+    },
+    {
+      "title": "women复数：泛指女性群体/性别相关社会议题",
+      "structure": "women (泛指，常见于职场、性别平等语境)",
+      "examples": [
+        {"en": "Normally in the tech world it's two percent women.", "zh": "通常技术圈里只有2%是女性"},
+        {"en": "Women in Tech Empowerment panel. Kara's moderating.", "zh": "以此互相提升 卡拉负责主持"},
+        {"en": "You've never shown the slightest interest in supporting women.", "zh": "你对支持女性没有一点兴趣"},
+        {"en": "advancing the careers of women,", "zh": "女性在职场的发展规划"}
+      ]
+    },
+    {
+      "title": "woman/women作定语，修饰身份或权利类名词",
+      "structure": "woman + N / women's + N",
+      "examples": [
+        {"en": "I'm not a woman engineer. I'm an engineer.", "zh": "我不是女工程师 我是工程师"},
+        {"en": "- Women's rights or something? - Important stuff.", "zh": "-女权什么的 -十分重要"},
+        {"en": "Richard, I assume you'll be taking your woman friend?", "zh": "理查德 你会带那个女性朋友来吧"}
+      ]
+    },
+    {
+      "title": "字幕说话人标注：WOMAN:（未具名女性角色台词标记，剧本惯例而非普通语法用法）",
+      "structure": "WOMAN: ...",
+      "note": "此为字幕/剧本格式中标注说话人身份的惯例写法，用于提示该句台词由一名未具名的女性角色说出，不属于woman在句子中的常规名词用法。",
+      "examples": [
+        {"en": "WOMAN: We have a problem. Several of our vendors", "zh": "女人：我们有问题。我们的几个供应商"},
+        {"en": "WOMAN: Do you mind if we get a picture?", "zh": "女人：你介意我们照张相吗？"}
+      ]
+    },
+    {
+      "title": "专有名词引用：《风月俏佳人》Pretty Woman（电影片名）",
+      "structure": "\"Pretty Woman\"",
+      "note": "此处woman是电影片名的一部分（专有名词），并非该词独立的普通名词义项，单独列出以便和上面几类普通用法区分。",
+      "examples": [
+        {"en": "to Julia Roberts in \"Pretty Woman.\"", "zh": "理查·基尔拯救朱莉娅·罗伯茨一样"},
+        {"en": "You're gonna look like Richard Gere from \"Pretty Woman.\"", "zh": "你看起来会像是《风月俏佳人》的理查·基尔"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "woman engineer", "meaning": "女工程师"},
+    {"phrase": "women's rights", "meaning": "女权、女性权利"},
+    {"phrase": "woman friend", "meaning": "女性朋友（暗示恋爱关系）"},
+    {"phrase": "hire a woman", "meaning": "雇佣一位女性"},
+    {"phrase": "the only woman", "meaning": "唯一的女性"},
+    {"phrase": "elderly women", "meaning": "老年女性"},
+    {"phrase": "pregnant woman", "meaning": "孕妇"},
+    {"phrase": "Pretty Woman", "meaning": "《风月俏佳人》（电影片名）"}
+  ],
+  "sample_note": "语料共命中85条，全部为woman/women本身的合法用法，未发现明显的词形误判问题；其中2条为电影片名Pretty Woman的引用、2条为字幕中未具名角色的说话人标签\"WOMAN:\"，均单独归类说明，未计入常规义项的分类统计；因样本量大，各分类仅摘录2-4条代表性例句，重复度高的例句已省略。"
+}

@@ -1,0 +1,54 @@
+{
+  "word": "expense",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的一笔笔支出/花费时可数，常用复数 expenses（如 track your expenses, party expenses, other expenses）；指抽象的\"花费\"这一概念、或用于 at sb's expense / spare no expense 等固定短语时不可数，不加复数、常与 the/no 搭配。"
+  },
+  "core_meaning": "指为某事而付出的金钱代价（开支、花费）；由此引申出 at sb's expense 这类抽象用法，表示\"以某人（的金钱、名誉或尊严）为代价\"。",
+  "categories": [
+    {
+      "title": "具体的开支/花费（可数）",
+      "structure": "expenses / an expense",
+      "note": "指一笔笔具体的费用，语料中多用复数形式。",
+      "examples": [
+        {"en": "Two, you need to manage your expenses and track your receipts", "zh": "二 你需要在管理支出和记录收入上"},
+        {"en": "and apart from the party expenses,", "zh": "然后发现 除了派对花销"},
+        {"en": "And there are other expenses--", "zh": "还有其他的开销"},
+        {"en": "It's called business expense.", "zh": "这叫业务支出"}
+      ]
+    },
+    {
+      "title": "at sb's expense —— 以某人为代价/拿某人开涮",
+      "structure": "at sb's expense",
+      "note": "抽象引申义，既可指金钱代价，也可指让某人难堪、成为笑柄，语料中后者更常见。",
+      "examples": [
+        {"en": "at my expense, I guess.", "zh": "我可是丢了大人"},
+        {"en": "I hear you making your little jokes at my expense,", "zh": "我听到你开我花钱的玩笑了"},
+        {"en": "Hear that? We're all making jokes at your expense.", "zh": "听到没 我们都拿你当笑话"},
+        {"en": "Fun at my expense.", "zh": "拿我寻开心"}
+      ]
+    },
+    {
+      "title": "spare no expense —— 不惜血本",
+      "structure": "spare no expense",
+      "note": "固定搭配，表示不计成本、不惜代价。",
+      "examples": [
+        {"en": "Spare no expense,", "zh": "不惜成本"}
+      ]
+    },
+    {
+      "title": "抽象的\"花费\"整体概念（不可数）",
+      "structure": "the expense",
+      "examples": [
+        {"en": "And we're not concerned with the expense", "zh": "我们不用考虑下"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "spare no expense", "meaning": "不惜血本/不惜成本"},
+    {"phrase": "at sb's expense", "meaning": "以某人为代价；拿某人开涮/让某人出丑"},
+    {"phrase": "business expense", "meaning": "业务支出"},
+    {"phrase": "manage/track your expenses", "meaning": "管理/记录开支"}
+  ],
+  "sample_note": "共命中10条例句，均已通读用于分类，未出现遗漏义项。"
+}

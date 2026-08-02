@@ -1,0 +1,96 @@
+{
+  "word": "face",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的\"脸\"（身体部位）或\"人/面孔\"时可数，如 a face / his face / two faces / familiar faces；出现在 to sb's face、in the face of、on the face of the earth/planet、face to face 等固定短语中时不加冠词或只用 the，属固定搭配的不可数用法。"
+  },
+  "core_meaning": "本义指人的脸/面部（身体部位）。由这一具体身体部位向外抽象延伸出：当面（to/in sb's face）、面对面（face to face）、公众代表形象（the face of X）、直面困境（in the face of）、以及\"人/面孔\"泛指某个人（a familiar face）等用法。",
+  "categories": [
+    {
+      "title": "本义：脸/面部（身体部位）",
+      "structure": "sb's face / a face",
+      "note": "语料中占比最高的基础用法，常见于\"打脸/看脸\"等具体动作描写中。",
+      "examples": [
+        {"en": "I was just staring at his face.", "zh": "我盯着他的脸"},
+        {"en": "No, my face is completely symmetrical.", "zh": "才没 我的脸可是完美对称的"},
+        {"en": "Look at that hideous face.", "zh": "看这可憎的面孔"},
+        {"en": "That's my face. I was a-fat,", "zh": "我就长那样 我之前是个肥子"}
+      ]
+    },
+    {
+      "title": "to/in sb's face —— 当面",
+      "structure": "to sb's face / in sb's face",
+      "note": "表示\"当着某人的面（说/做某事）\"，是语料中最高频的固定短语类用法。",
+      "examples": [
+        {"en": "Get the camera out my face!", "zh": "别拿那玩意拍我"},
+        {"en": "He told me to my face that he doesn't like you.", "zh": "他亲口告诉我他不喜欢你"},
+        {"en": "You called him that to his face?!", "zh": "你当着他的面这么叫他"},
+        {"en": "I lied to my cousin's face.", "zh": "我睁着眼睛撒谎 骗了我堂弟"}
+      ]
+    },
+    {
+      "title": "face to face / face-to-face —— 面对面",
+      "structure": "face to face (with sb)",
+      "examples": [
+        {"en": "Face-to-face meetings make things better.", "zh": "面对面交流总是效果更好一些"},
+        {"en": "Face to face with Gavin Belson.", "zh": "与盖文·贝尔森面对面"}
+      ]
+    },
+    {
+      "title": "on the face of the earth/planet —— 加强语气的\"世界上\"",
+      "structure": "on the face of the earth/planet",
+      "examples": [
+        {"en": "Every mobile device on the face of the planet", "zh": "全世界任何一台移动设备"},
+        {"en": "and blog on the face of the earth. Do you understand?", "zh": "和博客上 你明白吗"}
+      ]
+    },
+    {
+      "title": "the face of X —— 代表人物/公众形象",
+      "structure": "the face of + 机构/品牌",
+      "examples": [
+        {"en": "and then you were just the face of the company.", "zh": "我就开心极了"},
+        {"en": "and now he's the face of Warner Bros.", "zh": "但他现在是华纳兄弟的代表形象了"}
+      ]
+    },
+    {
+      "title": "in the face of —— 面对（困境/压力）",
+      "structure": "in the face of + 困境",
+      "note": "固定介词短语，抽象义，不可数。",
+      "examples": [
+        {"en": "There is talk that in the face of a growing threat", "zh": "有人说 理查德·亨德里克斯和'魔笛手'"},
+        {"en": "Your compression is inadequate in the face of bottlenecks", "zh": "你的压缩算法无法有效处理"}
+      ]
+    },
+    {
+      "title": "face 泛指\"人/面孔\"",
+      "structure": "a face / faces",
+      "note": "低频引申用法，face 不再单指身体部位，而是转指\"某个人\"或\"某群人\"。",
+      "examples": [
+        {"en": "when I happened upon a familiar face.", "zh": "偶然看到一张熟悉的面孔"},
+        {"en": "Rather than incestuously promoting the same faces from within,", "zh": "与其从我们内部提拔那些多年不变的老面孔"},
+        {"en": "You see a white face in here?", "zh": "你在店里能看到白人吗"}
+      ]
+    },
+    {
+      "title": "其他固定搭配（低频）",
+      "examples": [
+        {"phrase": "put one's face on（化妆）", "en": "I'm gonna go put my face on.", "zh": "我去整理一下仪容"},
+        {"phrase": "poker face（扑克脸/面无表情）", "en": "He has the worst poker face.", "zh": "简直是装得最烂的扑克脸"},
+        {"phrase": "rub sth in sb's face（拿…羞辱/刺激某人）", "en": "you were rubbing VR's face in a pile of its own make--", "zh": "你还打了一堆虚拟现实的产品的脸"},
+        {"phrase": "put a face to a name（把人和名字对上号）", "en": "You know, putting a face to the name made so much sense.", "zh": "等我看到他的脸我就终于明白了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "to/in sb's face", "meaning": "当着某人的面"},
+    {"phrase": "face to face", "meaning": "面对面"},
+    {"phrase": "on the face of the earth/planet", "meaning": "普天之下/世界上（加强语气）"},
+    {"phrase": "the face of X", "meaning": "（组织/品牌的）代表人物、公众形象"},
+    {"phrase": "in the face of", "meaning": "面对（困境、压力等）"},
+    {"phrase": "put one's face on", "meaning": "化妆"},
+    {"phrase": "poker face", "meaning": "扑克脸，面无表情"},
+    {"phrase": "put a face to a name", "meaning": "把人和名字对上号"},
+    {"phrase": "rub sth in sb's face", "meaning": "拿某事刺激/羞辱某人"}
+  ],
+  "sample_note": "自动匹配共命中115条，但 face/faced/faces/facing 在语料中作为高频动词（face it、facing charges、facing challenges）及 business-facing/consumer-facing/pig-faced 等复合形容词的用法占比很高（约30条），已逐条通读甄别并排除，仅保留确认为名词的用法（约85条）用于分类；因数量较多，每个分类只挑选2-4条代表性例句，未逐条收录。"
+}

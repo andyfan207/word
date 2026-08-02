@@ -1,0 +1,87 @@
+{
+  "word": "cloud",
+  "grammar": {
+    "countability": "不可数为主（本语料）",
+    "note": "语料中\"the cloud\"绝大多数指云计算/云服务这一行业术语，作不可数用法，几乎总与定冠词 the 连用，不加复数；未见字面天气义的可数用法（a cloud / clouds）。"
+  },
+  "core_meaning": "cloud 本源指天空中由水汽凝结而成的云朵；在科技语境（尤其本剧《硅谷》）中高频引申为\"云计算/云端存储服务\"这一行业术语，也可抽象引申为笼罩性的疑虑、不确定或阴影。",
+  "categories": [
+    {
+      "title": "科技行业引申义：云计算/云端服务",
+      "structure": "the cloud / cloud-based / cloud computing / cloud architecture / cloud storage",
+      "note": "本语料中最主要的用法，几乎全部与《硅谷》剧情中的云计算创业主线相关",
+      "examples": [
+        {
+          "en": "Cloud-based, disruptive platforms.",
+          "zh": "基于云技术的分布式平台"
+        },
+        {
+          "en": "That's why cloud-based is the Holy Grail.",
+          "zh": "所以云功能才会这么火爆"
+        },
+        {
+          "en": "OK, cloud architecture is",
+          "zh": "云架构就像是"
+        },
+        {
+          "en": "He's basically moving their carcass to the cloud.",
+          "zh": "他要让公司的残骸升天入云了"
+        },
+        {
+          "en": "Pied Piper is a cloud based compression.",
+          "zh": "'魔笛手'是一种基于云端的压缩平台"
+        },
+        {
+          "en": "If we rent from a public cloud,",
+          "zh": "如果我们租用公共云服务器"
+        },
+        {
+          "en": "Yeah, I-- I'm trying to negotiate a lower cloud storage rate",
+          "zh": "是的 我想让他们给个低点的云存储价位"
+        },
+        {
+          "en": "will be uploaded to your cloud's service.",
+          "zh": "才会被上传到你们的云端服务器"
+        }
+      ]
+    },
+    {
+      "title": "抽象引申义：笼罩性的疑虑/隐患（低频）",
+      "structure": "a legal cloud",
+      "note": "该义项在语料中仅出现1次，指法律层面挥之不去的疑虑或潜在纠纷",
+      "examples": [
+        {
+          "en": "but compound that uncertainty with a legal cloud",
+          "zh": "但这种不确定性和有法律争议的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "cloud-based",
+      "meaning": "基于云技术的"
+    },
+    {
+      "phrase": "cloud computing / cloud architecture",
+      "meaning": "云计算/云架构"
+    },
+    {
+      "phrase": "cloud storage",
+      "meaning": "云存储"
+    },
+    {
+      "phrase": "public cloud",
+      "meaning": "公共云（服务器）"
+    },
+    {
+      "phrase": "in/to the cloud",
+      "meaning": "上传/存入云端"
+    },
+    {
+      "phrase": "a legal cloud",
+      "meaning": "法律层面的疑虑/隐患"
+    }
+  ],
+  "sample_note": "全库命中35条（cloud/clouded/clouding/clouds词形展开）。其中2条为动词用法（\"to cloud your business instincts\"蒙蔽判断、\"it clouded my judgment\"蒙蔽了判断），已按要求排除。剩余33条名词用法中，32条为\"云计算\"科技行业引申义，仅1条为\"法律阴云\"抽象引申义；另有1条\"Cloud Atlas\"（电影《云图》）为专有名词片名，未计入分类统计。语料完全来自科技题材美剧，字面天气\"云朵\"本义未出现任何例句，这与词的本源含义有明显偏差，仅供参考。"
+}

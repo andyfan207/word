@@ -1,0 +1,90 @@
+{
+  "word": "speech",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作'一次公开演讲/讲话'解时可数（a speech / speeches，可用my/your/his等物主限定词修饰）；作'言论/言语行为'抽象解时不可数，无冠词无复数（hate speech）。"
+  },
+  "core_meaning": "speech本源指'说话/言语'这一行为或能力。具体可指在公开场合发表的一次讲话、演说（可数）；也可抽象指言论/言语本身（不可数），如hate speech、figure of speech。",
+  "categories": [
+    {
+      "title": "一次公开演讲/讲话（可数）",
+      "structure": "do/give a speech / speeches",
+      "note": "全语料中最主要的用法，多接物主限定词，指某人准备或发表的一次演说",
+      "examples": [
+        {
+          "en": "be cool after OJ's big harassment speech.",
+          "zh": "我应该就不能那么干了"
+        },
+        {
+          "en": "'Cause... you were doing your speech",
+          "zh": "因为...你本来还在整个公司面前"
+        },
+        {
+          "en": "Uh, my speech was going poorly.",
+          "zh": "我的讲话很糟糕"
+        },
+        {
+          "en": "Your speech was a disaster.",
+          "zh": "你的讲话简直是灾难"
+        },
+        {
+          "en": "do-over on the whole speech.",
+          "zh": "我收回刚才说的话"
+        },
+        {
+          "en": "in defense of great technology speeches, are you?",
+          "zh": "为技术而战的长篇大论了吧"
+        },
+        {
+          "en": "your interviews and speeches.",
+          "zh": "采访和演讲文稿"
+        },
+        {
+          "en": "Your commencement speech at Liberty University.",
+          "zh": "比如你在自由大学毕业典礼上的演讲"
+        },
+        {
+          "en": "look over my speech.",
+          "zh": "复习我的演讲了"
+        }
+      ]
+    },
+    {
+      "title": "抽象的'言论/言语'（不可数）及固定短语",
+      "structure": "hate speech / a figure of speech",
+      "note": "此义项下speech不指某一次具体讲话，而是抽象的言语/言论行为本身",
+      "examples": [
+        {
+          "en": "and Noah's been using a lot of hate speech with me lately,",
+          "zh": "而且最近诺亚总跟我讲些仇恨言论"
+        },
+        {
+          "en": "There's no reason for hate speech, Richard.",
+          "zh": "不用散布仇恨言论 理查德"
+        },
+        {
+          "en": "It's a figure of speech, an old one.",
+          "zh": "就是个比喻 有年头了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "hate speech",
+      "meaning": "仇恨言论"
+    },
+    {
+      "phrase": "figure of speech",
+      "meaning": "比喻说法/修辞说法"
+    },
+    {
+      "phrase": "commencement speech",
+      "meaning": "毕业典礼演讲"
+    },
+    {
+      "phrase": "give/do a speech",
+      "meaning": "做一场演讲"
+    }
+  ]
+}

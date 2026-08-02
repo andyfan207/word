@@ -1,0 +1,98 @@
+{
+  "word": "purchase",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示具体的“一笔购买/所购之物”时用可数名词（a purchase, every single purchase, 口语中也可省略冠词说 Good purchase）；作定语修饰复合名词（purchase order, purchase agreement）时不加冠词也不用复数，类似不可数用法；动名词 purchasing 表示“采购/购买”这一职能或行为整体时是不可数名词（our purchasing guy, the purchasing seems stable, mobile purchasing）。"
+  },
+  "core_meaning": "purchase 本源指“购买”这一交易行为，具体化为可数名词表示“一笔购买（行为）”或“所购之物”；引申出动名词 purchasing 表示购买/采购这一持续性职能或过程（不可数）；也可作定语修饰其他名词构成商务术语（purchase order 采购订单、purchase agreement 收购协议）。语料中另有4条 purchase/purchased/to purchase 作动词“购买”的用法（如 to purchase any appliance、has purchased、Purchase for Gavin...），已按要求排除，仅保留名词/动名词用法。",
+  "categories": [
+    {
+      "title": "一笔购买（行为/所购之物）",
+      "structure": "a purchase / every purchase",
+      "note": "指具体的一次购买行为或买到的东西，口语中常省略冠词直接评价（Good purchase / a wise purchase）。",
+      "examples": [
+        {
+          "en": "My first official purchase as CEO of Pied Piper.",
+          "zh": "作为首席执行官 这是我做的第一笔正式投资"
+        },
+        {
+          "en": "I made a purchase.",
+          "zh": "我买入了一批期货"
+        },
+        {
+          "en": "Was that a wise purchase?",
+          "zh": "你这是理智消费吗"
+        },
+        {
+          "en": "Good purchase.",
+          "zh": "买得划算"
+        },
+        {
+          "en": "is slowing down every single purchase.",
+          "zh": "所有付款都卡住了"
+        }
+      ]
+    },
+    {
+      "title": "作定语修饰复合商务术语",
+      "structure": "purchase order / (stock) purchase agreement",
+      "note": "purchase 直接放在另一名词前作定语，构成固定商务术语，不加冠词、不用复数。",
+      "examples": [
+        {
+          "en": "purchase orders, deliverables updates,",
+          "zh": "假采购订单 假更新"
+        },
+        {
+          "en": "the actual stock purchase agreement",
+          "zh": "具体的股权收购协议"
+        }
+      ]
+    },
+    {
+      "title": "动名词 purchasing：采购职能/购买行为整体",
+      "structure": "purchasing (guy/department), mobile purchasing",
+      "note": "purchasing 作不可数名词，指“采购”这一职能、部门或购买行为的整体过程，而非某一次具体交易。",
+      "examples": [
+        {
+          "en": "and our purchasing guy will hook you up.",
+          "zh": "采购的人会帮你搞定的"
+        },
+        {
+          "en": "Well, the purchasing seems stable.",
+          "zh": "采购看来很稳定"
+        },
+        {
+          "en": "Mobile purchasing seems stable.",
+          "zh": "移动支付系统看起来很稳定"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "make a purchase",
+      "meaning": "完成一笔购买"
+    },
+    {
+      "phrase": "a wise/good purchase",
+      "meaning": "明智的/划算的购买"
+    },
+    {
+      "phrase": "purchase order",
+      "meaning": "采购订单"
+    },
+    {
+      "phrase": "(stock) purchase agreement",
+      "meaning": "（股权）收购协议"
+    },
+    {
+      "phrase": "purchasing (guy/department)",
+      "meaning": "采购（人员/职能/部门）"
+    },
+    {
+      "phrase": "mobile purchasing",
+      "meaning": "移动支付/移动购物"
+    }
+  ],
+  "sample_note": "“purchase”类词形共命中14条，其中4条为动词用法（to purchase any appliance / and purchase one of everything / Purchase for Gavin... / has purchased，均为“购买”动作本身），按要求已排除，仅保留10条名词/动名词用法进行分类整理。"
+}

@@ -1,0 +1,35 @@
+{
+  "word": "response",
+  "grammar": {
+    "countability": "可数，语料中全部为单数形式（a response / no response），未出现复数responses的实例，虽脚本自动展开了该词形。",
+    "note": "6条命中全部是单数response，表\"一次回应/一次答复\"，语料未见responses复数用法。"
+  },
+  "core_meaning": "response本义指对某个动作、言论或事件所做出的回应或答复，可以是言语上的回复，也可以是行动上的应对（如tactical response应急反应）。",
+  "categories": [
+    {
+      "title": "回应/答复（对言论、消息、事件的反应）",
+      "structure": "a/no response (to sth)",
+      "examples": [
+        {"en": "Gavin, you do not need to dignify any of this with a response!", "zh": "盖文 你不需对此事件做任何回应"},
+        {"en": "No response. Nothing.", "zh": "没回复 毫无消息"},
+        {"en": "Your tepid response to our intrepid boss", "zh": "你们队我们无畏的老板漫不经心的回复"},
+        {"en": "That's exactly the response I was looking for.", "zh": "我要的就是你这种回应"}
+      ]
+    },
+    {
+      "title": "固定搭配：tactical response team（战术应急/反应小队）",
+      "note": "军事/应急语境下的团队名称，作定语修饰team。",
+      "examples": [
+        {"en": "I sent in for our tactical response team,", "zh": "我派出了我们的战术响应小队"},
+        {"en": "and they're sending the tactical response team.", "zh": "他们派了战术反应小组来处理"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "dignify sth with a response", "meaning": "屈尊回应某事"},
+    {"phrase": "no response", "meaning": "没有回应/杳无音信"},
+    {"phrase": "tepid response", "meaning": "冷淡/敷衍的回应"},
+    {"phrase": "tactical response team", "meaning": "战术应急/反应小队"}
+  ],
+  "sample_note": "共命中6条，均为名词用法，样本量中等偏低，仅供参考。"
+}

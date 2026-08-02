@@ -1,0 +1,51 @@
+{
+  "word": "look",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词时为可数名词：单数须搭配a/the（a look, the look on one's face），复数looks表示多次的表情/眼神（the looks on your faces）。语料中未见不可数用法。"
+  },
+  "core_meaning": "look本源是动词\"看\"这一动作；名词用法由此转化而来，一是把\"看一眼\"这个动作本身名词化（take/give/get a look），二是引申为\"看的结果\"——别人从你的表情、眼神中读到的神态（the look on one's face），并进一步俚语化为\"给人的观感、形象\"（a good look）。",
+  "categories": [
+    {
+      "title": "\"看一眼\"的动作",
+      "structure": "take/give/get + a look (at sth)",
+      "note": "由动词look转化的可数名词，表示\"看一眼/看一下\"这个动作本身，是语料中最常见的名词用法。",
+      "examples": [
+        {"en": "and we'll take a look.", "zh": "我们到时看一下"},
+        {"en": "Why don't you shoot it over to us and we'll give it a look.", "zh": "不如你发给我们 让我们帮你瞅瞅"},
+        {"en": "but for some weird reason, Chuy took a look at you", "zh": "但楚伊看了你一眼 出于某种诡异的原因"},
+        {"en": "He says, I heard the beta's awesome. Can I get a look?", "zh": "他说听说我们的测试版很棒 能不能给他看一看"},
+        {"en": "Let's have a look-see, huh?", "zh": "让我来好好看看", "phrase": "have a look-see（口语变体，等同have a look）"}
+      ]
+    },
+    {
+      "title": "脸上/眼神中流露出的表情",
+      "structure": "the look on one's face / a ~ look in one's eyes",
+      "note": "表示从表情、眼神中透出的神态，可数，常带形容词修饰。",
+      "examples": [
+        {"en": "and he said it was an accident, but he had this look in his eyes.", "zh": "他说那只是意外 不过他当时的眼神"},
+        {"en": "That look, right there, on your face", "zh": "那副表情 就你脸上的那副表情"},
+        {"en": "Now, I can see the looks on your faces.", "zh": "现在 我看到你们的表情了"},
+        {"en": "or a lascivious look in Richard's direction,", "zh": "用那肮脏淫荡的眼神瞟理查德"}
+      ]
+    },
+    {
+      "title": "观感/形象（俚语引申义）",
+      "structure": "(not) a good look",
+      "note": "口语俚语，指某行为给人的整体形象/观感是否体面，而非字面\"好看的一眼\"，语料中仅1例，单独收录。",
+      "examples": [
+        {"en": "this isn't a good look.", "zh": "这样并不好看", "phrase": "a good look（俚语：形象/观感好，不是字面意思）"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "take a look (at sth)", "meaning": "看一眼，看一下"},
+    {"phrase": "give sb a look", "meaning": "给某人看一下/瞥某人一眼"},
+    {"phrase": "get a look (at sth)", "meaning": "得到机会看一眼"},
+    {"phrase": "have a look-see", "meaning": "（口语）看一看"},
+    {"phrase": "the look on one's face", "meaning": "某人脸上的表情"},
+    {"phrase": "a look in one's eyes", "meaning": "某人眼神中的神态"},
+    {"phrase": "a good look", "meaning": "（俚语）好的观感/好形象"}
+  ],
+  "sample_note": "\"look\"在语料中命中636条，但绝大多数是动词用法（look at/like/for等）或话语标记\"Look,\"（句首插入语，表示\"听着\"），已逐条通读甄别，真正作名词的仅约19条，分类样本量因此天然偏小，属于该词本身语料特性，非遗漏或凑数。"
+}

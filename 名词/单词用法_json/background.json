@@ -1,0 +1,23 @@
+{
+  "word": "background",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料2条均为可数单数，前接不定冠词或省略冠词但受形容词修饰（a computing background, my academic background），指某人具体的一种教育/专业背景。"
+  },
+  "core_meaning": "background 本源指画面或场景中的\"背景\"，引申指一个人的教育经历、专业训练、成长经历等构成其个人履历基础的信息，常以 a/an [领域] background 或 sb's [领域] background 的形式出现，表示\"某方面的背景\"。",
+  "categories": [
+    {
+      "title": "个人履历/专业背景",
+      "structure": "a [领域] background / sb's [领域] background",
+      "examples": [
+        {"en": "the one person without a computing background,", "zh": "你是唯一一个没有编程背景的"},
+        {"en": "Stanford started looking into my academic background,", "zh": "斯坦福开始调查我的学术背景"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "computing background", "meaning": "计算机/编程背景"},
+    {"phrase": "academic background", "meaning": "学术背景"}
+  ],
+  "sample_note": "仅命中2条，且均为\"个人教育/专业背景\"这一同一义项，未见 background（画面背景、事件背景/来龙去脉）等其他常见义项的语料证据，样本量不足，如实标注，未做推断或补充。"
+}

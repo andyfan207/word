@@ -1,0 +1,46 @@
+{
+  "word": "exchange",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指一次具体的\"交谈/交锋\"或\"平台/系统\"时可数（this exchange, that exchange, a web-based exchange）；在固定短语 in exchange (for) 中作不可数、无冠词的抽象名词，表示\"作为交换\"这一状态本身，而非具体的一次交换动作。语料中另有同形动词用法（exchanged 过去式、exchanging 现在分词），不计入本表的名词统计。"
+  },
+  "core_meaning": "exchange 本源指\"以物易物、互相交换\"这一动作本身，名词化后一方面固化为固定短语 in exchange (for)，表示\"作为回报/交换条件\"；另一方面具体化为\"一次言语上的往来、交锋\"（谈话、争执）或\"进行交换的平台/系统\"（交流平台、数据交换系统）。",
+  "categories": [
+    {
+      "title": "固定短语：in exchange (for)",
+      "structure": "in exchange for sth. / in exchange——作为……的交换、回报",
+      "note": "语料中最高频用法，不可数、不加冠词。",
+      "examples": [
+        {"en": "twice that in exchange for... a futon?", "zh": "就为了他给你提供的沙发床"},
+        {"en": "In exchange, you drop the suit.", "zh": "作为交换 你们撤诉"},
+        {"en": "In exchange for deleting your principal competition,", "zh": "作为让你们退出竞争的交换"},
+        {"en": "in exchange for a 20% stake in your venture.", "zh": "换取你们企业20%的股份"}
+      ]
+    },
+    {
+      "title": "一次交谈/交锋（对话往来）",
+      "structure": "this/that exchange——一次谈话、争论、交流",
+      "examples": [
+        {"en": "This exchange is now over. - Okay, but I--", "zh": "-交流已经结束了 -好吧 但是..."},
+        {"en": "may have cut out during that exchange.", "zh": "可能在数据传输时被切断了"},
+        {"en": "Yeah, there was a transactional nature to that exchange", "zh": "的确 那有点交易性质 你要是想听"}
+      ]
+    },
+    {
+      "title": "平台/系统（交流或数据交换的载体）",
+      "structure": "web-based exchange / data exchange",
+      "examples": [
+        {"en": "web‐based exchange, catering to those in the military,", "zh": "网络交流平台 专为某些军人量身定做"},
+        {"en": "decentralized universal data exchange,", "zh": "去中心化的通用数据交换"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in exchange for", "meaning": "作为……的交换、回报"},
+    {"phrase": "in exchange", "meaning": "作为交换条件（不带 for 宾语）"},
+    {"phrase": "this/that exchange", "meaning": "这次/那次交谈、交锋"},
+    {"phrase": "web-based exchange", "meaning": "网络交流/交易平台"},
+    {"phrase": "data exchange", "meaning": "数据交换（系统）"}
+  ],
+  "sample_note": "语料中 exchange 共命中20次，其中 exchanged（过去式）、exchanging（现在分词）为动词用法予以排除；\"my freaking shared Exchange calendar\" 中的 Exchange 为微软产品专有名词（Microsoft Exchange），非普通名词用法，同样排除。最终纳入名词用法统计的例句共17条。"
+}

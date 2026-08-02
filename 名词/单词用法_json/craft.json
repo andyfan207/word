@@ -1,0 +1,19 @@
+{
+  "word": "craft",
+  "grammar": {
+    "countability": "样本不足未判定（唯一一条名词例句为不可数用法\"my craft\"，未加冠词、无复数形式，但样本仅1条，不足以判断该词其他可数用法情况）",
+    "note": "语料中craft的名词用法只出现1次，为不可数的\"手艺、技艺\"义（my craft，不加a/an）。"
+  },
+  "core_meaning": "craft作名词时核心含义是\"手艺、技艺\"，指经过训练、需要专门技巧才能做好的一门手艺或技能。",
+  "categories": [
+    {
+      "title": "手艺/技艺（抽象不可数）",
+      "structure": "one's craft",
+      "examples": [
+        {"en": "That's incredible. - Yes, well, it is my craft.", "zh": "-不可思议 -这就是我的手艺"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料共命中5条，其中4条是动词过去分词crafted/well-crafted（精心制作的，已排除），真正的名词用法只有1条，样本极少，为如实反映语料情况未编造更多例句或分类；语料中也未出现craft作\"船/飞行器\"这一常见名词义的例句。"
+}

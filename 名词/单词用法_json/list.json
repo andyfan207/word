@@ -1,0 +1,129 @@
+{
+  "word": "list",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中list作名词时始终为可数用法，常见形式为 a/the list、复数 lists，或 list of..."
+  },
+  "core_meaning": "list本义指按顺序排列写下的一系列名称/事项，即“名单/清单”，由具体的名单概念可延伸出排行榜、购物清单以及编程中的数据结构“列表”等用法。",
+  "categories": [
+    {
+      "title": "人员/事项名单",
+      "structure": "list of sb/sth; on the list; guest/vendor list",
+      "note": "指记录人员或事项的名册、名单。",
+      "examples": [
+        {
+          "en": "from the list of employees assigned to the Nucleus project.",
+          "zh": "从参与'纽核力'项目的雇员列表里删除"
+        },
+        {
+          "en": "I mean, did you see the guest list?",
+          "zh": "你看到来宾名单了吗"
+        },
+        {
+          "en": "When did Pied Piper get added to the vendor list?",
+          "zh": "'魔笛手'什么时候上的展商名单"
+        },
+        {
+          "en": "I wanna make sure I am not on the list for the launch today.",
+          "zh": "我想确认下今天发布会的宾客名单没有我"
+        }
+      ]
+    },
+    {
+      "title": "排行榜/排名列表",
+      "structure": "top N list; ...'s list",
+      "note": "指按排名/等级排列的榜单。",
+      "examples": [
+        {
+          "en": "\"Forbes\" has taken me off their billionaire's list.",
+          "zh": "福布斯已经将我踢出了十亿富翁榜单"
+        },
+        {
+          "en": "close-but-no-cigar list,",
+          "zh": "\"还需努力未能抽雪茄庆祝\"榜单里"
+        },
+        {
+          "en": "- top 500 list, right? - Yeah.",
+          "zh": "-前500 对吧 -对"
+        },
+        {
+          "en": "Pied Piper really is right at the top of that list.",
+          "zh": "遥遥领先的一定是魔笛手了"
+        }
+      ]
+    },
+    {
+      "title": "购物/需求清单",
+      "structure": "shopping list; list of demands",
+      "note": "指待办事项或需求列表。",
+      "examples": [
+        {
+          "en": "Shall I add them to your shopping list?",
+          "zh": "需要我把它们加到购物清单里吗"
+        },
+        {
+          "en": "Uh, Mr. Belson, I'm sorry, but this list of demands",
+          "zh": "贝尔森先生 抱歉 但这需求清单"
+        },
+        {
+          "en": "You just put it on the list over there,",
+          "zh": "只要写在那边的单子上"
+        }
+      ]
+    },
+    {
+      "title": "技术/数据结构（编程中的“列表”）",
+      "structure": "sorted list; word list",
+      "note": "计算机科学语境中指有序或无序排列的数据集合。",
+      "examples": [
+        {
+          "en": "And sorted list size is greater than plus, plus index?",
+          "zh": "已排序列表的大小大于索引加1"
+        },
+        {
+          "en": "You ran a brute force search on a sorted list?",
+          "zh": "你在已排序的列表里用暴力搜索吗"
+        },
+        {
+          "en": "into a word list generator.",
+          "zh": "密码字典生成器里"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on the list",
+      "meaning": "在名单/列表上"
+    },
+    {
+      "phrase": "put sb/sth on the list",
+      "meaning": "把……列入名单"
+    },
+    {
+      "phrase": "add ... to the list",
+      "meaning": "把……加入列表/名单"
+    },
+    {
+      "phrase": "shopping list",
+      "meaning": "购物清单"
+    },
+    {
+      "phrase": "guest list",
+      "meaning": "来宾名单"
+    },
+    {
+      "phrase": "vendor list",
+      "meaning": "参展商/供应商名单"
+    },
+    {
+      "phrase": "top N list",
+      "meaning": "前N名榜单"
+    },
+    {
+      "phrase": "sorted list",
+      "meaning": "已排序列表"
+    }
+  ],
+  "sample_note": "语料中list及其词形（list/listed/listing/lists）共命中41条，其中3条为动词用法——\"if I list you as references\"（列举/写上）、\"I was originally listed\"（被列入/收录）、\"this lists you as the buyer\"（记录显示）——已按任务要求排除，仅保留38条名词用法用于分类，本文档仅展示各分类下的代表性例句，非全部38条。"
+}

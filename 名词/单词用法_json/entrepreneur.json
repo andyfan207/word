@@ -1,0 +1,42 @@
+{
+  "word": "entrepreneur",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单数带不定冠词，如\"an entrepreneur\"（我是个创业者），复数直接加s，如\"two young entrepreneurs\"（两名年轻企业家），是典型的可数名词用法。"
+  },
+  "core_meaning": "entrepreneur指创业者/企业家，即自行创办并经营企业、承担相应风险以谋求利润和实现自身构想的人，强调'白手起家、开创事业'这一身份属性。",
+  "categories": [
+    {
+      "title": "单数，用于自我描述或身份认定",
+      "structure": "(be) an entrepreneur",
+      "note": "剧中角色用来强调自己是创业者身份，带有一定的自我标榜色彩。",
+      "examples": [
+        {
+          "en": "Yeah, you're like an artist. An entrepreneur.",
+          "zh": "没错 你就像艺术家 是创业者"
+        },
+        {
+          "en": "Erlich Bachman. I'm an entrepreneur,",
+          "zh": "埃利希·巴赫曼 我是个创业者"
+        }
+      ]
+    },
+    {
+      "title": "复数，泛指一类创业者/企业家群体",
+      "structure": "(young) entrepreneurs",
+      "note": "用于旁白或概括性描述，指代一群创业者，而非特指某一个人。",
+      "examples": [
+        {
+          "en": "It's a cautionary tale of two young entrepreneurs",
+          "zh": "关于两名太过放纵的年轻企业家的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "an entrepreneur", "meaning": "一位创业者/企业家"},
+    {"phrase": "young entrepreneurs", "meaning": "年轻企业家"},
+    {"phrase": "a cautionary tale of...", "meaning": "关于……的警世故事（搭配entrepreneurs出现）"}
+  ],
+  "sample_note": "语料仅命中3条，样本量较小，义项集中在'身份自称'与'群体泛指'两类，可能未覆盖该词在剧中其他语境下的全部用法。"
+}

@@ -1,0 +1,30 @@
+{
+  "word": "racism",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中两例均直接作单数、不加冠词的抽象名词使用（casual racism / the racism car 中作定语修饰），未见复数形式，符合该词通常不可数的通用用法。"
+  },
+  "core_meaning": "种族主义、种族歧视——基于种族的偏见、歧视性态度或行为。",
+  "categories": [
+    {
+      "title": "泛指种族偏见/歧视现象",
+      "structure": "casual ~",
+      "note": "指日常生活中流露出的、看似轻描淡写但实质带有歧视性的言行。",
+      "examples": [
+        {"en": "Are-- are you gonna be comfortable with casual racism?", "zh": "你可以接受轻度种族歧视吗"}
+      ]
+    },
+    {
+      "title": "定语修饰用法（口语戏谑）",
+      "structure": "the ~ car",
+      "note": "剧中台词用 racism 直接修饰名词，戏谑地指代一辆带有种族主义色彩标识/涂装的车。",
+      "examples": [
+        {"en": "You see the chick in the racism car?", "zh": "看到种族主义车上的妞了吗", "phrase": "the racism car"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "casual racism", "meaning": "日常/不经意流露出的种族歧视"}
+  ],
+  "sample_note": "语料中仅命中 2 条，样本量极小，分类和搭配基于有限证据，不足以全面概括该词在剧中的用法全貌。"
+}

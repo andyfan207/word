@@ -1,0 +1,21 @@
+{
+  "word": "crop",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中仅有的2条例句均为复数形式 crops，指农作物这一类事物；未见单数 a crop 或引申用法（如 a crop of new graduates 表\"一批\"）的例句。"
+  },
+  "core_meaning": "crop 指农作物、庄稼，尤指种植并收获的农产品。",
+  "categories": [
+    {
+      "title": "农作物/庄稼",
+      "structure": "crops（复数，泛指农作物）",
+      "note": "语料中仅有的2条例句都属于这一义项，且都出自同一集，讨论的是受污染/受灾影响的农作物。",
+      "examples": [
+        {"en": "Probably all those pesticides they put on the crops.", "zh": "大概是吃带残留农药的东西吃坏了"},
+        {"en": "Crops from both countries will be decimated.", "zh": "这两国的农作物会被大幅度毁坏"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "仅命中2条例句，样本量极小，且两条都出自同一集（S01E03）、都是复数形式 crops，未见单数用法或其他引申义（如 a crop of + 名词表\"一批/一群\"，或动词 crop 表\"剪裁/收割\"），无法据此归纳该词更完整的用法谱系，语料覆盖明显不足。"
+}

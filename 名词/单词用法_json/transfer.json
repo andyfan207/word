@@ -1,0 +1,89 @@
+{
+  "word": "transfer",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "transfer 在语料中兼具名词和动词两种词性（14条例句中约一半为动词、一半为名词）。作名词时为可数名词，几乎都带限定词（a wire transfer, this transfer, our transfer, the transfer），语料中未见裸用不可数的情况；作动词时既可及物（transfer data/people/shares）也可不及物（shares don't transfer, transferring to AWS）。"
+  },
+  "core_meaning": "transfer 本源指\"把某物从一处/一人移交到另一处/另一人\"，强调所有权、位置或连接对象的转移。在剧中语境下，这一核心意象分别向三个方向延伸：数据在系统间的传输、股权/资产在人之间的转移、以及电话在分机间的转接。",
+  "categories": [
+    {
+      "title": "数据传输（名词+动词）",
+      "structure": "transfer data / the transfer",
+      "note": "语料中最高频的用法，指数据在服务器、云端等系统间的传输动作或该动作本身。",
+      "examples": [
+        {
+          "en": "...transfers half a petabyte of data every minute.",
+          "zh": "每分钟传输千兆字节的数据"
+        },
+        {
+          "en": "But we're transferring to AWS now,",
+          "zh": "但是现在我们要转移到云端了"
+        },
+        {
+          "en": "We can start the transfer whenever we're ready.",
+          "zh": "我们准备好就可以开始传输数据"
+        },
+        {
+          "en": "Richard, no one is cracking our transfer.",
+          "zh": "理查德 没人会黑入我们的文件传输"
+        }
+      ]
+    },
+    {
+      "title": "股权/资产转移（名词+动词）",
+      "structure": "a wire transfer / transfer of stocks",
+      "note": "金融、法律语境下指资金或股权所有权的转移，wire transfer 为固定搭配\"电汇\"。",
+      "examples": [
+        {
+          "en": "Um, so do we arrange a wire transfer or...",
+          "zh": "那我们是通过电汇还是..."
+        },
+        {
+          "en": "My shares don't transfer to Raviga",
+          "zh": "我的股份下次董事会时"
+        },
+        {
+          "en": "These included the right to block any transfer of stocks",
+          "zh": "这包括了有权阻挠董事会多数票决议通过的"
+        }
+      ]
+    },
+    {
+      "title": "电话转接（动词）",
+      "structure": "transfer sb (to sb)",
+      "note": "客服/前台语境下的常见及物动词用法，指把来电转接给他人。",
+      "examples": [
+        {
+          "en": "In fact, could I transfer you to my supervisor?",
+          "zh": "实际上 我可以把电话转给我的上级吗"
+        },
+        {
+          "en": "Yep, just a moment, please. I'll transfer you.",
+          "zh": "请等一下 我帮你转接"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "wire transfer",
+      "meaning": "电汇"
+    },
+    {
+      "phrase": "transfer data/files",
+      "meaning": "传输数据/文件"
+    },
+    {
+      "phrase": "transfer sb to sb",
+      "meaning": "把电话转接给某人"
+    },
+    {
+      "phrase": "transfer of stocks/shares",
+      "meaning": "股权转移"
+    },
+    {
+      "phrase": "transfer to (a place/system)",
+      "meaning": "迁移到（某系统/地方）"
+    }
+  ]
+}

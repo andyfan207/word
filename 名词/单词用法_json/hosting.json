@@ -1,0 +1,38 @@
+{
+  "word": "hosting",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中'hosting'作真正名词使用时均无冠词、无复数形式，多以复合名词形式出现（hosting fees/bill/company/service），或作介词宾语的动名词（for hosting），均为不可数用法，未见'a hosting'或'hostings'。"
+  },
+  "core_meaning": "源自动词host（提供场地/接待、为网站提供服务器空间），名词化后一方面指IT行业中'服务器托管'这一业务及其相关费用，另一方面保留动名词用法，指'接待/招待客人或活动'这一行为本身。",
+  "categories": [
+    {
+      "title": "服务器/网络托管业务及相关费用（复合名词修饰语）",
+      "structure": "hosting fees / hosting bill / hosting company / web-hosting service",
+      "note": "IT语境下'hosting'作定语修饰费用、账单、公司、服务等词，指代'（服务器/网络）托管'这项业务本身。",
+      "examples": [
+        {"en": "Our hosting fees could become a challenge as we scale.", "zh": "如果我们扩大规模 租赁费会是个问题"},
+        {"en": "to every single web-hosting service?", "zh": "所有网络服务商的噩梦吗"},
+        {"en": "Richard, the hosting company", "zh": "理查德 那家准备租给我们"},
+        {"en": "to reduce our hosting bill.", "zh": "削减运行费用"}
+      ]
+    },
+    {
+      "title": "动名词性名词：招待/主持活动的行为（作介词宾语，无自身宾语）",
+      "structure": "for hosting",
+      "note": "在'for hosting'这类结构中，hosting不带宾语、只作介词的宾语，是真正名词化的动名词，指'接待/招待/主持'这一行为整体，与'hosting you guys'这类带宾语的及物动词性现在分词短语不同（后者已排除，见sample_note）。",
+      "examples": [
+        {"en": "Thank you for hosting. You have a lovely home.", "zh": "多谢您接待 您家真漂亮"},
+        {"en": "And thanks to Gus of Gigglybots for hosting.", "zh": "还有多谢'嬉笑机器人'的格斯提供场地"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "hosting fees", "meaning": "托管/租赁费用"},
+    {"phrase": "hosting bill", "meaning": "托管账单/运行费用"},
+    {"phrase": "hosting company", "meaning": "（服务器）托管公司"},
+    {"phrase": "web-hosting service", "meaning": "网络托管服务"},
+    {"phrase": "thank you for hosting", "meaning": "谢谢招待/谢谢主持"}
+  ],
+  "sample_note": "脚本自动扩展出的'host'（如'No host could match the config'、'I'll host the fucking brunches'、'a single host'）与'hosted'（'this is all hosted at a data center'）为不同词形（动词原形/过去分词），不属于'hosting'本身，均已排除。另有2条'hosting+宾语'的及物动词性现在分词短语（'me hosting seeds and manifests'、'hosting you guys at our offices'）是动词用法而非名词用法，也已排除，不计入本JSON的例句。"
+}

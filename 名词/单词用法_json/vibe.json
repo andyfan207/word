@@ -1,0 +1,43 @@
+{
+  "word": "vibe",
+  "grammar": {
+    "countability": "可数",
+    "note": "vibe在语料中均以单数可数形式出现(a vibe / the vibe / an X vibe)，未见复数vibes（口语中常见的good vibes在本语料中未出现）；常与不定冠词a或定冠词the连用，也可见kind of a vibe这种弱化结构。"
+  },
+  "core_meaning": "vibe是英美口语中常用词，本义指人或场合散发出的、难以精确言说但能被直觉'感受到'的整体气质或氛围；语料中的用法可分为三个方向：描述人/事物给人的独特风格印象、描述某一场合/环境的现场氛围，以及描述人际之间说不清道不明的紧张或暧昧感觉。",
+  "categories": [
+    {
+      "title": "风格/气质（人或事物给人的整体印象）",
+      "structure": "a/the (...) vibe",
+      "examples": [
+        {"en": "Anything to do with \"error\" sounds like your whole vibe.", "zh": "跟'错误'有关的一听就是你的分内事"},
+        {"en": "He says that she has an Amy Winehouse vibe.", "zh": "他说她有种艾米·怀恩豪斯的气场"},
+        {"en": "but spicier and with a south- of-the-border kind of vibe.", "zh": "但带了点南国边境风味"}
+      ]
+    },
+    {
+      "title": "现场氛围（场合/环境的气氛）",
+      "structure": "the vibe",
+      "examples": [
+        {"en": "Totally, I'm just really kind of digging the vibe", "zh": "没错 我就是真的想带动"},
+        {"en": "It's a bad for the vibe.", "zh": "这很影响氛围"}
+      ]
+    },
+    {
+      "title": "人际间难以言喻的感觉（暧昧/紧张感）",
+      "structure": "catch a vibe / a weird vibe",
+      "examples": [
+        {"en": "I'm catching kind of a vibe.", "zh": "我感觉你俩有问题啊"},
+        {"en": "a weird vibe with you and Double-A.", "zh": "你和双A 之间有一种奇怪的紧张感"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "catch a vibe", "meaning": "察觉到一种（暧昧/紧张）氛围"},
+    {"phrase": "a weird vibe", "meaning": "一种奇怪的氛围/感觉"},
+    {"phrase": "dig the vibe", "meaning": "喜欢这种氛围"},
+    {"phrase": "a(n) ... vibe", "meaning": "带有……风格/气质"},
+    {"phrase": "the vibe (of a place)", "meaning": "（某场合的）氛围"}
+  ],
+  "sample_note": "vibe命中7条，均为名词用法，三个分类分别覆盖3、2、2条例句，分布均衡，未出现复数vibes形式。"
+}

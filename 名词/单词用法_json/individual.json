@@ -1,0 +1,33 @@
+{
+  "word": "individual",
+  "grammar": {
+    "countability": "可数",
+    "note": "individual作名词时语料中全部为可数用法（an individual / this individual / individuals），未见不可数用法，常与限定词（an, this, these）连用，指代某一个人，语气比person更正式、客观，有时带描述评价色彩（如\"a scary individual\"）。作形容词时（如\"individual performance reviews\"）表示\"个人的/单独的\"，不涉及可数性判断。"
+  },
+  "core_meaning": "individual本义强调\"独立不可再分的单一个体\"，由此在名词用法中指代\"某一个人\"（常用于正式或略带疏离/评价语气的语境），在形容词用法中引申为\"个人的、单独针对个体的\"（与集体、统一相对）。",
+  "categories": [
+    {
+      "title": "名词：个人/某人（可数，常带修饰语，语气较正式或带评价色彩）",
+      "structure": "an/this individual, these individuals",
+      "examples": [
+        {"en": "He's a scary individual.", "zh": "长得真凶神恶煞"},
+        {"en": "What if there were an individual here at Hooli", "zh": "如果'互利'里有一名员工"},
+        {"en": "Where is this individual?", "zh": "这个人在哪"},
+        {"en": "These two individuals look familiar to you?", "zh": "这俩人看着眼熟吗"}
+      ]
+    },
+    {
+      "title": "形容词：个人的/单独的",
+      "structure": "individual + n.",
+      "examples": [
+        {"en": "You know, our annual individual performance reviews", "zh": "我们的年度个人绩效评估显示"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "individual performance review", "meaning": "个人绩效评估"},
+    {"phrase": "a scary individual", "meaning": "令人毛骨悚然的人"},
+    {"phrase": "this/these individual(s)", "meaning": "这个/这些人（较正式的说法）"}
+  ],
+  "sample_note": "该词语料中仅命中9条例句，样本量较小，分类结论供参考。"
+}

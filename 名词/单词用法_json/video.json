@@ -1,0 +1,73 @@
+{
+  "word": "video",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指作为媒介/技术门类的'视频'时不可数，常与 audio 并列或作不可数名词修饰语出现，如 audio and video、video compression、video quality；指具体一段录制内容时可数，可加不定冠词或复数，如 a video、that video、videos。"
+  },
+  "core_meaning": "本源指以电子方式记录、传输或播放的动态影像（视频信号/技术），与 audio（音频）相对。由此一方面保留作技术/媒介总称的不可数用法，另一方面引申出可数的'一段视频/录像'具体所指，并进一步在语料中高频固化为专有产品概念 video chat（视频聊天）。",
+  "categories": [
+    {
+      "title": "video chat（视频聊天，产品/功能名）",
+      "structure": "video chat; video-chat app/company",
+      "note": "语料中出现频率最高的用法，特指剧中角色开发的视频聊天功能/应用/公司，已接近专有名词化的固定搭配。",
+      "examples": [
+        {"en": "using depth-sensing cameras in a live video chat.", "zh": "在视频聊天中使用距离感应摄像头"},
+        {"en": "I mean, I guess now we're a video chat company,", "zh": "看来我们成了一家视频聊天公司了"},
+        {"en": "I've been trying to rewrite the core video chat code,", "zh": "我一直在尽力重写视频聊天的核心代码"},
+        {"en": "Pied Piper is a video chat company.", "zh": "魔笛手是家视频聊天公司"}
+      ]
+    },
+    {
+      "title": "视频（作媒介/技术总称，不可数）",
+      "structure": "audio and video; video compression/quality/files",
+      "note": "与 audio 对举，指视频这一技术门类或数据形式本身，不指某一具体片段。",
+      "examples": [
+        {"en": "but I'm thinking of ways to compress images, video...", "zh": "但我正在想方法压缩图片 视频"},
+        {"en": "Video compression is a completely different paradigm.", "zh": "视频压缩完全是另一模式"},
+        {"en": "but when it comes to audio and video files,", "zh": "但在声音和视频文件方面"},
+        {"en": "And if it did, the lag, the video quality...", "zh": "如果管用的话 延迟啊 画质啊..."}
+      ]
+    },
+    {
+      "title": "一段视频/录像（可数，具体内容）",
+      "structure": "a video; that video; videos",
+      "note": "指某一具体的、可指认的视频片段或录像，可数，能用复数或不定冠词。",
+      "examples": [
+        {"en": "I've seen the video.", "zh": "视频我看过了"},
+        {"en": "upload it, and even that video would not even buffer.", "zh": "把它上传 那个视频都绝对不会卡"},
+        {"en": "This is a video called Maximizing Alphaness.", "zh": "这个视频叫放大男人味"},
+        {"en": "When I put videos into my main folder, it says it uploaded them,", "zh": "放视频到主文件夹 这上说上传了"}
+      ]
+    },
+    {
+      "title": "视频流/流媒体",
+      "structure": "video stream(ing); video on demand",
+      "note": "指以流媒体形式传输的视频，强调传输/播放过程而非单个文件。",
+      "examples": [
+        {"en": "I could deploy a live video stream", "zh": "我现在就可以在线直播"},
+        {"en": "keeping streaming video", "zh": "这家公司提供在线视频"},
+        {"en": "digital, video on demand...", "zh": "数字影像 视频点播"}
+      ]
+    },
+    {
+      "title": "复合词：home video / 视频相关设备",
+      "structure": "home video; video player",
+      "note": "低频但独立的复合用法。",
+      "examples": [
+        {"en": "Polaroid, home video,", "zh": "拍立得相机 家庭录影"},
+        {"en": "The video player quality is terrible.", "zh": "视频播放的质量太糟糕了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "video chat", "meaning": "视频聊天"},
+    {"phrase": "video compression", "meaning": "视频压缩"},
+    {"phrase": "audio and video", "meaning": "音频与视频（并举，泛指多媒体）"},
+    {"phrase": "video quality", "meaning": "视频画质"},
+    {"phrase": "video stream/streaming video", "meaning": "视频流/流媒体视频"},
+    {"phrase": "video on demand", "meaning": "视频点播"},
+    {"phrase": "home video", "meaning": "家庭录像"},
+    {"phrase": "video player", "meaning": "视频播放器"}
+  ],
+  "sample_note": ""
+}

@@ -1,0 +1,25 @@
+{
+  "word": "downside",
+  "grammar": {
+    "countability": "可数（依常识判断，语料未充分验证）",
+    "note": "样本量过小（仅3条），均为“the downside”单数加定冠词形式，未见复数 downsides 或不加冠词的裸用法。"
+  },
+  "core_meaning": "downside 由 down（向下）+ side（一面）构成，字面指“向下的一面”，引申为某件事物或决定中“不利/负面的一面”，常与 upside（有利的一面）相对，多用于口语中权衡利弊。",
+  "categories": [
+    {
+      "title": "表示某事物的缺点/不利一面",
+      "structure": "the downside (of/to sth)",
+      "note": "语料中全部3条命中均属此类，尚未出现其他分类。",
+      "examples": [
+        {"en": "What's the downside?", "zh": "怎么会有损失"},
+        {"en": "The downside is that everything I'm building", "zh": "损失就是我辛苦打造的一切"},
+        {"en": "but no one wants to talk about the downside.", "zh": "但没有一个人想要谈谈负面影响"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "What's the downside?", "meaning": "有什么坏处/风险吗（常用口语问句）"},
+    {"phrase": "the downside is that...", "meaning": "缺点在于……"}
+  ],
+  "sample_note": "该词命中仅3条，样本量小，全部为“the downside”固定表达（评估某事的负面一面），未见其他引申用法或复数形式，分类未进一步拆分，请谨慎参考。"
+}

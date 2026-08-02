@@ -1,0 +1,39 @@
+{
+  "word": "surge",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以 a/that/one surge 等单数可数形式出现，也可接 in + 名词表示“……的骤增”；未出现复数 surges。"
+  },
+  "core_meaning": "surge 本义指（电流、液体等）突然猛烈地涌动/冲击，引申可指数量、需求等的急剧增长或骤增。",
+  "categories": [
+    {
+      "title": "电涌/电流骤增（本义）",
+      "structure": "a surge / one surge",
+      "examples": [
+        {"en": "That surge just fragged the whole fucking system.", "zh": "刚才的电涌一下就把整个系统弄瘫了"},
+        {"en": "Don't touch the fucking lights. One surge and we're dead.", "zh": "别碰灯 有一次涌流我们就完了"}
+      ]
+    },
+    {
+      "title": "数量骤增（引申义）",
+      "structure": "a surge in + 名词",
+      "examples": [
+        {"en": "The recent sudden surge in users.", "zh": "最近突然间用户数大幅上涨"}
+      ]
+    },
+    {
+      "title": "构成复合词",
+      "structure": "surge + 名词",
+      "note": "作定语与其他名词构成复合词，如 surge pricing（高峰溢价定价）。",
+      "examples": [
+        {"en": "Damn it. Surge pricing.", "zh": "该死 高峰溢价", "phrase": "surge pricing"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a surge in users", "meaning": "用户数量的激增"},
+    {"phrase": "surge pricing", "meaning": "（网约车等）高峰溢价定价"},
+    {"phrase": "one surge", "meaning": "一次电涌/涌流"}
+  ],
+  "sample_note": "语料仅命中4条，三个义项各只有1-2条例句，样本量很小。"
+}

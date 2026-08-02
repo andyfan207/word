@@ -1,0 +1,72 @@
+{
+  "word": "back",
+  "grammar": {
+    "countability": "可数（作身体部位/后部时通常单数，前面加物主代词或定冠词，如 my back / the back）",
+    "note": "语料中 back 作名词时几乎都以 “one's back”（my/your/his back）或 “the back”（the back of sth）形式出现，单数为主，未见明显复数 backs 的名词用法；back 同时高频作副词（go back, come back, sit back down）和动词（back sb up 支持、backing 支持），这两类不计入本表的名词分类。"
+  },
+  "core_meaning": "back 本源指人体的“背部”，由身体部位的物理位置向两个方向抽象延伸：一是空间上“后部/背面”（the back of a room/car/house），二是关系上“背后（不为人知的一面）”，由此产生 have sb's back（在背后支持）、stab sb in the back（背后捅刀）、behind sb's back（背着某人）等习语。",
+  "categories": [
+    {
+      "title": "习语：have/get/watch sb's back（在背后支持、罩着某人）",
+      "structure": "have/get/watch sb's back",
+      "note": "语料中最高频的名词用法，字面“背部”引申为“(在你背后)提供保护和支持”。",
+      "examples": [
+        {"en": "who will actually have your back.", "zh": "陪你一起去开会"},
+        {"en": "but believe it or not I actually tried to have your back,", "zh": "但不管你信不信 我真的试着给你打掩护了"},
+        {"en": "Watch your back, Jeff Bezos, here comes Hooli.", "zh": "当心了 杰夫·贝索斯 互利来了"},
+        {"en": "Lots of money, and... he's got my back, so.", "zh": "很多钱 而且 他能支持我 所以"}
+      ]
+    },
+    {
+      "title": "身体部位：背部（含拍背等动作）",
+      "structure": "one's back / pat sb on the back",
+      "examples": [
+        {"en": "Hands behind your back, now!", "zh": "双手背后 快点"},
+        {"en": "ripped right through the back of your body.", "zh": "要从你背后撕裂出去"},
+        {"en": "shoot him in the back of the head Triad style.", "zh": "开枪把他的后脑打开花 就像三合会那样"},
+        {"en": "Pats on the back. Pats on the back.", "zh": "拍肩鼓励 拍肩鼓励"}
+      ]
+    },
+    {
+      "title": "习语：behind sb's back / stab sb in the back / turn one's back on（背地里、背叛、无视）",
+      "structure": "behind sb's back / stab sb in the back / turn one's back on sth",
+      "note": "由“背部（看不到的一面）”引申出“背地里做某事”“背叛”等负面含义。",
+      "examples": [
+        {"en": "I save your ass and you stab me in the back like this?", "zh": "我救了你一命 你居然暗中坑我"},
+        {"en": "why would you say that behind my back, to her?", "zh": "你们为什么要背着我告诉她"},
+        {"en": "Ed Chen has been making moves behind your back", "zh": "爱德·陈背着你联合其他合伙人"},
+        {"en": "You're not gonna turn your back on 30 years", "zh": "我们在一起赚钱都有30 年了"}
+      ]
+    },
+    {
+      "title": "空间意义：后部/后面（某场所或物体的背面）",
+      "structure": "the back (of sth) / in/on the back",
+      "examples": [
+        {"en": "stick it in the back of a data center somewhere,", "zh": "扔到哪个数据中心去"},
+        {"en": "Shit, he came in the back.", "zh": "可恶 他从后门进来了"},
+        {"en": "call me. My cell's on the back.", "zh": "打给我 背面有我号码"},
+        {"en": "I-- I'm gonna go get some cake from the back.", "zh": "我去后面拿点蛋糕"}
+      ]
+    },
+    {
+      "title": "复合名词：back door（后门）",
+      "structure": "a back door",
+      "note": "既可指物理后门，也可指计算机安全语境下的“系统后门”。",
+      "examples": [
+        {"en": "And about inserting a back door.", "zh": "还有关于安插后门的事"},
+        {"en": "require you to add a back door?", "zh": "要求你加了个后门"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have/get sb's back", "meaning": "支持、罩着某人"},
+    {"phrase": "watch your back", "meaning": "当心、提防"},
+    {"phrase": "stab sb in the back", "meaning": "背后捅刀，背叛"},
+    {"phrase": "behind sb's back", "meaning": "背着某人（不为人知地）"},
+    {"phrase": "turn one's back on sth", "meaning": "无视/背弃某事"},
+    {"phrase": "pat sb on the back", "meaning": "拍背鼓励、表扬"},
+    {"phrase": "the back (of sth)", "meaning": "……的后部/后面"},
+    {"phrase": "back door", "meaning": "后门（含系统安全后门）"}
+  ],
+  "sample_note": "自动匹配共 378 条，但绝大多数是副词（go back / come back / sit back down / back up / back off 等）或动词（back sb up 支持、back it up 佐证）用法，真正的名词用法约 30 条左右，已逐条甄别并全部读完后归类；分类顺序按语料中名词用法出现频率排列。"
+}

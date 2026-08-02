@@ -1,0 +1,41 @@
+{
+  "word": "example",
+  "grammar": {
+    "countability": "可数",
+    "note": "全部例句均带不定冠词 a/an 或作复数潜在形式使用（an example, a perfect example, the worst example），符合可数名词用法。"
+  },
+  "core_meaning": "例子、例证，指用来说明、支持或代表某一情况/观点的具体实例。",
+  "categories": [
+    {
+      "title": "用于举例说明的固定表达",
+      "structure": "for example / give an example / as an example of",
+      "note": "多为插入语或动宾结构，用于引出或提供一个说明性实例，语气中性。",
+      "examples": [
+        {"en": "I am using it as a rhetorical example of a bad idea.", "zh": "我只是用它比喻一个烂主意"},
+        {"en": "I pitched it as an example of what not to do", "zh": "我提这个是为了做反例"},
+        {"en": "Dinesh's, for example...", "zh": "拿迪尼希的人来说吧"},
+        {"en": "I'll give you an example. A few months ago,", "zh": "我给你举个例子 几个月前"},
+        {"en": "For example, do we think this photo of Richard is funny?", "zh": "比如 理查德这张照片好笑吗"}
+      ]
+    },
+    {
+      "title": "与形容词连用，评价该实例的典型性/优劣",
+      "structure": "a perfect/bad/worst example (of sth)",
+      "note": "example 前加评价性形容词，强调这个实例是好的典范还是糟糕/不恰当的例子。",
+      "examples": [
+        {"en": "is a perfect example of you having no vision,", "zh": "这充分证明了你既没眼界"},
+        {"en": "That's the worst example you could have used.", "zh": "这是你说过最烂的例子"},
+        {"en": "Erlich Bachman, a perfect example.", "zh": "埃利希·巴克曼 绝佳的例子"},
+        {"en": "Okay, that's fine. Bad example. That's on me.", "zh": "没关系 例子不好 怪我"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for example", "meaning": "例如，举例来说"},
+    {"phrase": "give an example", "meaning": "举一个例子"},
+    {"phrase": "as an example of", "meaning": "作为……的例子"},
+    {"phrase": "a perfect example (of)", "meaning": "（……的）绝佳例子/典范"},
+    {"phrase": "a bad/worst example", "meaning": "糟糕的/最差的例子"}
+  ],
+  "sample_note": "语料共命中9条，全部读完后按'中性举例说明'与'带评价色彩的典型/反面例子'两类归纳，未见其他引申义（如'榜样、楷模'单独作人物评价的用法）。"
+}

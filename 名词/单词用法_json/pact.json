@@ -1,0 +1,25 @@
+{
+  "word": "pact",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料仅1条命中，句中为可数用法（a suicide pact），但样本过少无法全面判断该词可数/不可数及复数用法。"
+  },
+  "core_meaning": "pact 指正式的协议/盟约，通常指双方或多方之间达成的、具有约束力或严肃承诺性质的约定。",
+  "categories": [
+    {
+      "title": "协议/盟约（正式约定）",
+      "structure": "a pact",
+      "examples": [
+        {
+          "phrase": "suicide pact",
+          "en": "I've always wanted to be part of a suicide pact.",
+          "zh": "我一直都想加入自杀小组"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "suicide pact", "meaning": "自杀协议/自杀同盟"}
+  ],
+  "sample_note": "样本量极小（仅1条命中），无法全面反映该词的其他常见搭配（如 non-aggression pact 不侵犯条约等，语料中未出现，未编造补充），仅供参考，建议结合更大语料库补充。"
+}

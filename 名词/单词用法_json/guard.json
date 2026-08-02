@@ -1,0 +1,34 @@
+{
+  "word": "guard",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"警卫/卫队\"义时为可数名词，语料中既有作专有机构名一部分的单数形式（Coast Guard、National Guard 等），也有普通复数形式（security guards）。"
+  },
+  "core_meaning": "警卫、卫兵，或执行警戒/守卫职责的人员或组织。",
+  "categories": [
+    {
+      "title": "专有机构名：\"卫队/警卫队\"",
+      "structure": "the [国家/性质] Guard",
+      "note": "guard 作为专有机构名称的一部分（首字母大写），指代整支军事/准军事性质的警卫队伍，而非单个警卫个人。",
+      "examples": [
+        {"en": "And if your Coast Guard would be a little more helpful,", "zh": "而且如果你们的海岸警卫队能管点用的话"},
+        {"en": "That was the Iranian Revolutionary Guard.", "zh": "那是伊朗革命卫队干的"},
+        {"en": "The National Guard attempted to reach the factory", "zh": "国民警卫队试图赶到工厂"}
+      ]
+    },
+    {
+      "title": "人：警卫/保安",
+      "structure": "security guard(s)",
+      "note": "指具体的个人，负责看守、保护场所或人员安全。",
+      "examples": [
+        {"en": "Oh, and these security guards?", "zh": "这些保安"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "Coast Guard", "meaning": "海岸警卫队"},
+    {"phrase": "National Guard", "meaning": "国民警卫队"},
+    {"phrase": "security guard", "meaning": "保安/警卫"}
+  ],
+  "sample_note": "共命中4条例句，均确认为名词用法（未出现\"guard the door\"式动词用法），但样本量小且3条集中在\"XX Guard\"机构专名类别，未见 \"under guard\"\"on guard\" 等其他常见名词搭配，覆盖面有限。"
+}

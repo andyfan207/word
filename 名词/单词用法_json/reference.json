@@ -1,0 +1,39 @@
+{
+  "word": "reference",
+  "grammar": {
+    "countability": "两者皆有，样本不足未完全覆盖",
+    "note": "语料中例句极少（仅5条）：作\"提及/涉及\"时可数（a ... reference，如 Another Western reference）；固定短语 in reference to 中作抽象介词短语使用，前面不加冠词；作\"推荐人\"时为可数名词，可用复数（references）。语料中未出现该词最常见的\"参考资料\"义项。"
+  },
+  "core_meaning": "reference 本义指\"参照、查阅\"某个来源，由此一方面具体化为\"提及、涉及某事\"（make reference to），另一方面在正式语境中指为某人担保的\"推荐人/证明信\"。",
+  "categories": [
+    {
+      "title": "提及/涉及",
+      "structure": "in reference to / reference sth（动词）",
+      "examples": [
+        {"en": "Who's that in reference to exactly?", "zh": "这到底指的是谁"},
+        {"en": "reference she's made to how much money she's making.", "zh": "炫耀她赚的钱多了"},
+        {"en": "in the last year where you reference a girlfriend.", "zh": "发给尼尔森·达头蒂的邮件中都提到了女朋友"}
+      ]
+    },
+    {
+      "title": "典故/影射",
+      "structure": "a...reference",
+      "examples": [
+        {"en": "Another Western reference.", "zh": "又回到狂野西部了"}
+      ]
+    },
+    {
+      "title": "推荐人/证明人",
+      "structure": "list sb as references（可数，复数）",
+      "examples": [
+        {"en": "Guys, if I list you as references,", "zh": "各位 如果你们做我的推荐人"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in reference to", "meaning": "关于，就……而言"},
+    {"phrase": "make reference to", "meaning": "提及，谈到"},
+    {"phrase": "list sb as a reference", "meaning": "将某人列为推荐人"}
+  ],
+  "sample_note": "该词在语料中命中例句极少（仅5条），未覆盖\"参考资料/参考\"这一核心常见义项（如 as a reference, for reference），仅体现\"提及\"和\"推荐人\"两类用法，分类主要依据这5条例句归纳，代表性有限。"
+}

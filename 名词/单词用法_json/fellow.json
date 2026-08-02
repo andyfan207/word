@@ -1,0 +1,41 @@
+{
+  "word": "fellow",
+  "grammar": {
+    "countability": "可数",
+    "note": "fellow作名词指\"人/家伙/伙伴\"时为可数名词，可用a fellow、this/that fellow、the fellows（复数）等形式；语料中fellow更高频地是作形容词修饰后面的名词（如fellow badasses、fellow colleague），这类形容词用法已排除，不计入本总结。"
+  },
+  "core_meaning": "fellow作名词的核心含义是泛指\"一个男性/一个人\"，语气较随意、略带旧式或亲昵色彩，常与指示代词、人名或修饰语搭配，指代某个特定或不特定的人。",
+  "categories": [
+    {
+      "title": "指代某个（不太熟悉的）人，常与人名连用",
+      "structure": "this/that ... fellow",
+      "note": "多用于谈论一个双方都不太熟悉、略带疏离感的第三方男性，常插在人名之后。",
+      "examples": [
+        {"en": "Don't you think you should at least meet this Barker fellow?", "zh": "难道你不该至少见一见这个巴克吗"},
+        {"en": "but I worked with that Brett Saxby fellow at Hooli.", "zh": "但我在互利和那个布雷特·萨克斯比共事过"}
+      ]
+    },
+    {
+      "title": "泛指人/伙伴（不限定身份）",
+      "structure": "the fellows / a fellow of...",
+      "examples": [
+        {"en": "Richard and the fellows", "zh": "理查德和其他人"},
+        {"en": "I can use a fellow of your talents, sir.", "zh": "我需要你的才能 先生"}
+      ]
+    },
+    {
+      "title": "带昵称/爱称色彩，指代具体的人",
+      "structure": "the little fellow",
+      "note": "little fellow是固定的昵称式表达，语气亲昵，常指年轻人或体型较小的人。",
+      "examples": [
+        {"en": "The liquor's gotten to the little fellow,", "zh": "小伙子喝上头了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "this/that ... fellow", "meaning": "这个/那个……人（略带疏离感地提及某人）"},
+    {"phrase": "the little fellow", "meaning": "小家伙（昵称）"},
+    {"phrase": "a fellow of + 特质", "meaning": "具有某种特质的人"}
+  ],
+  "sample_note": "共命中8条例句，其中3条（fellow badasses、My fellow OctoPipers、a fellow colleague）为fellow作形容词修饰名词的用法，已排除，仅5条为名词用法，样本量偏小。"
+}

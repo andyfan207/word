@@ -1,0 +1,27 @@
+{
+  "word": "forecast",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料仅1条命中'a full market forecast'，前有不定冠词a和形容词full修饰，符合可数名词的典型结构，但样本量过少，无法确认该词在本剧字幕中完整的可数/不可数分布（forecast在通用英语中通常可数，如a weather forecast、forecasts）。"
+  },
+  "core_meaning": "forecast本源指基于现有数据对未来情况做出的前瞻性预测，常见于天气预报或商业/市场预测等语境。",
+  "categories": [
+    {
+      "title": "市场/业务预测：market forecast",
+      "structure": "a (full) market forecast",
+      "examples": [
+        {
+          "en": "plus a full market forecast for my appliance.",
+          "zh": "五年营业额和全市场预测"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "market forecast",
+      "meaning": "市场预测"
+    }
+  ],
+  "sample_note": "仅命中1条例句，样本量极低，无法全面归纳该词用法，仅供参考。"
+}

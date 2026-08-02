@@ -1,0 +1,22 @@
+{
+  "word": "advisor",
+  "grammar": {
+    "countability": "可数",
+    "note": "advisor（等同 adviser）指“提供建议/指导的人”，为可数名词，可加物主代词或不定冠词（his advisor / an advisor）。语料仅1条，无法验证复数及更多搭配。"
+  },
+  "core_meaning": "advisor 源自动词 advise（提供建议），指“为他人提供专业意见或指导的人”。语料中唯一例句用的是固定搭配 spiritual advisor（精神导师）。",
+  "categories": [
+    {
+      "title": "身份角色：某方面的顾问/导师",
+      "structure": "N's advisor / spiritual advisor",
+      "note": "语料样本极少，仅能确认 advisor 用作“某类导师/顾问”这一身份角色。",
+      "examples": [
+        {"en": "He's with his spiritual advisor.", "zh": "他现在和他的精神导师在一起"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "spiritual advisor", "meaning": "精神导师"}
+  ],
+  "sample_note": "语料仅命中1条例句，样本量极低，不具备统计意义，分类和结论仅供参考，未编造额外例句凑数。"
+}

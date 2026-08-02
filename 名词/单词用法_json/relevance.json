@@ -1,0 +1,27 @@
+{
+  "word": "relevance",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中唯一1条命中为不可数用法（my relevance，无冠词无复数）。"
+  },
+  "core_meaning": "relevance 指与当前话题/情境的\"相关性\"，引申指个人或事物在某领域是否仍具存在感/影响力。",
+  "categories": [
+    {
+      "title": "（存在）相关性/影响力",
+      "structure": "maintain one's relevance",
+      "examples": [
+        {
+          "en": "I need to be here to maintain my relevance.",
+          "zh": "我得在这保持存在感"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "maintain one's relevance",
+      "meaning": "保持自己的存在感/影响力"
+    }
+  ],
+  "sample_note": "语料中仅命中1条例句（已确认排除 irrelevant/irrelevance 等派生词后的精确统计），样本量极低，无法反映该词其他常见搭配（如 have relevance to, of relevance），仅供参考。"
+}

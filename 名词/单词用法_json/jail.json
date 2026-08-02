@@ -1,0 +1,38 @@
+{
+  "word": "jail",
+  "grammar": {
+    "countability": "语料中全部为零冠词的固定介词短语用法（go to jail / in jail），类似school、prison等机构类名词的惯用零冠词现象；未见'a jail'/'the jail'等常规可数用法，也未见jail作动词(监禁某人)的实际语料，虽脚本预期会抓取jailed/jailing等动词变体。"
+  },
+  "core_meaning": "jail指监禁犯人的场所（监狱），语料中始终以'go to jail'(进监狱/坐牢)、'in jail'(蹲监狱)等介词短语出现，强调'被监禁'这一状态或结果，而非具体建筑物本身。",
+  "categories": [
+    {
+      "title": "'去/进监狱'（将要或假设被监禁）",
+      "structure": "go to jail",
+      "note": "表达对未来监禁结果的陈述、威胁或反问",
+      "examples": [
+        {"en": "You can go to jail for 40 years.", "zh": "可以判你个四十年"},
+        {"en": "Okay? I am not going to jail.", "zh": "我才不要进监狱"},
+        {"en": "Am I going to jail?", "zh": "我要去坐牢了吗"},
+        {"en": "and then have you arrested, and thrown in jail.", "zh": "然后你会被逮捕 进监狱"}
+      ]
+    },
+    {
+      "title": "'在监狱里'（已处于监禁状态）",
+      "structure": "(be) in jail",
+      "note": "描述某人当下已被关押的状态",
+      "examples": [
+        {"en": "and give me an exclusive from jail. Yeah.", "zh": "在监狱里给我来个独家专访"},
+        {"en": "No, no. No, my lawyer is in jail, so.", "zh": "不 不 我的律师还在监狱里"},
+        {"en": "Hey! I thought he was in jail.", "zh": "我以为他在监狱里呢"},
+        {"en": "and he's in jail.", "zh": "而阿里尔进了监狱"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "go to jail", "meaning": "进监狱/坐牢（将要发生）"},
+    {"phrase": "(be) in jail", "meaning": "蹲监狱/身处监狱中（已在监禁状态）"},
+    {"phrase": "thrown in jail", "meaning": "被扔进监狱，强调被动/突然"},
+    {"phrase": "Have fun in jail.", "meaning": "反讽用语，祝你监狱蹲得开心"}
+  ],
+  "sample_note": "jail共命中15条，全部为'go to jail / in jail'这类固定介词短语中的名词用法，未出现'a jail'、'jails'等常规可数形式，也未出现jail作动词(监禁某人)的实际例句；样本虽有15条，但句式高度重复、多样性有限，已如实标注。"
+}

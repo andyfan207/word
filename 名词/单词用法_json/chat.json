@@ -1,0 +1,56 @@
+{
+  "word": "chat",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指'一次非正式交谈'或'一段具体的聊天记录/会话'时可数（have a chat, every chat in his history, chat sessions, chats on your server）；作产品/功能名词泛指'（视频）聊天'这一功能或类别时通常不加冠词、不加复数，接近不可数用法（the video chat, video chat company, chat data）。"
+  },
+  "core_meaning": "指非正式的、随意的交谈行为，引申为对该交谈行为本身的名词化指称：既可以是一次具体的谈话，也可以指代实现聊天功能的产品/工具（如视频聊天、聊天室）。语料中已排除 chat 作动词的用法（如 to chat about、chatting with、spent... chatting）。",
+  "categories": [
+    {
+      "title": "视频聊天（产品/功能名词，剧中 Pied Piper 的核心业务）",
+      "structure": "the video chat / video chat + company/app/code",
+      "note": "全剧反复出现的同一产品概念，出现频率最高，此处仅抽取代表性例句。",
+      "examples": [
+        {"en": "the greatest video-chat app the world has ever seen.", "zh": "我做出了有史以来最伟大的视频通话软件"},
+        {"en": "I mean, I guess now we're a video chat company,", "zh": "看来我们成了一家视频聊天公司了"},
+        {"en": "I've been trying to rewrite the core video chat code,", "zh": "我一直在尽力重写视频聊天的核心代码"}
+      ]
+    },
+    {
+      "title": "品牌专名：Hooli-Chat / Hooli chat",
+      "structure": "Hooli(-)Chat",
+      "note": "剧中互利公司的聊天产品专有名称，大写复合词。",
+      "examples": [
+        {"en": "- Why don't we just Hooli-Chat instead? - Yeah.", "zh": "-不如我们用互利聊吧 -好的"},
+        {"en": "I'm ActionJB62 on Hooli chat.", "zh": "我在互利聊天室里 名叫行动JB62"},
+        {"en": "This will be far superior to Hooli-Chat.", "zh": "远比互利聊天高端"}
+      ]
+    },
+    {
+      "title": "聊天室/聊天记录/聊天会话（可数）",
+      "structure": "a chat room / chat sessions / chats / every chat",
+      "examples": [
+        {"en": "Is it email? Is it a chat room?", "zh": "是电邮 还是聊天室"},
+        {"en": "times an average 25.6 chat sessions per user", "zh": "乘以每人平均使用25.6 次"},
+        {"en": "of these chats on your server?", "zh": "所有聊天记录吗"},
+        {"en": "I went through every chat in his history.", "zh": "我调取了他的所有视频聊天记录"}
+      ]
+    },
+    {
+      "title": "一次非正式交谈（习语 have a chat）",
+      "structure": "have a chat",
+      "examples": [
+        {"en": "I think it's probably time we all had a chat.", "zh": "我想是时候和你们聊聊了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "video chat", "meaning": "视频聊天（产品/功能）"},
+    {"phrase": "Hooli-Chat", "meaning": "互利聊天（剧中产品专名）"},
+    {"phrase": "chat room", "meaning": "聊天室"},
+    {"phrase": "chat session", "meaning": "聊天会话"},
+    {"phrase": "have a chat", "meaning": "聊一聊、谈一谈"},
+    {"phrase": "chat data", "meaning": "聊天数据/记录"}
+  ],
+  "sample_note": "脚本共命中 61 条，其中 6 条为 chat 作动词用法（to chat about、chatting with each other、video chatting、to chat、chat some、spent... chatting）已排除，实际计入名词分类的例句为 55 条；'video chat' 因是剧中反复出现的同一产品概念，重复度很高，各分类仅挑选少量代表性例句。"
+}

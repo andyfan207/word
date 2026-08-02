@@ -1,0 +1,66 @@
+{
+  "word": "bag",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中所有用例均可数，可加不定冠词（a bag）、复数（bags）或物主/疑问限定词（my bag / whose bag / this bag）。"
+  },
+  "core_meaning": "本义指用于装东西、可提可背的袋状容器（包、袋子）；由此引申出两条主线：一是指代具体物品（手提包/行李/医用袋等），二是在'a bag of + 名词'结构中比喻性地形容'一堆（令人反感/可怜/戏谑的）东西或人'。",
+  "categories": [
+    {
+      "title": "字面意义：包/袋子（容器）",
+      "structure": "a/the bag / [材质·用途] bag",
+      "note": "指代各种具体的手提包、塑料袋、医用袋、睡袋等实物容器。",
+      "examples": [
+        {"en": "Nice bag.", "zh": "提包很好看"},
+        {"en": "That's a $3500 bag.", "zh": "那个包可要3500 美元呢"},
+        {"en": "I took a Ziploc bag and I stuffed it with old newspaper", "zh": "是我拿了一个塑料袋 往里塞了些旧报纸"},
+        {"en": "Is that a colostomy bag?", "zh": "那是结肠造瘘袋吗[人造粪袋]"}
+      ]
+    },
+    {
+      "title": "复数bags：行李/随身包",
+      "structure": "get/pick up the bags",
+      "note": "复数形式常泛指出行所带的行李或包。",
+      "examples": [
+        {"en": "Erlich, get the bags.", "zh": "埃利希 去打包行李", "phrase": "get the bags (bags)"},
+        {"en": "Okay, they're picking up their bags.", "zh": "那个 他们在收拾背包", "phrase": "picking up their bags (bags)"}
+      ]
+    },
+    {
+      "title": "比喻贬义：'a bag of + n.' 形容一堆糟糕的东西/一个糟糕的人",
+      "structure": "a bag of + n.",
+      "note": "字面'一袋子的X'，戏谑或贬义地用来形容人或事物令人失望、可悲、恶心或毫无价值，语料中出现频率较高，是bag较独立的一个引申用法。",
+      "examples": [
+        {"en": "than a bag of dicks without a handle?", "zh": "怎么都扶不上墙的人"},
+        {"en": "He's in the garage, like a sad bag of potting soil.", "zh": "像一堆盆栽土一样住在车库里"},
+        {"en": "But to people like you, I'm just a beautiful bag of blood.", "zh": "但对你这样的人 我只是一个漂亮的血袋"},
+        {"en": "Oh, ask Priyanka. That sounds like her bag of bullshit.", "zh": "去问问朴雅卡 听起来像是她搞出来的"}
+      ]
+    },
+    {
+      "title": "复合词侮辱语：dick-bag",
+      "structure": "dick-bag（名词，骂人）",
+      "note": "dick + bag 构成的复合俚语，直译'鸡巴袋'，实际意为'混蛋、傻逼'，是bag在俚语构词中的特殊用法，独立于'容器'本义。",
+      "examples": [
+        {"en": "this particular dick-bag I got on video?", "zh": "我录下来的这个混蛋说过的话吗", "phrase": "dick-bag"}
+      ]
+    },
+    {
+      "title": "绰号中的bag：'Bag Head'",
+      "structure": "Bag Head（专有绰号）",
+      "note": "剧中角色的戏称/绰号，字面'袋头'，属于专名而非普通名词用法，单独列出以免与其他分类混淆。",
+      "examples": [
+        {"en": "Stand up, Bag Head.", "zh": "站起来 袋头", "phrase": "Bag Head"},
+        {"en": "Give it up for Bag Head, ladies and gentlemen.", "zh": "让我们恭喜袋瓜 女士们先生们", "phrase": "Bag Head"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a bag of dicks (without a handle)", "meaning": "戏谑骂人：毫无用处的人/废物"},
+    {"phrase": "colostomy bag", "meaning": "结肠造瘘袋（医用）"},
+    {"phrase": "get/pick up the bags", "meaning": "收拾/拿行李"},
+    {"phrase": "dick-bag", "meaning": "俚语骂人：混蛋"},
+    {"phrase": "a sad/beautiful bag of X", "meaning": "戏谑比喻：一个可悲/可笑的X"}
+  ],
+  "sample_note": "语料共27条例句，通读全部后确认无误判词形；'bag' 在剧中最突出的引申用法是 'a bag of + 名词' 的戏谑/贬义比喻结构，出现4次以上，故单列一类；'Bag Head' 为角色绰号，非普通名词泛化用法，仅供参考。"
+}

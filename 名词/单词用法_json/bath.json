@@ -1,0 +1,30 @@
+{
+  "word": "bath",
+  "grammar": {
+    "countability": "可数",
+    "note": "两条例句均以 'take a bath' 固定搭配出现，bath 为可数名词单数（a bath），无论字面义还是俚语引申义都保留同一搭配形式。"
+  },
+  "core_meaning": "本义指'洗澡'（浸浴的行为），固定搭配 take a bath 由此引申出金融俚语义'遭受严重亏损/惨赔'。",
+  "categories": [
+    {
+      "title": "字面义：洗澡",
+      "structure": "take a bath",
+      "note": "指实际的沐浴行为。",
+      "examples": [
+        {"en": "time to take a bath,", "zh": "什么时候该洗澡", "phrase": "take a bath"}
+      ]
+    },
+    {
+      "title": "习语引申义（金融俚语）：遭受严重亏损",
+      "structure": "take a bath (on something)",
+      "note": "英语俚语，字面'洗澡'引申为生意/投资上遭受重大损失；语境为讨论定价是否会导致亏本经营。",
+      "examples": [
+        {"en": "for nine bucks a pop without taking a bath, can you?", "zh": "想要不亏本根本不可能 对吧", "phrase": "take a bath"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "take a bath", "meaning": "洗澡；(俚语，多用于商业/投资语境) 遭受严重亏损、赔本"}
+  ],
+  "sample_note": "语料仅2条，两条例句恰好分别对应字面义与俚语引申义各1条，样本量很小，结论供参考。"
+}

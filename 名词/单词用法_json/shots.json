@@ -1,0 +1,58 @@
+{
+  "word": "shots",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词。单数 a shot / one shot，复数 shots，均可直接使用。语料中 21 条自动命中里有 7 条其实是动词 shoot 的过去式/过去分词（he shot himself、people get shot、shot at it、shot Peter Gregory、price just shot up）以及 1 条谓语形容词用法（the day is basically shot，意为“毁了/完了”），已排除，只保留名词 14 条。"
+  },
+  "core_meaning": "shot 的本源是“开一枪”这个动作本身，由此引申出两条主线：一是转指“一次性的动作/尝试”（如一次机会、一口酒），二是由“打针”这个具体动作直接转指“针剂、注射”本身。",
+  "categories": [
+    {
+      "title": "一杯/一口烈酒",
+      "structure": "a shot, (do) shots, tequila/gelatin shots",
+      "note": "酒吧场景高频用法，指小杯一饮而尽的烈酒。",
+      "examples": [
+        {"en": "Were there gelatin shots?", "zh": "有低酒精饮料吗"},
+        {"en": "Let's get fucked up. Shots, baby.", "zh": "我们来狂欢 喝一杯"},
+        {"en": "What are-- we're not doing shots right now, Russ.", "zh": "你在...我们现在不能喝酒 罗斯"},
+        {"en": "Tequila shots at a baby shower.", "zh": "在准妈妈派对上喝龙舌兰"}
+      ]
+    },
+    {
+      "title": "针剂/注射",
+      "structure": "the shot, a(n) ... shot",
+      "note": "由“打一枪”引申为“打一针”，指注射这个动作或药剂本身。",
+      "examples": [
+        {"en": "Well, the good news is a strong anti-histamine shot", "zh": "好消息是 注射一剂抗组胺药"},
+        {"en": "Great! Yeah! The shot! Just-just gimme the shot!", "zh": "太好了 注射 赶紧注射"},
+        {"en": "Now, before we proceed, I should warn you the shot,", "zh": "注射前 我要提醒你"}
+      ]
+    },
+    {
+      "title": "尝试/机会",
+      "structure": "give sth a shot, a shot of/at doing sth",
+      "note": "指“试一次”“一次机会”，常与give、have搭配。",
+      "examples": [
+        {"en": "So... should we give this thing a shot?", "zh": "那么 我们俩要不要正经谈谈"},
+        {"en": "Elon Musk himself gives humanity a 5% shot of surviving AI,", "zh": "伊隆·马斯克说人类有5%的机会打败人工智能"}
+      ]
+    },
+    {
+      "title": "大人物（习语 big shot）",
+      "structure": "a big shot",
+      "note": "固定搭配，字面上的“大炮/重炮”引申为“有权有势的人物”，语料中出现处还带有和“一杯烈酒”的双关调侃。",
+      "examples": [
+        {"en": "Well, well, look who's the big shot.", "zh": "看看哪位大人物来了"},
+        {"en": "Yeah, big shot.", "zh": "大酒桶[shot 也有一杯酒的意思]"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "give sth a shot", "meaning": "试一试"},
+    {"phrase": "a shot at (doing) sth", "meaning": "……的机会/几率"},
+    {"phrase": "do shots", "meaning": "喝烈酒/干杯"},
+    {"phrase": "the shot", "meaning": "打针/注射"},
+    {"phrase": "big shot", "meaning": "大人物、有权势的人"},
+    {"phrase": "tequila/gelatin shot", "meaning": "一小杯龙舌兰/果冻酒"}
+  ],
+  "sample_note": "自动匹配 21 条中有 8 条为动词 shoot 的变形或形容词性用法（shot=毁了），已排除，仅统计名词 14 条用于分类。"
+}

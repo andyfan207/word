@@ -1,0 +1,27 @@
+{
+  "word": "irony",
+  "grammar": {
+    "countability": "可数（词形展开含复数 ironies），但语料中5条全部是单数并带定冠词 the irony，未出现不定冠词 an irony 或复数 ironies 的实例。",
+    "note": "语料中固定以 \"the irony\" 形式出现，指某个具体情境中'讽刺意味'这一特定所指，故均带定冠词；未见泛指或复数用法。"
+  },
+  "core_meaning": "指事情的实际结果与预期或字面意思相悖、带有讽刺意味的状态或情形本身，常用于评论现实与期望之间的反差。",
+  "categories": [
+    {
+      "title": "讽刺之处（常用 the irony 结构）",
+      "structure": "the irony (is that...) / see the irony / that's the irony",
+      "note": "5条例句均以\"the irony\"这一固定结构出现，用于点出某情境中具讽刺意味的部分。",
+      "examples": [
+        {"en": "The irony.", "zh": "真讽刺啊"},
+        {"en": "You know, Richard, the irony", "zh": "你知道吗 理查德 讽刺的是"},
+        {"en": "Do you see the irony there?", "zh": "你们明白这其中的讽刺了吗"},
+        {"en": "None. That's the irony.", "zh": "一场都没答应 讽刺吧"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the irony is (that)...", "meaning": "讽刺的是……"},
+    {"phrase": "see the irony", "meaning": "看出/意识到其中的讽刺意味"},
+    {"phrase": "that's the irony", "meaning": "这就是讽刺所在"}
+  ],
+  "sample_note": "共命中5条，语义高度集中，均为\"the irony\"这一固定结构，未出现不定冠词或复数形式的用例，故未能验证该词在其他语境下的可数用法。"
+}

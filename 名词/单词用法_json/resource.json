@@ -1,0 +1,39 @@
+{
+  "word": "resource",
+  "grammar": {
+    "countability": "可数，但表示企业/团队拥有的综合资产（人力、财力、时间等）时几乎总以复数resources出现；在natural resource、human resource等固定搭配中则保持单数惯用形式。",
+    "note": "语料中15条命中，除\"natural resource\"和\"human resource\"两处固定搭配为单数外，其余全部使用复数resources，体现出该词表\"资产总和\"义时的类不可数用法倾向。"
+  },
+  "core_meaning": "resource本义指可被调用以达成某个目标的人力、财力、物力或时间等资产；引申出可数固定搭配natural resource（自然资源）和human resource（人力资源，语料中被谐音玩梗为\"人事\"）。",
+  "categories": [
+    {
+      "title": "企业/团队所拥有的资源（人力、资金、时间等）",
+      "structure": "have/lack/waste/stake the resources (to do sth)",
+      "note": "最常见用法，几乎总用复数resources，强调团队或公司可调配的综合实力。",
+      "examples": [
+        {"en": "We have the reach and the resources to take what you have done", "zh": "我们有平台和资源来接手你的网站"},
+        {"en": "Hooli has the unlimited resources to hamstring you", "zh": "'互利'拥有无限资源可以用来打击你们"},
+        {"en": "Bighetti has his team wasting valuable resources", "zh": "达头蒂让他的团队浪费着宝贵的资源"},
+        {"en": "You've got unlimited time and resources,", "zh": "你有无限的时间与资源"}
+      ]
+    },
+    {
+      "title": "固定搭配：natural resource / human resource",
+      "note": "natural resource指自然资源；human resource本指人力资源（部门），语料中被用作双关笑话，戏称某人为\"我最爱的人力资源（人事）\"。",
+      "examples": [
+        {"phrase": "natural resource", "en": "our greatest natural resource,", "zh": "（未完整字幕，语境为\"我们最大的自然资源\"）"},
+        {"phrase": "human resource", "en": "How's my favorite human resource? - I'm fine, thanks.", "zh": "我最爱的人事主管 你好吗 -我很好 谢谢"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have/lack the resources to do sth", "meaning": "有/没有足够的资源做某事"},
+    {"phrase": "unlimited resources", "meaning": "无限的资源"},
+    {"phrase": "waste resources", "meaning": "浪费资源"},
+    {"phrase": "stake resources on sth", "meaning": "为某事投入资源"},
+    {"phrase": "corporate resources", "meaning": "公司/企业资源"},
+    {"phrase": "natural resource", "meaning": "自然资源"},
+    {"phrase": "human resource(s)", "meaning": "人力资源（部门/人事）"}
+  ],
+  "sample_note": "共命中15条，均为名词用法，无需排除动词用例。"
+}

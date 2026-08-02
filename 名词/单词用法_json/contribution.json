@@ -1,0 +1,24 @@
+{
+  "word": "contribution",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单复数皆有出现：单数 a ... contribution（做出一份贡献）、复数 contributions（贡献，泛指累积的付出）。"
+  },
+  "core_meaning": "contribution 本源指\"给予/加入某事物的一部分\"，即为集体成果、事业或他人所付出的一份力量（金钱、精力、才智等），核心是\"贡献者主动给予\"这一动作所产生的成果。",
+  "categories": [
+    {
+      "title": "贡献（对人类/所负责事务的贡献）",
+      "structure": "contribution(s) (to sth) / make a ... contribution",
+      "note": "语料中一例为 \"contributions to mankind\"（对人类的贡献），另一例为 \"make a meaningful and crucial contribution\"（做出重大贡献），后者的具体对象在原句中省略未完整给出。",
+      "examples": [
+        {"en": "another human's contributions to mankind?", "zh": "一个人对于整个人类的贡献"},
+        {"en": "You make a meaningful and crucial contribution", "zh": "你对所负责的一切都做出了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make a contribution (to sth)", "meaning": "做出贡献"},
+    {"phrase": "contribution to mankind/society", "meaning": "对人类/社会的贡献"}
+  ],
+  "sample_note": "样本量较小（仅2条），两条均属\"对……的贡献\"这一核心语义，未见语料中出现如 financial contribution（资金贡献）等更细分的搭配，不作臆测补充。"
+}

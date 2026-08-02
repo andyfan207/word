@@ -1,0 +1,11 @@
+{
+  "word": "positivity",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中未检索到任何例句，无法基于剧集语料判断可数性；按通用英语用法通常作不可数抽象名词使用。"
+  },
+  "core_meaning": "积极、正面的心态或态度，指对事物持乐观、肯定看法的状态（基于通用英语知识给出，非语料例证）。",
+  "categories": [],
+  "collocations": [],
+  "sample_note": "已用 extract_sentences_v3.py 提取 positivity（含 positivity/positivities 词形展开），语料库（《硅谷》全季中英字幕）中命中 0 条例句，并用 grep 交叉核实确认该词确实未在字幕文本中出现。因此不提供分类和例句，避免编造；grammar 与 core_meaning 仅为基于通用英语知识的简要说明。"
+}

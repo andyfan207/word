@@ -1,0 +1,49 @@
+{
+  "word": "asset",
+  "grammar": {
+    "countability": "可数，常以复数 assets 出现",
+    "note": "语料中绝大多数用法为复数 assets（金融/法律语境下的'资产'），单数 an asset / asset 也可数，多用于比喻'宝贵的人或资源'（如 an asset like Gavin Belson, most valuable asset）。未见不可数用法。"
+  },
+  "core_meaning": "本源指个人或公司拥有的、具有经济价值的财产或资源，即'资产'；由此引申出比喻义：对某个组织/目标而言有价值、有用的人或事物，即'宝贵的资源/资本'。",
+  "categories": [
+    {
+      "title": "金融/法律资产（财产）",
+      "structure": "assets and liabilities / seize assets / liquid assets",
+      "note": "多为复数，出现在商业、法律、遗产等语境中，指公司或个人名下的财产。",
+      "examples": [
+        {"en": "shares, options, cash, liquid assets.", "zh": "股份 选择余地 金钱 流动资产"},
+        {"en": "of your assets and liabilities.", "zh": "你的资产和债务"},
+        {"en": "and seize our assets and our patents,", "zh": "抢走我们的资产和专利"},
+        {"en": "in the acquisition of a company that contained toxic assets.\"", "zh": "收购拥有不良资产的企业\""},
+        {"en": "and liquidating its remaining assets.", "zh": "并清算所剩资产"}
+      ]
+    },
+    {
+      "title": "宝贵资源/有价值的人（比喻用法）",
+      "structure": "an asset / the most valuable asset",
+      "note": "单数用法，比喻某人或某物对组织/团队具有重要价值，不涉及具体财产。",
+      "examples": [
+        {"en": "and I just think having an asset like Gavin Belson", "zh": "我觉得如果能拥有盖文·贝尔森"},
+        {"en": "Fiona is this company's most valuable asset.", "zh": "菲奥娜是这公司最重要的财产"},
+        {"en": "whose creepy CEO just fled with its most valuable asset.", "zh": "他们的猥琐CEO 刚携最有价值的资产潜逃了"}
+      ]
+    },
+    {
+      "title": "技术术语中的低频用法",
+      "structure": "asset transactions",
+      "note": "剧中台词玩笑式使用的技术黑话，出现频率极低（1条），大概率是对分布式数据库领域术语的戏谑用法，未在语料中获得更多印证，仅作低频记录。",
+      "examples": [
+        {"phrase": "asset transactions", "en": "fault-tolerant distributed databases with asset transactions.", "zh": "资产交易中可容错的分布式数据库"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "liquid assets", "meaning": "流动资产"},
+    {"phrase": "assets and liabilities", "meaning": "资产和负债"},
+    {"phrase": "seize/freeze assets", "meaning": "查封/冻结资产"},
+    {"phrase": "liquidate assets", "meaning": "清算资产"},
+    {"phrase": "toxic assets", "meaning": "不良资产"},
+    {"phrase": "the most valuable asset", "meaning": "最有价值的资源/人（比喻）"}
+  ],
+  "sample_note": "共命中 16 条例句，样本充足，已通读全部例句后分类。'技术术语'一类仅 1 条例句、语境特殊（编程笑话），已在该分类内如实标注为低频、不代表通用用法。"
+}

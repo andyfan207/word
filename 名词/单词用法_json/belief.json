@@ -1,0 +1,38 @@
+{
+  "word": "belief",
+  "grammar": {
+    "countability": "样本不足未判定，语料所见均为不可数/抽象用法",
+    "note": "语料中两条例句均为抽象整体意义上的\"信念/信仰\"，不加冠词、不用复数（belief, belief system）。英语通用用法中 belief 也可数（a belief / beliefs，指某个具体信念），但本剧语料未出现这类用法，故不下定论。"
+  },
+  "core_meaning": "belief 指对某事为真的\"信念、信仰\"，可以是抽象整体的信念状态，也可指具体持有的某个信念。",
+  "categories": [
+    {
+      "title": "抽象信念/信仰（不可数）",
+      "structure": "belief（不加冠词，抽象义）",
+      "examples": [
+        {
+          "en": "It was about belief, rational or irrational.",
+          "zh": "关乎信仰 理性亦或是冲动"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：belief system",
+      "structure": "one's belief system",
+      "note": "belief 与 system 组合成复合名词，指一整套信念/价值观体系",
+      "examples": [
+        {
+          "en": "It's a huge part of my belief system.",
+          "zh": "我三观的根基就是谁也别信"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "belief system",
+      "meaning": "信仰/信念体系"
+    }
+  ],
+  "sample_note": "语料中仅命中2条，样本极少，未见\"a belief\"或复数\"beliefs\"等可数用法，可数性判断保留，不臆测。"
+}

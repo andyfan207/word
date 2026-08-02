@@ -1,0 +1,31 @@
+{
+  "word": "menu",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，语料中命中的4条均为单数 menu，未出现复数 menus 的实际例句。"
+  },
+  "core_meaning": "menu 本源指餐厅中可供选择的菜品清单，引申至计算机软件领域，指以列表形式呈现、供用户选择功能或选项的\"菜单\"。",
+  "categories": [
+    {
+      "title": "电脑/软件菜单",
+      "structure": "drop-down menu",
+      "examples": [
+        {"en": "through the drop-down menu...", "zh": "点击下拉菜单"}
+      ]
+    },
+    {
+      "title": "餐厅/食品菜单",
+      "structure": "the menu (for X) / menu book",
+      "examples": [
+        {"en": "and the menu for Mr. Chow's in the other.", "zh": "另一只手拿着周先生餐厅的菜单"},
+        {"en": "Guess I must have sent the menu.", "zh": "我猜我一定是把菜单寄出去了"},
+        {"en": "Can you bring the menu book in here, please?", "zh": "你能把菜单集拿来吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "drop-down menu", "meaning": "下拉菜单"},
+    {"phrase": "menu book", "meaning": "菜单集/菜单本"}
+  ],
+  "sample_note": "仅命中4条，样本量较小，只覆盖\"软件下拉菜单\"和\"餐厅菜单\"两种语境，未见如 tasting menu、on the menu（比喻\"备选方案\"）等其他常见用法，不代表该词全部义项。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "bean",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中3例均为可数：复数 beans（泛指豆子/俗语 cool beans）、单数 a green bean（一颗绿豆）。"
+  },
+  "core_meaning": "本义指豆科植物的种子（豆子），是一种常见食材；由其形状/日常性衍生出英语口语中的俚语用法（如 cool beans 表示'太好了'）。",
+  "categories": [
+    {
+      "title": "字面食物——豆子/豆类",
+      "structure": "bean(s) / a green bean",
+      "note": "指真实的豆类食物，含一句童谣式台词。",
+      "examples": [
+        {"en": "Beans, beans, magical fruit.", "zh": "豆子 豆子 神奇的水果"},
+        {"en": "and a green bean and regained my composure.", "zh": "一颗绿豆 就恢复了我平时的沉着冷静"}
+      ]
+    },
+    {
+      "title": "习语 cool beans（口语，表示赞同/没关系/太好了）",
+      "structure": "Cool beans.",
+      "note": "与豆子本身无关，是美式俚语感叹语，语料仅1例。",
+      "examples": [
+        {"en": "Totally cool. Cool beans.", "zh": "完全没关系 都[豆]好"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cool beans", "meaning": "太好了/没关系（口语感叹语）"},
+    {"phrase": "green bean", "meaning": "青豆/绿豆"}
+  ],
+  "sample_note": "语料中仅命中3条例句，样本量很低，仅够看出'字面豆子'与'俚语 cool beans'两个方向，未做进一步引申。"
+}

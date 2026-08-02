@@ -1,0 +1,21 @@
+{
+  "word": "boundary",
+  "grammar": {
+    "countability": "可数",
+    "note": "常以复数 boundaries 形式出现，表示行为/关系中的\"界限、规矩\"这一抽象概念。"
+  },
+  "core_meaning": "boundary 的核心本源含义是划分两个区域的\"边界、界线\"，引申指人际交往或行为中不可逾越的\"界限、规矩\"。",
+  "categories": [
+    {
+      "title": "抽象界限/行为规矩",
+      "structure": "have (no) boundaries",
+      "examples": [
+        {"en": "and yet we have no boundaries and no protocol.", "zh": "但我们没有任何界限和规则"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have no boundaries", "meaning": "没有界限/规矩"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，未覆盖 boundary 的其他常见义项（如地理边界、物理边界 physical boundary），结论仅供参考。"
+}

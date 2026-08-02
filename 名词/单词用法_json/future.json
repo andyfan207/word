@@ -1,0 +1,77 @@
+{
+  "word": "future",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指抽象的\"未来\"概念时通常不可数、恒加定冠词（the future），不用复数；但在金融领域指\"期货\"这一交易品种时是可数名词，且几乎只用复数形式 futures（如 sesame seed futures）。此外 future 还常作定语修饰其他名词（future CEO、future parties），此时不涉及数的变化。"
+  },
+  "core_meaning": "future 本源指时间轴上尚未到来的那一段（未来），核心用法就是抽象名词\"the future\"；由此引申出两个方向：一是作定语修饰具体名词，表示\"将来的/未来的某物\"；二是在金融行业里特化为可数名词\"期货\"（futures），指对未来某时点交割的合约。",
+  "categories": [
+    {
+      "title": "核心用法：抽象的\"未来\"",
+      "structure": "the future / in the future",
+      "note": "语料中最高频的用法，几乎总是加定冠词，泛指未来这个时间/前景概念，不特指某个具体事物。",
+      "examples": [
+        {
+          "en": "and in many ways is the future of computing.",
+          "zh": "在很多方面都称得上是计算机业的未来"
+        },
+        {
+          "en": "Ladies and gentlemen, welcome to the future.",
+          "zh": "女士们先生们 欢迎来到未来"
+        },
+        {
+          "en": "I believe that the future is female.",
+          "zh": "我相信女性即未来"
+        },
+        {
+          "en": "and possibly future CEO of Pied Piper.",
+          "zh": "将来可能继续是'魔笛手'的首席执行官"
+        }
+      ]
+    },
+    {
+      "title": "定语用法：future + 名词，表示\"未来的/将来的……\"",
+      "structure": "future + noun",
+      "note": "future 直接修饰另一个名词，强调该事物是尚未到来、将会出现的，常见于 future CEO、future version、future parties 等搭配。",
+      "examples": [
+        {
+          "en": "Well, keep that in mind for future parties.",
+          "zh": "再有派对时别忘了我就好"
+        },
+        {
+          "en": "best possible future version of Pied Piper?",
+          "zh": "'魔笛手'所能达到的最高目标吗"
+        },
+        {
+          "en": "on the launch of a future financial behemoth?",
+          "zh": "冉冉升起的未来金融巨擘的独家采访权"
+        },
+        {
+          "en": "To our future endeavors together.",
+          "zh": "敬我们日后的共同事业"
+        }
+      ]
+    },
+    {
+      "title": "金融术语：期货（复数 futures）",
+      "structure": "noun + futures",
+      "note": "低频独立义项，指对未来交割的商品/金融合约，与前两类的\"未来\"含义已相去较远，此处仅为固定行业术语。",
+      "examples": [
+        {
+          "en": "Indonesian sesame seed futures priced so low.",
+          "phrase": "sesame seed futures",
+          "zh": "印尼的芝麻期货价格如此之低"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the future", "meaning": "未来（泛指，恒加定冠词）"},
+    {"phrase": "in the future", "meaning": "将来/以后"},
+    {"phrase": "welcome to the future", "meaning": "欢迎来到未来（剧中反复出现的台词）"},
+    {"phrase": "the future of X", "meaning": "X 的未来/前景"},
+    {"phrase": "future + 名词（CEO/version/parties/endeavors）", "meaning": "未来的/将来的……"},
+    {"phrase": "(commodity) futures", "meaning": "期货（金融术语，复数）"}
+  ],
+  "sample_note": null
+}

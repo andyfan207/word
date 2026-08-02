@@ -1,0 +1,40 @@
+{
+  "word": "medium",
+  "grammar": {
+    "countability": "语料中仅以不可数集合名词 media 形式出现",
+    "note": "本词在语料中的11次命中全部是 media 这一形式，作为不可数的集合名词，泛指'媒体（业）'或'媒体内容'这一整体概念（如 social media、digital media、media files），前面不加冠词、不区分单复数。语料中未出现单数形式 a medium（如'一种艺术媒介''一位灵媒'等义项），因此这些义项下的可数用法在本语料中无法验证。"
+  },
+  "core_meaning": "medium 的本源含义是'居中的、介于两者之间的事物'，引申为信息/内容借以传递、承载的'媒介、载体'。在大众传播语境中收窄为其常见集合形式 media，特指报纸、电视、网络、社交平台等新闻/社交媒体这一整体；同时也可指音频、视频等具体的内容/文件格式。",
+  "categories": [
+    {
+      "title": "大众传媒/媒体（新闻、宣传、社交平台）",
+      "structure": "digital/social/outdoor media; media outreach/stuff",
+      "note": "指新闻界、公关宣传或社交平台意义上的'媒体'，是语料中最常见的用法（约8/11条）。",
+      "examples": [
+        {"en": "And yes, we're disrupting digital media.", "zh": "确实 我们扰乱了数字媒体业"},
+        {"en": "Hanneman Outdoor Media. I own the billboards.", "zh": "'汉纳曼户外媒体' 广告牌是我的"},
+        {"en": "You seem to be well-versed in media outreach.", "zh": "而你似乎在媒体领域有两下子"},
+        {"en": "Was that, like, a social media company?", "zh": "那是家社交媒体公司吗"}
+      ]
+    },
+    {
+      "title": "媒体内容/文件格式（音视频等多媒体）",
+      "structure": "media player/files; across all media",
+      "note": "指技术层面的多媒体内容或文件类型（音频、视频等），与'新闻媒体'义不同，语料中3条。",
+      "examples": [
+        {"en": "You have to download your own media player?", "zh": "还得自己下载媒体播放器吗"},
+        {"en": "Well, our Weissman scores are consistently high across all media, (audio, video and metadata)", "zh": "所有的媒体 音频 视频和元数据"},
+        {"en": "\"Storage of media files on a network.\"", "zh": "\"在网络上储存媒体文件\""}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "social media", "meaning": "社交媒体"},
+    {"phrase": "digital media", "meaning": "数字媒体"},
+    {"phrase": "outdoor media (campaign)", "meaning": "户外媒体（广告投放）"},
+    {"phrase": "media outreach", "meaning": "媒体公关/媒体推广"},
+    {"phrase": "media player", "meaning": "媒体播放器"},
+    {"phrase": "media files", "meaning": "媒体文件（音视频等）"}
+  ],
+  "sample_note": "语料中该词只以 media 形式出现（11次），未见单数 medium 的用法（如'artistic medium'艺术媒介、'spiritual medium'灵媒等义项），本总结据此如实收窄范围，仅覆盖 media 相关的两类用法。"
+}

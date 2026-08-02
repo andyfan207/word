@@ -1,0 +1,36 @@
+{
+  "word": "violation",
+  "grammar": {
+    "countability": "可数",
+    "note": "violation作\"违反行为\"解为可数名词，可加不定冠词（a violation）、指示代词（this/each violation）或形容词修饰（gross/clear violation）；但在固定短语be in violation of中不加冠词，是习语搭配。"
+  },
+  "core_meaning": "violation本义指对法律、规定、协议或权利等既定准则的违反行为，语料中绝大多数用于较正式的法律/合同语境，也可引申指对信任等抽象准则的违背。",
+  "categories": [
+    {
+      "title": "违反法律/协议/规定",
+      "structure": "a/the violation of + 法律或规定名词；be in violation of（无冠词固定搭配）",
+      "note": "该类是语料中最主要的用法，violation of后接具体的法律、条例、协议或权利名词；'non-solicit violation'和'the violation'为同一模式的变体（分别以复合修饰语前置、以定冠词回指）。",
+      "examples": [
+        {"en": "is a violation of his rights.", "zh": "违犯了他的权利"},
+        {"en": "From a legal standpoint, it was a clear violation of my parole,", "zh": "从法律角度上 我违反了假释条例"},
+        {"en": "it would've been a violation of the NDA.", "zh": "那就是违反了保密协议"},
+        {"en": "You are in gross violation of this act.", "zh": "你严重违犯了这条法案"}
+      ]
+    },
+    {
+      "title": "违反信任/道德准则（引申用法）",
+      "structure": "a violation of + 抽象准则",
+      "note": "非法律语境下的引申用法，仅1条例句，指违背公众信任而非具体法条。",
+      "examples": [
+        {"en": "That's a clear violation of the public trust.", "zh": "那可是公然失信于公众"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "be in violation of", "meaning": "处于违反……的状态（无冠词固定搭配）"},
+    {"phrase": "a violation of one's rights", "meaning": "侵犯某人的权利"},
+    {"phrase": "violation of parole/NDA/act", "meaning": "违反假释条例/保密协议/法案"},
+    {"phrase": "gross/clear violation", "meaning": "严重的/明显的违反"}
+  ],
+  "sample_note": "语料共命中8条，其中7条为法律/协议语境下的违反行为，1条为对公众信任的引申用法；'non-solicit violation'为语句片段，指对竞业禁止/非招揽条款的违反。"
+}

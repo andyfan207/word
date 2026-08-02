@@ -1,0 +1,41 @@
+{
+  "word": "pain",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中所有用例（含'joint pain'、'in pain'、'ease the pain'、'pain points'）均为不可数用法；未见到表'辛劳、努力'义的可数复数形式pains（如take pains）。"
+  },
+  "core_meaning": "本义为身体或精神上的'疼痛、痛苦'，可指具体的身体疼痛，也可泛指心理/情感上的痛苦，另在商业语境中引申为'困扰、痛点'。",
+  "categories": [
+    {
+      "title": "身体疼痛",
+      "structure": "in pain / joint pain",
+      "examples": [
+        {"en": "Riddled with sinusitis, crippled by joint pain.", "zh": "很多都得了鼻窦炎 被关节炎折磨得一瘸一拐"},
+        {"en": "The man's in pain.", "zh": "你看他多煎熬"}
+      ]
+    },
+    {
+      "title": "精神/情感痛苦",
+      "structure": "ease the pain / the pain will never end",
+      "examples": [
+        {"en": "with your dress-shitty-to-ease-the-pain routine.", "zh": "好让我们好受点的手段根本骗不了我们"},
+        {"en": "I came into this world of filth and pain", "zh": "我患有先天性心脏病"},
+        {"en": "You flinched. Now the pain will never end.", "zh": "你退缩了 这下就心痛到永远了"}
+      ]
+    },
+    {
+      "title": "商业术语——痛点",
+      "structure": "pain point(s)",
+      "note": "商业/产品语境下的固定搭配，指用户或业务中的困扰、待解决的问题，与身体疼痛无直接关系。",
+      "examples": [
+        {"en": "would present marketing pain points. Yes.", "zh": "这将对应用的推广工作造成困难 没错", "phrase": "pain points"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in pain", "meaning": "处于痛苦/疼痛之中"},
+    {"phrase": "pain point(s)", "meaning": "痛点（尤指商业/产品中的困扰或问题）"},
+    {"phrase": "ease the pain", "meaning": "缓解痛苦"}
+  ],
+  "sample_note": null
+}

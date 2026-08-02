@@ -1,0 +1,97 @@
+{
+  "word": "behavior",
+  "grammar": {
+    "countability": "通常不可数，语料中出现1次复数behaviors",
+    "note": "绝大多数例句中behavior不加冠词、不加复数，作不可数抽象名词（指整体的行为方式）；仅1条例句出现复数behaviors（\"into his own behaviors\"），指代具体的、可分项列举的行为事例，是不可数名词偶发可数化的用法。"
+  },
+  "core_meaning": "behavior 本源指人（或群体、系统）表现出来的行为方式、举止，可用于描述个人日常言行，也可抽象化用于描述企业、用户群体等在特定情境下呈现出的行为模式。",
+  "categories": [
+    {
+      "title": "个人行为/举止（含道德评价）",
+      "structure": "sb's behavior / adj. + behavior",
+      "note": "最常见的一类，常搭配immoral、responsible for等表达对个人行为的评价或归责。",
+      "examples": [
+        {
+          "en": "Your behavior",
+          "zh": "你们的行为"
+        },
+        {
+          "en": "but he just kept excusing immoral behavior just like this,",
+          "zh": "但他一直以此为借口做类似这种的不道德行为"
+        },
+        {
+          "en": "‐ Or I can't be held responsible for my behavior. ‐ Oh yeah?",
+          "zh": "-否则我无法为我的行为负责 -是吗"
+        },
+        {
+          "en": "this is not new behavior.",
+          "zh": "这不是我第一次这样做了"
+        }
+      ]
+    },
+    {
+      "title": "企业/群体的不当行为（法律、商业语境）",
+      "structure": "anti-competitive / suspicious + behavior",
+      "note": "多出现在调查、指控等语境，指企业层面涉嫌违规的行为模式。",
+      "examples": [
+        {
+          "en": "and noticed some suspicious behavior.",
+          "zh": "发现了一些可疑的行为"
+        },
+        {
+          "en": "into Gavin's price fixing and anti-competitive behavior",
+          "zh": "调查盖文在'互利'期间的价格垄断"
+        },
+        {
+          "en": "into his own behaviors, he can kill us? (behaviors)",
+          "zh": "进行调查 就能整死我们"
+        }
+      ]
+    },
+    {
+      "title": "数据/分析语境下的行为模式",
+      "structure": "user behavior / behavior of companies",
+      "note": "用于描述可被观察、统计、分析的行为规律，常见于产品数据或行业分析讨论。",
+      "examples": [
+        {
+          "en": "Two days ago, I wanted to look at user behavior to figure out",
+          "zh": "两周前 我想看看用户行为 搞清楚"
+        },
+        {
+          "en": "Classic click-farm behavior.",
+          "zh": "典型的水军行为"
+        },
+        {
+          "en": "one where the behavior of companies like this",
+          "zh": "在那样的互联网中 像这样的公司行为"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "user behavior",
+      "meaning": "用户行为"
+    },
+    {
+      "phrase": "suspicious behavior",
+      "meaning": "可疑行为"
+    },
+    {
+      "phrase": "immoral behavior",
+      "meaning": "不道德行为"
+    },
+    {
+      "phrase": "anti-competitive behavior",
+      "meaning": "反竞争行为/垄断行为"
+    },
+    {
+      "phrase": "be responsible for one's behavior",
+      "meaning": "为自己的行为负责"
+    },
+    {
+      "phrase": "click-farm behavior",
+      "meaning": "刷单/水军行为"
+    }
+  ]
+}

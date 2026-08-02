@@ -1,0 +1,37 @@
+{
+  "word": "existence",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中3条例句均为不可数抽象名词用法：the existence of...（定冠词修饰但无复数、无不定冠词）、in existence、bring...into existence，均未见复数形式或与 a/an 连用，符合 existence 作抽象状态名词的一般用法。"
+  },
+  "core_meaning": "existence 本源指\"存在\"这一状态本身——某事物是否存在于世界上，是纯粹的抽象状态名词，语料中的三条例句分别体现其核心含义及两个固定短语引申义。",
+  "categories": [
+    {
+      "title": "the existence of...（某事物是否存在）",
+      "structure": "the existence of sth.",
+      "examples": [
+        {"en": "the existence of the literal fish with you,", "zh": "那种鱼是否真的存在"}
+      ]
+    },
+    {
+      "title": "固定短语：in existence",
+      "structure": "in existence——现存的、世上所有的",
+      "examples": [
+        {"en": "he needs to repeat for every food in existence?", "zh": "每种食物进行和热狗相同的做法"}
+      ]
+    },
+    {
+      "title": "固定短语：bring...into existence",
+      "structure": "bring sth. into existence——使……诞生、使……成为现实",
+      "examples": [
+        {"en": "We have to bring it into existence.", "zh": "我们得让它浮出水面成为现实"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the existence of", "meaning": "……的存在"},
+    {"phrase": "in existence", "meaning": "现存的、世界上所有的"},
+    {"phrase": "bring...into existence", "meaning": "使……诞生、成为现实"}
+  ],
+  "sample_note": "语料中 existence 仅命中3条例句，每个义项/固定短语各只有1例支撑，样本极少，仅反映语料中出现的具体用法，未做超出语料范围的归纳。"
+}

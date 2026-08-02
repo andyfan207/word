@@ -1,0 +1,23 @@
+{
+  "word": "coalition",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料样本极小（仅2条），均为单数可数形式(your coalition / a coalition of companies)，未见复数形式coalitions。"
+  },
+  "core_meaning": "coalition 指为共同目标或利益而联合起来的团体或组织联盟，常见于政治或商业语境中不同实体之间结成的联合体。",
+  "categories": [
+    {
+      "title": "（企业/团体）联盟",
+      "structure": "[a/your] coalition (of...)",
+      "note": "剧中指科技公司之间为共同利益结成的商业联盟。",
+      "examples": [
+        {"en": "- So, your coalition fucked us? - Yes.", "zh": "-你的联盟背叛了我们 -是的"},
+        {"en": "to put your coalition of companies together.", "zh": "合作协议的账单"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "coalition of companies", "meaning": "公司联盟"}
+  ],
+  "sample_note": "脚本共命中2条，均出自S04E07同一情节线（科技公司之间结成的商业联盟），样本量极小，无法覆盖coalition更常见的政治语境用法（如'执政联盟/联合政府'coalition government），故未列出，也未编造例句凑数。"
+}

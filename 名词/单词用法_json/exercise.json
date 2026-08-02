@@ -1,0 +1,31 @@
+{
+  "word": "exercise",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示'体育锻炼/运动'这一泛指活动时不可数、不加冠词（diet or exercise?, a form of exercise 中exercise本身不加冠词）；表示为特定目的设计的'一次练习/操练活动'时可数，可加不定冠词（do an exercise）。"
+  },
+  "core_meaning": "exercise 本源指'运用、使用（身体或某种能力）'这一动作，名词化后具体指'体育锻炼/运动'（不可数），也可指为达到训练目的而设计的'一次练习活动'（可数，an exercise）。",
+  "categories": [
+    {
+      "title": "运动/锻炼（身体活动，不可数）",
+      "structure": "exercise（无冠词）",
+      "examples": [
+        {"en": "Kegels are a form of exercise", "zh": "凯格尔运动是一种"},
+        {"en": "diet or exercise?", "zh": "比如控制饮食或者锻炼"}
+      ]
+    },
+    {
+      "title": "练习/操练活动（可数）",
+      "structure": "an exercise / do an exercise",
+      "examples": [
+        {"en": "All right. Let's do an exercise.", "zh": "好吧 我们做个练习"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a form of exercise", "meaning": "一种运动/锻炼方式"},
+    {"phrase": "diet or exercise", "meaning": "饮食或运动"},
+    {"phrase": "do an exercise", "meaning": "做一个练习"}
+  ],
+  "sample_note": "字幕原始命中6条，但其中'Are you exercising?'（S01E05）、'I haven't been exercising at all'（S04E07）、'exercise your brain'（S04E09）均为动词用法（进行体育锻炼/运用……），按已知坑（exercise常作动词）予以排除，仅保留3条名词用法例句，样本量偏小。"
+}

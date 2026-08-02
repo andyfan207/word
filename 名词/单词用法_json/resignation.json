@@ -1,0 +1,33 @@
+{
+  "word": "resignation",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中'resignation'出现时几乎都搭配物主代词或定冠词（my resignation, the resignation），指一次具体的辞职行为或一封具体的辞职信，属可数用法；语料未出现表示'隐忍、听天由命的心态'这一不可数抽象义项。"
+  },
+  "core_meaning": "resignation 本源指正式辞去职务这一行为本身；在语料中最高频地具体化为'辞职信'（resignation letter）这一实物载体。英语中该词还有'隐忍、听天由命'的引申义，但语料中未见此用法。",
+  "categories": [
+    {
+      "title": "辞职信（最高频固定搭配）",
+      "structure": "resignation letter",
+      "examples": [
+        {"en": "and that, a resignation letter.", "zh": "还有那个 一封辞职信"},
+        {"en": "- It's my resignation letter. - What?", "zh": "-这是我的辞职信 -什么"},
+        {"en": "‐ What is this? ‐ My resignation letter.", "zh": "-这是什么 -我的辞职信"}
+      ]
+    },
+    {
+      "title": "辞职（行为/决定）本身",
+      "structure": "accept/ask for someone's resignation",
+      "examples": [
+        {"en": "Today I have accepted the resignation", "zh": "今天 我收到了戴维斯·班纳奇博士的"},
+        {"en": "that recently asked for my resignation.", "zh": "最近还要我辞职来着"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "resignation letter", "meaning": "辞职信"},
+    {"phrase": "accept someone's resignation", "meaning": "接受某人的辞职"},
+    {"phrase": "ask for someone's resignation", "meaning": "要求某人辞职"}
+  ],
+  "sample_note": "语料共6条，其中'resignation letter'这一搭配占4条（S04E10、S06E01、S06E02、S06E03），样本量不大且高度集中在同一固定搭配，分类结论供参考。"
+}

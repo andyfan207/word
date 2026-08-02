@@ -1,0 +1,28 @@
+{
+  "word": "imbalance",
+  "grammar": {
+    "countability": "两者皆有（语料样本仅1条，为可数单数用法 a ... imbalance）",
+    "note": "语料仅见 'a grotesque gender imbalance' 这一可数单数用法，无法验证不可数或复数用法，需结合词典知识补充：imbalance 通常可数（an imbalance / imbalances），也可不可数地泛指'失衡状态'。"
+  },
+  "core_meaning": "imbalance 指比例、数量、力量或状态上的不平衡、失衡，常与描述失衡领域的名词连用（如 gender imbalance）。",
+  "categories": [
+    {
+      "title": "表示某方面的比例失衡",
+      "structure": "a(n) ... imbalance in sth",
+      "note": "语料中唯一一条例句，指性别比例失衡",
+      "examples": [
+        {
+          "en": "There is a grotesque gender imbalance in the VC field right now.",
+          "zh": "风投业性别失衡出奇的严重"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "gender imbalance",
+      "meaning": "性别失衡/性别比例失调"
+    }
+  ],
+  "sample_note": "全库仅命中1条例句（gender imbalance），样本量极低，无法覆盖该词其他常见搭配（如 trade imbalance、hormonal imbalance、power imbalance 等），分类仅基于此例句，不代表全貌。"
+}

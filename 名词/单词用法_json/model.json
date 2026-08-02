@@ -1,0 +1,129 @@
+{
+  "word": "model",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词。语料中全部用法均可数：单数搭配冠词/限定词（a model, the model, this model），复数加 -s（models）。未见作不可数名词使用的情况。"
+  },
+  "core_meaning": "model 本源指按比例缩小、用来演示或模拟真实事物的\"模型\"，由此延伸出：抽象的运作方式（商业模式、数据模型）、被模仿的对象（榜样）、以及被展示/代言的人或物（模特、产品型号）。",
+  "categories": [
+    {
+      "title": "商业模式/运作方式",
+      "structure": "business model, revenue model, sales model",
+      "examples": [
+        {
+          "en": "launched with a different business model,",
+          "zh": "所用的商业模式都和后来不同"
+        },
+        {
+          "en": "and start a subscription-revenue model.",
+          "zh": "就可以抵消很多费用"
+        },
+        {
+          "en": "Russ wants us to convert to a sales model?",
+          "zh": "罗斯希望我们转变为销售为主的模式"
+        },
+        {
+          "en": "entirely based on the freemium model, like Dropbox?",
+          "zh": "一直是免费转付费模式，像Dropbox一样"
+        }
+      ],
+      "note": "语料中最高频用法，指公司盈利或运营的方式。"
+    },
+    {
+      "title": "数据/算法模型",
+      "structure": "technical model",
+      "examples": [
+        {
+          "en": "Middle-out is based on a completely new probabilistic model.",
+          "zh": "发散法是基于一种全新的概率模型"
+        },
+        {
+          "en": "to our algorithm's data model on their whiteboards.",
+          "zh": "我们的算法数据模型的核心部分"
+        },
+        {
+          "en": "data models to communicate between endpoints.",
+          "zh": "进行端点间沟通"
+        }
+      ],
+      "note": "技术语境中的抽象模型，指用于计算或预测的结构。"
+    },
+    {
+      "title": "产品型号",
+      "structure": "model of a product",
+      "examples": [
+        {
+          "en": "the model of our router, would she?",
+          "zh": "我们的路由器型号吧"
+        },
+        {
+          "en": "Model S. Same as yours.",
+          "zh": "S 型，和你的一样"
+        },
+        {
+          "en": "Newer model.",
+          "zh": "更新型的"
+        }
+      ],
+      "note": "指某产品具体的规格/版本。"
+    },
+    {
+      "title": "榜样",
+      "structure": "role model",
+      "examples": [
+        {
+          "en": "but I suppose being abandoned by a role model",
+          "zh": "但我觉得被自己的人生榜样抛弃"
+        },
+        {
+          "en": "Role model.",
+          "zh": "该学习的榜样"
+        }
+      ]
+    },
+    {
+      "title": "模特（职业）/模拟活动",
+      "structure": "model as person or activity",
+      "examples": [
+        {
+          "en": "because her modeling agency is upstairs.",
+          "zh": "她的模特经纪公司在楼上"
+        },
+        {
+          "en": "The cover model has the most lovely, enigmatic facial expression.",
+          "zh": "封面模特的表情简直可爱神秘极了"
+        },
+        {
+          "en": "so I have a model U.N. thing on Monday,",
+          "zh": "我周一时要参加个模拟联合国会议"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "business model",
+      "meaning": "商业模式"
+    },
+    {
+      "phrase": "revenue/sales model",
+      "meaning": "盈利/销售模式"
+    },
+    {
+      "phrase": "role model",
+      "meaning": "榜样"
+    },
+    {
+      "phrase": "data model",
+      "meaning": "数据模型"
+    },
+    {
+      "phrase": "the model of X",
+      "meaning": "X 的型号"
+    },
+    {
+      "phrase": "modeling agency",
+      "meaning": "模特经纪公司"
+    }
+  ]
+}

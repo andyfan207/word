@@ -1,0 +1,24 @@
+{
+  "word": "shelter",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中两例均为可数用法（a homeless shelter / an animal shelter），指具体的收容场所。--exact 精确匹配同样命中2条，与自动词形展开结果一致，无展开误差。语料未出现\"shelter\"作动词（如常见的 shelter from the storm）的用法。"
+  },
+  "core_meaning": "shelter 作名词本义指\"提供保护、遮蔽或收容的场所（或状态）\"，语料中具体表现为为弱势群体或动物提供食宿救助的机构名称。",
+  "categories": [
+    {
+      "title": "收容机构：为特定对象提供庇护/收留的场所",
+      "structure": "[对象] + shelter",
+      "note": "两条例句均为\"属性词 + shelter\"构成的机构类专有表达，指代实体收容场所",
+      "examples": [
+        {"en": "and not a homeless shelter or schools?", "zh": "而不捐给庇护所或者希望工程呢", "phrase": "homeless shelter"},
+        {"en": "and a no-kill animal shelter with Gavin Belson, right?", "zh": "和一家无杀戮动物收容所的董事吧", "phrase": "animal shelter"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "homeless shelter", "meaning": "收容流浪者的庇护所"},
+    {"phrase": "animal shelter", "meaning": "动物收容所"}
+  ],
+  "sample_note": "全语料仅命中2条，均为exact精确匹配（无词形展开误差），样本量极低，且均为同一种\"机构名\"用法，未见其他义项或动词用法，结论仅供参考，未编造额外例句凑数。"
+}

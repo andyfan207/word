@@ -1,0 +1,27 @@
+{
+  "word": "condor",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均为可数名词，出现单数“a condor”及复数“condors”，如“There is a nesting pair of California condors”和“but next to a condor,”。"
+  },
+  "core_meaning": "condor指分布于美洲的大型秃鹫类猛禽（加州兀鹫/安第斯神鹫），本剧语料中该词无引申义，全部指向S02季中“加州科学院自然历史博物馆兀鹫产蛋直播”这一具体支线剧情里的那只雌性兀鹫。",
+  "categories": [
+    {
+      "title": "本义：兀鹫（大型猛禽物种）",
+      "structure": "a condor / condors / the condor egg",
+      "examples": [
+        {"en": "There is a nesting pair of California condors", "zh": "有一对加州兀鹫在自然历史博物馆筑了巢"},
+        {"en": "\"People love condors.\"", "zh": "“人们喜爱兀鹰”"},
+        {"en": "since the mother condor has been to the nest.", "zh": "没有去过巢穴了"},
+        {"en": "you've most likely killed the condor egg.", "zh": "你很可能杀死了那枚兀鹫蛋"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "California condor", "meaning": "加州兀鹫"},
+    {"phrase": "condor egg", "meaning": "兀鹫蛋"},
+    {"phrase": "mother condor", "meaning": "兀鹫妈妈"},
+    {"phrase": "nesting pair", "meaning": "一对筑巢的（兀鹫）"}
+  ],
+  "sample_note": "样本量小（仅7条），且全部集中在S02E06/E09同一支线剧情（自然历史博物馆兀鹫蛋直播），未见其他引申义或习语用法（如金融领域“condor”期权价差策略等），无法据此语料判断该词是否存在其他常见义项。已核实7条命中原始词形均为“condor/condors”本身，不存在与其他拼写混淆的情况。"
+}

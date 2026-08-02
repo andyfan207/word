@@ -1,0 +1,77 @@
+{
+  "word": "run",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词表示\"一次奔跑/一次尝试/一场彩排\"等具体动作或事件时可数（a run, a run-through），在 run rate、home run、run capacitor 等复合名词/固定搭配中也是可数名词的一部分。语料中 run 的绝大多数命中（约117/129条）是动词用法（跑步、运行程序、经营公司、撞见、逃跑、耗尽等），已逐条甄别排除，仅保留真正的名词用法。"
+  },
+  "core_meaning": "run 作名词的核心含义是\"一次奔跑、跑动\"这一具体动作，由此引申出\"一次尝试/一次演练\"（take/have a run at, run-through）、\"持续一段时间的活动或状态\"（run rate）等抽象用法；也常见于体育、机械、活动名称等专有的固定搭配名词短语（home run, run capacitor, Fun Run）。",
+  "categories": [
+    {
+      "title": "尝试/一试",
+      "structure": "take/have a run at (something)",
+      "note": "指对某事发起一次尝试或努力。",
+      "examples": [
+        {"en": "Look, I took a run at a burn-down chart.", "zh": "我做了一份开销预算图"},
+        {"en": "I'm almost tempted to let you have a run at it", "zh": "我差点就想让你去试一试"}
+      ]
+    },
+    {
+      "title": "跑步/慢跑",
+      "structure": "go for a run / start the run",
+      "examples": [
+        {"en": "I just went for a run.", "zh": "我刚去跑了个步"},
+        {"en": "Gavin's just starting the run.", "zh": "盖文刚开始跑步"}
+      ]
+    },
+    {
+      "title": "势均力敌的竞争/难分高下",
+      "structure": "give sb a run for their money",
+      "note": "惯用语，指让对手拼尽全力才能取胜，形容强有力的竞争。",
+      "examples": [
+        {"en": "and the donkeys at Nucleus a run for their money.'\"", "zh": "和那些'纽核力'的笨蛋们一较高下"},
+        {"en": "Yeah, I hear you guys are giving Akamai a run for their money.", "zh": "听说你们是阿卡麦强有力的竞争对手"}
+      ]
+    },
+    {
+      "title": "全垒打（棒球术语）",
+      "structure": "a home run",
+      "examples": [
+        {"en": "a home... run!", "zh": "打出全垒打"}
+      ]
+    },
+    {
+      "title": "彩排/预演",
+      "structure": "a run-through",
+      "examples": [
+        {"en": "this run-through is for essential personnel only,", "zh": "我要给主要人员讲一下流程"}
+      ]
+    },
+    {
+      "title": "商业运营指标",
+      "structure": "run rate",
+      "note": "商业/财务术语，指按当前速率推算出的年化收益或产量。",
+      "examples": [
+        {"en": "I already have a five-year run rate", "zh": "我的设备已规划好"}
+      ]
+    },
+    {
+      "title": "低频catch-all：其他固定短语",
+      "examples": [
+        {"phrase": "cable run", "en": "I had to shorten up the cable run, so--", "zh": "我必须缩短走线长度 所以"},
+        {"phrase": "run capacitor", "en": "Back there, we test our compressor run capacitors.", "zh": "那边我们用来测试压缩机的电容电动机"},
+        {"phrase": "Fun Run", "en": "Why do I have an e-mail for the \"Anton LaVey Fun Run\"?", "zh": "为什么我有封关于安东·拉维募捐长跑的电邮"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a run for one's money", "meaning": "势均力敌的竞争对手"},
+    {"phrase": "take/have a run at", "meaning": "尝试做某事"},
+    {"phrase": "home run", "meaning": "全垒打；（引申）巨大成功"},
+    {"phrase": "run-through", "meaning": "彩排、预演、走一遍流程"},
+    {"phrase": "run rate", "meaning": "（财务）按当前速率推算的年化数据"},
+    {"phrase": "cable run", "meaning": "布线走线（长度/路径）"},
+    {"phrase": "run capacitor", "meaning": "（电机）启动/运转电容器"},
+    {"phrase": "go for a run", "meaning": "去跑步"}
+  ],
+  "sample_note": "run 作为高频动词，脚本共命中129条例句，但绝大多数（约117条）是动词用法（跑步、运行程序、经营公司、撞见/逃跑、耗尽金钱等），已逐条排除；仅保留约12条真正的名词用法用于本总结。其中 \"a run for someone's money\" 与 \"take/have a run at\" 两类各有2条例证，其余分类样本量偏低（1条），结论仅供参考。"
+}

@@ -1,0 +1,133 @@
+{
+  "word": "fun",
+  "grammar": {
+    "countability": "不可数",
+    "note": "作名词时 fun 在语料中始终不可数，不加冠词、不用复数（have fun / for fun / a heap of fun，heap 是量词而非 fun 本身复数化）。语料中 fun 更高频地作形容词使用（如 a fun job、pretty fun、He's fun），但这些已按题目要求排除，只保留名词用法。"
+  },
+  "core_meaning": "fun 作名词时指\"乐趣、玩乐\"这一愉快的体验或消遣本身，常见于 have fun（玩得开心）、for fun（为了好玩）等固定结构，也可指\"戏谑、开某人玩笑\"（make fun of）。",
+  "categories": [
+    {
+      "title": "玩乐/乐趣（have fun / for fun）",
+      "structure": "have/had/having fun; for fun",
+      "note": "最高频的名词用法，表示\"玩得开心\"或\"以娱乐为目的\"。",
+      "examples": [
+        {
+          "en": "Have fun, everybody.",
+          "zh": "大家好好玩"
+        },
+        {
+          "en": "Monica, my mission here is not merely to have fun.",
+          "zh": "莫妮卡 我到这儿来不仅仅是为了玩"
+        },
+        {
+          "en": "Yeah, I'm just hacking for fun.",
+          "zh": "对 偷来玩玩"
+        },
+        {
+          "en": "But if you wanna read for fun,",
+          "zh": "但如果你是为了娱乐"
+        },
+        {
+          "en": "Have fun, you're having a party. You got pizza and everything.",
+          "zh": "开心点 你们开派对呢 还点了比萨"
+        },
+        {
+          "en": "let's have some fun.",
+          "zh": "我们去找点乐子吧"
+        },
+        {
+          "en": "just go along with what they say and have fun.",
+          "zh": "就默默听着然后跟着一起笑就行了"
+        },
+        {
+          "en": "We're all just having fun. Thanks for being a good sport, okay?",
+          "zh": "我们只是为了搞笑 谢谢你这么配合"
+        },
+        {
+          "en": "We had our fun,",
+          "zh": "的确很有趣"
+        },
+        {
+          "en": "Have fun shoving pineapples up each other's dick holes!",
+          "zh": "你们几个老爷们拿夏威夷菠萝互相日去吧"
+        },
+        {
+          "en": "that was just a whole heap of fun.",
+          "zh": "刚真的好开心啊"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：make fun of（取笑）",
+      "structure": "make fun of sb/sth",
+      "examples": [
+        {
+          "en": "You're making fun of me.",
+          "zh": "原来在耍我呢"
+        },
+        {
+          "en": "that they will no longer make fun of my gold chain.",
+          "zh": "再也不拿我的大金链子开玩笑了"
+        },
+        {
+          "en": "We have to keep making fun of your gold chain.",
+          "zh": "我们必须要继续取笑你的大金链子"
+        },
+        {
+          "en": "Making fun of my, my big old dome.",
+          "zh": "就是嘲笑我的 大脑门呗"
+        }
+      ]
+    },
+    {
+      "title": "乐趣所在/戏谑（抽象名词用法）",
+      "structure": "the fun (in sth); fun at sb's expense; (all) in good fun",
+      "note": "指\"乐趣、好玩之处\"这一抽象概念，或指无恶意的玩笑。",
+      "examples": [
+        {
+          "en": "off Dinesh's hands? Where's the fun in that?",
+          "zh": "接过整个屎挑子吗 那就没戏看了"
+        },
+        {
+          "en": "Tomorrow the real fun begins.",
+          "zh": "明天才是真正好玩的时候"
+        },
+        {
+          "en": "Fun at my expense.",
+          "zh": "拿我寻开心"
+        },
+        {
+          "en": "It's all in good fun. I did not have fun.",
+          "zh": "玩笑而已 / 我不觉得好笑"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "have fun",
+      "meaning": "玩得开心"
+    },
+    {
+      "phrase": "for fun",
+      "meaning": "为了好玩，出于娱乐目的"
+    },
+    {
+      "phrase": "make fun of sb/sth",
+      "meaning": "取笑、嘲弄某人/某事"
+    },
+    {
+      "phrase": "a heap of fun",
+      "meaning": "非常好玩，一大堆乐趣"
+    },
+    {
+      "phrase": "(all) in good fun",
+      "meaning": "（玩笑）无恶意，善意的打趣"
+    },
+    {
+      "phrase": "fun at sb's expense",
+      "meaning": "拿某人开玩笑取乐"
+    }
+  ],
+  "sample_note": "脚本共命中 44 条，已全部通读逐条甄别；其中约 20 条为形容词用法（如 a fun job、pretty fun、He's fun、a fun item 等谓语/定语结构）按题目要求已排除，仅保留约 23 条真正的名词用法用于分类。另有一条字幕\"Fun king games\"疑似语音识别/翻译误差导致文本不清（对应中文\"渴死概率\"语义不通），存疑未采用。"
+}

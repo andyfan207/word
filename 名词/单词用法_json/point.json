@@ -1,0 +1,232 @@
+{
+  "word": "point",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词。语料中全部用法均可数：单数须搭配冠词/限定词（a point, this point, one point），复数直接加 -s（points，如 percentage points、pain points、talking points）。未见作不可数名词使用的情况。"
+  },
+  "core_meaning": "point 本源是几何/物理意义上的\"点\"——一个没有面积的精确位置或标记。由此向两个方向抽象延伸：一是空间/数值上的\"点\"（坐标、小数点、得分点、地标），二是逻辑/时间上的\"点\"（论述的核心、时间节点、意义所在）。",
+  "categories": [
+    {
+      "title": "重点/核心意思",
+      "structure": "the point is / the whole point / point being",
+      "examples": [
+        {
+          "en": "The point is, I learned...",
+          "zh": "我要说的是，我17岁时……"
+        },
+        {
+          "en": "That's the whole point. I want PiperChat to be a real company.",
+          "zh": "重点是，我希望魔笛聊成为一个真正的公司"
+        },
+        {
+          "en": "Point being, we can find another customer,",
+          "zh": "我要说的是，我们可以再找一个客户"
+        },
+        {
+          "en": "'cause the whole point of a decentralized network",
+          "zh": "因为去中心化网络的意义就在于……"
+        }
+      ],
+      "note": "说话人强调\"我真正想说的是……\"，是语料中最高频用法。"
+    },
+    {
+      "title": "时间点/阶段",
+      "structure": "at this/that point, from this point on, at some point",
+      "examples": [
+        {
+          "en": "At this point, if it'll make you feel better,",
+          "zh": "反正都闹成这样了，你要是愿意"
+        },
+        {
+          "en": "From this point on, all of our properties will be rebranded.",
+          "zh": "从今往后，我们所有的财产都要更名"
+        },
+        {
+          "en": "At some point, Laurie's gonna fuck you over",
+          "zh": "总有一天，劳里会把你耍得团团转"
+        },
+        {
+          "en": "I think we've reached the inflection point.",
+          "zh": "我觉得我们的转折点终于来了"
+        }
+      ],
+      "note": "表示\"此时/彼时/某个时刻\"，几乎不指具体几何点，纯粹时间状语。"
+    },
+    {
+      "title": "观点/论据",
+      "structure": "good point / fair point / make a point / your point?",
+      "examples": [
+        {
+          "en": "That's a good point. Denpok, who was he talking to?",
+          "zh": "有道理，丹波克，他和谁说的"
+        },
+        {
+          "en": "Fair point. But shuttering a company in the tech world",
+          "zh": "有道理，但在科技界搞垮一个公司"
+        },
+        {
+          "en": "I'm sorry, Gavin. What's your point?",
+          "zh": "抱歉，盖文，你想说什么"
+        },
+        {
+          "en": "and as you've already pointed out, even if you do prevail,",
+          "zh": "就像你之前说的，即使你获胜"
+        }
+      ],
+      "note": "指某人提出的看法或论证，常作反馈用语。"
+    },
+    {
+      "title": "意义/价值",
+      "structure": "what's the point of / there's no point (in)",
+      "examples": [
+        {
+          "en": "What's the point of flying if it's fucking empty?",
+          "zh": "但如果连乘客都没有，还飞毛啊"
+        },
+        {
+          "en": "But we all know that, so there's no point in talking about it.",
+          "zh": "但这些我们都很了解，不用再多费口舌"
+        },
+        {
+          "en": "There is no point whispering.",
+          "zh": "你们没必要说悄悄话"
+        }
+      ],
+      "note": "质疑或否定某事的意义。"
+    },
+    {
+      "title": "得分/份额/百分点",
+      "structure": "points（可数名词复数）",
+      "examples": [
+        {
+          "en": "with my roommates over percentage points.",
+          "zh": "争那几个百分点"
+        },
+        {
+          "en": "You could just give me some of your points.",
+          "zh": "你可以把你的股份给我一点"
+        },
+        {
+          "en": "would present marketing pain points.",
+          "zh": "这将对应用的推广工作造成困难"
+        },
+        {
+          "en": "It's just that he scored big points with the Judge in there.",
+          "zh": "他刚刚赢得了法官的好感"
+        }
+      ],
+      "note": "商业/游戏语境中的量化单位：股份、百分点、得分、痛点。"
+    },
+    {
+      "title": "动词：指、瞄准",
+      "structure": "point at / point to / point fingers",
+      "examples": [
+        {
+          "en": "You just point it at anybody, tells you who they are",
+          "zh": "随便对着谁，就能显示个人信息"
+        },
+        {
+          "en": "And I don't want to point fingers,",
+          "zh": "我不想指责谁"
+        },
+        {
+          "en": "Don't point, it's unseemly.",
+          "zh": "别指，不礼貌"
+        }
+      ],
+      "note": "物理指向动作，及其比喻义\"指责\"。"
+    },
+    {
+      "title": "小数点",
+      "structure": "数字读法",
+      "examples": [
+        {
+          "en": "Four point six miles.",
+          "zh": "4.6 英里"
+        },
+        {
+          "en": "Two-point-eight-nine. That is not an error.",
+          "zh": "2.89，并不是评测软件出错"
+        }
+      ]
+    },
+    {
+      "title": "其他固定搭配（低频但独立）",
+      "structure": "",
+      "examples": [
+        {
+          "en": "You don't have a price point, I do",
+          "zh": "你给不出实际的价格，可我有",
+          "phrase": "price point（价位）/ deal point（合同条款要点）"
+        },
+        {
+          "en": "hidden vantage point",
+          "zh": "所处的地点",
+          "phrase": "vantage point / anchor point（观察点/定位点）"
+        },
+        {
+          "en": "I'm gonna be your point person on this.",
+          "zh": "我会担任你们的负责人",
+          "phrase": "point person（负责人）"
+        },
+        {
+          "en": "if I just took point",
+          "zh": "领导这块的工作",
+          "phrase": "took point（军事/团队中带头、打头阵）"
+        },
+        {
+          "en": "Exclamation point, exclamation point!",
+          "zh": "感叹号，感叹号",
+          "phrase": "exclamation point（感叹号）"
+        },
+        {
+          "en": "That king shit was on point, man.",
+          "zh": "国王的那一套说到点上了",
+          "phrase": "on point（精准、说到点子上）"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "the point is",
+      "meaning": "重点是"
+    },
+    {
+      "phrase": "get to the point",
+      "meaning": "说重点/直入主题"
+    },
+    {
+      "phrase": "what's the point (of)",
+      "meaning": "……有什么意义"
+    },
+    {
+      "phrase": "there's no point (in)",
+      "meaning": "没必要"
+    },
+    {
+      "phrase": "at this/that point",
+      "meaning": "此时/彼时"
+    },
+    {
+      "phrase": "from this point on",
+      "meaning": "从此以后"
+    },
+    {
+      "phrase": "a good/fair point",
+      "meaning": "有道理的观点"
+    },
+    {
+      "phrase": "price point",
+      "meaning": "价位"
+    },
+    {
+      "phrase": "point out",
+      "meaning": "指出"
+    },
+    {
+      "phrase": "on point",
+      "meaning": "精准到位"
+    }
+  ]
+}

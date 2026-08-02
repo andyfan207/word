@@ -1,0 +1,36 @@
+{
+  "word": "transaction",
+  "grammar": {
+    "countability": "可数",
+    "note": "始终作可数名词使用，可加 a/an 或用复数形式（transaction handlings / asset transactions / cashless transactions），语料中未见不可数用法。"
+  },
+  "core_meaning": "transaction 本源指双方之间完成的一次具体往来或操作过程，既可指计算机系统中的一次数据处理/事务操作，也可指商业金融领域的一次交易、支付或买卖行为。",
+  "categories": [
+    {
+      "title": "技术/数据库层面的事务操作",
+      "structure": "transaction handling(s) / (asset) transactions",
+      "note": "指系统或数据库执行的一次操作过程，常与 rollback、distributed database 等技术词汇同现。",
+      "examples": [
+        {"en": "emergency database rollbacks, and faulty transaction handlings.", "zh": "紧急的数据库回滚和错误的事件处理"},
+        {"en": "A better place through scalable, fault-tolerant distributed databases with asset transactions.", "zh": "通过资产交易中可扩展可容错的分布式数据库"}
+      ]
+    },
+    {
+      "title": "商业/金融层面的交易、支付行为",
+      "structure": "block a transaction / cashless transaction(s)",
+      "note": "指具体的一次买卖、付款或商业往来，可用 block、add 等动词搭配。",
+      "examples": [
+        {"en": "gives me the right to block this transaction.", "zh": "按里面的规定 我有权终止此次交易"},
+        {"en": "we could add cashless transactions.", "zh": "这样如何 我们可以加上无纸支付"},
+        {"en": "our apps, third party apps, transactions.", "zh": "我们的应用 第三方应用 交易"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "transaction handling", "meaning": "事务处理"},
+    {"phrase": "block a transaction", "meaning": "终止/阻止一笔交易"},
+    {"phrase": "cashless transaction", "meaning": "无现金/无纸支付交易"},
+    {"phrase": "asset transaction", "meaning": "资产交易"}
+  ],
+  "sample_note": "语料共命中5条例句，全部纳入分类，样本量偏小但技术义与商业义两类均有体现，未见其他义项。"
+}

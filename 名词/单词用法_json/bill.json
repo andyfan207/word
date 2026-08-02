@@ -1,0 +1,38 @@
+{
+  "word": "bill",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单数（a ... bill / the bill）与复数（outstanding bills、crazy bills）均出现，是标准可数名词用法。"
+  },
+  "core_meaning": "bill 本源指列明应付款项的“账单/费用单据”，由具体的水电费、服务费等单据，延伸到医疗费、欠款等各类需要支付的金额；此外还可指特定金融票据“国库券”（T-bill）。语料未出现“法案”（pass a bill）这一常见义项。",
+  "categories": [
+    {
+      "title": "账单/费用单据（应付款项）",
+      "structure": "a/the ... bill, pay the bill",
+      "examples": [
+        {"en": "I think when people see the savings on their utility bill", "zh": "我想当人们看到他们的电费大幅缩减时"},
+        {"en": "to reduce our hosting bill.", "zh": "削减运行费用"},
+        {"en": "Catastrophic. We're not gonna be able to pay that bill,", "zh": "简直是灾难 我们根本付不起"},
+        {"en": "So look, we'll pay for your entire medical bill, obviously.", "zh": "我们肯定会给你报销全部医药费的"},
+        {"en": "You need to pay all of his outstanding bills.", "zh": "你得付清他的所有未偿债务"}
+      ]
+    },
+    {
+      "title": "国库券（金融术语，与“账单”义不同）",
+      "structure": "T-bill（Treasury bill 的复合缩写）",
+      "note": "特指短期国债，是与常见“账单”义完全不同的独立义项。",
+      "examples": [
+        {"en": "Even a 30‐year T‐bill is only‐‐", "zh": "30 年国库券的利率"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "pay the bill", "meaning": "付账单"},
+    {"phrase": "utility bill", "meaning": "水电费账单"},
+    {"phrase": "medical bill", "meaning": "医药费账单"},
+    {"phrase": "outstanding bill(s)", "meaning": "未清账单/欠款"},
+    {"phrase": "billing alert", "meaning": "账单提醒（billing 为其动名词形式）"},
+    {"phrase": "T-bill", "meaning": "国库券（短期国债）"}
+  ],
+  "sample_note": "语料中“Bill”多次作人名（Bill Gates）出现，已排除；“bill”作动词（如 bill this to you、was billed as ...）用法也已排除，仅保留名词用法。语料未出现“法案”（pass a bill）义项，故未收录该分类。"
+}

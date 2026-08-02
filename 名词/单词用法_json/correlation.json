@@ -1,0 +1,23 @@
+{
+  "word": "correlation",
+  "grammar": {
+    "countability": "可数，样本不足以全面验证，但语料中唯一用例为可数单数（a...correlation）",
+    "note": "correlation在语料中仅命中1条，是带不定冠词的可数单数用法（a linear correlation）。"
+  },
+  "core_meaning": "correlation作名词指\"关联性/相关关系\"，即两个或多个事物、变量之间存在的相互关系，常用于统计学或分析性语境。",
+  "categories": [
+    {
+      "title": "统计学意义上的相关关系",
+      "structure": "a (linear) correlation between A and B",
+      "note": "表示两个变量或现象之间存在的数量或性质上的关联，常以\"correlation between...and...\"结构出现。",
+      "examples": [
+        {"en": "There is a linear correlation between how intolerable I was", "zh": "我的不可容忍度与估值的高度"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a correlation between A and B", "meaning": "A与B之间的相关关系"},
+    {"phrase": "a linear correlation", "meaning": "线性相关（关系）"}
+  ],
+  "sample_note": "全季语料中correlation仅出现1次（经grep原文核实，非提取脚本bug；原文中另有1处\"correlated\"，为不同词形的形容词/动词过去分词用法，未计入名词correlation统计）。样本量极低，无法归纳出多个分类，仅供参考。"
+}

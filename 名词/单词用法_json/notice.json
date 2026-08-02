@@ -1,0 +1,38 @@
+{
+  "word": "notice",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "在 on/at short notice、until further notice、give (sb) notice、two/72 hours' notice 等固定短语中作不可数用；特指“一份通知/通知单”时可数，如 our first past-due notice。"
+  },
+  "core_meaning": "事先给予的正式通知或告知，常强调告知的时限，或用于解约/辞职等正式场合的书面通知。",
+  "categories": [
+    {
+      "title": "强调时限：仓促/在另行通知之前",
+      "structure": "on (such) short notice / until further notice / [时长]'s notice",
+      "examples": [
+        {"en": "Thank you all for coming on such short notice.", "zh": "事出紧急 感谢大家前来"},
+        {"en": "Thank you guys for seeing me on such short notice.", "zh": "谢谢你们能这么快就同意会面"},
+        {"en": "Until further notice, this chair will remain empty.", "zh": "直到进一步通知之前，这把椅子将保持空着"},
+        {"en": "you're supposed to give me 72 hours' notice", "zh": "出现任何情况的服务中断"}
+      ]
+    },
+    {
+      "title": "正式的解约/辞职/催告通知",
+      "structure": "give (sb) proper notice / [时长]'s notice / a past-due notice",
+      "note": "多用于解雇、辞职或账单催告等正式场合",
+      "examples": [
+        {"en": "All Nucleus personnel will be given proper notice and terminated.", "zh": "纽核力所有员工都会收到正式解约通知"},
+        {"en": "Yeah, we got our first past-due notice from Azure.", "zh": "我们收到了微软云平台的第一张催款单"},
+        {"en": "without giving two weeks' notice.", "zh": "必须提前两周告知雇主"},
+        {"en": "Consider that my two weeks' notice.", "zh": "刚就是提前两周通知你了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on/at short notice", "meaning": "在很短的时间内、仓促地（临时通知）"},
+    {"phrase": "until further notice", "meaning": "在另行通知之前"},
+    {"phrase": "give (sb) notice", "meaning": "给予（解约/辞职）通知"},
+    {"phrase": "two weeks' notice", "meaning": "（辞职前）提前两周通知"}
+  ],
+  "sample_note": "共23条命中，其中14条为动词用法（notice/noticed/noticing 表“注意到”），已按要求排除，仅保留9条名词用法（短时限通知、正式解约/催告通知两类）计入分类。"
+}

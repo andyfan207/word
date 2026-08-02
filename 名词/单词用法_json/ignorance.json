@@ -1,0 +1,25 @@
+{
+  "word": "ignorance",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料3例均为不可数抽象名词用法，无复数形式，无冠词修饰。"
+  },
+  "core_meaning": "ignorance 指缺乏知识、信息或认知的状态，即'无知'，常用于批评某人对某事不了解、不愿了解，或为其见识浅薄开脱/求情。",
+  "categories": [
+    {
+      "title": "无知：缺乏认知/见识",
+      "structure": "spew ignorance / forgive one's ignorance",
+      "note": "既可用于指责对方散播无知言论，也可用于请求他人原谅某人的无知。",
+      "examples": [
+        {"en": "spewing ignorance!", "zh": "到处散播你的无知"},
+        {"en": "or ignorance.", "zh": "还是无知"},
+        {"en": "Gavin, forgive his ignorance.", "zh": "盖文 请原谅他的无知"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "spew ignorance", "meaning": "大放厥词/散播无知言论"},
+    {"phrase": "forgive one's ignorance", "meaning": "原谅某人的无知/见识浅薄"}
+  ],
+  "sample_note": "语料共命中3条，均为泛指'无知'这一核心义项，样本量较小，未见其他用法分支。"
+}

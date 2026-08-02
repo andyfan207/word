@@ -1,0 +1,73 @@
+{
+  "word": "words",
+  "grammar": {
+    "countability": "可数。单数word指一个具体的词汇单位，或\"简短的一句话/一次承诺\"（a word, my word）；复数words多指某人说出的话语/言辞（his words）或多个词。",
+    "note": "语料中未见word的不可数用法；单复数在语义上有明显分工——word(单)常指语言学意义上的\"词\"，words(复)常指\"话语内容\"。"
+  },
+  "core_meaning": "word的本源含义是语言中最基本的意义单位——\"词\"；由此向外延伸出三个方向：一是具体词汇本身（the word \"X\"），二是说出口的话语/言辞的统称（his words），三是抽象出的消息/承诺（get word, have my word）。",
+  "categories": [
+    {
+      "title": "词汇（语言学基本单位）",
+      "structure": "the word \"X\" / a word / one word",
+      "note": "指具体某一个词，讨论其含义、是否存在、是否使用等，多为单数。",
+      "examples": [
+        {"en": "She used the word \"obsessed\", Dinesh.", "zh": "她说我\"死缠烂打\" 迪尼希"},
+        {"en": "We don't have a word for it. They do.", "zh": "英语里没有相应的单词 但他们语言里有"},
+        {"en": "Neighborly? First of all, that's not a word.", "zh": "邻里关系 首先 这种词根本不存在"},
+        {"en": "Well, the word \"Signature\" has a handwritten feel to it.", "zh": "\"招牌\"这个词有手写的感觉"}
+      ]
+    },
+    {
+      "title": "话语/说过的话",
+      "structure": "sb's words / exact words / a word (with sb) / a few words",
+      "note": "指某人具体说出的内容或简短的交谈，常用复数words表原话，用a word/a few words表\"说句话/几句话\"。",
+      "examples": [
+        {"en": "Ron, can I have a word please?", "zh": "罗恩 我能私下跟你说句话吗"},
+        {"en": "Wait. Did he say that? Those were his exact words?", "zh": "等下 他是那么说的 那是他的原话"},
+        {"en": "Also, I'm gonna be asking you to say a few words.", "zh": "另外 我还要请你再说几句话"},
+        {"en": "Whoa. Strong words. Wow.", "zh": "哇 说得好狠 哇"}
+      ]
+    },
+    {
+      "title": "消息/传闻",
+      "structure": "get/hear/leave word",
+      "note": "word作不可数的\"消息\"讲，指听到或留下的口信。",
+      "examples": [
+        {"en": "I got word that you called.", "zh": "我听说你打电话了"},
+        {"en": "Any word from our mole at Pied Piper?", "zh": "我们在魔笛手的间谍有什么消息吗"},
+        {"en": "He said to tell you that Phillip McCrevis left word.", "zh": "他让我告诉你菲利普·麦维斯有话说"},
+        {"en": "'Cause you don't want bad word of mouth", "zh": "因为你不想听别人的坏话"}
+      ]
+    },
+    {
+      "title": "承诺/保证",
+      "structure": "have/give sb my word",
+      "note": "word引申为\"说出的、可信赖的话\"，即承诺。",
+      "examples": [
+        {"en": "And you have my word that if it fails to be", "zh": "我向你们保证"},
+        {"en": "- Really? - You have my word,", "zh": "-真的吗 -我保证"}
+      ]
+    },
+    {
+      "title": "固定短语",
+      "note": "语料中出现的与word相关的习语，含义已从字面\"词\"进一步抽象。",
+      "examples": [
+        {"phrase": "in other words", "en": "So, in other words, we have the right", "zh": "换句话说 我们有权"},
+        {"phrase": "word to the wise", "en": "Oh, uh, word to the wise:", "zh": "偷偷告诉你"},
+        {"phrase": "word for word", "en": "That's word for word what's in Gavin's pledge.", "zh": "这跟盖文宣誓书里的一字不差"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a word (with sb)", "meaning": "和某人说句话/私下聊聊"},
+    {"phrase": "in other words", "meaning": "换句话说"},
+    {"phrase": "word to the wise", "meaning": "善意的提醒/忠告"},
+    {"phrase": "word for word", "meaning": "逐字逐句，一字不差"},
+    {"phrase": "word of mouth", "meaning": "口碑"},
+    {"phrase": "have/give sb one's word", "meaning": "向某人保证"},
+    {"phrase": "get/hear word (that...)", "meaning": "听说/得到消息"},
+    {"phrase": "leave word", "meaning": "留话/留言"},
+    {"phrase": "sb's (exact) words", "meaning": "某人的原话"}
+  ],
+  "sample_note": "words及其词形（word/worded/wording/words）共命中81条，样本量充足。其中\"a harshly worded cease-and-desist letter\"（worded）为动词word（措辞）的分词作形容词用法，已排除，未计入分类示例。此外\"Words with Friends\"为游戏专有名词，未纳入分类示例。分类基于语义：单数word多指\"词汇单位\"，复数words多指\"话语/言辞\"。"
+}

@@ -1,0 +1,46 @@
+{
+  "word": "verification",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中2条例句均作不可数抽象名词，指\"核实/验证\"这一行为或过程本身，不加冠词、不用复数，可作介词宾语（for verification）或用作复合名词的修饰成分（verification systems）。"
+  },
+  "core_meaning": "verification 本源指\"核实、确认某事属实\"这一动作，由动词 verify 名词化而来，强调通过检验手段确证真实性或准确性。",
+  "categories": [
+    {
+      "title": "核实/确认（行为本身）",
+      "structure": "for verification",
+      "examples": [
+        {
+          "en": "Why don't we run a Weissman test for verification,",
+          "zh": "不如我们直接做个维斯曼测试来确认下"
+        }
+      ]
+    },
+    {
+      "title": "复合名词：验证系统",
+      "structure": "verification systems",
+      "note": "verification 作定语修饰名词，构成\"用于验证的系统\"这一技术/金融语境固定搭配。",
+      "examples": [
+        {
+          "en": "Credit card verification systems, Snapchat.",
+          "zh": "信用卡验证系统 阅后即焚软件"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "for verification",
+      "meaning": "用于核实/验证"
+    },
+    {
+      "phrase": "verification system",
+      "meaning": "验证系统"
+    },
+    {
+      "phrase": "credit card verification",
+      "meaning": "信用卡验证"
+    }
+  ],
+  "sample_note": "该词在语料中仅命中2条例句，样本量很小，classifications仅基于这2条实际例句，未扩展编造其他义项（如 identity verification 身份验证、email verification 邮箱验证等常见搭配语料中未出现）。"
+}

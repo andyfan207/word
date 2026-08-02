@@ -1,0 +1,27 @@
+{
+  "word": "middle ground",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一1条命中中 middle ground 前接不定冠词（a middle ground），提示可数用法，但样本过少无法确认其他冠词/复数用法。"
+  },
+  "core_meaning": "middle ground 指双方立场之间可以互相妥协、都能接受的\"中间地带/折中方案\"。",
+  "categories": [
+    {
+      "title": "折中方案/权宜之计",
+      "structure": "a middle ground",
+      "examples": [
+        {
+          "en": "But there's gotta be like a middle ground here.",
+          "zh": "但肯定有权宜之计"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "find/reach a middle ground",
+      "meaning": "找到/达成折中方案"
+    }
+  ],
+  "sample_note": "该短语通过 grep 在语料原文中精确检索\"middle ground\"，全季仅命中1条（S05E06），已通读全部命中结果，未编造额外例句，样本极低，不构成对该短语完整用法的总结。"
+}

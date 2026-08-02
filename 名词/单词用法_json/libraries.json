@@ -1,0 +1,47 @@
+{
+  "word": "libraries",
+  "grammar": {
+    "countability": "可数（a library / libraries）",
+    "note": "语料中11条例句均为可数用法，单数 library、复数 libraries 均有出现。"
+  },
+  "core_meaning": "library 本义指收藏书籍供人查阅借阅的\"图书馆\"这一场所；由此引申到计算机领域，指封装好、可供程序调用复用的代码/资源集合，即\"函数库/代码库\"。",
+  "categories": [
+    {
+      "title": "软件代码库/函数库",
+      "structure": "the ... library / libraries",
+      "note": "语料中最常见的义项，指编程领域可复用的代码模块，如压缩/解压缩库、差分库等。",
+      "examples": [
+        {"en": "and decompiled the compression library...", "zh": "反编译了压缩库"},
+        {"en": "ref code into a production-quality library.", "zh": "参考代码转为成品标准函数库"},
+        {"en": "So I added a differencing library", "zh": "所以我加了个差分库"},
+        {"en": "I had to add Pied Piper libraries to the firmware.", "zh": "我把魔笛手的函数库加到冰箱固件里了"}
+      ]
+    },
+    {
+      "title": "媒体/数据资源库",
+      "structure": "video library / entire library",
+      "note": "指存储大量媒体文件（如视频）的资源集合，用法上与代码库类似，均强调\"可检索/可调用的集合\"这一抽象含义。",
+      "examples": [
+        {"en": "the same video library to compress.", "zh": "相同的视频资料用于压缩"},
+        {"en": "one-third of Intersite's entire library.", "zh": "'色界'三分之一的视频数据"}
+      ]
+    },
+    {
+      "title": "实体图书馆（建筑/场所）",
+      "structure": "the library / library duty",
+      "note": "唯一两条实体图书馆场所的例句，均出现在同一集（S04E09）。",
+      "examples": [
+        {"en": "There's a computer in the library", "zh": "图书馆里有台电脑"},
+        {"en": "I think if I can pull library duty, I'll be able to sneak on", "zh": "我如果能去图书馆值班 就能偷用电脑"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "compression / decompression library", "meaning": "压缩/解压缩库"},
+    {"phrase": "production-quality library", "meaning": "成品级/生产级函数库"},
+    {"phrase": "video library", "meaning": "视频资源库"},
+    {"phrase": "scale and deploy a library", "meaning": "扩展并部署一个库"},
+    {"phrase": "pull library duty", "meaning": "值图书馆班"}
+  ],
+  "sample_note": "样本量偏小（11条），实体图书馆义项仅2条例证，判断范围有限。"
+}

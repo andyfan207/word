@@ -1,0 +1,40 @@
+{
+  "word": "management",
+  "grammar": {
+    "countability": "不可数",
+    "note": "不可数名词，语料10条命中全部不加冠词或加 the/this 泛指，未见复数 managements 或 a management 的用法。既可指\"管理\"这一行为/方式（this form of management），也可作集合名词整体指\"管理层/管理人员\"（senior management、upper management）。"
+  },
+  "core_meaning": "management 本源指对人员、事务或组织的管理、经营行为，也可作集合名词代指行使管理职能的那群人（管理层）。",
+  "categories": [
+    {
+      "title": "抽象的管理行为/方式",
+      "structure": "a form of management / anger management / proper management",
+      "examples": [
+        {"en": "Because Gavin believes in this Japanese form of management", "zh": "因为盖文认为在他的日式管理模式下"},
+        {"en": "Well, Richard, personal management", "zh": "理查德 个人管理"},
+        {"en": "I could teach them some anger management techniques", "zh": "我可以教他们一些我在社会服务机构"},
+        {"en": "I do believe with proper management...", "zh": "我相信有了合理的管理方式..."}
+      ]
+    },
+    {
+      "title": "集合名词，指管理层/管理人员",
+      "structure": "senior/upper/middle management",
+      "examples": [
+        {"en": "It's sort of for management only.", "zh": "会议只限管理人员参与"},
+        {"en": "You're both senior management now.", "zh": "你们两个现在都是高级管理层了"},
+        {"en": "Now if it's alright with upper management,", "zh": "现在如果领导同意"},
+        {"en": "about upper level management stuff.", "zh": "管理层的上级决定"},
+        {"en": "\"Placaters of middle management.\"", "zh": "专职讨好中层管理人员"},
+        {"en": "for employees to give feedback on senior management.", "zh": "让员工给高级管理层提供反馈的系统"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "senior management", "meaning": "高级管理层"},
+    {"phrase": "upper management", "meaning": "上级管理层/领导层"},
+    {"phrase": "middle management", "meaning": "中层管理人员"},
+    {"phrase": "anger management", "meaning": "愤怒/情绪管理"},
+    {"phrase": "proper management", "meaning": "合理的管理方式"}
+  ],
+  "sample_note": null
+}

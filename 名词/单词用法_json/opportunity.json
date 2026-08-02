@@ -1,0 +1,53 @@
+{
+  "word": "opportunity",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "多数情况下作可数名词，可加不定冠词或复数（an opportunity / opportunities）；但语料中也出现少数不带冠词的用法（如 have opportunity），把机会当作一种笼统的、量化的资源来谈，接近不可数用法。"
+  },
+  "core_meaning": "本义指有利于做某事的时机或条件，强调“可以采取行动的窗口”；由具体的“某次机会”可以引申到商业/投资语境中的“商机”，也可在清单式罗列（如SWOT分析）中作为抽象类别名词使用。",
+  "categories": [
+    {
+      "title": "获得/错失某次机会",
+      "structure": "have/get/give/miss/present + (the/an) opportunity (to do sth)",
+      "note": "最常见的用法，强调具体某一次可以做某事的机会，常与to不定式连用。",
+      "examples": [
+        {"en": "I'm really grateful for the opportunity.", "zh": "我非常感激你们给我这次机会"},
+        {"en": "you know, it just seems like a missed opportunity.", "zh": "感觉像错失了良机"},
+        {"en": "the opportunity to take me off the market.", "zh": "把我招入麾下"},
+        {"en": "miss this once-in-a-lifetime opportunity to--", "zh": "错过这个一生只有一次的机会"}
+      ]
+    },
+    {
+      "title": "商业/投资机会",
+      "structure": "business/investment opportunity",
+      "note": "特指商业语境下的机遇，常与invest、business等词搭配。",
+      "examples": [
+        {"en": "we could blow the business opportunity of a lifetime!", "zh": "我们就要错失这个百年不遇的机会了"},
+        {"en": "This is a business opportunity.", "zh": "真的有商机"},
+        {"en": "Well, you had plenty of opportunity to invest.", "zh": "你曾经有过很多投资机会"},
+        {"en": "But hypothetically, this also presents an opportunity.", "zh": "但假设一下 这里面也蕴藏着机遇"}
+      ]
+    },
+    {
+      "title": "清单/分类式罗列中的“机会”",
+      "structure": "Opportunities: ...（作为列表条目或SWOT分析类别）",
+      "note": "作为SWOT分析（优势/劣势/机会/威胁）中的专有类别词，或个人玩笑式列出的“机会清单”条目，本质仍是“机会”这一核心含义，只是出现在结构化列表中。",
+      "examples": [
+        {"en": "\"Weaknesses,\" \"Opportunities,\" And \"Threats.\"", "zh": "\"劣势\" \"机会\"和\"威胁\""},
+        {"en": "\"Opportunities: fuck Gina\"?", "zh": "\"机会 能上吉娜\""},
+        {"en": "\"Opportunities: urinate on Blaine's grave\"?", "zh": "\"机会 在布莱恩的坟墓上撒尿\""}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "business opportunity", "meaning": "商业机会/商机"},
+    {"phrase": "missed opportunity", "meaning": "错失的良机"},
+    {"phrase": "once-in-a-lifetime opportunity", "meaning": "千载难逢的机会"},
+    {"phrase": "grateful for the opportunity", "meaning": "感激这次机会"},
+    {"phrase": "present an opportunity", "meaning": "带来/蕴藏机会"},
+    {"phrase": "given the opportunity", "meaning": "被赋予机会"},
+    {"phrase": "opportunity to do sth", "meaning": "做某事的机会"},
+    {"phrase": "plenty of opportunity", "meaning": "很多机会"}
+  ],
+  "sample_note": null
+}

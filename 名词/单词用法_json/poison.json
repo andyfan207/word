@@ -1,0 +1,27 @@
+{
+  "word": "poison",
+  "grammar": {
+    "countability": "不可数（作复合词修饰语时视同不可数物质名词）",
+    "note": "poison 作物质名词表示“毒药/毒物”本身时不可数，语料中未见独立的 a poison/poisons 形式；另有2条 poisoned 是动词/过去分词形式（下毒、被下毒的食物），已排除不计入本表。"
+  },
+  "core_meaning": "poison 本源指能致人伤害或死亡的有毒物质（毒药/毒物），由具体的有毒物质引申出“极其令人反感、有害的事物”这一比喻义。",
+  "categories": [
+    {
+      "title": "比喻义：极糟糕/令人反感的事物",
+      "structure": "is... poison",
+      "note": "以谓语名词形式出现，表示某物“糟糕透顶、让人反感”，是从“毒药”引申出的比喻用法。",
+      "examples": [
+        {"en": "but unfortunately, that chain is... Poison.", "zh": "不过说句难听的 那金链子简直辣眼"}
+      ]
+    },
+    {
+      "title": "复合词：毒药丸/毒物制品",
+      "structure": "poison pills",
+      "note": "poison 作定语修饰 pills，指含毒的药丸/食物。",
+      "examples": [
+        {"en": "But he put poison pills in chicken meat", "zh": "但他在鸡肉里放毒药片"}
+      ]
+    }
+  ],
+  "sample_note": "脚本按词形自动展开共命中4条，其中2条（poisoned people、poisoned food）是动词 poison 的过去式/过去分词用法，已排除；实际作名词的用法仅剩2条，样本极少，且均非“毒药”本义的直接独立使用（一为比喻义谓语，一为复合词修饰语），未见 a poison/poisons 等典型可数用法。"
+}

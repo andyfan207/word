@@ -1,0 +1,20 @@
+{
+  "word": "steak",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一例句为谐音双关店名 \"Mis-steak House\"，非常规造句，无法据此判断 steak 在普通语境下作可数（a steak/steaks，指一份/多份牛排）还是不可数（作食材整体）使用。"
+  },
+  "core_meaning": "牛排，指切成厚片、经煎烤等方式烹饪的肉块（多指牛肉）。",
+  "categories": [
+    {
+      "title": "牛排（本义，谐音双关店名）",
+      "structure": "Mis-steak House (= Mistake + Steak House)",
+      "note": "剧中虚构餐馆名的文字游戏：把 mistake（错误）拆成 Mis-steak，暗示这是一家牛排馆（steak house），同时玩了\"这是个错误\"的双关。",
+      "examples": [
+        {"en": "A \"Mis-steak\" House!", "zh": "虫排馆"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中仅命中1条例句（已核实非误标注），且为谐音双关用法而非常规造句，样本量极小，无法覆盖 steak 的常规搭配或可数情形，未编造额外例句或搭配。"
+}

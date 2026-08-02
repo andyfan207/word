@@ -1,0 +1,62 @@
+{
+  "word": "class",
+  "grammar": {
+    "countability": "可数为主",
+    "note": "作\"课程/课时\"义时可数(a class/classes)；作\"社会阶层\"义或\"档次/等级\"义时常与the连用或作定语修饰，不加复数、也不加不定冠词（the middle class, world-class, first class/business class）。"
+  },
+  "core_meaning": "class 本源指按某种标准划分出的一类/一群，具体可指学校的\"课程/课时\"、社会经济地位的\"阶层\"、事物的\"档次/等级\"，或同一届/同一批人的\"班级/届别\"。",
+  "categories": [
+    {
+      "title": "课程/课（学校教学的一节课或一门课）",
+      "structure": "a class / classes / class time",
+      "examples": [
+        {"en": "Three more classes, and I get my boat license.", "zh": "再上三节课 我就能拿到驾船执照"},
+        {"en": "Oh, really? How many classes does it take?", "zh": "真的吗 总共要上几节课"},
+        {"en": "I'd bail on spin class any day for you, Richie.", "zh": "我随时可以为你逃掉动感单车课 理奇"},
+        {"en": "Pretty solid \"C's\" in all of your CS classes.", "zh": "所有计算机课成绩都是C"},
+        {"en": "Gonna be late for class.", "zh": "上课要迟到了"},
+        {"en": "We're gonna be fucking cutting class and crushing ass.", "zh": "我们所向披靡 宇宙无敌"},
+        {"en": "to talk to our computer ed class today.", "zh": "今天要来我们的计算机课上讲话"},
+        {"en": "Not my class, but another...", "zh": "不是在我的课堂上 但别的"}
+      ]
+    },
+    {
+      "title": "社会阶层",
+      "structure": "the (middle) class",
+      "examples": [
+        {"en": "and the middle class", "zh": "一个昂贵而残忍的笑话"}
+      ]
+    },
+    {
+      "title": "档次/等级（形容词性用法：世界级、头等舱/商务舱等）",
+      "structure": "world class / first class / business class",
+      "note": "多作定语修饰另一名词，表示水准/等级，而非直接充当句子主宾语",
+      "examples": [
+        {"phrase": "world class/world-class", "en": "You have world class showman standing right in front of you", "zh": "现在有个世界一流的演讲者就站在你面前"},
+        {"phrase": "world-class", "en": "These are world-class puns! Now I got nothing!", "zh": "这可是世界一流的双关语 现在啥都没有了"},
+        {"phrase": "world-class", "en": "he is a world-class COO", "zh": "他是世界顶级的首席运营官"},
+        {"phrase": "business class", "en": "Business class? Premium economy.", "zh": "商务舱吗 豪华经济舱"},
+        {"phrase": "first class", "en": "So you gave me up to simplify your first class air travel?", "zh": "你们把我送走就为了让飞机头等舱出行更顺利"},
+        {"phrase": "first class", "en": "And what are you doing in first class?", "zh": "而且你怎么坐在头等舱"}
+      ]
+    },
+    {
+      "title": "同届/同批人（低频）",
+      "examples": [
+        {"phrase": "Class of [year]", "en": "Here I am. Class of '06.", "zh": "这里呢 06 届的"},
+        {"phrase": "class clown", "en": "I'm like the class clown already.", "zh": "这么快就成全班搞笑能手了"},
+        {"phrase": "pledge class", "en": "in front of the whole pledge class.", "zh": "打飞机是很尴尬"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "middle class", "meaning": "中产阶级"},
+    {"phrase": "world-class", "meaning": "世界顶级的"},
+    {"phrase": "first class / business class", "meaning": "头等舱/商务舱"},
+    {"phrase": "cutting class", "meaning": "逃课"},
+    {"phrase": "class clown", "meaning": "班里的开心果/小丑"},
+    {"phrase": "pledge class", "meaning": "（兄弟会/姐妹会）新成员批次"},
+    {"phrase": "Class of [year]", "meaning": "XX届毕业生"}
+  ],
+  "sample_note": "共命中31条。部分字幕行的中文翻译与对应英文行疑似存在轴对齐误差（如\"and the middle class\"对应中文明显不匹配、\"pledge class\"一句译文也对不上），按提取结果原样保留，未做修改。\"world-class/first class/business class\"等定语修饰用法与作\"课程\"义的class同属一个词条下的引申义，故单独归类呈现。"
+}

@@ -1,0 +1,24 @@
+{
+  "word": "enthusiasm",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中两例均无冠词、无复数形式（fake enthusiasm / their enthusiasm），符合 enthusiasm 作抽象情感名词时通常不可数的常规用法。"
+  },
+  "core_meaning": "热情、热忱，指对某事物表现出的积极、兴奋的情绪状态。",
+  "categories": [
+    {
+      "title": "表达对某事/某人的热情态度",
+      "structure": "fake/show/have enthusiasm；sb's enthusiasm",
+      "note": "作不可数抽象名词，前面常搭配 fake（假装）或物主代词来描述这种情绪本身。",
+      "examples": [
+        {"en": "You can't fake enthusiasm like that.", "zh": "你不可能装得出那种热情"},
+        {"en": "If their enthusiasm is anything to go by,", "zh": "从他们的热情来看"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "fake enthusiasm", "meaning": "假装出的热情"},
+    {"phrase": "if sb's enthusiasm is anything to go by", "meaning": "如果……的热情程度可以作为参考的话"}
+  ],
+  "sample_note": "语料仅命中2条，样本量极低，分类和搭配均基于这2条例句直接归纳，未做扩展推断。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "plotting",
+  "grammar": {
+    "countability": "不可数（\"密谋\"义，动名词作名词）/ 可数（\"地块\"义，来自同源词plot）",
+    "note": "\"interrupting your plotting\" 中 plotting 是动名词作名词，前面不加冠词，属不可数用法；语料中另有2条因词形展开被一并收录的 \"a plot of land\"，此义项下 plot 是普通可数名词（a plot / plots）。两者虽同源但语义完全不同，需分开看待。"
+  },
+  "core_meaning": "该词是动词 plot（策划、密谋）的动名词形式，作名词时表示\"密谋、策划\"这一行为本身；脚本按词形展开一并收录了同源词 plot 的另一独立义项——\"（一块）地\"，二者核心含义并不相通，仅共享词根。",
+  "categories": [
+    {
+      "title": "密谋、策划（动名词作名词）",
+      "structure": "sb's plotting / interrupt sb's plotting",
+      "note": "指策划阴谋或密谋的行为过程本身，常搭配interrupt等动词，不加冠词、不用复数。",
+      "examples": [
+        {"en": "I hope I'm not interrupting your plotting,", "zh": "希望我没有打扰你们密谋大事"}
+      ]
+    },
+    {
+      "title": "地块、一块地（与\"密谋\"义无关，同源词plot）",
+      "structure": "a plot of land",
+      "note": "此义项与\"plotting/密谋\"完全不同，仅因脚本词形展开（plot作plotting的词根）被一并收录，供参考。",
+      "examples": [
+        {"en": "on a plot of land so far out even Nevada barely wants it.", "zh": "在一片连内华达州都不稀罕的远离人烟的荒芜地界"},
+        {"en": "Three days of partying, sucking, and fucking on a plot of land", "zh": "连续三天派对舔操不停"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sb's plotting", "meaning": "某人的密谋/策划（行为本身）"},
+    {"phrase": "a plot of land", "meaning": "一块地（与\"密谋\"义无关的同源词组合）"}
+  ],
+  "sample_note": "命中仅3条，且其中\"plotting\"（密谋义）真正对应的例句只有1条，另外2条实为\"plot of land\"（地块义），因脚本按词根展开被一并收录，二者语义无关；样本量对\"plotting\"本身而言极度不足，'the plotting of the story'一类纯名词用法在语料中未出现，分类结论仅供参考。"
+}

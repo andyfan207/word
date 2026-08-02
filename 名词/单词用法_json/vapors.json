@@ -1,0 +1,22 @@
+{
+  "word": "vapors",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料唯一例句以复数 vapors 出现，句子被截断（\"vapors of...\"），无法判断其常规单复数搭配习惯及可数性。"
+  },
+  "core_meaning": "vapor 本义指水汽、雾气等气态物质。语料唯一例句出现在一段刻意模仿古英语/宗教仪式腔调的恶搞台词（撒旦崇拜仪式场景）中，\"vapors of...\"大致指某种气味或烟雾弥漫，但句子未说完，具体所指对象不明。",
+  "categories": [
+    {
+      "title": "气态物质/烟雾（古语仪式腔调用法）",
+      "structure": "vapors of...",
+      "note": "出现在恶搞的撒旦崇拜仪式台词中，刻意使用古雅措辞。句子被截断，仅能确认字面指\"雾气/烟雾\"含义；旧式英语中 the vapors 也可指情绪低落/眩晕，但语料未出现该用法，不做臆测。",
+      "examples": [
+        {"en": "the fragrances which abound therein, vapors of...", "zh": "其中香气满溢 潮气..."}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "vapors of...", "meaning": "（某物弥漫的）烟雾/气味，古语仪式腔调用法"}
+  ],
+  "sample_note": "语料仅命中1条例句，且句子被截断、语境为戏仿古语仪式台词，代表性极低，不能反映 vapor(s) 的常规日常用法，未编造额外例句凑数。"
+}

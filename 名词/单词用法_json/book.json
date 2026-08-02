@@ -1,0 +1,55 @@
+{
+  "word": "book",
+  "grammar": {
+    "countability": "可数",
+    "note": "多数情况下作可数名词，单数 a/the/my book 均可见；表示'账目/财务记录'这一引申义时，语料中固定以复数 books 出现（our books），未见对应单数用法。"
+  },
+  "core_meaning": "book 作名词本义指装订成册、供阅读的书籍/著作；由此引申出'（复数）账目、财务记录'（books）、'依某人之见'（in one's book）、'借鉴某人做法'（take a page from one's book）等固定搭配，以及 code book（密码本）、menu book（菜单本）等复合词。语料中另有 book/booked 作动词'预订'的用法（如 booked the Geek Squad、it's booked），均已排除，只保留名词用法。",
+  "categories": [
+    {
+      "title": "字面意义：书籍/著作",
+      "structure": "a/the/my book",
+      "note": "语料中最主要的用法，多次出现在角色出版回忆录/自传的情节中。",
+      "examples": [
+        {"en": "The history of humanity is a book written in blood.", "zh": "人类的历史就是一部血泪史"},
+        {"en": "This book will send shockwaves throughout the Valley.", "zh": "这本书将震撼全硅谷"},
+        {"en": "My book is a fucking disaster.", "zh": "我这书出得也太糟糕了"},
+        {"en": "I'll just write the book myself, okay?", "zh": "我自己来写好了"}
+      ]
+    },
+    {
+      "title": "引申义：账目/财务记录（固定复数）",
+      "structure": "the books",
+      "note": "只以复数 books 出现，指公司的财务账目/账本，与'一本书'的单数义完全不同。",
+      "examples": [
+        {"en": "Richard, the accountants finally agreed to release our books.", "zh": "理查德 会计刚公开了账目"}
+      ]
+    },
+    {
+      "title": "固定搭配：习语",
+      "structure": "in one's book / take a page from sb's book",
+      "note": "两个以 book 构成的常见习语：in one's book 表示'依某人之见'；take a page from sb's book 表示'借鉴/效仿某人的做法'。",
+      "examples": [
+        {"en": "At least, not in my book.", "zh": "反正在我这不一样", "phrase": "in my book"},
+        {"en": "We could all take a page from his book.", "zh": "我们都可以向他学习一下", "phrase": "take a page from his book"}
+      ]
+    },
+    {
+      "title": "复合词：专用名册",
+      "structure": "code book / menu book",
+      "note": "book 与其他名词组合，指特定用途的册子。",
+      "examples": [
+        {"en": "I mean, this is how you're gonna build the code book?", "zh": "你们真的要这么建密码本吗", "phrase": "code book"},
+        {"en": "Can you bring the menu book in here, please?", "zh": "你能把菜单集拿来吗", "phrase": "menu book"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "release the books", "meaning": "公开/公布财务账目"},
+    {"phrase": "in my book", "meaning": "依我看，在我看来"},
+    {"phrase": "take a page from sb's book", "meaning": "借鉴/效仿某人的做法"},
+    {"phrase": "code book", "meaning": "密码本"},
+    {"phrase": "menu book", "meaning": "菜单本/菜单集"}
+  ],
+  "sample_note": "共命中20条例句，其中2条（booked the Geek Squad、it's booked）为动词'预订'用法，已排除；剩余18条中有2组为不同集数的近似重复句（'why isn't this book about tech?' 及关于 Publisher's Weekly 的提问各出现2次），已合并只取1条代表。"
+}

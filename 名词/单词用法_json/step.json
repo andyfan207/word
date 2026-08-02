@@ -1,0 +1,64 @@
+{
+  "word": "step",
+  "grammar": {
+    "countability": "可数",
+    "note": "step 无论是\"脚步/台阶\"还是\"步骤\"，作名词时都是可数名词（a step, steps, take steps, the first step）；作动词及其短语（step in/out/back/away/up/into）时不涉及可数性。"
+  },
+  "core_meaning": "step 本源指走路时迈出的\"一步\"或楼梯上的\"一级台阶\"，是具体的身体动作或物理台阶；由\"迈一步\"引申出动词短语（step in/out/back/up 等）表示位置移动、介入、退出或状态改变；又由\"一步一步\"抽象出\"做事的一个环节/步骤\"这一名词义（take steps, first step）。",
+  "categories": [
+    {
+      "title": "动词短语——step in/out/back/away/up/into（介入、退出、后退、走开、加把劲）",
+      "structure": "step in / step out / step back / step away / step up / step into",
+      "note": "语料中最高频的一类，多为字面上的位置移动，也常带比喻义（如 step in 表示出手相助、step up 表示提升表现）。",
+      "examples": [
+        {"en": "Bannerchek was gonna step in at the last minute", "zh": "班纳奇这么晚才加入我们"},
+        {"en": "If we're gonna get any traction, I need to step up my game.", "zh": "如果要想吸引投资 我得使出更有力的招数"},
+        {"en": "All right, well, look, I'm gonna step out. Okay.", "zh": "好的 听着 我现在出去"},
+        {"en": "Jared, can you step away from me?", "zh": "贾里德 你能离我远点吗"}
+      ]
+    },
+    {
+      "title": "名词——步骤/举措（做事的一个环节或采取的行动）",
+      "structure": "a step / steps / take steps (to do sth) / the first/next step",
+      "note": "抽象出的\"一步一步\"含义，常与 take 搭配表示\"采取措施\"，也可表示计划或研究中的具体环节。",
+      "examples": [
+        {"en": "So we've gone through all the research and all the steps.", "zh": "我们对此进行了详尽而周密的研究"},
+        {"en": "We can now take the necessary steps", "zh": "我们现在可以采取必要的措施"},
+        {"en": "Our first step will be to unionize the sex workers on the app.", "zh": "第一步是为该应用上的所有性工作者建立工会"},
+        {"en": "I could see every move I was going to make 12 steps ahead.", "zh": "我能清楚地看到未来要做的12 个步骤"}
+      ]
+    },
+    {
+      "title": "名词——脚步/台阶（字面的走路动作或楼梯阶级）",
+      "structure": "a step / steps",
+      "note": "最贴近本源的字面用法，指走路迈出的动作本身或楼梯的一级台阶。",
+      "examples": [
+        {"en": "I just tried to go down the stairs eight steps at a time.", "zh": "我下楼的时候想一步迈八级台阶"},
+        {"en": "It's like watching a child take its first steps.", "zh": "就像看小孩子第一次自己走路"},
+        {"en": "That's one small step for a man,", "zh": "这是我的一小步"}
+      ]
+    },
+    {
+      "title": "习语——step-by-step / stepping stone / every step of the way",
+      "note": "以\"一步一步\"为核心的固定表达，分别表示\"循序渐进的\"、比喻义\"垫脚石\"和\"一路上/自始至终\"。",
+      "examples": [
+        {"en": "a step-by-step guide to all of the nuances of your platform.", "zh": "都做出逐步递进指导"},
+        {"en": "are really stepping stones.", "zh": "都是前进路上的踏脚石"},
+        {"en": "We have fought every step of the way", "zh": "我们一路奋斗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "step in", "meaning": "介入，出手相助"},
+    {"phrase": "step up (one's game)", "meaning": "加把劲，提升表现"},
+    {"phrase": "step back / take a step back", "meaning": "后退；退一步（重新审视）"},
+    {"phrase": "step out", "meaning": "出去一下，暂时离开"},
+    {"phrase": "step away (from)", "meaning": "走开，离……远点"},
+    {"phrase": "take steps (to do sth)", "meaning": "采取措施"},
+    {"phrase": "step-by-step", "meaning": "循序渐进的，一步一步的"},
+    {"phrase": "stepping stone", "meaning": "垫脚石（比喻）"},
+    {"phrase": "baby steps", "meaning": "小步慢走，循序渐进"},
+    {"phrase": "every step of the way", "meaning": "一路上，自始至终"}
+  ],
+  "sample_note": "语料中另出现 step-mom（继母）一词，其中 step- 是表示非血亲关系的独立前缀，与\"脚步/步骤\"义的 step 并非同一语义来源，故未计入以上分类统计。"
+}

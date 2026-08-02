@@ -1,0 +1,47 @@
+{
+  "word": "opinion",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指某人的具体看法/观点时可数（an opinion / my opinion / some opinions），可加物主代词和不定冠词，也有复数形式（opinions）；但在“public opinion”（公众舆论）这一固定搭配中作不可数抽象名词，不加冠词。"
+  },
+  "core_meaning": "本义指一个人对某事物所持有的看法或判断，通常带有主观性、未必等同于事实；由“个人的看法”可以引申出“专业人士给出的判断”（如医生的意见）以及“群体共同持有的看法”（公众舆论）。",
+  "categories": [
+    {
+      "title": "个人的看法/观点",
+      "structure": "one's opinion (about/on sth)",
+      "note": "语料中最常见的用法，强调该看法归属于某个具体的人，常搭配物主代词或修饰语。",
+      "examples": [
+        {"en": "That's just one guy's opinion.", "zh": "这只是一个人的观点"},
+        {"en": "Look, Monica, I... I value your opinion,", "zh": "莫妮卡 我非常重视你的意见"},
+        {"en": "Richard, it is my firm opinion", "zh": "理查德 我相信"},
+        {"en": "when you offered your very unsolicited opinion.", "zh": "我却吼了你道歉"}
+      ]
+    },
+    {
+      "title": "专业/职业性意见",
+      "structure": "professional opinion",
+      "note": "以形容词修饰，强调该看法来自专业身份（如医生），仅1例，与普通个人看法用法在结构上相同，只是修饰语不同。",
+      "examples": [
+        {"en": "Can I give you my professional opinion, as your doctor?", "zh": "你想听听我作为你医生的专业意见吗"}
+      ]
+    },
+    {
+      "title": "公众舆论（固定搭配，不可数）",
+      "structure": "public opinion",
+      "note": "指社会大众整体的看法，不加冠词，语料中仅1例，属固定短语。",
+      "examples": [
+        {"en": "And we did, but I guess you just can't fight public opinion,", "zh": "我们成功了 但现在我们是赢不了民意的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "professional opinion", "meaning": "专业意见"},
+    {"phrase": "public opinion", "meaning": "公众舆论/民意"},
+    {"phrase": "value someone's opinion", "meaning": "重视某人的意见"},
+    {"phrase": "firm opinion", "meaning": "坚定的看法"},
+    {"phrase": "unsolicited opinion", "meaning": "未经征求就给出的意见"},
+    {"phrase": "change one's opinion", "meaning": "改变看法"},
+    {"phrase": "one guy's opinion", "meaning": "一家之言/个人看法"}
+  ],
+  "sample_note": "样本量偏小，仅10条命中，义项集中在“个人看法”，“专业意见”“公众舆论”各只有1例，比例仅供参考。"
+}

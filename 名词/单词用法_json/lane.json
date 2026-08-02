@@ -1,0 +1,39 @@
+{
+  "word": "lane",
+  "grammar": {
+    "countability": "可数",
+    "note": "字面义（车道）作可数名词，单数a/the lane，复数lanes；出现在习语'memory lane'和'pick a lane'中则固定不变化。"
+  },
+  "core_meaning": "狭长的通道，字面上指道路中划分出的一条行车道；也常用于习语中，引申表示'一条路径/一个方向'。",
+  "categories": [
+    {
+      "title": "字面义：车道",
+      "structure": "a/the ... lane",
+      "examples": [
+        {"en": "So I get to use the bike lane.", "zh": "那我就可以使用自行车道"}
+      ]
+    },
+    {
+      "title": "习语：walk down memory lane",
+      "structure": "(a) walk down memory lane",
+      "note": "字面'走过记忆的小路'，引申为回忆过去、追忆往事。",
+      "examples": [
+        {"en": "taking a little walk down memory lane--", "zh": "按照回忆追溯了一圈", "phrase": "walk down memory lane"}
+      ]
+    },
+    {
+      "title": "习语：pick a lane",
+      "structure": "pick a lane",
+      "note": "字面'选定一条车道'，引申为让人做出明确选择、别再摇摆不定/别脚踏两条船。",
+      "examples": [
+        {"en": "Pick a lane, Russ.", "zh": "一种面料不行吗 罗斯", "phrase": "pick a lane"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "bike lane", "meaning": "自行车道"},
+    {"phrase": "walk down memory lane", "meaning": "追忆往事、回忆过去"},
+    {"phrase": "pick a lane", "meaning": "做出明确选择，别再摇摆不定"}
+  ],
+  "sample_note": "样本量很小，仅3条例句，字面义和两个习语各占1例，结论仅供参考，不排除有未覆盖到的其他用法。"
+}

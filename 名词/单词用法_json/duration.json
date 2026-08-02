@@ -1,0 +1,22 @@
+{
+  "word": "duration",
+  "grammar": {
+    "countability": "样本不足未判定（语料中唯一例句为不可数用法：the (entire) duration）",
+    "note": "唯一命中例句中 duration 前加 the，表示\"（某段确定期间的）整个持续时长\"，属于不可数用法；语料未出现 durations 复数或其他可数用法，无法据此判断该词在剧中是否也有可数用法。"
+  },
+  "core_meaning": "duration 本源指某事物从开始到结束所持续、存在的时间长度，即\"持续期间\"这一段时间本身。",
+  "categories": [
+    {
+      "title": "持续期间/存续时长",
+      "structure": "the (entire) duration of + 名词",
+      "note": "指某事物存在或发生所跨越的整段时间。",
+      "examples": [
+        {"en": "that may not stick around for the entire duration of the company.", "zh": "可能并未亲身见证公司成立的伟大时刻"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for the (entire) duration of", "meaning": "在...存续的整个期间"}
+  ],
+  "sample_note": "语料库中仅命中1条例句，样本量极小，仅此一例不足以支撑完整的分类和搭配总结，结论仅供参考。"
+}

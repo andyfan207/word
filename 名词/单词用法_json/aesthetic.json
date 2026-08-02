@@ -1,0 +1,28 @@
+{
+  "word": "aesthetic",
+  "grammar": {
+    "countability": "样本不足未判定（唯一例句为单数可数用法 a similar aesthetic）",
+    "note": "全语料仅命中1条真正的名词用法（a similar aesthetic，可数，加了不定冠词），另1条命中中 aesthetic 实为形容词修饰 vocabulary（aesthetic vocabulary，审美的/美学的），不计入名词分类。样本过少，可数性判断仅供参考，不足以覆盖复数或不可数场景。"
+  },
+  "core_meaning": "aesthetic 作名词时指某人或某事物在视觉/风格上呈现出的整体审美取向或风格特征，即\"一种审美风格\"。",
+  "categories": [
+    {
+      "title": "审美风格/美学取向",
+      "structure": "a (shared/similar) aesthetic",
+      "note": "指某种整体呈现出的审美风格或品味取向",
+      "examples": [
+        {
+          "en": "always have shared a similar aesthetic.",
+          "zh": "审美眼光很接近啊"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "share a similar/shared aesthetic",
+      "meaning": "有相近/共同的审美风格"
+    }
+  ],
+  "sample_note": "aesthetic 在语料中绝大多数为形容词用法（如 aesthetic vocabulary/aesthetic choices 等，本次已逐条甄别排除），真正的名词用法全语料仅命中1条，样本极小，仅作参考，不代表该词名词义项的完整分布，未额外编造例句凑数。"
+}

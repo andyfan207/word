@@ -1,0 +1,39 @@
+{
+  "word": "workspace",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中3例均为单数形式（a/your/public workspace），未出现复数 workspaces，样本量小，无法验证复数用法情况。"
+  },
+  "core_meaning": "workspace 由 work（工作）+ space（空间）复合而成，本源指用于工作的物理场所或区域，既可以是一整片办公区域，也可以指个人的工位/桌面空间。",
+  "categories": [
+    {
+      "title": "工作场所/工作区域（物理空间）",
+      "structure": "a/your/public workspace",
+      "examples": [
+        {
+          "en": "about yay-high, around your workspace.",
+          "zh": "大概这么高 环绕在你们工作区周围"
+        },
+        {
+          "en": "you upscale your workspace to help with recruiting.",
+          "zh": "改善办公场所 方便招人"
+        },
+        {
+          "en": "In a public workspace, in the state of California, no less.",
+          "zh": "竟然在加州的公共工作区域抽烟"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "upscale your workspace",
+      "meaning": "改善/升级你的办公场所"
+    },
+    {
+      "phrase": "public workspace",
+      "meaning": "公共工作区域"
+    }
+  ],
+  "sample_note": "语料中仅命中3条，且全部为同一义项（物理工作场所），未见其他引申用法，样本量小，分类仅供参考。"
+}

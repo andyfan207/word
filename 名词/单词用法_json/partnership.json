@@ -1,0 +1,48 @@
+{
+  "word": "partnership",
+  "grammar": {
+    "countability": "可数",
+    "note": "partnership在语料中作可数名词使用：单数可加不定冠词（a partnership）、定语修饰（general partnership / domestic partnership），复数形式partnerships指多个合作关系。固定短语in partnership with（与...合作）中不加冠词，是习语化用法，不代表该词本身不可数。"
+  },
+  "core_meaning": "partnership本义指两方或多方为共同目的而建立的\"合作关系\"，既可以是抽象的商业合作意向（offer/announce a partnership），也可以指有法律地位的具体合伙企业形式（general partnership）或伴侣关系（domestic partnership）。",
+  "categories": [
+    {
+      "title": "商业合作关系",
+      "structure": "in partnership with / offer, announce, negotiate a partnership",
+      "note": "语料中最高频的用法，指公司或个人之间达成的合作意向或合作行为，出现在多个商业谈判、公关场景中。",
+      "examples": [
+        {"en": "Nucleus, in partnership with Dana White", "zh": "'纽核力'将与达纳·怀特[终极格斗"},
+        {"en": "And that's what every successful partnership is about.", "zh": "每个成功的合作关系都是如此"},
+        {"en": "I came here to offer you a partnership", "zh": "我来是想跟你们合作"},
+        {"en": "who just announced a partnership with guess who?", "zh": "猜猜刚宣布要和谁合作"}
+      ]
+    },
+    {
+      "title": "法律实体：普通合伙企业",
+      "structure": "a general partnership",
+      "note": "剧中反复出现的法律术语，指未注册为公司、责任由合伙人共同承担的\"普通合伙\"企业形式，是Pied Piper早期公司结构的一个重要情节点。",
+      "examples": [
+        {"en": "It's just a general partnership or something.", "zh": "更像一般合伙什么的"},
+        {"en": "You're a general partnership.", "zh": "你们只是一个普通合伙"},
+        {"en": "Mr. Bachmann, you structured Bachmanity as a general partnership.", "zh": "巴赫曼先生 你的巴赫头是个无限公司"},
+        {"en": "that the general partnership that you formed with Erlich", "zh": "你和埃利希达成的一般合伙人关系"}
+      ]
+    },
+    {
+      "title": "同居伴侣关系",
+      "structure": "domestic partnership",
+      "note": "法律术语，指经登记认可但非正式婚姻的同居伴侣关系；语料中仅1条命中，样本量很小。",
+      "examples": [
+        {"en": "or domestic partnership?", "zh": "或者同居伴侣的子女"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in partnership with", "meaning": "与...合作"},
+    {"phrase": "general partnership", "meaning": "普通合伙（企业）"},
+    {"phrase": "domestic partnership", "meaning": "同居伴侣关系（法律登记形式）"},
+    {"phrase": "partnership agreement", "meaning": "合伙协议"},
+    {"phrase": "negotiate/announce a partnership", "meaning": "洽谈/宣布一项合作"}
+  ],
+  "sample_note": "共命中14条例句，全部为名词用法，无需排除动词等干扰项；但\"domestic partnership\"和\"partnership agreement\"各仅1条命中，样本较小。"
+}

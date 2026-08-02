@@ -1,0 +1,24 @@
+{
+  "word": "argument",
+  "grammar": {
+    "countability": "可数",
+    "note": "两条语料例句均以\"this argument\"（指示代词+单数名词）出现，均为可数用法；语料未见复数arguments或不可数抽象用法（如\"beyond argument\"）。"
+  },
+  "core_meaning": "指双方各持己见、彼此辩驳的言语交锋，既可以是就某一问题摆事实讲道理的\"辩论\"，也可以是带情绪的\"争吵\"；核心都是围绕一个分歧点展开的言语对抗，具体是理性辩论还是情绪化争吵取决于语境。",
+  "categories": [
+    {
+      "title": "辩论/争论（就某事各执一词）",
+      "structure": "beat sb in this/an argument / have this argument",
+      "note": "语料两条例句分别对应\"辩论\"（就某议题据理力争）和\"争论/争吵\"（朋友间的口角）两种语气，但结构上都是及物动词+this argument，故归为一类。",
+      "examples": [
+        {"en": "My suggestions could actually help you beat me in this argument.", "zh": "我的建议反而能帮你们打败我"},
+        {"en": "I was watching my friends here have this argument.", "zh": "我听到我的朋友们一直在争论"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have an argument", "meaning": "发生争论/争吵"},
+    {"phrase": "beat sb in an argument", "meaning": "在辩论中说服/驳倒某人"}
+  ],
+  "sample_note": "语料中仅命中2条例句，样本量很小，未覆盖argument在英语中常见的\"论点、论据\"（如make an argument that...）等其他义项。"
+}

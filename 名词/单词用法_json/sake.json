@@ -1,0 +1,37 @@
+{
+  "word": "sake",
+  "grammar": {
+    "countability": "不可数，且几乎只出现在 \"for X's sake\" 这一固定结构中",
+    "note": "语料中9例全部是 \"for + 名词属格/物主代词 + sake\" 的固定搭配，未见独立使用或复数 sakes（口语中偶有 \"for goodness' sakes\"，本语料未出现）。"
+  },
+  "core_meaning": "本源含义是\"（某人/某事的）利益、缘故\"，几乎总是出现在固定结构 \"for the sake of X / for X's sake\" 里，表示\"为了X的缘故/利益\"；在口语感叹语中则脱离字面意义，变成加强语气的惯用语。",
+  "categories": [
+    {
+      "title": "感叹语气惯用语——表达不耐烦/愤怒",
+      "structure": "for fuck's/Christ's/God's sake",
+      "note": "与\"看在老天爷份上\"类似，实际意义已虚化，纯粹用来加强语气，多表达抱怨、无奈或愤怒。",
+      "examples": [
+        {"en": "Either that, or show some promise for fuck's sake.", "zh": "或者至少让我看到点希望"},
+        {"en": "Oh, for fuck's sake.", "zh": "真他妈的"},
+        {"en": "One of them has braces, for fuck's sake.", "zh": "上帝啊 其中一个还戴着牙套呢"},
+        {"en": "Jesus christ! Save some battery, for Christ's sake!", "zh": "神呐 省点电吧 我的天"},
+        {"en": "Oh, for fuck's sake!", "zh": "娘了个蛋蛋"}
+      ]
+    },
+    {
+      "title": "字面义——为了某人的利益/缘故",
+      "structure": "for someone's sake",
+      "note": "保留字面意思，表示\"为了某人着想/为了某人的好处\"。",
+      "examples": [
+        {"en": "but I'll endure for your sake.", "zh": "不过为了你我会尽量容忍的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for fuck's sake", "meaning": "（粗俗感叹语）真是的/看在老天份上"},
+    {"phrase": "for Christ's/God's sake", "meaning": "（感叹语）看在上帝份上"},
+    {"phrase": "for someone's sake", "meaning": "为了某人的缘故/利益"},
+    {"phrase": "for the sake of X", "meaning": "为了X的缘故"}
+  ],
+  "sample_note": "9条命中里8条是 \"for fuck's/Christ's sake\" 感叹语气用法，字面\"为了……的利益\"义仅1例，样本偏少且集中于粗口惯用语，未见 \"for the sake of\" 结构。"
+}

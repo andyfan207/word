@@ -1,0 +1,37 @@
+{
+  "word": "innovation",
+  "grammar": {
+    "countability": "不可数为主",
+    "note": "语料7条例句全部作不可数抽象名词使用（invest in innovation, spirit of innovation, fight for innovation, cradle of innovation），未加冠词或复数；专有名词化用法 Innovation Hall of Fame 中 Innovation 作定语，首字母大写，不涉及单复数问题。"
+  },
+  "core_meaning": "innovation 源自动词 innovate（革新、创新），核心含义是\"创造新事物/新方法\"这一抽象过程或成果，常与\"精神、投资、摇篮\"等词搭配，强调硅谷文化中对\"创新\"本身的推崇与标榜。",
+  "categories": [
+    {
+      "title": "抽象义：创新（作为精神/事业/投资对象）",
+      "structure": "the spirit of innovation / invest in innovation / fight for innovation",
+      "examples": [
+        {"en": "Silicon Valley is the cradle of innovation", "zh": "硅谷能成为创新的摇篮"},
+        {"en": "We're here to invest in innovation,", "zh": "我们是来投资创新科技的"},
+        {"en": "but this, the spirit of innovation--", "zh": "而是创新精神"},
+        {"en": "Stand up and fight for innovation,", "zh": "行动起来 为创新而战"}
+      ]
+    },
+    {
+      "title": "专有名词化：Innovation Hall of Fame（活动/称号名）",
+      "structure": "the Innovation Hall of Fame",
+      "note": "剧中虚构的一个荣誉称号/颁奖活动名，Innovation 在此作专有名词的一部分。",
+      "examples": [
+        {"en": "at this stupid Innovation Hall of Fame event tonight,", "zh": "会见到劳里·布里姆"},
+        {"en": "I'm in the Innovation Hall of Fame. Are they?", "zh": "创新名人堂里有我的大名 他们呢"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the cradle of innovation", "meaning": "创新的摇篮"},
+    {"phrase": "invest in innovation", "meaning": "投资创新"},
+    {"phrase": "the spirit of innovation", "meaning": "创新精神"},
+    {"phrase": "fight for innovation", "meaning": "为创新而战"},
+    {"phrase": "the Innovation Hall of Fame", "meaning": "（剧中虚构的）创新名人堂"}
+  ],
+  "sample_note": "样本量不大（共7条），但用法高度一致，均为不可数抽象名词，未见到分类之间的歧义，故直接照实收录。"
+}

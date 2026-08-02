@@ -1,0 +1,48 @@
+{
+  "word": "storage",
+  "grammar": {
+    "countability": "不可数",
+    "note": "storage在语料中始终以不可数名词形式出现（未见storages复数实例），常直接作定语修饰其他名词构成复合词(storage capacity/storage devices)，或被data/cloud等词修饰(data storage/cloud storage)；也可用于介词短语in storage表示'处于存放/收纳状态'。"
+  },
+  "core_meaning": "storage本义指'存放/储藏'这一动作或用于存放物品的空间/状态，核心是'把东西收纳起来以备日后使用'；语料中绝大多数用法已固化为科技语境下的复合名词，指代数据存储这一技术/服务领域(data storage/cloud storage)，少数例句保留其字面'仓储/存放中'的物理含义(in storage)。",
+  "categories": [
+    {
+      "title": "数据/云存储（科技语境复合名词）",
+      "structure": "data storage / cloud storage + N（storage capacity/costs/devices等）",
+      "note": "storage在此类用法中几乎总是作定语修饰后面的名词，或被data/cloud修饰，指代'数据存储'这一技术领域，语料中此类用法占绝大多数(约24/27条)，高度同质化，仅选取代表性例句。",
+      "examples": [
+        {"en": "At the current rate, the world's data storage capacity", "zh": "按照这个速度 这个世界的数据储存能力"},
+        {"en": "The ultimate enterprise data storage solution.", "zh": "企业数据存储的终极解决方案"},
+        {"en": "Yeah, I-- I'm trying to negotiate a lower cloud storage rate", "zh": "是的 我想让他们给个低点的云存储价位"},
+        {"en": "given that our network provides distributive storage.", "zh": "毕竟我们的网络提供的是分散的存储方式"}
+      ]
+    },
+    {
+      "title": "存储（行为本身）",
+      "structure": "storage of sth",
+      "note": "较少见，直接以storage作中心词接of短语说明存储对象，体现该词最基本的'存储行为'含义。",
+      "examples": [
+        {"en": "\"Storage of media files on a network.\"", "zh": "\"在网络上储存媒体文件\""}
+      ]
+    },
+    {
+      "title": "存放/收纳状态（物理仓储义）",
+      "structure": "in storage",
+      "examples": [
+        {"en": "All the racks, GPUs, and cables are in storage at the office.", "zh": "所有框架 图形处理器还有电缆都在公司储藏室里"},
+        {"en": "lying dormant in storage.", "zh": "在储藏室里睡觉"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "data storage", "meaning": "数据存储"},
+    {"phrase": "cloud storage", "meaning": "云存储"},
+    {"phrase": "storage capacity", "meaning": "存储容量"},
+    {"phrase": "storage costs/fees", "meaning": "存储费用"},
+    {"phrase": "in storage", "meaning": "存放中/收纳着"},
+    {"phrase": "storage solution", "meaning": "存储解决方案"},
+    {"phrase": "storage device", "meaning": "存储设备"},
+    {"phrase": "storage infrastructure", "meaning": "存储基础设施"}
+  ],
+  "sample_note": "storage命中27条，其中约24条为'数据/云存储'科技语境复合名词用法，高度同质化，仅选取4条代表性例句；其余2条为in storage物理储藏义，1条为storage of sth结构。"
+}

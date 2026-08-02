@@ -1,0 +1,83 @@
+{
+  "word": "memory",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指\"内存/存储空间\"或\"记忆力\"（能力）时不可数，不加冠词、不用复数（memory space, free memory, Good memory）；指\"一段具体的回忆\"时可数，可加不定冠词或用复数/数量词（a memory, a memory or two）。固定短语 memory lane 中 memory 作修饰语，不可数。"
+  },
+  "core_meaning": "memory 本源指大脑\"记住、储存信息\"的能力，由此一方面类比引申到计算机领域指\"存储空间/内存\"（不可数），另一方面从抽象的\"记忆力\"具体化为\"被记住的某一件往事\"（可数）。",
+  "categories": [
+    {
+      "title": "计算机内存、存储空间",
+      "structure": "memory（不可数）",
+      "examples": [
+        {
+          "en": "because we'd save a lot of memory space.",
+          "zh": "因为我们能大大节省存储空间"
+        },
+        {
+          "en": "but when I looked at the memory, it said, zero K used,",
+          "zh": "但我去查占用的内存 发现还是0K"
+        },
+        {
+          "en": "They can have half of that free memory,",
+          "zh": "释放出来的存储空间一半给他们"
+        }
+      ]
+    },
+    {
+      "title": "记忆力（能力）",
+      "structure": "one's memory（不可数）",
+      "examples": [
+        {
+          "en": "Legend has it its memory is so robust",
+          "zh": "传说它的记忆力特别强大"
+        },
+        {
+          "en": "Good memory. Um,",
+          "zh": "记性不错"
+        }
+      ]
+    },
+    {
+      "title": "一段回忆、往事",
+      "structure": "a memory / memories（可数）",
+      "examples": [
+        {
+          "en": "Thank you for bringing up that very painful memory!",
+          "zh": "谢谢你让我想起那段非常痛苦的回忆"
+        },
+        {
+          "en": "and each of you say a memory or two of times",
+          "zh": "每人和我说一两段我对你们生命"
+        },
+        {
+          "en": "taking a little walk down memory lane--",
+          "zh": "按照回忆追溯了一圈"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "memory space",
+      "meaning": "存储空间"
+    },
+    {
+      "phrase": "free memory",
+      "meaning": "空闲/可用内存"
+    },
+    {
+      "phrase": "good memory",
+      "meaning": "记性好"
+    },
+    {
+      "phrase": "a painful memory",
+      "meaning": "一段痛苦的回忆"
+    },
+    {
+      "phrase": "walk down memory lane",
+      "meaning": "追忆往事、怀旧"
+    }
+  ],
+  "sample_note": "共命中8条，样本量偏小，但三种主要义项（存储空间、记忆力、具体回忆）各有例句支撑。"
+}

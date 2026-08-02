@@ -1,0 +1,45 @@
+{
+  "word": "period",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"一段时间\"讲时可数，常与 a/an 或数量词搭配（a period of time, a period of two years, a period of my life）；独立成句、用于加强语气表示\"就这样，没有商量余地\"时，period 不作可数名词使用，而是固化为一个感叹/终止性的功能词。"
+  },
+  "core_meaning": "period 本源指一段有始有终、被截断出来的时间跨度，由此引申出标点符号\"句号\"的含义（表示一句话的终止），并进一步固化为口语中独立使用、放在陈述句末尾以示\"到此为止、不容再议\"的加强语气用法。",
+  "categories": [
+    {
+      "title": "加强语气，表示\"就这样/没得商量\"——..., period.",
+      "structure": "陈述句, + period.",
+      "note": "取自\"句号即终结\"这一比喻，独立使用于句尾，语料中出现频率最高。",
+      "examples": [
+        {"en": "Period. End of sentence. So basically,", "zh": "句号 讲完了 也就是说"},
+        {"en": "We should hire the best person for the job, period.", "zh": "我们应该雇佣最适合的人 完毕"},
+        {"en": "That's it. Period.", "zh": "就这样 没商量的余地"},
+        {"en": "But Pied Piper will be sold to the high bidder, period.", "zh": "但是'魔笛手'将卖给出价最高者 就这样"}
+      ]
+    },
+    {
+      "title": "一段时间——a period of time（可数）",
+      "structure": "a/an ... period (of ...)",
+      "examples": [
+        {"en": "and I've been reincarnated during the same time period in which I exist.", "zh": "我在自己还存在的时间段内转世了"},
+        {"en": "for an extended period of time.", "zh": "回去再待很长一段时间"},
+        {"en": "retention bonuses for a period of two years.", "zh": "为期两年的留任奖金"},
+        {"en": "There was a period of my life in which", "zh": "我的生命里曾有一段时间"}
+      ]
+    },
+    {
+      "title": "低频用法：生理学专有周期",
+      "note": "语料中仅出现1次，指身体机能特定的（不应）周期，属专业语境下的具体化用法。",
+      "examples": [
+        {"phrase": "refractory period（不应期）", "en": "I have a fifteen-minute refractory period.", "zh": "只能持续15 分钟"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "..., period.", "meaning": "……，就这样，没有商量余地"},
+    {"phrase": "period of time", "meaning": "一段时间"},
+    {"phrase": "time period", "meaning": "时间段"},
+    {"phrase": "extended period", "meaning": "较长的一段时间"},
+    {"phrase": "refractory period", "meaning": "（生理）不应期"}
+  ]
+}

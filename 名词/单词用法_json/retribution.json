@@ -1,0 +1,22 @@
+{
+  "word": "retribution",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中唯一一例无冠词直接接介词for，符合retribution作抽象名词时的不可数用法。"
+  },
+  "core_meaning": "因罪行、过错或伤害而遭受的惩罚或报应，带有\"以牙还牙、罪有应得\"的意味。",
+  "categories": [
+    {
+      "title": "报应/惩罚（因过错而受）",
+      "structure": "retribution for sth",
+      "note": "常用于表达某人因自己的过错或恶行而应得的惩罚。",
+      "examples": [
+        {"en": "as retribution for his wrongdoings.", "zh": "让他为自己的罪孽赎罪"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "retribution for sth", "meaning": "对某事的报应/惩罚"}
+  ],
+  "sample_note": "语料中仅命中1条，样本量极低，仅能确认该词的基本核心义项，其他可能的引申用法（如宗教、法律语境下的更细分类）未见语料佐证，不做展开。"
+}

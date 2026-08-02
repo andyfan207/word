@@ -1,0 +1,28 @@
+{
+  "word": "ingredient",
+  "grammar": {
+    "countability": "样本不足未判定（按通用词典知识：可数）",
+    "note": "语料中零命中，无法用语料验证；按通用英语知识，ingredient 为可数名词，常用复数 ingredients 表示烹饪原料，单数也可用于抽象义 an ingredient of/for sth。"
+  },
+  "core_meaning": "ingredient 本义指烹饪/制作某种食物或产品所需的原料、配料；引申为构成某种结果或状态的抽象\"要素、因素\"。",
+  "categories": [
+    {
+      "title": "具体：烹饪原料/配料",
+      "structure": "ingredient(s) of/for a dish",
+      "note": "语料中未检索到该义项的例句，此分类基于通用词典知识列出，供参考。",
+      "examples": []
+    },
+    {
+      "title": "抽象：构成成功/结果的要素",
+      "structure": "the ingredient(s) of/for success",
+      "note": "语料中未检索到该义项的例句，此分类基于通用词典知识列出，供参考。",
+      "examples": []
+    }
+  ],
+  "collocations": [
+    {"phrase": "secret ingredient", "meaning": "秘密配方/独门要素（通用知识，语料未出现）"},
+    {"phrase": "key/main ingredient", "meaning": "关键/主要成分（通用知识，语料未出现）"},
+    {"phrase": "essential ingredient", "meaning": "必不可少的要素（通用知识，语料未出现）"}
+  ],
+  "sample_note": "已用脚本自动词形匹配（ingredient/ingredients）及人工 grep 复核，语料库（《硅谷》全季中英字幕）中「ingredient」及其变体命中0条例句。为避免编造例句凑数，本条 core_meaning、categories、collocations 均基于该词的通用词典释义整理，不代表语料实际用法，仅供参考。"
+}

@@ -1,0 +1,62 @@
+{
+  "word": "data",
+  "grammar": {
+    "countability": "不可数（集合性物质名词）",
+    "note": "语料中“data”绝大多数作不可数名词使用，谓语动词按单数处理，如“This data was corrupted the second he walked in that room.”；提取脚本虽自动匹配了“datum/datums”词形，但全部124条命中实际都是“data”本身，语料中未出现规范单数“datum”。"
+  },
+  "core_meaning": "data字面指“被记录、被给予的事实、数字等信息”（拉丁语datum的复数），核心概念是“可被记录、存储、传输、处理的信息集合”。该剧作为硅谷科技题材，“data”几乎全部用于计算机/互联网语境下的“数据”义，从具体的“某人的数据”到抽象的“数据中心/数据存储/用户数据”等技术复合概念。",
+  "categories": [
+    {
+      "title": "数据（可访问、可存储、可传输的信息实体）",
+      "structure": "the data / user's data / X's data",
+      "note": "最常见泛用法，涵盖存储、访问、删除、丢失、损坏等动作的宾语，是124条命中中占比最高的用法。",
+      "examples": [
+        {"en": "What the fuck are you doing? You're deleting all my data.", "zh": "你们到底在干什么 怎么在删我的数据"},
+        {"en": "This data was corrupted the second he walked in that room.", "zh": "他一进这个屋子就毁掉了所有的数据"},
+        {"en": "Where the fuck are we gonna put all of Melcher's data?", "zh": "那我们把梅尔彻的数据放哪里去"},
+        {"en": "Businesses want to protect their data.", "zh": "企业都想保护自己的数据"}
+      ]
+    },
+    {
+      "title": "数据中心/数据存储（复合名词，指技术设施与服务）",
+      "structure": "data center / data storage",
+      "examples": [
+        {"en": "Well, more of a server/data center.", "zh": "其实是服务器和数据中心"},
+        {"en": "The ultimate enterprise data storage solution.", "zh": "企业数据存储的终极解决方案"},
+        {"en": "We can do the same thing, but with data storage.", "zh": "我们也可以这么干 只不过是用数据存储"}
+      ]
+    },
+    {
+      "title": "收集/挖掘/利用用户数据（隐私语境固定搭配，第六季主线）",
+      "structure": "collect/harvest/mine/exploit user data",
+      "examples": [
+        {"en": "You said all that stuff about not collecting user data.", "zh": "你说我们不会收集用户数据"},
+        {"en": "we will never collect and monetize user data.", "zh": "我这边不会收集用户数据或以之盈利的"},
+        {"en": "and-and they exploit our data for profit.", "zh": "还利用我们的数据获利"},
+        {"en": "using a tool, that you built, in order to mine user data?", "zh": "用你开发的工具 在挖用户数据 不是吗"}
+      ]
+    },
+    {
+      "title": "技术复合词（数据压缩/元数据/数据模型等，低频catch-all）",
+      "note": "均为剧中技术黑话或一次性造词，以phrase字段标注具体短语。",
+      "examples": [
+        {"phrase": "meta-data", "en": "Weird. He switched to meta-data extraction", "zh": "太诡异了 他做到提取元数据模块了"},
+        {"phrase": "data schema", "en": "Did you overwrite the data schema?", "zh": "你重写了整个数据结构吗"},
+        {"phrase": "data compression", "en": "I am data compression.", "zh": "我是数据压缩"},
+        {"phrase": "data-geddon（戏谑造词）", "en": "\"Data-geddon\", is he married to that, or...", "zh": "数据末日之战 他这么喜欢用这个词吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "data center", "meaning": "数据中心"},
+    {"phrase": "data storage", "meaning": "数据存储"},
+    {"phrase": "user data", "meaning": "用户数据"},
+    {"phrase": "data compression", "meaning": "数据压缩"},
+    {"phrase": "meta-data", "meaning": "元数据"},
+    {"phrase": "data model", "meaning": "数据模型"},
+    {"phrase": "data schema", "meaning": "数据结构/数据模式"},
+    {"phrase": "harvest/mine data", "meaning": "收集/挖掘数据"},
+    {"phrase": "data collection", "meaning": "数据收集"},
+    {"phrase": "data-geddon", "meaning": "戏谑造词：数据末日（data + Armageddon）"}
+  ]
+}

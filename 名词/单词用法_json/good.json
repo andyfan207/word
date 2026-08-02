@@ -1,0 +1,53 @@
+{
+  "word": "good",
+  "grammar": {
+    "countability": "不可数",
+    "note": "作名词时语料中均为不可数抽象名词用法，多见于固定短语（for the good of..., the greater good, good and evil, no good, for good）；未见表示'货物、商品'的复数 goods 用法。"
+  },
+  "core_meaning": "作名词时表示抽象的\"善、好处、利益\"这一概念，与作形容词（表示\"好的\"）的高频用法相比，名词用法明显少见，且几乎都固化在特定短语中。",
+  "categories": [
+    {
+      "title": "为了...的利益/好处",
+      "structure": "for the good of sb/sth",
+      "note": "good作抽象名词，表示\"好处、利益\"。",
+      "examples": [
+        {"en": "or material wealth, but for the good of humanity.", "zh": "或者物质财富 而是为了美好人间"},
+        {"en": "for the good of the company.", "zh": "我学会了停止对你投入感情"},
+        {"en": "And I don't mind putting my ego aside for the good of the company.", "zh": "为了公司利益 我受点委屈没关系"}
+      ]
+    },
+    {
+      "title": "the greater good：大局/整体利益",
+      "structure": "for the greater good (of sth)",
+      "note": "指超越个人得失的整体、更大范围的利益。",
+      "examples": [
+        {"en": "I mean, it's all for the greater good, is it not?", "zh": "这都是为了大局着想 不是吗"},
+        {"en": "but this is for the greater good of the company.", "zh": "但这对公司大局有好处"}
+      ]
+    },
+    {
+      "title": "good and evil：善与恶",
+      "structure": "good and evil",
+      "note": "good作名词表示抽象的\"善\"，与evil（恶）相对，属道德/哲学语境。",
+      "examples": [
+        {"en": "There is no good and evil, there's only self.", "zh": "没有善恶 只有自我"}
+      ]
+    },
+    {
+      "title": "习语搭配：no good / for good",
+      "note": "no good = 不管用、没有价值；for good = 永远、从此以后（表示状态永久性改变）。",
+      "examples": [
+        {"phrase": "no good", "en": "This credit card is no good.", "zh": "这张信用卡不能用"},
+        {"phrase": "for good", "en": "No. I've left tech for good.", "zh": "是的 我永远告别科技界了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for the good of", "meaning": "为了...的利益"},
+    {"phrase": "the greater good", "meaning": "更大的整体利益，大局"},
+    {"phrase": "good and evil", "meaning": "善与恶"},
+    {"phrase": "no good", "meaning": "不管用，没有价值"},
+    {"phrase": "for good", "meaning": "永远，从此以后"}
+  ],
+  "sample_note": "\"good\"全部命中共727条，绝大多数（估计95%以上）为形容词用法（如'a good idea''that's good'），已逐条通读全部727条并甄别，仅保留确属名词用法的8条例句，归为4类呈现；语料中未出现表示'货物/商品'的goods用法，也未见'do sb good'这类动词性搭配中的名词用法。"
+}

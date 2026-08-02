@@ -1,0 +1,55 @@
+{
+  "word": "dream",
+  "grammar": {
+    "countability": "可数",
+    "note": "10条命中例句均为名词用法且均可数（a dream / dreams / the dream），未见动词用法（如 'I dream of'）出现在本剧语料中。"
+  },
+  "core_meaning": "本义指睡梦中的景象，引申为心中怀有的理想、志向、渴望实现的目标；也可用于'梦中情人/梦寐以求之物'等固定搭配。",
+  "categories": [
+    {
+      "title": "理想/志向/渴望实现的目标",
+      "structure": "one's dream / a dream / the dream",
+      "note": "指人生追求或事业理想，而非睡眠中的梦境",
+      "examples": [
+        {"en": "and now you gave me my dream back, man!", "zh": "是你帮我把梦想又追了回来 老兄"},
+        {"en": "to pursue your dream not for profit or valuation", "zh": "追逐梦想不是为了利润和市值"},
+        {"en": "It's been a childhood dream of mine.", "zh": "这是我儿时就有的梦想"},
+        {"en": "The dream is a reality.", "zh": "梦想已经成真"},
+        {"en": "a few coders, some ramen, and a dream.", "zh": "几个程序员 拉面 还有一个梦想"},
+        {"en": "our dreams lived.", "zh": "我们梦想存放的地方"}
+      ]
+    },
+    {
+      "title": "固定搭配：the man of one's dreams（梦中情人）",
+      "structure": "the man/woman of one's dreams",
+      "note": "习语，指理想化的恋爱对象，与睡梦本身无关",
+      "examples": [
+        {"en": "met and married the man of her dreams,", "zh": "凭空拉出来一个男的结了婚"},
+        {"en": "Look, if this new Internet is the man of your dreams", "zh": "看 如果这个新互联网就是你梦中的男人"}
+      ]
+    },
+    {
+      "title": "祝福语：Sweet dreams",
+      "structure": "Sweet dreams",
+      "note": "睡前道别用语，回归'睡梦'本义",
+      "examples": [
+        {"en": "- Sweet dreams. - Right, if only.", "zh": "-好梦 -但愿如此"}
+      ]
+    },
+    {
+      "title": "专有名词/标题中的用例（边缘样本）",
+      "structure": "N/A",
+      "note": "出现在书名《The Nautilus of Dreams》中，属专有名词化用法，仅供参考，不宜作为典型例句",
+      "examples": [
+        {"en": "the author of \"The Nautilus of Dreams,\"", "zh": "《梦之鹦鹉螺》的作者", "phrase": "书名中的用例"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "pursue one's dream", "meaning": "追逐梦想"},
+    {"phrase": "childhood dream", "meaning": "儿时的梦想"},
+    {"phrase": "the man/woman of one's dreams", "meaning": "梦中情人"},
+    {"phrase": "sweet dreams", "meaning": "（祝福语）好梦"}
+  ],
+  "sample_note": "共命中10条例句，全部为名词用法，其中'理想/志向'义占多数（6条），'梦中情人'习语2条，'sweet dreams'祝福语1条，另有1条出自剧中虚构书名、属边缘样本；未见'睡梦'本义的直接单独例句（如描述做梦内容本身），也未见动词用法。"
+}

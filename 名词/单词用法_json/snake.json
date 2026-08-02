@@ -1,0 +1,43 @@
+{
+  "word": "snake",
+  "grammar": {
+    "countability": "可数",
+    "note": "指动物或喻指人时均可数（a snake / snakes）；snake oil 作固定复合搭配整体使用，不加冠词、不用复数。语料中另有 snake 作动词（snaking，意为\"迂回/耍手段搞定某事\"）已排除，仅保留名词用法。"
+  },
+  "core_meaning": "snake 本源指爬行动物\"蛇\"；因蛇在文化联想中常与狡诈、伪装、危险相关联，引申出喻指\"阴险狡诈之人\"的用法，并派生出 snake oil（蛇油，19世纪江湖郎中兜售的假药）这一固定搭配，喻指骗人的把戏或夸大其词的推销话术。",
+  "categories": [
+    {
+      "title": "动物：蛇（宠物/生物）",
+      "structure": "a/pet/own a snake",
+      "note": "语料中最主要的用法，多指作为宠物饲养的蛇",
+      "examples": [
+        {"en": "For purposes of extermination or to feed your pet snake.", "zh": "可以用来灭鼠或者喂你们的宠物蛇"},
+        {"en": "- snakes. - Snakes, yeah, yeah.", "zh": "-加胡子了 -蛇啊 好吧好吧"},
+        {"en": "and it's about 50/50 whether you own a snake.", "zh": "你拥有一条蛇的概率是一半一半"},
+        {"en": "His girlfriend owns a snake.", "zh": "他女朋友真的有条蛇"}
+      ]
+    },
+    {
+      "title": "喻指：阴险狡诈的人",
+      "structure": "(You) ... snake",
+      "note": "用蛇的意象骂人虚伪/背叛/使坏",
+      "examples": [
+        {"en": "You fucking snake.", "zh": "你这个卑鄙小人"}
+      ]
+    },
+    {
+      "title": "固定搭配（catch-all）",
+      "note": "低频但独立的固定搭配",
+      "examples": [
+        {"phrase": "snake-oil", "en": "The true value of snake-oil is intangible as well.", "zh": "万金油的真正价值也难以估量"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "snake oil", "meaning": "万金油/骗人的把戏"},
+    {"phrase": "pet snake", "meaning": "宠物蛇"},
+    {"phrase": "own a snake", "meaning": "养蛇"},
+    {"phrase": "you snake", "meaning": "骂人语，你这条蛇/卑鄙小人"}
+  ],
+  "sample_note": "全部命中7条中1条为动词用法（snaking the deal，意为\"迂回手段搞定交易\"）已排除，仅保留6条名词用法，样本量较小。"
+}

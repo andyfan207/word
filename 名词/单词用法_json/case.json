@@ -1,0 +1,203 @@
+{
+  "word": "case",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "case 作\"案件/事例\"具体所指时为可数名词，常搭配限定词（a/this/our/the case, cases 复数）；但在大量习语中（in case, in case of, on the case, that's the case）已固化为不加冠词的介词短语或表语结构，此时更接近功能词组，不宜单纯用可数/不可数衡量。"
+  },
+  "core_meaning": "case 本源指\"一件具体发生的事情、一个个案\"，由此向法律领域具体化为\"案件、官司\"，向抽象方向延伸出\"情况、状况\"（the case, in this case），并在条件状语习语中固化为\"以防、万一\"（in case）。",
+  "categories": [
+    {
+      "title": "法律案件/官司",
+      "structure": "a/this/our case",
+      "note": "语料中出现频率最高的义项，指法庭诉讼或调查中的具体案件，可数。",
+      "examples": [
+        {
+          "en": "We believe we have a way to win this case.",
+          "zh": "我们认为有办法打赢这起官司"
+        },
+        {
+          "en": "Well, I just don't think you have anything to offer the case.",
+          "zh": "我只是认为你对这个案件没有帮助"
+        },
+        {
+          "en": "he has a stronger case against us,",
+          "zh": "他针对我们的案子就变得更有优势"
+        },
+        {
+          "en": "Two years ago, he had an open-and-shut case",
+          "zh": "两年前 他办了一件结果显而易见的案子"
+        }
+      ]
+    },
+    {
+      "title": "情况/状况（表语结构）",
+      "structure": "be the case / in this case",
+      "note": "case 脱离\"案件\"的具体所指，抽象表示\"实际情况\"，常见于 be the case（是这种情况/属实）和 in this/that case（在这种情况下）两类固定结构。",
+      "examples": [
+        {
+          "en": "And I am happy to say that is no longer the case.",
+          "zh": "我很高兴地通知你 时过境迁"
+        },
+        {
+          "en": "That's not always the case.",
+          "zh": "我说的也不绝对"
+        },
+        {
+          "en": "Okay, because if that's the case,",
+          "zh": "好吧 因为如果真是那样"
+        },
+        {
+          "en": "Richard, unfortunately, in this case",
+          "zh": "理查德 不幸的是 现在这情况"
+        }
+      ]
+    },
+    {
+      "title": "习语：in case (of) 以防/万一",
+      "structure": "in case (of) / just in case",
+      "note": "固化为条件状语短语，表示\"为防止……\"，此时 case 不再是独立的可数名词，不加冠词。",
+      "examples": [
+        {
+          "en": "In case you didn't know, here at Hooli,",
+          "zh": "以防你不知道 在'互利'"
+        },
+        {
+          "en": "and in case all of you gents have forgotten,",
+          "zh": "以免你们都忘了"
+        },
+        {
+          "en": "This is in case of emergency only.",
+          "zh": "这个是只为紧急情况准备的"
+        },
+        {
+          "en": "in case the Chinese government actually used the key.",
+          "zh": "以防中国政府真使用那个密钥"
+        }
+      ]
+    },
+    {
+      "title": "习语：on the case / on someone's case",
+      "structure": "on the case / on sb's case",
+      "note": "on the case 指\"正在处理/负责某事\"，on someone's case 指\"找茬、盯着某人不放\"，两者结构相同但语义方向不同。",
+      "examples": [
+        {
+          "en": "But I assure you, Big Head and I are on the case.",
+          "zh": "但我向你们保证 我和大头在努力解决"
+        },
+        {
+          "en": "that CIFIUS got on your case for?",
+          "zh": "抓到什么实锤吗"
+        }
+      ]
+    },
+    {
+      "title": "一例/一种情况（尤指病例、口语情形）",
+      "structure": "a case of ...",
+      "note": "case of 后接名词，表示\"一种……的情形/病例\"，医学与日常口语中均可用。",
+      "examples": [
+        {
+          "en": "and it'll just be a case of he said/she said.",
+          "zh": "到最后就成了众口一......雌了"
+        },
+        {
+          "en": "That is the worst case of contact dermatitis",
+          "zh": "这是我见过最严重的"
+        }
+      ]
+    },
+    {
+      "title": "习语：make the case (that) 论证/主张",
+      "structure": "make a/the case (that)",
+      "note": "指提出论据、为某个立场辩护，case 在此指\"论点、说辞\"。",
+      "examples": [
+        {
+          "en": "This morning, he made the case that",
+          "zh": "今早 他提出"
+        },
+        {
+          "en": "I mean, maybe a skilled attorney could make a case",
+          "zh": "或许有本事的律师能在"
+        }
+      ]
+    },
+    {
+      "title": "习语：worst case (scenario) 最坏情况",
+      "structure": "worst case (scenario)",
+      "examples": [
+        {
+          "en": "And worst case scenario,",
+          "zh": "最糟糕的情况下"
+        },
+        {
+          "en": "Worst case, they find he acted in bad faith,",
+          "zh": "最坏情况就是查出他欺诈"
+        }
+      ]
+    },
+    {
+      "title": "其他独立固定搭配（低频）",
+      "structure": "",
+      "note": "各自仅出现1次但用法独立，不宜归入以上任何一类：test case（测试用例，技术语境）、case in point（典型例子）、charity case（需要救济的人/事）、in any case（不管怎样）、catch a case（俚语，惹上官司）。",
+      "examples": [
+        {
+          "en": "All the test cases ran optimal.",
+          "zh": "案例测试结果很理想"
+        },
+        {
+          "en": "OK, you see? This... this is a case in point.",
+          "zh": "看到了吗 这就是活生生的例子"
+        },
+        {
+          "en": "like some charity case collecting money from strangers,",
+          "zh": "像募捐一样找陌生人要钱"
+        },
+        {
+          "en": "You think I'm scared to catch a case",
+          "zh": "你以为我怕惹上"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "win/lose a case",
+      "meaning": "打赢/打输官司"
+    },
+    {
+      "phrase": "be the case",
+      "meaning": "是这种情况，属实"
+    },
+    {
+      "phrase": "in this/that case",
+      "meaning": "在这种/那种情况下"
+    },
+    {
+      "phrase": "in case (of)",
+      "meaning": "以防，万一"
+    },
+    {
+      "phrase": "just in case",
+      "meaning": "以防万一"
+    },
+    {
+      "phrase": "on the case",
+      "meaning": "正在处理某事"
+    },
+    {
+      "phrase": "on someone's case",
+      "meaning": "找茬/紧盯某人"
+    },
+    {
+      "phrase": "a case of ...",
+      "meaning": "一例/一种……的情形"
+    },
+    {
+      "phrase": "make a/the case (that)",
+      "meaning": "论证/主张（……）"
+    },
+    {
+      "phrase": "worst case (scenario)",
+      "meaning": "最坏情况"
+    }
+  ]
+}

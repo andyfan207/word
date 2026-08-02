@@ -1,0 +1,61 @@
+{
+  "word": "event",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中始终作可数名词使用：单数可加冠词（an event, the event, that event），可用复数（events）；也出现在固定短语 in the event of 中（此时不加冠词，习语化用法，但本质仍是可数名词的特殊句式）。"
+  },
+  "core_meaning": "event 本源指\"发生的一件事/一次具体的事情\"，由此一方面具体化为提前安排好的\"活动、盛会\"（社交、商务、体育、科技等场合），另一方面保留其更抽象的本义——\"（偶然或客观）发生的一件事、一个事件\"（如技术日志里的一次事件、随机发生的事情）。",
+  "categories": [
+    {
+      "title": "活动/盛会（安排好的社交、商务、科技等场合）",
+      "structure": "event / a big event / a social event / a tech event",
+      "note": "语料中最高频用法，涵盖慈善、体育、媒体、科技等各类活动。",
+      "examples": [
+        {"en": "Sean Parker's charity? That's a big event.", "zh": "Napster 创始人 Facebook 股东之一,肖恩·帕克的慈善会吗 大活动啊"},
+        {"en": "for next month's Ultimate Fighting Championship event,", "zh": "下个月终极格斗锦标赛的盛况"},
+        {"en": "The most transformative technology event in the world.", "zh": "世界上最具革命性的技术大会"},
+        {"en": "Well, I mean, weddings are very public events", "zh": "婚礼是很公开的场合"}
+      ]
+    },
+    {
+      "title": "固定短语：in the event of",
+      "structure": "in the event of / in the event that——万一……的情况下",
+      "examples": [
+        {"en": "In the event of a tie vote,", "zh": "遇到投票平局时"},
+        {"en": "And, uh, it is the safest room in the event, unlikely, of a fire.", "zh": "而且万一起火的话 这个房间是最安全的"}
+      ]
+    },
+    {
+      "title": "抽象义：（客观/偶然）发生的事情、事件",
+      "structure": "event / random events（较正式、抽象，接近\"事件\"本义）",
+      "note": "偏技术、书面语境，指客观记录或哲学意义上\"发生的一件事\"，与\"安排好的活动\"义项相对。",
+      "examples": [
+        {"en": "Rebuffering events are below 0.5%.", "zh": "缓冲事件几率小于0.5%"},
+        {"en": "a series of random events, devoid of any meaning.", "zh": "一系列的偶然 没有任何意义"}
+      ]
+    },
+    {
+      "title": "习语：the main event",
+      "structure": "the main event——重头戏、压轴项目",
+      "examples": [
+        {"en": "The main event.", "zh": "重头戏"}
+      ]
+    },
+    {
+      "title": "其他低频：职位/复合名词",
+      "structure": "event manager",
+      "examples": [
+        {"phrase": "event manager", "en": "she's one of our event managers.", "zh": "她是我们的项目经理"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in the event of / in the event that", "meaning": "万一……的情况下"},
+    {"phrase": "the main event", "meaning": "重头戏、压轴项目"},
+    {"phrase": "a big/social/public event", "meaning": "大型/社交/公开活动"},
+    {"phrase": "a tech/technology event", "meaning": "科技盛会、大会"},
+    {"phrase": "a charity event", "meaning": "慈善活动"},
+    {"phrase": "event manager", "meaning": "活动统筹经理"},
+    {"phrase": "quite an event", "meaning": "场面盛大的场合"}
+  ]
+}

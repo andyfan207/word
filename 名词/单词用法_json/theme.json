@@ -1,0 +1,42 @@
+{
+  "word": "theme",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以可数形式出现：单数 a theme / the theme，复数 themes（all sorts of themes）。"
+  },
+  "core_meaning": "theme 的核心含义是贯穿某事物（作品、讨论、活动）的中心思想或统一格调。",
+  "categories": [
+    {
+      "title": "（创作、讨论内容的）主题、主旨",
+      "structure": "a central theme / all sorts of themes",
+      "note": "指作品或谈话内容所围绕的核心思想或话题。",
+      "examples": [
+        {"en": "Like we riff and improvise around a central theme", "zh": "就好像我们围绕一个主题即兴创作"},
+        {"en": "You know, things, all sorts of themes.", "zh": "就随便聊 啥都聊聊"}
+      ]
+    },
+    {
+      "title": "派对/活动的主题（统一装扮或装饰风格）",
+      "structure": "land on a theme / the theme",
+      "note": "指为聚会、活动选定的统一风格设定，如监狱主题、夏威夷主题等。",
+      "examples": [
+        {"en": "Now, I have yet to land on a theme.", "zh": "主题我还没想好"},
+        {"en": "for parties tend to go with the prison theme.", "zh": "都喜欢选择监狱主题"},
+        {"en": "That's the theme.", "zh": "就是这个主题"}
+      ]
+    },
+    {
+      "title": "固定复合词（catch-all）",
+      "examples": [
+        {"phrase": "theme park", "en": "what you might call a theme park.", "zh": "就好比在建造一座主题公园"},
+        {"phrase": "theme park", "en": "Now back to me for my theme park analogy.", "zh": "现在回到我说主题公园的类比"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "central theme", "meaning": "核心主题"},
+    {"phrase": "land on a theme", "meaning": "定下/选定一个主题"},
+    {"phrase": "theme park", "meaning": "主题公园"}
+  ],
+  "sample_note": "共命中7条，全部通读后均为地道的名词用法，未见明显误判词形；样本量偏小，分类基于这7条实际语料。"
+}

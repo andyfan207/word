@@ -1,0 +1,22 @@
+{
+  "word": "dialogue",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一一例为可数单数用法'open a dialogue'（指展开一次正式的对话/沟通），dialogue作'剧本/作品中的台词对白'时通常不可数，但该义项本语料未出现，无法据此判断完整的可数性规律。"
+  },
+  "core_meaning": "本源含义指两人或两方之间的对话、交谈（尤指文学、戏剧作品中人物之间的台词对白）；引申指政治、外交或组织间为解决分歧、增进理解而进行的正式沟通与协商。",
+  "categories": [
+    {
+      "title": "(正式的)对话、沟通、协商",
+      "structure": "open a dialogue (with sb)",
+      "note": "多用于政治/外交/组织语境，指建立沟通渠道以化解分歧或达成共识。",
+      "examples": [
+        {"en": "Thank you for coming today to open a dialogue.", "zh": "感谢你们前来进行这次会谈"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "open a dialogue", "meaning": "展开对话/建立沟通渠道"}
+  ],
+  "sample_note": "语料仅命中1条例句，样本量极小，只覆盖了'展开正式对话/协商'这一义项，未能覆盖dialogue最常见的'剧本/作品台词对白'义项，结论存在很大局限性。"
+}

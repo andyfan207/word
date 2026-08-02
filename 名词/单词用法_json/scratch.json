@@ -1,0 +1,32 @@
+{
+  "word": "scratch",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作'划痕/伤痕'具体义时可数（a scratch），语料中仅见单数形式；作固定短语 from scratch（从零开始）中的 scratch 不加冠词、不可数化，是习语固定搭配，不能按普通可数名词理解。"
+  },
+  "core_meaning": "scratch 本义指用尖锐物划过表面留下的细长痕迹/伤痕，由此引申出固定短语 from scratch，比喻'从最初的空白状态/从零开始'。",
+  "categories": [
+    {
+      "title": "划痕/伤痕（具体物理痕迹）",
+      "structure": "a (deep) scratch",
+      "note": "指物体表面被划出的痕迹，语料中唯一一条具体物理义例句。",
+      "examples": [
+        {"en": "Fuck, that's a deep scratch. That will not buff out.", "zh": "他妈的刮得还不浅 擦不下去了"}
+      ]
+    },
+    {
+      "title": "固定短语：from scratch（从零开始）",
+      "structure": "from scratch",
+      "note": "高频固定短语，表示'从最初状态/不借助现成基础重新开始'，不加冠词、不可数化使用。",
+      "examples": [
+        {"en": "and I completely rebuilt our engine, from scratch last night.", "zh": "完全重建了我们的引擎 一切从零开始"},
+        {"en": "From scratch or kit?", "zh": "自己买元件还是买的套件"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "from scratch", "meaning": "从零开始/从最初状态"},
+    {"phrase": "a (deep) scratch", "meaning": "（一道很深的）划痕/刮痕"}
+  ],
+  "sample_note": "提取脚本展开出的 scratched 中有1条（\"I scratched my car\"）是动词过去式用法（'刮伤/划伤'某物），非名词，已核实排除，不计入本总结。剔除后有效名词例句共3条：from scratch 习语2条，具体划痕义1条，样本偏薄。"
+}

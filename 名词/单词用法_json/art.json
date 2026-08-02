@@ -1,0 +1,68 @@
+{
+  "word": "art",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指抽象的艺术概念/艺术这一活动时不可数（art, that's art）；指具体某件艺术作品时可数，常见搭配“a work of art / works of art”；复数形式“arts”指文艺/艺术门类这一集合概念（如 the arts, arts editor）。"
+  },
+  "core_meaning": "指艺术、艺术作品或艺术这一创造性活动本身，核心含义为人类的创造性表达及其成果。",
+  "categories": [
+    {
+      "title": "核心义：艺术/艺术作品（不可数）",
+      "structure": "art / that's art",
+      "note": "泛指艺术这一概念或艺术作品整体，不加冠词，不可数。",
+      "examples": [
+        {
+          "en": "Well, yeah, that's art, not a chair.",
+          "zh": "那是艺术 不是椅子"
+        },
+        {
+          "en": "You gotta separate the artist from the art,",
+          "zh": "艺术品和艺术家是两码事"
+        },
+        {
+          "en": "Yeah, and he showed me his art collection,",
+          "zh": "是的 他给我展示了他的艺术收藏品",
+          "phrase": "art collection（艺术收藏，复合词）"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：work of art（具体艺术作品）",
+      "structure": "a work of art / works of art",
+      "note": "强调具体的某件艺术作品，可数，常见于介绍展品、拍卖品等语境。",
+      "examples": [
+        {
+          "en": "It's actually the first work of art made by AI to be sold at Sotheby's.",
+          "zh": "它其实是进入苏富比拍卖行的第一幅由人工智能创作的艺术品",
+          "phrase": "work of art"
+        }
+      ]
+    },
+    {
+      "title": "复数形式：arts（文艺/艺术门类，集合概念）",
+      "structure": "the arts / arts + 名词",
+      "note": "“arts”作定语修饰名词时，指文学、绘画、音乐等艺术门类的总称（对应英文中“the arts”这一集合概念），而非“art”的普通复数。",
+      "examples": [
+        {
+          "en": "arts editor at the Sacramento Bee.",
+          "zh": "沙加缅度蜜蜂报的美编"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "work of art",
+      "meaning": "艺术品（强调具体作品）"
+    },
+    {
+      "phrase": "art collection",
+      "meaning": "艺术收藏（品）"
+    },
+    {
+      "phrase": "the arts / arts editor",
+      "meaning": "文艺领域（总称）；文艺/艺术类编辑"
+    }
+  ],
+  "sample_note": "语料共命中6条，样本量偏小，各分类下例句数量有限（1-3条）；“work of art”一例的中英文原字幕因长句被拆分到相邻行显示，此处已将两行合并为完整句子引用，以保证例句本身语义自洽。"
+}

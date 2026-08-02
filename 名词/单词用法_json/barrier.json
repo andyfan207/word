@@ -1,0 +1,42 @@
+{
+  "word": "barrier",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中2条例句均为单数可数用法（a ... barrier / ... barrier 作复合名词），未出现复数barriers。"
+  },
+  "core_meaning": "barrier 本源指物理上阻挡穿越、隔离两侧的\"屏障、栅栏\"，引申为抽象层面阻碍沟通或进展的\"障碍\"。",
+  "categories": [
+    {
+      "title": "抽象障碍（尤指语言/沟通障碍）",
+      "structure": "language barrier",
+      "note": "语料中出现的是固定搭配\"language barrier\"（语言障碍），常独立作感叹语使用。",
+      "examples": [
+        {
+          "en": "- No. - Sorry. Language barrier.",
+          "zh": "-不是 -不好意思 语言障碍"
+        }
+      ]
+    },
+    {
+      "title": "物理屏障/隔离物",
+      "structure": "a ... barrier",
+      "examples": [
+        {
+          "en": "We could put in some kind of portable barrier...",
+          "zh": "我们可以设立一些可移动的屏障"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "language barrier",
+      "meaning": "语言障碍"
+    },
+    {
+      "phrase": "portable barrier",
+      "meaning": "可移动的屏障"
+    }
+  ],
+  "sample_note": "语料中barrier样本很小，仅2条确认例句。脚本自动展开曾额外匹配到人名\"Barry\"（词形误判，非目标词），已人工核实并用--exact参数排除。"
+}

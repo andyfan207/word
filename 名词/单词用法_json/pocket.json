@@ -1,0 +1,51 @@
+{
+  "word": "pocket",
+  "grammar": {
+    "countability": "可数（字面义）/ 部分固定短语不加冠词",
+    "note": "字面指衣物口袋时为可数名词（a pocket, pockets, in my pocket）；\"out of pocket\"\"pocket change\"\"pocket aces\"等习语/术语中pocket作前置修饰或固定搭配使用，不加冠词。语料中未见pocket作动词（如pocket the money）的用法。"
+  },
+  "core_meaning": "本义指衣物上用于装东西的口袋，语料中除字面用法外，高频引申出\"到手/持有（尤指金钱）\"以及若干固定习语（自费、零钱、扑克术语等）。",
+  "categories": [
+    {
+      "title": "字面义：衣物口袋",
+      "structure": "in one's pocket(s)",
+      "note": "指物品实际所在的口袋，部分例句同时带有\"钱到手/持有\"的引申意味（如\"ten million dollars in my pocket\"）。",
+      "examples": [
+        {"en": "with ten million dollars in my pocket.", "zh": "去海滩逍遥自在了"},
+        {"en": "Not in my pocket, in a bank account.", "zh": "当然装不进我口袋 是在银行账户里"},
+        {"en": "and that's just sitting in my pocket doing nothing.\" Right?", "zh": "而它就躺在我的口袋里睡大觉呢 对吗"},
+        {"en": "just sitting in people's pockets.", "zh": "都躺在人们的口袋里"},
+        {"en": "And the thumb drive was in the pocket, so.", "zh": "U 盘就在那条裤子的口袋里"}
+      ]
+    },
+    {
+      "title": "习语：out of pocket（自费/自掏腰包）",
+      "structure": "pay/out of pocket",
+      "examples": [
+        {"en": "but I pay for all my medical out of pocket.", "zh": "但我看病花的都是我自己的钱"}
+      ]
+    },
+    {
+      "title": "习语：pocket change（零钱，喻指微不足道的金额）",
+      "structure": "for pocket change",
+      "examples": [
+        {"en": "and now Jian‐Yang is selling us to him for pocket change.", "zh": "现在杨建把我们贱卖给了他"}
+      ]
+    },
+    {
+      "title": "扑克术语：pocket aces（起手一对A/底牌）",
+      "structure": "pocket + 名词",
+      "note": "扑克行话，指发到手中未公开的底牌为一对A，语料中1例，属低频专业术语，未必是常规日常用法。",
+      "examples": [
+        {"en": "We might be holding pocket aces here.", "zh": "这说不定就是我们的王牌呢"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in one's pocket", "meaning": "在（某人）口袋里；引申为已到手、掌控中"},
+    {"phrase": "out of pocket", "meaning": "自费，自掏腰包"},
+    {"phrase": "pocket change", "meaning": "零钱，喻指微不足道的金额"},
+    {"phrase": "pocket aces", "meaning": "（扑克）起手一对A"}
+  ],
+  "sample_note": "样本量中等（8条），字面义占主导，习语和术语各只有1条例句，覆盖面有限，仅供参考。"
+}

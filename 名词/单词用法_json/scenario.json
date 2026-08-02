@@ -1,0 +1,67 @@
+{
+  "word": "scenario",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单复数均有出现（scenario / scenarios），可加冠词（a scenario）、复数（scenarios）或前置修饰语（worst case scenario, test scenarios）。"
+  },
+  "core_meaning": "scenario 本源指对未来或假设情况的一套设想、情节或脚本式描述，强调“如果……会怎样”的假设性、情境性，可用于日常推演，也可用于专业语境（如软件测试）中对特定情况的设定。",
+  "categories": [
+    {
+      "title": "假设情境、设想的情况",
+      "structure": "in this scenario / paint (for sb) a scenario / run the scenarios",
+      "note": "泛指对某种情况或事态发展的假设性描述，是 scenario 最基础、最常见的用法。",
+      "examples": [
+        {
+          "en": "I mean, I could run the scenarios about what happened all I want,",
+          "zh": "之前的破事我可以回忆一万次"
+        },
+        {
+          "en": "Wait, so in this scenario,",
+          "zh": "等等 所以在这种情况下"
+        },
+        {
+          "en": "allow me to paint for you a scenario.",
+          "zh": "让我为你们描绘一个场景"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：最坏/极端情况的设想",
+      "structure": "worst case scenario / doomsday scenario",
+      "note": "以形容词或名词前置修饰 scenario，特指某种极端或最糟糕的假设情况；“Kill Hitler” scenario 也属于这类“假设性思想实验”的用法。",
+      "examples": [
+        {
+          "en": "And worst case scenario,",
+          "zh": "最糟糕的情况下"
+        },
+        {
+          "en": "of Gilfoyle's stupid crazy doomsday scenario",
+          "zh": "\"末日方案\""
+        },
+        {
+          "en": "- The \"Kill Hitler\" scenario. - Right.",
+          "zh": "-就像《刺杀希特勒》的剧情 -对"
+        }
+      ]
+    },
+    {
+      "title": "技术语境：测试场景",
+      "structure": "test scenario(s)",
+      "note": "软件测试领域的专业用法，指为验证系统行为而设定的具体测试用例情境。",
+      "examples": [
+        {
+          "en": "then giving you guys different test scenarios. Hey, Patches!",
+          "zh": "然后给你们分发不同的测试场景 补丁哥"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "worst case scenario", "meaning": "最坏情况"},
+    {"phrase": "doomsday scenario", "meaning": "末日方案/最悲观的设想"},
+    {"phrase": "test scenario", "meaning": "（软件）测试场景"},
+    {"phrase": "run the scenarios", "meaning": "推演各种情况"},
+    {"phrase": "paint a scenario", "meaning": "描绘一种情形"}
+  ],
+  "sample_note": "共命中 7 条，样本量偏少但语义类型较集中，均为可靠的名词用法，未发现动词或其他歧义用法。"
+}

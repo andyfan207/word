@@ -1,0 +1,21 @@
+{
+  "word": "standoff",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中唯一一条例句以 a standoff（不定冠词）出现，是可数名词，但样本量太小，不足以判断复数形式或其他用法。"
+  },
+  "core_meaning": "standoff 指双方僵持不下、互不退让的对峙状态，常用于形容对抗、谈判或冲突中陷入僵局的局面。",
+  "categories": [
+    {
+      "title": "对峙/僵持局面",
+      "structure": "be in a standoff",
+      "examples": [
+        {"en": "Right now, we're in a standoff.", "zh": "如今我们处于对峙状态"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "be in a standoff", "meaning": "处于对峙/僵持状态"}
+  ],
+  "sample_note": "语料中该词仅命中1条例句，样本量极小，只能确认最基本的'对峙状态'释义，无法验证是否有其他搭配（如 Mexican standoff）或引申用法，谨慎参考。"
+}

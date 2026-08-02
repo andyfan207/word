@@ -1,0 +1,36 @@
+{
+  "word": "backup",
+  "grammar": {
+    "countability": "作独立名词多用作不可数（指'备份'这一行为/状态），作定语修饰其他名词时表示'备用的/候补的'，本身不加复数",
+    "note": "语料中 'no backup' 是不可数用法（备份/后备保障，泛指状态）；'backup appliance'、'backup batteries'、'backup plan' 均是 backup 作定语修饰后面的名词，相当于形容词性用法，表示'备用的、后备的'。另有一例作动词使用（backup my whole system）。"
+  },
+  "core_meaning": "本义指为防止数据丢失而制作的'备份副本'（尤指计算机数据）；引申为泛指任何'备用/候补的支援资源或方案'，强调'以防万一的第二手准备'这一核心概念。",
+  "categories": [
+    {
+      "title": "计算机数据备份（名词/动词，IT语境）",
+      "structure": "backup（名词，不可数）/ backup sth（动词）",
+      "note": "语料中既有名词用法（no backup），也有一例动词用法（backup my whole system），均围绕'数据备份'这一本义。",
+      "examples": [
+        {"en": "backup my whole system like five times a day.", "zh": "我每天都会把系统备份五次"},
+        {"en": "that a backup appliance for data centers seems", "zh": "为数据中心做备份"},
+        {"en": "we would have to go RAID zero, no backup,", "zh": "硬盘就只能用RAID0 排布 还没有备份"}
+      ]
+    },
+    {
+      "title": "作定语，表示'备用的/候补的'（非IT语境）",
+      "structure": "backup + n.（backup batteries / backup plan）",
+      "note": "引申到日常语境，表示物理设备的备用件或行动上的备选方案（'退路'）。",
+      "examples": [
+        {"en": "Aren't Anton's racks full of backup batteries?", "zh": "安东机架上不是都是备用电池吗"},
+        {"en": "Ah, I cannot speak to your backup plan.", "zh": "对你们的退路 我无法评论"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "backup plan", "meaning": "备用方案/退路"},
+    {"phrase": "backup battery", "meaning": "备用电池"},
+    {"phrase": "backup appliance", "meaning": "备份设备"},
+    {"phrase": "no backup", "meaning": "没有备份/后备保障"}
+  ],
+  "sample_note": "语料中仅命中5条例句，样本量偏低，分类基本可靠但覆盖面有限，未见更多义项分化。"
+}

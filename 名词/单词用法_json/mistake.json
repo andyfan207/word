@@ -1,0 +1,57 @@
+{
+  "word": "mistake",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均为可数用法（a mistake / mistakes），未见不可数用法。自动展开出的 mistaken、mistook 两个词形在实际命中中未出现（均为 mistake/mistakes 本身），故无需过滤动词用法。"
+  },
+  "core_meaning": "错误、过失——某人做错的事，或判断、决定上的失误。",
+  "categories": [
+    {
+      "title": "犯错误",
+      "structure": "make a/the (same/big) mistake(s)",
+      "examples": [
+        {"en": "I think I just made a mistake.", "zh": "我可能犯了个错误"},
+        {"en": "I made a mistake with Richard Hendricks.", "zh": "我在理查德·亨德里克斯的事上做错了"},
+        {"en": "Anyone could've made that mistake.", "zh": "任何人都可能犯错"},
+        {"en": "We're not gonna make the same mistakes--", "zh": "我们不会再犯同样的错误..."},
+        {"en": "‐ We had a huge mistake. ‐ You did?", "zh": "-我们犯下了严重的错误 -是吗"}
+      ]
+    },
+    {
+      "title": "承认/修正错误",
+      "structure": "admit/own/fix/rectify (one's/the) mistake(s)",
+      "examples": [
+        {"en": "But I'm owning my mistakes.", "zh": "但我会为自己的错误负责"},
+        {"en": "isn't programmed to admit when she's made a mistake.", "zh": "没有编写承认犯错的程序"},
+        {"en": "it takes a brave man to admit his mistakes,", "zh": "真正的勇者 敢于承认错误"},
+        {"en": "I want to fix those mistakes, Richard.", "zh": "我想修正这些错误 理查德"},
+        {"en": "‐ To rectifying the mistakes of my father. ‐ Sure. Yeah.", "zh": "-为修正我父亲犯下的错误干杯 -好吧"}
+      ]
+    },
+    {
+      "title": "评价性判断：某事/决定是个错误",
+      "structure": "sth is/was a mistake",
+      "examples": [
+        {"en": "Respectfully, I think passing on him is a mistake.", "zh": "没别的意思 但我觉得放弃他是个错误"},
+        {"en": "You know, the car was a mistake.", "zh": "说实话 那辆车真不该买"},
+        {"en": "You are objectively making a huge mistake.", "zh": "你这绝对是大错特错"},
+        {"en": "Anyway, it was a mistake.", "zh": "不管怎么说 这是个错误"}
+      ]
+    },
+    {
+      "title": "固定短语：make no mistake（警示语，别搞错了）",
+      "structure": "make no mistake",
+      "examples": [
+        {"en": "But make no mistake.", "zh": "但大家不要搞错了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make a mistake", "meaning": "犯错"},
+    {"phrase": "make no mistake", "meaning": "别搞错了、不要误会（警示语）"},
+    {"phrase": "admit a mistake", "meaning": "承认错误"},
+    {"phrase": "fix/rectify a mistake", "meaning": "修正错误"},
+    {"phrase": "a huge/big mistake", "meaning": "大错误"}
+  ],
+  "sample_note": "共35条命中，样本充足，已通读全部例句后分类；其中“Could you have made that mistake?”一句在原字幕中连续重复出现3次，只作为1条代表性例句收录。"
+}

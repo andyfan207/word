@@ -1,0 +1,49 @@
+{
+  "word": "egg",
+  "grammar": {
+    "countability": "可数",
+    "note": "指具体的一枚蛋时可数（an egg, the egg, eggs 复数）；作食材泛称时也多以复数出现（deviled eggs, scrambled eggs），未见明显的不可数用法。"
+  },
+  "core_meaning": "egg 本源指鸟类/爬行类等产下的椭圆形壳状生殖细胞载体（蛋），核心具体义即“一枚蛋”；由此延伸出作为食物/菜肴的用法，以及习语中把资源集中押注于一处的比喻义。",
+  "categories": [
+    {
+      "title": "字面本义——动物产下的蛋（含孵化情节）",
+      "structure": "an/the egg; the condor egg",
+      "note": "S02E06–E09 有一整段孵蛋/秃鹫蛋的剧情，egg 均取字面本义。",
+      "examples": [
+        {"en": "There's an egg in the nest right now. It's very compelling.", "zh": "巢里现在有一个蛋 非常引人注目"},
+        {"en": "But think of the wonderful things going on inside that egg.", "zh": "但是想象一下蛋里正在发生的神奇变化"},
+        {"en": "Do you think something may be wrong with the egg?", "zh": "你们认为有没有可能是蛋出了什么问题"},
+        {"en": "that the condor egg is still alive.", "zh": "兀鹫蛋已经没有生命了"}
+      ]
+    },
+    {
+      "title": "食物义——作为菜肴/食材",
+      "structure": "scrambled eggs; deviled eggs; egg whites",
+      "examples": [
+        {"en": "Deviled eggs as an entree?", "zh": "用魔鬼蛋做正餐的粉丝"},
+        {"en": "Come on, eggs benny, a little spinach tartar,", "zh": "火腿蛋松饼 菠菜塔塔"},
+        {"en": "- Scrambled eggs. - Scrambled eggs.", "zh": "-炒蛋 -炒蛋"},
+        {"en": "I consumed two egg whites", "zh": "我吃了两份蛋白"}
+      ]
+    },
+    {
+      "title": "习语——孤注一掷",
+      "structure": "put all (one's) eggs in ... basket",
+      "note": "语料中出现两次该习语的化用，均在“basket”前被打断/省略完整表述，但明显指向该固定说法。",
+      "examples": [
+        {"en": "Truth be told, we kind of put all our eggs into this basket,", "zh": "说实话 我们之前为这个投入了所有精力"},
+        {"en": "We can't put all of our eggs", "zh": "不能把所有的宝"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "put all your eggs in one basket", "meaning": "孤注一掷，把所有资源押在一处"},
+    {"phrase": "scrambled eggs", "meaning": "炒蛋"},
+    {"phrase": "deviled eggs", "meaning": "魔鬼蛋（填馅水煮蛋）"},
+    {"phrase": "eggs benedict/benny", "meaning": "班尼迪克蛋（英式松饼配水波蛋）"},
+    {"phrase": "egg white(s)", "meaning": "蛋白"},
+    {"phrase": "quail egg", "meaning": "鹌鹑蛋"}
+  ],
+  "sample_note": "共18条命中，全部为名词用法，未发现动词化用法（如 egg sb on）。"
+}

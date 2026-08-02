@@ -1,0 +1,48 @@
+{
+  "word": "content",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示“（媒体/信息）内容”时是不可数名词，常与 hours of、amount of 等搭配，不用复数（Adult content...，hours of content，content filtering）；而 contents 用复数形式表示“（容器/文件中）所包含的具体物品”，是可数意义上的固定复数形式（the contents of that backpack）。此外语料中还出现了同形的形容词 content（满足的、满意的），与名词用法需区分。"
+  },
+  "core_meaning": "content 本源指“（容器或载体中）所包含的东西”，由此一方面抽象为媒体/网络语境下的“内容、信息”（不可数），另一方面保留具体义、以复数 contents 表示“容器内的具体物品”；同形的形容词 content（满足的）则是完全不同的词义分支，源自“被满足、被容纳”的引申。"
+  ,
+  "categories": [
+    {
+      "title": "媒体/网络内容（不可数）",
+      "structure": "adult/premium/custom content, hours of content, content filtering/distribution",
+      "note": "指影音、文字等媒介所承载的“内容”本身，是该词在剧中最高频的用法，尤其常见于科技/互联网语境。",
+      "examples": [
+        {"en": "Adult content has driven more", "zh": "成人内容对科技应用的推进"},
+        {"en": "I'm losing hundreds of hours of content.", "zh": "我在丢失上百小时的视频"},
+        {"en": "Did we delete over 9,000 hours of your premium content?", "zh": "我们有没有删除你们超过九千小时的优质视频"},
+        {"en": "application control, and content filtering.", "zh": "应用控制 还有内容过滤"},
+        {"en": "is compressing the content", "zh": "在传输过程中"}
+      ]
+    },
+    {
+      "title": "contents（复数）——容器/物品中所含之物",
+      "structure": "the contents of + 容器",
+      "note": "回归 content 最具体的“所含之物”本义，固定用复数形式。",
+      "examples": [
+        {"en": "I'm going to have to see the contents of that backpack.", "zh": "我们需要检查那个背包"}
+      ]
+    },
+    {
+      "title": "形容词 content（满足的/满意的）——需与名词区分",
+      "structure": "be content (with...)",
+      "note": "与名词 content 同形但词性不同，意为“感到满足、满意”，语料中出现一例，提醒使用者注意区分。",
+      "examples": [
+        {"en": "they're all just perfectly content", "zh": "他们都没有任何意见"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "adult content", "meaning": "成人内容"},
+    {"phrase": "premium content", "meaning": "付费/优质内容"},
+    {"phrase": "content filtering", "meaning": "内容过滤"},
+    {"phrase": "content distribution", "meaning": "内容分发"},
+    {"phrase": "hours of content", "meaning": "以小时计的内容量"},
+    {"phrase": "the contents of a backpack/bag", "meaning": "包里的物品/所装之物"},
+    {"phrase": "be perfectly content (with)", "meaning": "（对……）完全满足/满意（形容词用法）"}
+  ]
+}

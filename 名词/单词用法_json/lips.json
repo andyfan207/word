@@ -1,0 +1,26 @@
+{
+  "word": "lips",
+  "grammar": {
+    "countability": "可数（复数 lips 最常用，通常指双唇；单数 lip 也可出现）",
+    "note": "语料中4条例句均为可数名词用法，指身体部位嘴唇。"
+  },
+  "core_meaning": "lip(s) 本义指嘴部的唇/嘴唇这一身体部位，语料中均为该本义用法，未见引申义（如杯沿 lip of a cup 等）。",
+  "categories": [
+    {
+      "title": "嘴唇（身体部位）",
+      "structure": "keep / press / look at ... lips",
+      "note": "4条例句集中在两个场景：一是 S01E06 中反复描述\"嘴唇抿得很紧\"这一细节，二是 S05E05 中以\"嘴唇（绷紧）\"暗示情绪不佳。",
+      "examples": [
+        {"en": "Why do you keep your lips pressed so tight together when you're not talking?", "zh": "为什么你不说话时要把嘴闭得那么紧"},
+        {"en": "You're kind of doing that lip thing again there, buddy.", "zh": "你嘴巴又闭得太紧了 伙计"},
+        {"en": "Stop looking at my lips.", "zh": "别老盯着我嘴巴看"},
+        {"en": "- The mood is poor. - Ooh. Lips.", "zh": "-都不怎么开心 -你的嘴"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "keep one's lips pressed together", "meaning": "抿紧嘴唇"},
+    {"phrase": "look at someone's lips", "meaning": "盯着某人的嘴唇看"}
+  ],
+  "sample_note": "样本量极小（仅4条，且3条集中在同一集同一场景），只有身体部位这一个义项的例证，未见其他引申用法，判断范围非常有限。"
+}

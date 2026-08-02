@@ -1,0 +1,45 @@
+{
+  "word": "war",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指抽象的战争/对抗状态时常作不可数用法，前面不加冠词（This is war. / a war of all against all 中war本身仍是不可数的抽象概念，all against all是修饰语）；指某一场具体的、可数的战争或比喻性的'战事'时可数，可加不定冠词或复数（a bidding war、a holy war、the water wars of 2020、World War II作为专有名词）。"
+  },
+  "core_meaning": "war本义指国家/群体之间的武装冲突、战争状态；引申可比喻任何激烈的对抗、竞争或纷争（不一定诉诸武力）。",
+  "categories": [
+    {
+      "title": "字面意义：武装冲突/历史战争",
+      "structure": "the war / World War II",
+      "examples": [
+        {"en": "I felt like Gibraltar in World War II,", "zh": "我感觉像是二战时期的直布罗陀"},
+        {"en": "I mean, Lincoln had to suspend habeas corpus to end the war,", "zh": "林肯为了结束战争不得不暂停人身保护权令"}
+      ]
+    },
+    {
+      "title": "比喻义：激烈的竞争/对抗（不涉及真实武力）",
+      "structure": "a ... war / war of ...",
+      "note": "常用于形容商业竞争、意识形态之争等被夸张地比作'战争'的激烈对抗。",
+      "examples": [
+        {"en": "This is war.", "zh": "正式开战"},
+        {"en": "until he became the subject of a bidding war?", "zh": "你不是正要驱逐他吗"},
+        {"en": "Richard is a bit of a zealot in the Tabs V. Spaces holy war.", "zh": "理查德算是个\"跳格键vs 空格\"圣战的狂热分子"},
+        {"en": "It's a war of all against all.", "zh": "这是一切人反对一切人的战争"},
+        {"en": "You're fighting a war that's already ended, Gavin.", "zh": "你打的这场仗已经结束了 盖文"},
+        {"en": "in the water wars of 2020.", "zh": "2020 年的水仗中壮烈牺牲了"}
+      ]
+    },
+    {
+      "title": "固定搭配（catch-all）",
+      "examples": [
+        {"phrase": "war stories", "en": "I could tell you some war stories.", "zh": "我可以给你讲战争故事"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "bidding war", "meaning": "竞价战/竞购战（比喻义）"},
+    {"phrase": "holy war", "meaning": "圣战（比喻义，指立场/信仰上的激烈之争）"},
+    {"phrase": "war of all against all", "meaning": "一切人对一切人的战争（霍布斯式表达，形容彻底的混战状态）"},
+    {"phrase": "war stories", "meaning": "身经百战后的谈资/经历轶事"},
+    {"phrase": "water war(s)", "meaning": "水资源争夺战（比喻/戏谑用法）"}
+  ],
+  "sample_note": "共命中9条，均为名词用法，未出现war作动词(warred/warring)的例句。"
+}

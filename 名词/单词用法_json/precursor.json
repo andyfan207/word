@@ -1,0 +1,22 @@
+{
+  "word": "precursor",
+  "grammar": {
+    "countability": "可数（样本极少，仅见单数带不定冠词用法）",
+    "note": "语料中唯一一例为 \"can be a precursor to bed-wetting\"，搭配不定冠词 a，属可数名词单数用法，未见复数 precursors 出现于本语料。"
+  },
+  "core_meaning": "本源指化学中反应生成目标物质之前的\"前体物质\"，引申为在时间或逻辑上先于另一事物出现、并为其发生做铺垫或预示的\"前兆、先兆、前身\"。",
+  "categories": [
+    {
+      "title": "……的前兆/先兆（预示后续事物发生）",
+      "structure": "a precursor to + n.",
+      "note": "表示某现象是另一更严重或更明显现象即将出现的信号。",
+      "examples": [
+        {"en": "But night sweats can be a precursor to bed-wetting,", "zh": "但盗汗可能演变成尿床"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a precursor to sth.", "meaning": "……的前兆/先兆"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量过低，只能确认\"precursor to\"这一具体搭配，词的其他潜在用法（如化学专业语境下的\"前体\"、复数形式等）未在本语料中出现，未作扩展推测。"
+}

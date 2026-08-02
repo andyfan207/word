@@ -1,0 +1,27 @@
+{
+  "word": "personality",
+  "grammar": {
+    "countability": "不可数（此例）",
+    "note": "语料中该词指个人整体的性格/个性特质，作不可数抽象名词使用（Like your personality）。personality 也常有可数用法（如 a personality 指名人/公众人物），但语料中未出现该用法。"
+  },
+  "core_meaning": "personality 本义指一个人独特的性格、气质与行为特征的总和，即\"个性\"；引申可指公众场合中具有鲜明个人特色、受关注的人物（a personality），但后者在本语料中未出现。",
+  "categories": [
+    {
+      "title": "个人性格/个性（不可数）",
+      "structure": "sb's personality",
+      "examples": [
+        {
+          "en": "Like your personality. No, no, no, no.",
+          "zh": "你就爱当焦点 不不不"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "sb's personality",
+      "meaning": "某人的性格/个性"
+    }
+  ],
+  "sample_note": "语料仅命中1条例句，为\"性格/个性\"这一常见义项的简单使用，未覆盖 personality 作可数名词指\"名人/公众人物\"（如 a TV personality）等其他常见用法，样本量过小，仅如实记录该唯一实例。"
+}

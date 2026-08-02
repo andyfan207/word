@@ -1,0 +1,38 @@
+{
+  "word": "nonsense",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中全部作不可数名词使用，无冠词或用 this/that/the 修饰均可，未见复数 nonsenses 或 a nonsense 这类可数用法。"
+  },
+  "core_meaning": "nonsense 本源指没有实际意义、道理或价值的言论/行为/局面，中文常对应“胡说八道、无理取闹、瞎胡闹、破事”等，带明显的贬义/不耐烦语气。",
+  "categories": [
+    {
+      "title": "指荒谬可笑的言论、行为或局面（作主语/表语，主要用法）",
+      "structure": "sth is (total) nonsense；stop with the nonsense；this/that nonsense",
+      "note": "7条命中均属此类，用来评价某件事、某句话或某种局面很荒谬、没道理",
+      "examples": [
+        {"en": "I could actually argue this Gavin nonsense is a positive.", "zh": "其实我觉得盖文这点破事对我们反而是好事"},
+        {"en": "It's got all the usual boiler played nonsense,", "zh": "里面这些破词都用烂了"},
+        {"en": "That suit is total nonsense.", "zh": "那诉讼完全就是无理取闹"},
+        {"en": "Nonsense is not a quantifiable metric, Monica.", "zh": "\"无理取闹\"不能量化 莫妮卡"},
+        {"en": "Can we just stop with the nonsense?", "zh": "能别胡闹了吗"},
+        {"en": "- Nonsense? - Yeah.", "zh": "-胡闹 -没错"},
+        {"en": "- This is nonsense? - Yeah.", "zh": "-这叫胡闹 -没错"}
+      ]
+    },
+    {
+      "title": "复合名词修饰语（低频）",
+      "structure": "nonsense words",
+      "note": "nonsense 直接前置修饰另一个名词，表示“无意义的（词句）”",
+      "examples": [
+        {"phrase": "nonsense words", "en": "Yeah. Even if I say nonsense words,", "zh": "没错 即便我胡说八道"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "total nonsense", "meaning": "完全是胡扯/无理取闹"},
+    {"phrase": "stop with the nonsense", "meaning": "别再胡闹了"},
+    {"phrase": "nonsense words", "meaning": "无意义的词句"}
+  ],
+  "sample_note": "共命中8条，全部通读确认均为名词用法，语义集中、无需排除动词/形容词等干扰用例。"
+}

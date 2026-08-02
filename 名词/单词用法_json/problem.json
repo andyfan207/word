@@ -1,0 +1,91 @@
+{
+  "word": "problem",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中几乎全部为标准可数用法（a problem / problems / no problem）；固定短语\"no problem\"作客套回应时习惯零冠词、单复数不变。"
+  },
+  "core_meaning": "problem本义指造成不便、需要被解决或应对的\"难题/障碍/状况\"。语料中的用法都围绕这一核心含义展开，区别主要体现在几种高频固定句式和搭配结构上：有的用来陈述症结所在，有的弱化为客套回应，有的引申表\"介意/不满\"，还有的通过\"名词+problem\"构词指代某一具体领域的问题。",
+  "categories": [
+    {
+      "title": "泛指困难/状况",
+      "structure": "have a problem / a problem",
+      "note": "最基础、出现频率最高的用法，单纯表示\"遇到了问题/麻烦\"。",
+      "examples": [
+        {"en": "Yeah, um, we may have a little problem there.", "zh": "我们可能有点问题"},
+        {"en": "Dinesh, uh, we may have a slight problem.", "zh": "迪尼希 我们可能有点小问题"},
+        {"en": "There's a major fucking problem.", "zh": "有一个很严重的问题"}
+      ]
+    },
+    {
+      "title": "\"the problem is...\"：引出问题症结",
+      "structure": "the problem is (that)...",
+      "note": "固定句式，用于点明问题的核心所在。",
+      "examples": [
+        {"en": "The problem is, he's basically created the perfect tool", "zh": "问题是 这基本等于为恋童癖"},
+        {"en": "Okay, but see, the problem is... Terminator.", "zh": "但问题在于 终结者"},
+        {"en": "The problem is the part after.", "zh": "问题是事后的部分"}
+      ]
+    },
+    {
+      "title": "\"no problem / not a problem\"：客套回应语",
+      "structure": "no problem / (not) a problem",
+      "note": "已半固定化为应答用语，表\"没问题/不客气/不费事\"，语义弱化，不一定真的存在\"难题\"。",
+      "examples": [
+        {"en": "This should be no problem.", "zh": "这应该不成问题"},
+        {"en": "- Are you sure? - Yeah, no problem.", "zh": "-你确定吗 -没问题"},
+        {"en": "No problem.", "zh": "不客气"}
+      ]
+    },
+    {
+      "title": "\"have a problem with/doing sth\"：表介意/不满",
+      "structure": "have a problem with sth / doing sth",
+      "note": "区别于单纯\"遇到困难\"，此结构更接近\"介意、有意见、看不惯\"，常用于人际冲突或委婉拒绝语境。",
+      "examples": [
+        {"en": "Do you have a problem with me being Canadian?", "zh": "你对于我是加拿大人有意见吗"},
+        {"en": "and I don't have a problem saying that out loud.", "zh": "而且可以骄傲地在人前承认"},
+        {"en": "Look, Jack, you and I have a problem.", "zh": "是这样 杰克 我对你有点意见"}
+      ]
+    },
+    {
+      "title": "\"X problem\"：某领域/对象引发的具体问题",
+      "structure": "manpower/dog/math... problem",
+      "note": "名词或形容词+problem构成复合结构，指代某一具体类别或来源的问题，构词能力很强。",
+      "examples": [
+        {"en": "We have a manpower problem.", "zh": "我们人力不足"},
+        {"en": "And Periscope does have a dick problem.", "zh": "潜望镜确实有老二屏蔽的问题"},
+        {"en": "to take care of the dog problem.", "zh": "解决了恶狗问题"},
+        {"en": "The zero-start problem.", "zh": "因为要从零开始"}
+      ]
+    },
+    {
+      "title": "疑问/质问句式",
+      "structure": "What's the problem? / Problem? / Is there a problem?",
+      "note": "用于询问状况，语气可中性（关切）也可带质问/挑衅意味。",
+      "examples": [
+        {"en": "What's the problem?", "zh": "怎么了"},
+        {"en": "Problem?", "zh": "有问题吗"},
+        {"en": "The fuck is your problem?", "zh": "你他妈的有什么毛病"}
+      ]
+    },
+    {
+      "title": "\"problem solve(d)\"：动词化搭配",
+      "structure": "Problem solved. / problem-solve",
+      "note": "problem在此与solve搭配构成固定表达，problem solve甚至可整体动词化使用。",
+      "examples": [
+        {"en": "Problem solved.", "zh": "问题解决了"},
+        {"en": "Okay, fucking-- Eshwar, I can't really problem solve this", "zh": "操 艾仕沃 我实在没法一边解决这个"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a problem", "meaning": "遇到问题/有麻烦"},
+    {"phrase": "the problem is...", "meaning": "问题在于/症结是"},
+    {"phrase": "no problem / not a problem", "meaning": "没问题/不客气/不费事"},
+    {"phrase": "have a problem with sth / doing sth", "meaning": "对…有意见/介意做某事"},
+    {"phrase": "What's the problem?", "meaning": "怎么了/有什么问题"},
+    {"phrase": "cause problems", "meaning": "制造麻烦"},
+    {"phrase": "solve a/the problem", "meaning": "解决问题"},
+    {"phrase": "Problem solved.", "meaning": "问题解决了（固定收尾语）"}
+  ],
+  "sample_note": "全季语料中problem及其词形共命中61条，样本充足；已用grep独立核实命中总数与脚本输出一致，无过度匹配问题。因命中量大，本JSON按结构/固定搭配归纳为7类，每类仅保留2-4条代表性例句，其余重复的\"have a problem\"类泛指用法未逐条列出。"
+}

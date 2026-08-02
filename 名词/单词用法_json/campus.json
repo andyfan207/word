@@ -1,0 +1,36 @@
+{
+  "word": "campus",
+  "grammar": {
+    "countability": "可数",
+    "note": "作普通可数名词时可加a/the（a campus, the Hooli campus），也可作定语修饰其他名词（campus security）；'on campus'是固定介词短语，表示'在校园/园区内'时不加冠词，类似at school这类地点惯用法。"
+  },
+  "core_meaning": "本义指大学或企业的整片场地及建筑群（校园、企业园区），核心是一个完整独立的场所范围；语料中主要用来指Hooli公司的园区。",
+  "categories": [
+    {
+      "title": "the/a campus——具体指代某个校园/企业园区（可数）",
+      "structure": "the Hooli campus / a campus full of...",
+      "examples": [
+        {"en": "and why are they at the Hooli campus?", "zh": "为什么他们在互利的园区内"},
+        {"en": "the entire Hooli campus for seemingly no reason,", "zh": "切断了整个'互利'的电网"},
+        {"en": "Go on, just wander the campus for four years until you vest.", "zh": "去公司园区里浪上四年直到你们合同到期"},
+        {"en": "We're on a campus full of literally thousands", "zh": "我们这个园区里可是聚集了"}
+      ]
+    },
+    {
+      "title": "on campus / campus + 名词——固定短语或复合定语",
+      "structure": "on campus / campus security",
+      "note": "'on campus'表示\"在校/在园区内\"，作地点状语时不加冠词；也可直接作定语修饰其他名词。",
+      "examples": [
+        {"en": "is on campus right now interviewing for a job.", "zh": "现在在这里面试"},
+        {"en": "Typically, campus security requires a specific window", "zh": "一般来说 这么大批量的运送"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on campus", "meaning": "在校园/园区内"},
+    {"phrase": "the Hooli campus", "meaning": "互利公司园区"},
+    {"phrase": "campus security", "meaning": "园区安保"},
+    {"phrase": "wander the campus", "meaning": "在园区里闲逛"}
+  ],
+  "sample_note": "提取脚本自动词形展开曾把'camp'（营地/夏令营，如church camp、hippo wandered into camp、girls coding camp共4条）误判为campus的变体，属噪音；已改用--exact精确匹配排除误判，只保留真正的campus用法，共6条全部通读后分类。"
+}

@@ -1,0 +1,39 @@
+{
+  "word": "desk",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单复数均有出现（desk / desks），可加物主代词（your desk）、定冠词（the desk）或不定冠词（a modesty panel for your desk 中作为一般家具被泛指）。"
+  },
+  "core_meaning": "desk 本义指供人书写、办公用的桌子（书桌/办公桌），语料中除这一字面家具义外，还常转喻指代某人被分配的“工位/座位”本身。",
+  "categories": [
+    {
+      "title": "desk 字面本义：书桌/办公桌（具体家具）",
+      "structure": "on/in one's desk / desk drawer",
+      "examples": [
+        {"en": "on a Post-it note on your desk,", "zh": "写在了桌上的便利贴上"},
+        {"en": "I saw a piece of paper on her desk.", "zh": "在她办公桌上看到一张纸"},
+        {"en": "I was thinking about maybe putting my desk here in this corner.", "zh": "我在想把我的桌子摆在这个角落"},
+        {"en": "but I think I might invest in a modesty panel for your desk.", "zh": "但我想我应该给你的桌子加块遮脚板"},
+        {"en": "locking my desk drawer now, am I?", "zh": "得给我的抽屉上锁了吧"},
+        {"en": "It's gotta be in the desk.", "zh": "绝对就在抽屉里"}
+      ]
+    },
+    {
+      "title": "desk 转喻：指某人被分配的“工位/座位”",
+      "structure": "Would you like to see your desk? / this is your desk / sb.'s desk",
+      "note": "常见于新员工入职、介绍办公室座位安排的场景，desk 不再单纯指家具本身，而代指“工位”这一职位性空间。",
+      "examples": [
+        {"en": "Would you like to see your desk?", "zh": "来看下你的办公位吧"},
+        {"en": "This is your desk.", "zh": "你的办公位"},
+        {"en": "Jared Dunn's desk.", "zh": "贾里德·邓恩的工位"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on one's desk", "meaning": "在某人的桌上"},
+    {"phrase": "desk drawer", "meaning": "抽屉"},
+    {"phrase": "desk job", "meaning": "坐办公室的工作"},
+    {"phrase": "modesty panel (for a desk)", "meaning": "（办公桌下的）遮脚板"}
+  ],
+  "sample_note": "共命中16条例句，均已通读并分类；其中 \"get to keep your shitty desk job\" 因涉及 desk job 这一复合固定搭配（泛指坐办公室的工作类型，而非具体某张桌子），未单独归入以上两类，仅收录进固定搭配表。"
+}

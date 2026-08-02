@@ -1,0 +1,22 @@
+{
+  "word": "provocation",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一例句为 \"an act of provocation\" 结构（the most...act of provocation），是可数单数用法；provocation 常见还有不可数用法（如 without provocation 表示'无端地'），但该用法未在本剧语料中出现，样本过少无法全面判定。"
+  },
+  "core_meaning": "provocation 源自动词 provoke（激起、挑起），本义指'刺激/激起对方强烈反应（通常是愤怒等负面情绪）的行为或状态'，即'挑衅、激怒'。",
+  "categories": [
+    {
+      "title": "挑衅行为（act of provocation 结构）",
+      "structure": "the (most...) act of provocation",
+      "note": "指代一次具体的、程度极高的挑衅行为，可数单数用法。",
+      "examples": [
+        {"en": "This is the most hostile and aggressive act of provocation I've ever had to endure.", "zh": "这是我生平所经历过的最过分最放肆的挑衅"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "act of provocation", "meaning": "挑衅行为"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，只能确认该词在此处作可数名词、指'一次具体挑衅行为'的用法，其余义项（如不可数抽象用法 without provocation）未在本剧语料中出现，未列入速查表以免臆造。"
+}

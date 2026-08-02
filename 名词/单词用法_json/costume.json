@@ -1,0 +1,22 @@
+{
+  "word": "costume",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一一条例句为单数可数用法（Cool costume，前面省略了不定冠词a，属口语化感叹句），仅凭1条例句无法充分判断复数 costumes 或其他可数/不可数用法情况。"
+  },
+  "core_meaning": "costume 本源指与特定时代、地域或角色相关联的一套特色装扮（如戏服、历史服饰），引申为任何区别于日常穿着、带有主题性或扮装性质的\"特别装扮\"（如万圣节装扮、角色扮演服装），与普通的 clothes/outfit 相比更强调\"扮演/主题化\"的意味。",
+  "categories": [
+    {
+      "title": "主题化/扮装性质的特别装扮",
+      "structure": "(a) cool/nice costume",
+      "note": "语料中唯一一条例句，是对他人某种特别/带扮装意味装扮的称赞。",
+      "examples": [
+        {"en": "Cool costume. Where'd you get it?", "zh": "这身打扮不错 哪里弄的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cool costume", "meaning": "很酷的装扮/服装"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极低，语法特性和义项分类均无法充分验证，本文件内容仅反映这1条真实语料，不能代表该词的完整用法谱系。"
+}

@@ -1,0 +1,24 @@
+{
+  "word": "counter",
+  "grammar": {
+    "countability": "可数（a counter, counters）",
+    "note": "语料中出现的名词用法是\"还价/反提议\"义，可数（counters表示多次还价）；未出现\"柜台/操作台\"这一常见具体名词义的例句。"
+  },
+  "core_meaning": "counter作名词的核心含义是\"针对某一提议/出价所做的反提议、还价\"，强调与对方针锋相对地提出另一个方案，与动词\"counter（反驳、还击）\"同源。",
+  "categories": [
+    {
+      "title": "谈判/还价语境中的\"反提议、还价\"",
+      "structure": "a counter / counters（常搭配offer构成counter offer）",
+      "note": "语料中仅在商业谈判场景出现，指对报价的反提议。",
+      "examples": [
+        {"en": "I've got offers, I've got counters,", "zh": "我就手握报价 手握还价"},
+        {"en": "I've got counter-counters.", "zh": "手握再报价了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "counter offer", "meaning": "还价、反提议（复合名词，counter在其中作修饰成分）"},
+    {"phrase": "counter-terrorism", "meaning": "反恐（counter-作前缀表\"反-\"，非独立名词用法）"}
+  ],
+  "sample_note": "语料共命中5条：1条是动词用法（to counter 25 million，反击/还价，已排除）；1条是counter-terrorism中的前缀\"反-\"用法（非独立名词，未计入分类，仅列入搭配表备查）；剩余2条counters为真正名词用法；另有1条\"counter offer\"中counter作修饰成分，一并收入搭配表。样本量很小，语料中未出现\"柜台/操作台\"这一常见具体名词义，不作编造。"
+}

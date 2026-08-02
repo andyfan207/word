@@ -1,0 +1,35 @@
+{
+  "word": "ordeal",
+  "grammar": {
+    "countability": "可数",
+    "note": "2条例句均为单数可数形式，前面搭配不定冠词/定冠词加形容词（a protracted and time-consuming ordeal; the embarrassing ordeal），未见不可数或复数用法。"
+  },
+  "core_meaning": "ordeal 指令人痛苦、煎熬、难熬的（通常漫长或折磨人的）经历或考验，多用于诉讼、尴尬事件等令人身心俱疲的场合。",
+  "categories": [
+    {
+      "title": "痛苦/煎熬的经历（诉讼、尴尬事件等）",
+      "structure": "a/the (+ adj) + ordeal",
+      "examples": [
+        {
+          "en": "Well, this lawsuit is going to be a protracted and time-consuming ordeal.",
+          "zh": "这个官司会是一场耗时的持久战"
+        },
+        {
+          "en": "For the embarrassing ordeal that you put me through yesterday in front of over nine...",
+          "zh": "为了昨天你让我经历的那场尴尬"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a protracted/time-consuming ordeal",
+      "meaning": "漫长、耗时的煎熬（多指诉讼等）"
+    },
+    {
+      "phrase": "put someone through an/the ordeal",
+      "meaning": "让某人经历一场折磨/煎熬"
+    }
+  ],
+  "sample_note": "仅2条例句，样本量较小，但两例均清晰体现'a/the (+adj) + ordeal'的可数用法及核心含义，分类可靠但覆盖面有限，未涵盖该词可能的其他语境。"
+}

@@ -1,0 +1,43 @@
+{
+  "word": "chart",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以可数形式出现（a burn-down chart / the chart / the org chart / the charts），未见动词用法（如 chart a course），已排除脚本自动展开出的 charted/charting 词形（本语料中实际未匹配到这两种词形的例句）。"
+  },
+  "core_meaning": "指用图形、表格等形式呈现数据或信息的图表，核心是'以视觉化方式展示信息的载体'。",
+  "categories": [
+    {
+      "title": "图表（数据/信息的可视化呈现）",
+      "structure": "a ... chart / the org chart",
+      "examples": [
+        {"en": "Look, I took a run at a burn-down chart.", "zh": "我做了一份开销预算图"},
+        {"en": "I mean, the chart says", "zh": "那图上写"},
+        {"en": "So look, Monica, um, I was looking over the org chart,", "zh": "莫妮卡 我刚刚在看组织图"}
+      ]
+    },
+    {
+      "title": "排行榜（引申义，构成复合形容词）",
+      "structure": "chart-topping",
+      "note": "由'排行榜'义引申出的复合形容词，指登上排行榜榜首的。",
+      "examples": [
+        {"en": "of their chart-topping hit \"Virtual Insanity\"?", "zh": "不是叫\"虚拟疯狂\"吗"}
+      ]
+    },
+    {
+      "title": "习语：off the charts（爆表/远超寻常范围）",
+      "structure": "off the charts",
+      "note": "字面指数据点超出图表坐标范围，引申为程度极高、超出常规衡量标准，恒用复数固定形式。",
+      "examples": [
+        {"en": "It's off the charts now, man!", "zh": "这东西现在屌上天际了"},
+        {"en": "that is off the charts.", "zh": "现在可是备受追捧"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "burn-down chart", "meaning": "燃尽图（项目管理术语）"},
+    {"phrase": "org chart", "meaning": "组织架构图"},
+    {"phrase": "off the charts", "meaning": "爆表、远超寻常（习语）"},
+    {"phrase": "chart-topping", "meaning": "登上排行榜榜首的"}
+  ],
+  "sample_note": "语料仅命中 7 条例句，样本量偏低；已核实其中不含 chart 作动词（如 chart a course）的用法。"
+}

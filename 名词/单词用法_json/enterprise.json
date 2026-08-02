@@ -1,0 +1,51 @@
+{
+  "word": "enterprise",
+  "grammar": {
+    "countability": "语料中均为不可数/形容词性用法",
+    "note": "语料中enterprise既不加不定冠词（未见\"an enterprise\"表\"一家企业\"的可数用法），也不用复数，全部作为前置修饰语（enterprise + 名词）或抽象不可数名词（for enterprise / go to enterprise，指'企业市场'或'企业化经营模式'）出现。"
+  },
+  "core_meaning": "enterprise本源指具有一定规模和组织性的商业机构/企业经营活动，在语料中主要引申为形容词性用法'企业级的/面向企业的'，或抽象指代'企业客户群体/企业化经营模式'这一商业范畴。",
+  "categories": [
+    {
+      "title": "形容词性前置修饰「企业级/面向企业的」",
+      "structure": "enterprise + 名词",
+      "note": "enterprise直接修饰后面的名词，表示该产品/服务是面向企业客户、大规模正式部署的规格。",
+      "examples": [
+        {
+          "en": "The ultimate enterprise data storage solution.",
+          "zh": "企业数据存储的终极解决方案"
+        },
+        {
+          "en": "Anyone here use our enterprise server?",
+          "zh": "现场有人使用我们的企业服务器吗"
+        }
+      ]
+    },
+    {
+      "title": "抽象不可数名词，指「企业市场/企业化经营模式」",
+      "structure": "for enterprise / go to enterprise",
+      "note": "不加冠词，泛指企业这一商业客户群体或企业化的经营路线，而非某一家具体公司。",
+      "examples": [
+        {
+          "en": "make it business facing and use it for enterprise?",
+          "zh": "打造成商务产品供企业使用呢"
+        },
+        {
+          "en": "about modifying your platform for enterprise.",
+          "zh": "把平台转为面向企业"
+        },
+        {
+          "en": "I didn't want to go to enterprise.",
+          "zh": "我一直不想把公司企业化的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "enterprise data storage", "meaning": "企业数据存储"},
+    {"phrase": "enterprise server", "meaning": "企业服务器"},
+    {"phrase": "for enterprise", "meaning": "面向企业（市场）"},
+    {"phrase": "go to enterprise", "meaning": "走向企业化经营"}
+  ],
+  "sample_note": "语料共命中5条，样本量较小，且均未出现\"an enterprise\"这类指代'一家具体企业'的经典可数用法，本总结仅反映剧中实际出现的形容词性/抽象名词用法。"
+}

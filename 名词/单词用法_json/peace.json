@@ -1,0 +1,57 @@
+{
+  "word": "peace",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中 peace 均作不可数抽象名词使用，指内心/局势的\"平静、安宁\"状态，不加冠词、不用复数（at peace, rest in peace, sought peace）；作复合词修饰语时（peace offering, peace sign）同样不可数，无 a peace 或 peaces 的用法。"
+  },
+  "core_meaning": "peace 本源指没有冲突、纷争的\"平静、安宁\"状态，既可指内心的平静（at peace with...），也可作告别语的口语化用法（源自 peace be with you 的省略），并由\"平静/和解\"引申出 peace offering（和解礼物）、peace sign（和平手势）等固定搭配。",
+  "categories": [
+    {
+      "title": "口语告别语",
+      "structure": "Peace! / Peace, sb.（感叹词性用法，相当于 bye）",
+      "examples": [
+        {"en": "So I'll catch you on the flip. Peace!", "zh": "少侠再会"},
+        {"en": "Uh, OK. Peace, Chuy.", "zh": "好吧 再会 楚伊"}
+      ]
+    },
+    {
+      "title": "内心/状态的平静",
+      "structure": "at peace (with sth.), seek peace",
+      "examples": [
+        {"en": "So... I'm at peace with it all.", "zh": "所以 我现在看开了"},
+        {"en": "he seems so at peace.", "zh": "他看起来好平静"},
+        {"en": "where Steve Jobs famously sought peace", "zh": "斯蒂芬·乔布斯在那寻求过安宁 非常出名"}
+      ]
+    },
+    {
+      "title": "固定短语：rest in peace",
+      "structure": "may sb. rest in peace（愿……安息）",
+      "examples": [
+        {"en": "Vine, may she rest in peace.", "zh": "还有'急速视频' 愿她安息"}
+      ]
+    },
+    {
+      "title": "复合词：peace offering",
+      "structure": "a peace offering（和解的礼物/表示）",
+      "examples": [
+        {"en": "But the peace offering is super appreciated.", "zh": "但也非常感谢你送给我们的和解补偿"},
+        {"en": "Yeah, well, I wouldn't really call it a peace offering.", "zh": "我可不会把这叫做和解补偿"}
+      ]
+    },
+    {
+      "title": "复合词：peace sign",
+      "structure": "make/give the peace sign（比V字手势）",
+      "examples": [
+        {"en": "He is making the peace sign to you.", "zh": "他对你摆了个V 字手势"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "Peace!", "meaning": "口语告别语，再见/回见"},
+    {"phrase": "at peace (with)", "meaning": "内心平静，看开、释然"},
+    {"phrase": "rest in peace", "meaning": "安息（RIP）"},
+    {"phrase": "peace offering", "meaning": "和解的礼物/表示"},
+    {"phrase": "peace sign", "meaning": "和平手势（V字手势）"}
+  ],
+  "sample_note": "共命中9条，样本量不大，但覆盖了口语告别语、内心平静、rest in peace、peace offering、peace sign五种典型用法，未出现\"world peace\"等更常见的\"和平（非战争状态）\"义项，如实说明。"
+}

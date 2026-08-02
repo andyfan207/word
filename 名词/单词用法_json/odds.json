@@ -1,0 +1,33 @@
+{
+  "word": "odds",
+  "grammar": {
+    "countability": "恒为复数形式的名词（pluralia tantum）",
+    "note": "表示\"几率/胜算\"义时始终以复数形式odds出现，无对应单数形式，谓语常按复数处理（the odds are...）。注意odds的同形词odd（形容词，\"奇怪的\"）与本义无关，语料中出现的odd/odder/oddest均属该同形词，已排除。"
+  },
+  "core_meaning": "odds指\"可能性/几率/胜算\"，源自赌博术语中不同结果发生几率的比值，引申为泛指某件事发生或成功的可能性大小。",
+  "categories": [
+    {
+      "title": "\"可能性有多大\"",
+      "structure": "the odds are / the odds of...",
+      "examples": [
+        {"en": "And the odds of that are?", "zh": "你有多大把握他改主意"},
+        {"en": "And the odds...", "zh": "而吉尔弗约尔愚蠢而疯狂的"}
+      ]
+    },
+    {
+      "title": "胜算的好坏（带形容词修饰）",
+      "structure": "poor/best odds",
+      "examples": [
+        {"en": "But as poor as our odds are,", "zh": "但即便我们成功的希望渺茫"},
+        {"en": "may actually give you the best odds.", "zh": "可能真的会带来最大胜算"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the odds are", "meaning": "可能性/几率是……"},
+    {"phrase": "the odds of sth", "meaning": "某事发生的几率"},
+    {"phrase": "best odds", "meaning": "最大胜算"},
+    {"phrase": "poor odds", "meaning": "渺茫的希望/胜算不佳"}
+  ],
+  "sample_note": "语料中\"odds\"作名词（几率/胜算义）仅命中4条；另有6条为同形形容词odd（奇怪的）已排除。且语料中并未出现\"against all odds\"这类常见固定短语，样本量小，如实标注，不编造例句凑数。"
+}

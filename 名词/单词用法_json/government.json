@@ -1,0 +1,101 @@
+{
+  "word": "government",
+  "grammar": {
+    "countability": "可数（在本语料中始终指代具体的某国/某级政府，作为可数机构名词使用）",
+    "note": "government 在语料中总是与定冠词/形容词连用（the government, the Chinese government, a government），指代某一具体政府实体，属可数用法；未出现表示抽象政体概念的不可数用法（如作为学科'government'）。"
+  },
+  "core_meaning": "government 本源指\"治理/统治\"这一行为，进而指代行使统治权力的机构或团体，即\"政府\"。由具体的国家行政机构，可延伸出作定语表示\"官方的/政府的\"这一形容词性用法。",
+  "categories": [
+    {
+      "title": "特指某国/某级政府（作为机构实体）",
+      "structure": "the Chinese/US/federal government",
+      "note": "指具体某个国家或层级的政府机构本身",
+      "examples": [
+        {
+          "en": "People say that she's taken on the Chinese government,",
+          "zh": "据说她被雇来攻击中国政府"
+        },
+        {
+          "en": "statements from the federal government,",
+          "zh": "各方声明 包括美国联邦政府"
+        },
+        {
+          "en": "We are in the seat of the US government,",
+          "zh": "我们在美国政府所在地"
+        },
+        {
+          "en": "a government that was founded by people",
+          "zh": "一个由民众创建的政府"
+        }
+      ]
+    },
+    {
+      "title": "government 作定语，表示\"政府的/官方的\"",
+      "structure": "government + 名词",
+      "note": "government 直接修饰后面的名词，构成复合名词短语",
+      "examples": [
+        {
+          "en": "no tolls, no government regulation, no spying.",
+          "zh": "没有使用费 没有政府监管 没有监控",
+          "phrase": "government regulation"
+        },
+        {
+          "en": "you need a government-issued ICP license, right?",
+          "zh": "你得在政府做非经营性网站的备案对吧",
+          "phrase": "government-issued"
+        },
+        {
+          "en": "Legal, accounting, HR, government affairs.",
+          "zh": "法务 会计 人事 政府事务",
+          "phrase": "government affairs"
+        }
+      ]
+    },
+    {
+      "title": "泛指\"政府/当局\"作为打交道的对象",
+      "structure": "trouble with/against the government",
+      "note": "不强调具体是哪国政府，泛指与之博弈、周旋的官方当局",
+      "examples": [
+        {
+          "en": "No. We have trouble with the government.",
+          "zh": "没 我们搞不定政府那关"
+        },
+        {
+          "en": "but government still won't give us license.",
+          "zh": "但政府还是不给我们备案"
+        },
+        {
+          "en": "Against the government?",
+          "zh": "跟政府作对吗"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "government regulation",
+      "meaning": "政府监管"
+    },
+    {
+      "phrase": "government-issued",
+      "meaning": "政府颁发的/官方签发的"
+    },
+    {
+      "phrase": "government affairs",
+      "meaning": "政府事务"
+    },
+    {
+      "phrase": "federal government",
+      "meaning": "联邦政府"
+    },
+    {
+      "phrase": "have trouble with the government",
+      "meaning": "与政府部门打交道遇到麻烦"
+    },
+    {
+      "phrase": "take on the government",
+      "meaning": "对抗/攻击政府"
+    }
+  ],
+  "sample_note": "全语料共命中16条，均为名词用法（含 government-issued 中作定语的用法），已全部通读，无动词或形容词歧义。"
+}

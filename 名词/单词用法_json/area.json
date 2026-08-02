@@ -1,0 +1,105 @@
+{
+  "word": "area",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词。语料中全部用法均可数：单数须搭配冠词/限定词（an area, this area, the area），复数直接加 -s（areas，如 high-traffic areas、VIP areas）。未见作不可数名词使用的情况。（语料中另有 2 条误匹配噪音——\"Yeah-ar.\"/\"ar\" 是拟声词碎片，非 area 的真实用例，已排除，不计入分类统计。）"
+  },
+  "core_meaning": "area 本源指一片具体的空间/地面区域，强调\"被划定边界的一块地方\"。由这一空间概念向两个方向延伸：一是范围更大、更泛化的\"地区/地带\"，二是完全抽象化的\"领域/范畴\"。",
+  "categories": [
+    {
+      "title": "建筑/场所内的具体区域",
+      "structure": "the engineering area, the waiting area, VIP areas",
+      "examples": [
+        {
+          "en": "Divide their existing work space into two areas.",
+          "zh": "把他们现有的工作区域隔开"
+        },
+        {
+          "en": "This is the engineering area.",
+          "zh": "这里是工程师区域"
+        },
+        {
+          "en": "is currently sitting in your unfinished waiting area.",
+          "zh": "目前正坐在你们尚未完工的等候区"
+        },
+        {
+          "en": "You use it to swipe into parties or VIP areas--",
+          "zh": "刷手机进派对或者VIP 区域"
+        },
+        {
+          "en": "And why does she have access to the staff only area?",
+          "zh": "她为什么能进员工区"
+        }
+      ],
+      "note": "指某个建筑物、场地内部划分出的功能性小区域，是语料中最高频的用法。"
+    },
+    {
+      "title": "地区/地带（更宽泛的地理范围）",
+      "structure": "an area, the Bay Area",
+      "examples": [
+        {
+          "en": "What if someone is in an area with poor cellular reception?",
+          "zh": "要是有人在信号差的地方呢"
+        },
+        {
+          "en": "She flooded an area being surveyed for hotel construction.",
+          "zh": "她还放水淹了一片正在做宾馆用地勘测的地区"
+        },
+        {
+          "en": "into the most densely populated area you can find.",
+          "zh": "你能找到的人最多的区域里去"
+        },
+        {
+          "en": "Man, these Bay Area rents, huh?",
+          "zh": "湾区的房租真是"
+        },
+        {
+          "en": "one of the largest cybersecurity firms in the Bay Area.",
+          "zh": "目前是湾区最大的网络安全公司之一"
+        }
+      ],
+      "note": "指没有明确室内边界、范围更大的地理区域，常与人口、信号、灾情等描述搭配；Bay Area 是语料中反复出现的专有名词固定搭配。"
+    },
+    {
+      "title": "领域/范畴（抽象义）",
+      "structure": "this tiny, little, shitty area",
+      "examples": [
+        {
+          "en": "this tiny, little, shitty area,",
+          "zh": "就这么个微不足道的破领域"
+        }
+      ],
+      "note": "将具体空间概念抽象化，指某个行业或专业范畴，语料中仅 1 条，用法独立值得单列。"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "the Bay Area",
+      "meaning": "湾区（专有名词）"
+    },
+    {
+      "phrase": "waiting area",
+      "meaning": "等候区"
+    },
+    {
+      "phrase": "high-traffic area",
+      "meaning": "人流密集区域"
+    },
+    {
+      "phrase": "VIP area",
+      "meaning": "VIP 区域"
+    },
+    {
+      "phrase": "staff only area",
+      "meaning": "员工专属区域"
+    },
+    {
+      "phrase": "sweep of the area",
+      "meaning": "对区域进行搜查"
+    },
+    {
+      "phrase": "densely populated area",
+      "meaning": "人口稠密地区"
+    }
+  ]
+}

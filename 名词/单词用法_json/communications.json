@@ -1,0 +1,42 @@
+{
+  "word": "communications",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "communication单数常作不可数名词，表抽象的\"沟通\"这一行为/能力（如lines of communication）；communications复数则表具体的、一条条的往来信息/通讯记录，或作为集合名词泛指通讯/信号（如Communications should be going haywire）；此外communication也常直接作定语修饰其他名词，构成技术类复合词（communication patent/bands/messenger）。"
+  },
+  "core_meaning": "communication 的核心义是信息在人与人、设备与设备之间传递沟通的行为或渠道。从抽象的\"沟通能力/联络渠道\"，向外引申出具体的\"一条条往来信息记录\"，以及作为定语描述与通讯技术相关的事物（专利、频段、软件等）。",
+  "categories": [
+    {
+      "title": "抽象不可数：沟通/联络渠道",
+      "structure": "lines of communication",
+      "examples": [
+        {"en": "need to have clearer lines of communication.", "zh": "我们需要更明确的沟通"}
+      ]
+    },
+    {
+      "title": "可数复数：具体的通讯/信号记录",
+      "structure": "communications (going haywire / receive ~)",
+      "examples": [
+        {"en": "You will no longer receive any Nucleus related communications,", "zh": "你不会再收到任何与'纽核力'相关的邮件"},
+        {"en": "Communications should be going haywire. Are they?", "zh": "数据传输应该乱套了才对 有吗"}
+      ]
+    },
+    {
+      "title": "作定语修饰技术类名词",
+      "structure": "communication + patent/bands/messenger",
+      "examples": [
+        {"en": "is a one-bit communication messenger,", "zh": "是一款单比特聊天软件"},
+        {"en": "for your peer-to-peer computer communication patent.", "zh": "你的点对点计算机传输专利"},
+        {"en": "across common communication bands,", "zh": "信号带宽广播噪音"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "lines of communication", "meaning": "沟通/联络渠道"},
+    {"phrase": "(business/legal) communications", "meaning": "往来信函/通讯记录"},
+    {"phrase": "communication patent", "meaning": "通讯专利"},
+    {"phrase": "communication bands", "meaning": "通信频段"},
+    {"phrase": "communication messenger", "meaning": "即时通讯软件"}
+  ],
+  "sample_note": "共命中6条，均为名词用法，无需排除动词形式；样本量中等偏少，技术类定语用法（专利/频段/软件）集中在中后期剧情。"
+}

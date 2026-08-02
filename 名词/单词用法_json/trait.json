@@ -1,0 +1,22 @@
+{
+  "word": "trait",
+  "grammar": {
+    "countability": "可数",
+    "note": "通常以复数 traits 形式出现，指人或事物具有的多个可辨识\"特征、特质\"。"
+  },
+  "core_meaning": "trait 的核心含义是个体（人、物、性格）所具有的某种可辨识的\"特征、特质\"，常用于描述性格或行为特点。",
+  "categories": [
+    {
+      "title": "性格/行为特征",
+      "structure": "display/show traits",
+      "examples": [
+        {"en": "\"The signature displayed troubling traits.", "zh": "\"这个签名展示了令人不安的特征"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "troubling traits", "meaning": "令人不安的特征"},
+    {"phrase": "display traits", "meaning": "表现出（某些）特征"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，未覆盖 trait 的其他常见搭配（如 personality trait、genetic trait），结论仅供参考。"
+}

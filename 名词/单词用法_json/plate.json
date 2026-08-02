@@ -1,0 +1,85 @@
+{
+  "word": "plate",
+  "grammar": {
+    "countability": "可数",
+    "note": "作“盘子/餐盘”及“一盘（食物）”讲时为可数名词（a plate / plates）；“plate glass”中作定语修饰词，接近不可数的材质名词用法；“have a full plate”为固定习语，其中plate不单独变化数。语料中还命中1条“plated”（gold-plated monitors），系动词plate（镀……）的过去分词形式，非名词用法，已排除。"
+  },
+  "core_meaning": "本义指扁平的盘状器皿，多用于盛放食物（盘子/餐盘）；由此引申出“（金属/玻璃）薄板、平板”（如plate glass）以及固定习语“have a full plate”（喻事务繁忙、日程排满）等用法。",
+  "categories": [
+    {
+      "title": "餐具/盘子（本义）",
+      "structure": "a plate / a plate of X",
+      "note": "指盛放食物的器皿，或“一盘（食物）”这一量化用法。",
+      "examples": [
+        {
+          "en": "If you're gonna eat a giant plate of steaming hot shit,",
+          "zh": "如果你真打算直面吃屎的结局"
+        },
+        {
+          "en": "I would've taken that plate to the sink for you.",
+          "zh": "我可以帮你把那盘子拿到水槽的"
+        },
+        {
+          "en": "Good job with that plate.",
+          "zh": "盘子刷得不错"
+        },
+        {
+          "en": "Very well. Good job on the plate.",
+          "zh": "走吧 盘子洗得不错"
+        }
+      ]
+    },
+    {
+      "title": "复合词：hot plate（电热板/加热盘）",
+      "structure": "hot plate",
+      "note": "家电类复合词，指用于加热的平板装置。",
+      "examples": [
+        {
+          "en": "I can put a kettle on the hot plate.",
+          "zh": "我可以用电热板烧壶水"
+        }
+      ]
+    },
+    {
+      "title": "复合词：plate glass（平板玻璃）",
+      "structure": "plate(-)glass",
+      "note": "指一种厚而平整的玻璃材质，常作定语修饰名词（plate-glass window）。",
+      "examples": [
+        {
+          "en": "that he walked through a plate-glass window.",
+          "zh": "所以他直接撞穿了一整面玻璃墙"
+        }
+      ]
+    },
+    {
+      "title": "固定习语：have a full plate（事务繁忙）",
+      "structure": "one's plate is full / have a full plate",
+      "note": "喻指某人手头事情很多、日程排满，为引申的比喻用法。",
+      "examples": [
+        {
+          "en": "She's got her plate full. She's raising money to recover",
+          "zh": "她忙着呢 她正到处筹钱"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a plate of X",
+      "meaning": "一盘 X"
+    },
+    {
+      "phrase": "hot plate",
+      "meaning": "电热板/加热盘"
+    },
+    {
+      "phrase": "plate glass / plate-glass window",
+      "meaning": "平板玻璃（窗）"
+    },
+    {
+      "phrase": "have a full plate / one's plate is full",
+      "meaning": "事务繁忙，日程排满"
+    }
+  ],
+  "sample_note": "语料共命中8条，其中1条（gold-plated monitors）为动词plate的过去分词形式，非名词用法，已排除；实际用于分类的名词例句为7条，各分类样本量均较小（1-4条）。"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "tremors",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一一例为复数形式 tremors，泛指反复出现的颤抖症状，通常作可数名词使用（have tremors），但因样本仅1条，无法据本剧语料完整判断单复数用法差异。"
+  },
+  "core_meaning": "tremor(s) 本源指身体不受控制的颤抖、抽搐（生理/医学症状），引申还可指地震等的震动，但本剧语料中出现的唯一用法为前者。",
+  "categories": [
+    {
+      "title": "生理/医学症状：身体不自主的颤抖、抽搐",
+      "structure": "have tremors",
+      "note": "埃利希在电话中谈及对方孩子的抽搐症状，并与自己儿子类比。",
+      "examples": [
+        {"en": "Oh, tremors, too, huh? Just like my boy.", "zh": "你也会抽搐吗 跟我儿子一样一样的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have tremors", "meaning": "有颤抖/抽搐症状"}
+  ],
+  "sample_note": "语料中该词仅命中1条例句，样本量极低，无法覆盖 tremor 的其他常见义项（如地震震动），仅据此唯一场景（生理抽搐症状）给出用法说明，不排除本剧中存在的其他义项未被字幕语料覆盖。"
+}

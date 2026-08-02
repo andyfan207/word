@@ -1,0 +1,43 @@
+{
+  "word": "crime",
+  "grammar": {
+    "countability": "两者皆有（a crime/crimes表示具体某一起罪行，可数；泛指\"犯罪\"这一概念时也可不加冠词，接近不可数用法）",
+    "note": "语料中既有可数形式（a crime, terrible crimes），也有不加冠词泛指犯罪现象/犯罪场景的用法（the scene of the crime）。"
+  },
+  "core_meaning": "crime的核心含义是\"罪行、犯罪行为\"，指触犯法律的具体行为，也可引申为口语中\"太过分/太可惜了\"的夸张说法。",
+  "categories": [
+    {
+      "title": "具体罪行（可数）",
+      "structure": "a crime / crimes",
+      "examples": [
+        {"en": "Crimes against children--", "zh": "针对孩子的犯罪"},
+        {"en": "We committed a crime here.", "zh": "我们犯了罪"},
+        {"en": "against a guy who committed terrible crimes,", "zh": "那个人犯下了很严重的罪行"},
+        {"en": "Are you the one that committed the terrible crimes?", "zh": "犯下严重罪行的人是不是就是你"}
+      ]
+    },
+    {
+      "title": "\"犯罪现场\"固定表达",
+      "structure": "the scene of the crime",
+      "note": "反复出现的固定短语，指案发地点。",
+      "examples": [
+        {"en": "if the criminal returns to the scene of the crime.", "zh": "设下埋伏等这犯罪分子自投罗网"},
+        {"en": "Fleeing the scene of the crime? - Crime?", "zh": "-要负罪潜逃了吗 -什么罪"}
+      ]
+    },
+    {
+      "title": "口语引申义：太过分/太可惜了",
+      "structure": "That's a crime!",
+      "note": "夸张说法，并非真的指法律意义上的犯罪，而是表达\"太浪费/太不像话了\"。",
+      "examples": [
+        {"en": "That's a fucking crime!", "zh": "那可是犯罪啊"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "commit a crime", "meaning": "犯罪、作案"},
+    {"phrase": "the scene of the crime", "meaning": "犯罪现场、案发地点"},
+    {"phrase": "That's a crime!", "meaning": "（口语夸张）太过分了/太可惜了"}
+  ],
+  "sample_note": "语料共命中7条，全部为名词用法，样本量适中，未见需要排除的动词或其他词性干扰。"
+}

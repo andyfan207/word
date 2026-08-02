@@ -1,0 +1,35 @@
+{
+  "word": "damage",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示“损害/伤害”这一泛指概念时用不可数单数（cause damage / the damage he did）；特指“（诉讼中的）赔偿金”时固定用复数 damages（in damages / any damages / damages from...），二者含义不同，需分开理解。"
+  },
+  "core_meaning": "对人、物或事造成的损害、伤害；特指法律语境下应赔付的损失金额时用复数形式 damages。",
+  "categories": [
+    {
+      "title": "一般性的损害/伤害（不可数）",
+      "structure": "cause damage / the damage (that) sb did",
+      "note": "泛指对物品、局面或他人造成的负面影响或伤害，不可数。",
+      "examples": [
+        {"en": "This little shit could cause major damage here.", "zh": "这个小杂种会捅出大篓子的"},
+        {"en": "and un-fuck all the damage he did.", "zh": "弥补他造成的所有伤害"}
+      ]
+    },
+    {
+      "title": "法律语境中的“赔偿金”（复数 damages）",
+      "structure": "be liable for damages / sue sb for $X in damages / damages from...",
+      "note": "法律用语，固定用复数形式，指因侵权、违约等应支付的赔偿款项，与“损害”本身是引申关系。",
+      "examples": [
+        {"en": "And in addition to holding TechCrunch liable for any damages,", "zh": "同时如果该事件损害了'魔笛手'公司", "phrase": "liable for any damages"},
+        {"en": "Oh, and damages from when Jared sexually harassed me", "zh": "以及贾里德性骚扰我 要我做那个", "phrase": "damages from..."},
+        {"en": "Seppen is suing us for $10 million in damages.", "zh": "赛本起诉我们赔偿损失费一千万美元", "phrase": "in damages"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cause damage", "meaning": "造成损害"},
+    {"phrase": "be liable for damages", "meaning": "对（赔偿金）负有责任"},
+    {"phrase": "sue sb for $X in damages", "meaning": "起诉某人索赔X金额"}
+  ],
+  "sample_note": "脚本共命中7条，其中2条（'I don't want to damage it' / 'it damages the device'）是动词用法已剔除，实际用于分类的名词例句仅5条，样本偏少。"
+}

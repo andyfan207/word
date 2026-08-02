@@ -1,0 +1,44 @@
+{
+  "word": "charity",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中作组织实体讲时为可数（Sean Parker's charity单数、two charities复数、not a charity），作定语修饰活动（charity ball/wine thing/case）时本身不涉及数的变化；未见表'施舍/仁爱精神'的典型不可数抽象用法。"
+  },
+  "core_meaning": "本源指'仁爱、慈悲之心'，具体化为无偿资助他人的行为，进而转喻从事此类资助活动的机构组织，也可作定语构成'以慈善为名义的活动/场合'。",
+  "categories": [
+    {
+      "title": "慈善机构/组织（实体）",
+      "structure": "a/the charity; charities",
+      "note": "指从事慈善事业的具体组织实体，可数。",
+      "examples": [
+        {"en": "Sean Parker's charity? That's a big event.", "zh": "Napster 创始人 Facebook 股东之一,肖恩·帕克的慈善会吗 大活动啊"},
+        {"en": "You know I'm on the board of two charities", "zh": "你知道我和盖文·贝尔森同为两家慈善机构"},
+        {"en": "but this is not a charity.", "zh": "但这里不是做慈善"}
+      ]
+    },
+    {
+      "title": "慈善性质的活动/场合",
+      "structure": "charity + N（活动名词）",
+      "note": "charity作定语修饰活动类名词，指以慈善募捐为目的的社交场合。",
+      "examples": [
+        {"en": "You did save $50,000 not paying for the charity ball tickets", "zh": "你没付你给我的那个慈善舞会的票"},
+        {"en": "Oh, I have this charity wine thing.", "zh": "我要参加个慈善酒会"}
+      ]
+    },
+    {
+      "title": "被施舍/怜悯对象（略带贬义习语）",
+      "structure": "charity case",
+      "note": "低频习语，指像接受施舍一样被人可怜、资助，带贬义色彩。",
+      "examples": [
+        {"phrase": "charity case", "en": "like some charity case collecting money from strangers,", "zh": "像募捐一样找陌生人要钱"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "charity ball", "meaning": "慈善舞会"},
+    {"phrase": "on the board of a charity", "meaning": "担任慈善机构董事会成员"},
+    {"phrase": "charity case", "meaning": "被施舍/可怜的对象（贬义）"},
+    {"phrase": "not a charity", "meaning": "不是做慈善的（强调营利性质）"}
+  ],
+  "sample_note": "共命中6条例句，全部为名词用法，分为'机构实体'、'慈善活动'、'贬义习语charity case'三类，均有语料直接支撑；未见表抽象'慈善/施舍'精神的典型不可数用法。"
+}

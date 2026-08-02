@@ -1,0 +1,46 @@
+{
+  "word": "amount",
+  "grammar": {
+    "countability": "可数（单复数形式amount/amounts均存在），但常用于\"amount of + 名词\"结构中计量后面的名词，该名词多为不可数名词",
+    "note": "amount本身作为名词是可数的（an amount, the amount, huge amounts），但典型结构\"amount of + 不可数名词\"（如amount of time/money/work/data）用来衡量不可数名词的总量；语料中未出现\"amount to\"这一动词短语用法，均为名词。"
+  },
+  "core_meaning": "amount本义指\"总量/数量\"，用来衡量某种物质、时间、金钱或工作的多少，核心是对不可分割整体的量化描述，而非计数具体个数。",
+  "categories": [
+    {
+      "title": "数量/总量——接不可数名词",
+      "structure": "the/an amount of + 不可数名词",
+      "note": "语料中最主要的用法，常与time、money、work、data等不可数名词搭配。",
+      "examples": [
+        {"en": "They are wasting an enormous amount of time arguing.", "zh": "他们浪费了好多时间来争论"},
+        {"en": "We have a huge amount of work to do", "zh": "我们在一月份之前还有"},
+        {"en": "You and I make the same amount of money.", "zh": "你和我赚的钱明明一样多"},
+        {"en": "with vast amounts of data, but it's highly risky.", "zh": "有着大量数据的公司 但这很冒险"}
+      ]
+    },
+    {
+      "title": "数量/总量——接可数名词复数（强调总数而非个体）",
+      "structure": "the amount of + 可数名词复数",
+      "note": "此时amount侧重整体规模，而非逐个计数。",
+      "examples": [
+        {"en": "amount of people we can afford to hire for them?", "zh": "能给他们雇多少人"},
+        {"en": "to delete half the amount of files that we did.", "zh": "达到我们删除数量的一半"}
+      ]
+    },
+    {
+      "title": "独立使用，回指已提及的数量",
+      "structure": "a normal/huge amount（不接of短语）",
+      "note": "省略\"of+名词\"，靠上下文回指前面提到的量。",
+      "examples": [
+        {"en": "That's a normal amount right there.", "zh": "这只是正常量"},
+        {"en": "and, potentially, a huge amount to gain.", "zh": "反而可能有得赚"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "an amount of", "meaning": "……的数量/总量"},
+    {"phrase": "the same amount of", "meaning": "同样多的……"},
+    {"phrase": "a huge/enormous amount of", "meaning": "巨大/大量的……"},
+    {"phrase": "a normal amount", "meaning": "正常的量"}
+  ],
+  "sample_note": "语料共命中12条例句，全部为名词用法，未出现amount to（相当于……）这一动词短语。"
+}

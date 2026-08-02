@@ -1,0 +1,52 @@
+{
+  "word": "defense",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作为具体的辩护行为/文书时可数，如 \"a legal defense\"；作为抽象的防守概念或出现在固定短语（in defense of, in my defense, mount a defense）中时通常不加冠词，接近不可数用法。"
+  },
+  "core_meaning": "本源含义是“防御/抵挡攻击的行为”，由此向两个方向引申：一是体育/对抗语境中的“防守”，二是法律或言语层面“为自己或他人辩护”的抽象义。",
+  "categories": [
+    {
+      "title": "防守/防御（体育、对抗语境）",
+      "structure": "the defense / a good defense",
+      "note": "指与进攻相对的防守表现或防守方，不可数或指代具体一方。",
+      "examples": [
+        {"en": "The defense so far. Wow!", "zh": "防御很棒"},
+        {"en": "but the best offense is a good defense.", "zh": "但进攻是最佳防守"}
+      ]
+    },
+    {
+      "title": "法律辩护",
+      "structure": "mount a (legal) defense",
+      "note": "指正式的法律辩护行为，此时可数，常搭配 mount/build 等动词。",
+      "examples": [
+        {"en": "If you don't mount a vigorous legal defense,", "zh": "如果你不能拿出有力的自我辩护"}
+      ]
+    },
+    {
+      "title": "in defense of X（为……辩护/声援）",
+      "structure": "in defense of + n.",
+      "note": "固定介词短语，表示为某事物或立场辩护、声援。",
+      "examples": [
+        {"en": "in defense of great technology speeches, are you?", "zh": "为技术而战的长篇大论了吧", "phrase": "in defense of"},
+        {"en": "in the defense of ethics.", "zh": "而不得已为之的不道德", "phrase": "in defense of"}
+      ]
+    },
+    {
+      "title": "in my defense（口语插入语，为自己辩解）",
+      "structure": "in my defense, ...",
+      "note": "口语中常用的插入语，用于说话前先为自己的行为辩解。",
+      "examples": [
+        {"en": "Slow down. Listen to me. Look, in my defense,", "zh": "慢点走 听我说 为我自己说句话", "phrase": "in my defense"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in my defense", "meaning": "为自己辩解（口语插入语）"},
+    {"phrase": "in defense of sth/sb", "meaning": "为……辩护/声援"},
+    {"phrase": "mount a defense", "meaning": "展开（法律）辩护"},
+    {"phrase": "legal defense", "meaning": "法律辩护"},
+    {"phrase": "the best offense is a good defense", "meaning": "谚语：最好的进攻就是防守"}
+  ],
+  "sample_note": "共命中6条例句，法律辩护、防守两个义项样本量各只有1-2条，分类基于有限样本，未见更多变体（如复数 defenses、军事防御等）。"
+}

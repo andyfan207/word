@@ -1,0 +1,11 @@
+{
+  "word": "suddenness",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中未命中该词的任何形式（已通过grep核实\"suddenness\"在原始中英对照字幕全文中零出现，形容词sudden/副词suddenly倒是各有出现，但名词suddenness本身不存在于语料中）。按词典通常用法，suddenness为不可数抽象名词。"
+  },
+  "core_meaning": "suddenness指\"突然（性）\"，即某事发生得出乎意料、毫无预兆的性质或状态，是形容词sudden对应的抽象名词形式，通常不可数。",
+  "categories": [],
+  "collocations": [],
+  "sample_note": "提取脚本在《硅谷》全季中英对照字幕语料中共命中0条例句（已用grep交叉核实原文不含suddenness，也确认sudden/suddenly本身不为该词的误判来源）。词典通用释义仅供参考，本文件不编造例句凑数，categories留空。"
+}

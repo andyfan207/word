@@ -1,0 +1,73 @@
+{
+  "word": "joke",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 joke 均以 a joke / jokes 可数形式出现（含 no joke 固定短语中仍作可数名词的否定表述），未见不可数用法；joke 同时高频兼作动词（joking/kidding around 之意），本词条已逐条剔除动词用法，仅保留名词义项。"
+  },
+  "core_meaning": "joke 的核心本源含义是“笑话、玩笑”——为博人一笑而说的话或做的事；用法上从字面的“讲一个笑话”延伸出“把某人/某事当作笑柄、视为荒谬可笑之物”的引申义，以及若干固定短语（如 no joke、the joke is that...）。",
+  "categories": [
+    {
+      "title": "笑话/玩笑本身（可数）",
+      "structure": "a joke / jokes about sth / tell/make a joke",
+      "note": "最常见用法，指具体讲出的笑话或调侃内容。",
+      "examples": [
+        {"en": "for the premium old-man jokes.", "zh": "搜索顶级老人笑话"},
+        {"en": "That's funny. You should type up all your racist jokes", "zh": "你真逗 把你那堆种族歧视的笑话都打在"},
+        {"en": "To make jokes, eat a meal, tell stories.", "zh": "尽情欢笑 享受美食 互相分享"},
+        {"en": "dedicated to the cause, my cause, maybe lead with a joke.", "zh": "要致力于我的事业 可以先讲个段子暖场"}
+      ]
+    },
+    {
+      "title": "引申义：形容人/事荒谬可笑、不值一提",
+      "structure": "sb/sth is a joke",
+      "note": "由“笑话”引申为“像笑话一样荒谬、可笑、不被认真对待的人或事”。",
+      "examples": [
+        {"en": "The guy is a joke.", "zh": "这人就是个笑话"},
+        {"en": "It's not a joke.", "zh": "-那不是玩笑"},
+        {"en": "Aren't you considered a joke in this town?", "zh": "周围的人都觉得你是全市的笑柄吧"},
+        {"en": "So this is all kind of a joke to you?", "zh": "这对你来说是个笑话吗"}
+      ]
+    },
+    {
+      "title": "拿……开涮：make/tell jokes at sb's expense",
+      "structure": "make jokes at sb's expense",
+      "note": "固定结构，指拿某人开玩笑、取笑某人。",
+      "examples": [
+        {"en": "I hear you making your little jokes at my expense,", "zh": "我听到你开我花钱的玩笑了"},
+        {"en": "Hear that? We're all making jokes at your expense.", "zh": "听到没 我们都拿你当笑话"},
+        {"en": "but maybe stop all the jokes about my coding mistake", "zh": "但别再取笑我几年前的"}
+      ]
+    },
+    {
+      "title": "固定短语：no joke（不是闹着玩的，是真事）",
+      "structure": "no joke",
+      "examples": [
+        {"en": "Those COPPA fines are no joke,", "zh": "《儿童网路隐私保护法》的罚款可不是小事", "phrase": "no joke"}
+      ]
+    },
+    {
+      "title": "固定短语：the joke is that...（可笑/讽刺之处在于……）",
+      "structure": "the joke is that + 从句",
+      "examples": [
+        {"en": "The joke is that he's doing a brute force search of the room.", "zh": "有趣的是他要暴力搜索房间", "phrase": "the joke is that..."}
+      ]
+    },
+    {
+      "title": "低频：单独作感叹/回应用语",
+      "structure": "Jokes!",
+      "note": "口语中偶见 joke(s) 单独成句，功能类似“逗你玩的/开玩笑啦”，与动词 joking 的口语感叹用法（如 just joking）相通，但此处形式为名词化的感叹。",
+      "examples": [
+        {"en": "Jokes, Richard!", "zh": "开玩笑的 理查德", "phrase": "Jokes!"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "tell/make a joke", "meaning": "讲笑话、开玩笑"},
+    {"phrase": "sb/sth is a joke", "meaning": "某人/某事很荒谬可笑，不被当回事"},
+    {"phrase": "no joke", "meaning": "不是闹着玩的，是真的（很严重）"},
+    {"phrase": "make jokes at sb's expense", "meaning": "拿某人开涮、取笑某人"},
+    {"phrase": "the joke is that...", "meaning": "可笑/讽刺的是……"},
+    {"phrase": "old-man/racist jokes", "meaning": "（某类型的）笑话，如老年人笑话、种族歧视笑话"}
+  ],
+  "sample_note": "脚本共命中34条，其中9条为 joking 动词用法（如 I'm joking / are you joking，表示“开玩笑”），已全部剔除；剩余25条名词用法均已通读并纳入分类归纳。"
+}

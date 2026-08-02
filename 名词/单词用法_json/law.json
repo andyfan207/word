@@ -1,0 +1,64 @@
+{
+  "word": "law",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指法律/法律体系这一整体概念时不可数（the law、break the law、under the law、practice law、California law）；指具体的一条法规/法律条款时可数，常用复数laws（ferret laws、libel laws、traffic laws、laws of physics）。"
+  },
+  "core_meaning": "法律，社会或国家制定并强制执行的行为规范；引申可指自然科学中的'定律'，口语中也可泛指必须遵守的'规矩'。",
+  "categories": [
+    {
+      "title": "不可数：法律/法律体系（整体概念）",
+      "structure": "the law / break the law / practice law / under the law",
+      "examples": [
+        {"en": "\"Do what thou wilt, that is the whole of the law\"...", "zh": "\"一切行动随心 这是宇宙法则\""},
+        {"en": "we were breaking the law?", "zh": "还劝我留在这里"},
+        {"en": "No. You forced us to hack Endframe and break the law.", "zh": "不 你逼我们黑入'尾帧' 触犯法律"},
+        {"en": "So you can't practice law?", "zh": "也就是说你不能上庭"},
+        {"en": "Well, under the law, Hooli can lay claim", "zh": "根据法律 '互利'有权利获得"},
+        {"en": "California law gives landlords literally no recourse.", "zh": "加州法律没给房东任何追索权"}
+      ]
+    },
+    {
+      "title": "可数：具体的一条法规/法律（常用复数laws）",
+      "structure": "a law / laws",
+      "examples": [
+        {"en": "The ferret laws are much more enlightened in Arizona.", "zh": "亚利桑那州关于雪貂的法律可开明多了", "phrase": "ferret laws"},
+        {"en": "Gavin, libel laws don't really apply when what's written is true.", "zh": "盖文 写的内容属实时不能算诽谤", "phrase": "libel laws"},
+        {"en": "No, bikes still have to follow traffic laws!", "zh": "不 自行车也得遵守交通规则", "phrase": "traffic laws"}
+      ]
+    },
+    {
+      "title": "引申义：（自然科学）定律，可数",
+      "structure": "the laws of physics",
+      "examples": [
+        {"en": "When did the laws of physics change?", "zh": "物理定律什么时候改变的", "phrase": "laws of physics"}
+      ]
+    },
+    {
+      "title": "复合词：法律相关的学业/职业名词",
+      "structure": "law school / law degree",
+      "examples": [
+        {"en": "the ears noob straight out of law school.", "zh": "刚从法学院毕业的小菜鸟", "phrase": "law school"},
+        {"en": "I don't think he has a law degree.", "zh": "他应该没学过法律", "phrase": "law degree"},
+        {"en": "I have a law degree, so.", "zh": "我有法学学位 所以", "phrase": "law degree"}
+      ]
+    },
+    {
+      "title": "口语习语",
+      "note": "\"It's the law\"字面是法律，口语中常引申表示'这是规矩/必须这样做'；\"Johnny Law\"是俚语，戏称警察/司法机构。",
+      "examples": [
+        {"en": "Boys, boys. Let's speak in English. It's the law.", "zh": "兄弟们 说英语 这是规矩", "phrase": "It's the law"},
+        {"en": "Like, pull the whole Johnny Law routine with you?", "zh": "像拉你去庭审什么的似的", "phrase": "Johnny Law"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "break the law", "meaning": "违法"},
+    {"phrase": "practice law", "meaning": "从事法律工作、执业"},
+    {"phrase": "law school", "meaning": "法学院"},
+    {"phrase": "law degree", "meaning": "法律学位"},
+    {"phrase": "laws of physics", "meaning": "物理定律"},
+    {"phrase": "It's the law", "meaning": "这是规矩，必须遵守（口语）"},
+    {"phrase": "Johnny Law", "meaning": "俚语，戏称警察/司法当局"}
+  ]
+}

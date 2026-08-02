@@ -1,0 +1,38 @@
+{
+  "word": "mole",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，单数 a mole/the mole，语料中未出现复数 moles，仅在\"mole people\"中以定语形式出现复数形态。"
+  },
+  "core_meaning": "mole 本义指哺乳动物\"鼹鼠\"——一种穴居、视力退化、擅长在地下挖掘隐蔽通道的动物。因其隐蔽潜藏的习性，英语中常引申指\"潜伏在组织内部、暗中输送情报的卧底/内奸\"；口语中也可借其穴居形象贬义地形容长期蜗居、埋头做枯燥苦力的人。语料中未出现\"痣\"（皮肤斑点）或化学计量单位\"摩尔\"等其他常见义项。",
+  "categories": [
+    {
+      "title": "卧底/内奸/间谍（比喻义）",
+      "structure": "a mole (on our hands / at X)",
+      "note": "语料中占绝大多数，集中在S05围绕\"公司内部有内鬼向对手泄密\"的剧情线。",
+      "examples": [
+        {"en": "We have a mole on our hands.", "zh": "我们有内鬼"},
+        {"en": "We found the mole.", "zh": "我们找到内鬼了"},
+        {"en": "How the fuck did the mole get all this information?", "zh": "这内鬼是他妈怎么得到这些信息的"},
+        {"en": "Any word from our mole at Pied Piper?", "zh": "我们在魔笛手的间谍有什么消息吗"},
+        {"en": "There's no way Jeff is the mole, okay? It's not Jeff.", "zh": "杰夫不可能是内鬼好吗 不是杰夫"},
+        {"en": "My mole has failed us.", "zh": "我的间谍让我们失望了"}
+      ]
+    },
+    {
+      "title": "俚语贬义：形容蜗居/埋头苦干的人（比喻义）",
+      "structure": "mole people / mole (monkey) work",
+      "note": "借鼹鼠穴居、见不得光的形象，贬义地形容长期困在地下室/格子间做枯燥重复劳动的人及其工作，仅2条命中。",
+      "examples": [
+        {"en": "Oh! You see these fucking mole people?", "zh": "你看到那些获得跟鼹鼠似的人了吗"},
+        {"en": "I think you can hire other engineers to do that fucking mole monkey work.", "zh": "那种死宅活你找别的工程师也能做"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a mole (on our hands)", "meaning": "有内鬼/卧底"},
+    {"phrase": "find/found the mole", "meaning": "找到内鬼"},
+    {"phrase": "mole people", "meaning": "（贬义俚语）蜗居/见不得光的一群人"}
+  ],
+  "sample_note": "mole 是英语中典型的一词多义词（常见义项还包括\"痣\"、化学计量单位\"摩尔\"等），但本剧语料共11条命中，实际只出现\"卧底/内奸\"（9条，占多数）与口语贬义\"鼹鼠式蜗居/苦力\"（2条）两个义项，未出现\"痣\"或\"摩尔\"用法，分类完全基于实际语料而非常识预设。"
+}

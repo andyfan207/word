@@ -1,0 +1,19 @@
+{
+  "word": "visibility",
+  "grammar": {
+    "countability": "不可数（样本不足，未充分验证）",
+    "note": "唯一例句中visibility前不加冠词，符合不可数名词的典型特征，但样本量过小，无法完全确认。"
+  },
+  "core_meaning": "visibility本义指\"可见度/能见度\"（能被看见或看清楚的程度），可引申为对某事物信息、进展等的了解程度或透明度。语料中唯一例句取的正是这一引申义。",
+  "categories": [
+    {
+      "title": "透明度/可视化了解程度（引申用法）",
+      "structure": "visibility into sth",
+      "note": "指对某事物（如团队进展）掌握信息的清晰程度，而非字面的\"能见度\"（如天气、视野）。",
+      "examples": [
+        {"en": "OK. This increases visibility into our team's progress.", "zh": "表格有助于可视化我们的工作进程"}
+      ]
+    }
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极小，仅能确认\"信息透明度/可视化了解程度\"这一引申用法，无法覆盖visibility更常见的字面义（如天气能见度、视野范围），可数性也无法充分判定，请勿据此外推其他用法。"
+}

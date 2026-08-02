@@ -1,0 +1,47 @@
+{
+  "word": "breach",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词时是可数名词，可加不定冠词（a serious breach of protocol / a huge breach of ethics）或用于 'in breach (of)' 这一固定介词短语（此时不带冠词，习语化程度高，接近不可数用法）。语料中同时也出现了 breach 作动词的用法（breached his security / breach his contract）。"
+  },
+  "core_meaning": "breach 本义指（城墙、防线等）被打破形成的缺口、裂口，是具体的物理概念。由此引申出抽象义：对协议、规则、道德准则等的'破坏、违反'行为（可数名词），以及作动词表示'突破/违反'某物。",
+  "categories": [
+    {
+      "title": "违反（协议/准则）——breach of + 名词",
+      "structure": "a breach of contract/protocol/ethics",
+      "note": "语料中最高频的用法，指对合同、职场规程、道德准则等具体条款的违反行为，属于法律/正式语境。",
+      "examples": [
+        {"en": "\"breach of contract,\" \"unjust enrichment,\"", "zh": "\"违约\" \"不当得利\""},
+        {"en": "\"breach of non-solicitation\"", "zh": "还\"违约雇用\"了"},
+        {"en": "That is a serious breach of protocol.", "zh": "严重违反职场常规"},
+        {"en": "what I'm about to tell you is a huge breach of ethics,", "zh": "我将告诉你的事严重得违反了道德准则"}
+      ]
+    },
+    {
+      "title": "处于违约/违规状态——be in breach (of)",
+      "structure": "be in breach (of sth.)",
+      "note": "习语化介词短语，此时 breach 前不带冠词，表示'处于违约状态'。",
+      "examples": [
+        {"en": "We're in breach.", "zh": "我们违约了"},
+        {"en": "which you are in breach of,", "zh": "你已经违约了"}
+      ]
+    },
+    {
+      "title": "动词：突破/违反",
+      "structure": "breach sth.（动词）",
+      "note": "breach 也可直接作及物动词，表示'突破（安全防线）'或'违反（合同）'。",
+      "examples": [
+        {"en": "Well, we never actually breached his security.", "zh": "这个嘛 我们并没有真正突破他的防火墙", "phrase": "breached (动词过去式)"},
+        {"en": "breach his contract with Hooli", "zh": "在雇佣一名'互利'员工唐纳德·邓恩", "phrase": "breach (动词原形)"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "breach of contract", "meaning": "违约"},
+    {"phrase": "breach of protocol", "meaning": "违反规程/常规"},
+    {"phrase": "breach of ethics", "meaning": "违反道德准则"},
+    {"phrase": "in breach (of)", "meaning": "处于违约/违规状态"},
+    {"phrase": "breach security", "meaning": "突破安全防线，入侵"}
+  ],
+  "sample_note": "语料共命中 8 条，样本量中等偏小；名词用法（breach of..., in breach of）与动词用法（breached his security, breach his contract）在语料中并存，已在分类中分别列出，未混为一谈。"
+}

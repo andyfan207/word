@@ -1,0 +1,24 @@
+{
+  "word": "perpetuity",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中三条例句均出现在固定介词短语 \"in perpetuity\" 里，前面不加冠词、没有复数形式，是典型的抽象不可数名词，只以短语整体形式出现，不单独作主宾语使用。"
+  },
+  "core_meaning": "perpetuity 本义指'永久、永恒存在的状态'，常见于法律/合同文本，表示某项权利、义务或效力没有期限、无限期持续下去。",
+  "categories": [
+    {
+      "title": "法律/合同用语——永久有效",
+      "structure": "in perpetuity",
+      "note": "剧中反复出现在互利/Pied Piper 的代码授权条款玩笑里，表示某项权利授予是'永久性的、无限期的'，语气上带有夸张、荒谬的法律文书色彩。",
+      "examples": [
+        {"en": "at all, in perpetuity,", "zh": "在'互利'的工作内容的言论"},
+        {"en": "in perpetuity, uh, ever", "zh": "永远别想"},
+        {"en": "in perpetuity throughout the universe.", "zh": "使用你代码的权利"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in perpetuity", "meaning": "永久地、无限期地（常见法律合同用语）"}
+  ],
+  "sample_note": "全库仅命中 3 条例句，且均为同一固定短语 \"in perpetuity\" 的不同出现，未见其他句式或搭配；由于中英字幕分轴不完全对齐，部分中文翻译对应的是相邻台词而非该行英文的直译，已按要求原样保留、未做改写，仅供参考语境。"
+}

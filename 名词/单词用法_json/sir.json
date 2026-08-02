@@ -1,0 +1,37 @@
+{
+  "word": "sir",
+  "grammar": {
+    "countability": "可数（语料中未见复数 sirs 的实际例句）",
+    "note": "脚本自动展开出 sir/sirs 两种词形，但67条命中全部是单数 sir，未见 sirs 的真实例句。作为称呼语/敬语使用时通常独立成句或附加在句末/句中，不加冠词；作为英国爵士头衔前缀（Sir + 人名）时是专有名词的一部分，同样不涉及单复数变化。"
+  },
+  "core_meaning": "sir 本义是对男性表示尊敬的称呼语，即“先生”，多用于服务场合或下级对上级的礼貌用语。语料中绝大多数用法正是这一称呼/应答功能；此外还有少量作为英国爵位头衔前缀（Sir + 人名，意为“……爵士”）出现在专有名词中。",
+  "categories": [
+    {
+      "title": "称呼语/敬语（称呼对方或独立作应答）",
+      "structure": "sir（独立使用）/ Yes/No, sir / ..., sir",
+      "note": "占67条中的绝大多数，常见于服务人员对客人、下属对上级的礼貌称呼，也常单独成句作应答（如 Sir? / Yes, sir.）。",
+      "examples": [
+        {"en": "Actually, sir, my tenants provide their own food...", "zh": "实际上 先生 我的租客们食物自理"},
+        {"en": "Yes, sir.", "zh": "是的 先生"},
+        {"en": "Are you still enjoying your asparagus, sir?", "zh": "您还要继续享用芦笋吗 先生"},
+        {"en": "Excuse me, sir, do you have a moment?", "zh": "打扰一下 先生 你有时间吗"},
+        {"en": "Sir, I had no idea they were this far along.", "zh": "先生 我不知道他们已经开发到这个地步了"}
+      ]
+    },
+    {
+      "title": "Sir + 人名（英国爵士头衔）",
+      "structure": "Sir + 姓名",
+      "note": "作为专有名词前缀的头衔，首字母大写、后接具体人名，不能独立使用，与作称呼语的 sir 在语法功能上不同。",
+      "examples": [
+        {"en": "but it appears as if Sir Richard the Not-Short", "zh": "不过看来一点也不矮的理查德爵士"},
+        {"en": "And Sir Walter Raleigh,", "zh": "沃尔特·雷利爵士也是"},
+        {"en": "Sir Owen,", "zh": "欧文阁下"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "yes/no, sir", "meaning": "是/不是，先生（礼貌应答）"},
+    {"phrase": "Sir + 姓名", "meaning": "……爵士（英国爵位头衔）"}
+  ],
+  "sample_note": "共找到67条例句，其中64条为称呼语/敬语用法，3条为 Sir+人名 的爵士头衔用法；未见 sirs 复数形式的真实例句。"
+}

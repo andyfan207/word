@@ -1,0 +1,78 @@
+{
+  "word": "row",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"一排/一行\"讲时是可数名词，前面常加数词/序数词或不定冠词（a row, the front row, third row）；在固定短语 in a row（连续）中 row 前不加冠词，整体作副词性短语使用，不单独讨论可数性。语料中未出现\"争吵\"（have a row，英式口语，不可数用法接近固定词组）或动词\"划船\"的用法。"
+  },
+  "core_meaning": "row 本源指一排排整齐排列的东西或人（如座位、数字、字母），由\"排/行\"这一空间排列的概念，引申出\"连续、一个接一个\"的时间序列义（in a row），即把时间上的连续想象成空间上排成一排。",
+  "categories": [
+    {
+      "title": "一排/一行（座位、事物的排列）",
+      "structure": "a row, the front/third row, a clear row across",
+      "examples": [
+        {
+          "en": "they'll all be in the front row.",
+          "zh": "他们将第一个看到"
+        },
+        {
+          "en": "in exchange for a front-row seat to the disaster seems fair.",
+          "zh": "换来在你大祸临头时能看个痛快 挺值的"
+        },
+        {
+          "en": "End of the row, 78 paces to the right.",
+          "zh": "这排的尽头 往右走七十八步"
+        },
+        {
+          "en": "Yes, third row, red hoodie.",
+          "zh": "请讲 第三排穿红卫衣那位"
+        },
+        {
+          "en": "That's a clear row across. A, B, C, and D.",
+          "zh": "分区都很明显的 ABCD 区"
+        },
+        {
+          "en": "Two parents, two kids‐‐ that's a clear row across.",
+          "zh": "两个大人两个孩子 一排只有那么多座位"
+        }
+      ]
+    },
+    {
+      "title": "固定短语：in a row（连续）",
+      "structure": "数字/时间名词 + in a row",
+      "note": "由\"一排\"的空间概念引申为时间上的连续发生，相当于 in succession / consecutively。",
+      "examples": [
+        {
+          "en": "So, fourth day in a row you missed the stand-up meeting.",
+          "zh": "所以你已经连续四天错过例会了"
+        },
+        {
+          "en": "stay up 24 hours a day for three days in a row. Fuck.",
+          "zh": "熬三个通宵 他妈的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "front row",
+      "meaning": "前排/第一排"
+    },
+    {
+      "phrase": "front-row seat",
+      "meaning": "前排座位（引申：近距离旁观的绝佳位置）"
+    },
+    {
+      "phrase": "in a row",
+      "meaning": "连续、一个接一个"
+    },
+    {
+      "phrase": "end of the row",
+      "meaning": "这一排的尽头"
+    },
+    {
+      "phrase": "a clear row across",
+      "meaning": "横着整齐的一排"
+    }
+  ],
+  "sample_note": "语料中共命中 8 条例句，全部核实确为名词用法（已逐条人工核对原文，无遗漏）。row 的另外两个常见义项——英式口语\"争吵\"（have a row）和动词\"划船\"（row a boat）——均未在本剧语料中出现，本总结不覆盖这两义项。"
+}

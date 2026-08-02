@@ -1,0 +1,64 @@
+{
+  "word": "person",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 person 均以单数形式出现，前面搭配 a/the/one/any/every/no one 等限定词，可自然带所有格（a person's skin/phone/character）。词形展开虽同时匹配 persons，但语料61条例句中未见 persons 这一正式复数形式出现——日常口语中\"人们\"通常用 people 而非 persons，persons 多见于法律/正式文本。"
+  },
+  "core_meaning": "person 本源指单个具体的\"人、个体\"，强调将某人作为独立个体来指称（区别于笼统的 people）；由此一方面直接充当\"某人/某个人\"的泛指名词，另一方面在\"a+形容词+person\"结构中固化为描述某人性格/类型的构式，此外还派生出 in person（亲自）、on one's person（随身携带）、point person（负责人）等习语。",
+  "categories": [
+    {
+      "title": "泛指个体的人",
+      "structure": "the/any/every/one...person",
+      "examples": [
+        {"en": "the logical person in the house?", "zh": "按理说是人都应该选我"},
+        {"en": "We should hire the best person for the job, period.", "zh": "我们应该雇佣最适合的人 完毕"},
+        {"en": "Any person can sit at a table,", "zh": "任何人都可以坐在桌旁"},
+        {"en": "And when I fell, not one person stood up for me.", "zh": "我一垮台 没人站出来支持我"}
+      ]
+    },
+    {
+      "title": "某种类型/性格的人",
+      "structure": "a...person",
+      "note": "该结构专门用形容词修饰person来描述一个人的性格或类型，语料中高频反复出现（尤其是a bad person）。",
+      "examples": [
+        {"en": "Now, I know that it makes me sound like a terrible person,", "zh": "我知道这么说显得我很过分"},
+        {"en": "I'm an out-and-about kind of person.", "zh": "像那种社交生活很活跃的人"},
+        {"en": "Really? You're a mean person, Richard. Do you know that?", "zh": "真的吗 你是坏人 理查德 你知道吗"},
+        {"en": "But that doesn't mean you're a bad person.", "zh": "但那并不意味着你是个坏人"}
+      ]
+    },
+    {
+      "title": "亲自/本人",
+      "structure": "in person",
+      "note": "固定习语，不加冠词，与\"面对面\"相对（区别于电话、线上等间接方式）。",
+      "examples": [
+        {"en": "It's very nice to meet you in person.", "zh": "很高兴见到你本人"},
+        {"en": "of coders from India, she never met in person.", "zh": "来制作应用 她和他们从没见过面"}
+      ]
+    },
+    {
+      "title": "随身携带/身上",
+      "structure": "on one's person",
+      "note": "固定习语，字面指\"在某人身体上\"，多见于正式/执法语境。",
+      "examples": [
+        {"en": "You have any weapons or drugs on your person at this time?", "zh": "你现在身上是否携带了什么武器或药物"}
+      ]
+    },
+    {
+      "title": "负责人",
+      "structure": "point person",
+      "note": "复合固定短语，表示某项事务的对接/负责人，语料中仅1例。",
+      "examples": [
+        {"en": "I'm gonna be your point person on this.", "zh": "我会担任你们的负责人"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in person", "meaning": "亲自，本人（面对面）"},
+    {"phrase": "on one's person", "meaning": "随身携带，在身上"},
+    {"phrase": "point person", "meaning": "负责人，对接人"},
+    {"phrase": "a bad/mean/crazy person", "meaning": "某种性格类型的人（a+adj+person构式）"},
+    {"phrase": "the only/first person", "meaning": "唯一/第一个人"},
+    {"phrase": "kind of person", "meaning": "……类型的人"}
+  ]
+}

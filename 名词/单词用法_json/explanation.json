@@ -1,0 +1,37 @@
+{
+  "word": "explanation",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指“一个具体的解释”时可数（a very simple explanation）；表示笼统的“解释这件事/解释的过程”时可作不可数用，如 hours of explanation（表示耗费的解释时长）。"
+  },
+  "core_meaning": "explanation 本源指为使人理解某事而给出的“解释/说明”，强调把原因或道理讲清楚这一动作及其结果。",
+  "categories": [
+    {
+      "title": "no/other explanation（否定句型：没有别的解释）",
+      "structure": "no other explanation for sth",
+      "examples": [
+        {"en": "There's no other explanation for this. Okay? Monica fucked us.", "zh": "没有别的解释了 莫妮卡耍了我们"}
+      ]
+    },
+    {
+      "title": "a simple explanation（一个简单的解释，可数）",
+      "structure": "a simple explanation for sth",
+      "examples": [
+        {"en": "but I can assure you, there's a very simple explanation for that.", "zh": "但我保证 我一句话就能解释清楚"}
+      ]
+    },
+    {
+      "title": "hours of explanation（不可数，表示解释这一过程耗费的量）",
+      "structure": "hours of explanation",
+      "examples": [
+        {"en": "that doesn't require hours of explanation.", "zh": "不需要解释好久的东西"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "explanation for sth", "meaning": "对某事的解释"},
+    {"phrase": "a simple explanation", "meaning": "一个简单的解释"},
+    {"phrase": "hours of explanation", "meaning": "好几个小时的解释"}
+  ],
+  "sample_note": "语料中仅3条命中，样本量很小，三类各仅1例，可能无法完整反映该词的全部用法，已如实按现有例句分类。"
+}

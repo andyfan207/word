@@ -1,0 +1,60 @@
+{
+  "word": "trouble",
+  "grammar": {
+    "countability": "多数情况下不可数（have trouble, in trouble, no trouble），但表示具体的、可分类的\"困境/问题\"时可用可数复数troubles（如money troubles）。",
+    "note": "语料中除\"money troubles\"一例为可数复数外，其余全部是不可数用法（have/no/save the trouble，in/into trouble）。"
+  },
+  "core_meaning": "trouble的本源含义是\"使人苦恼、费力的状态\"，即做事遇到的阻力或麻烦；由此引申出两大方向：一是做某事本身有困难（have trouble doing sth），二是因某事陷入了不利处境/惹上麻烦（in/get into trouble）。",
+  "categories": [
+    {
+      "title": "困难/费劲（做某事有困难）",
+      "structure": "have trouble (doing sth) / trouble sth",
+      "note": "表示做某件事本身遇到阻碍或不顺利，不可数。",
+      "examples": [
+        {"en": "We've had some trouble encoding 3D video.", "zh": "3D 视频编码方面还需要改进"},
+        {"en": "I'm having trouble tracking this.", "zh": "我有点没听懂"},
+        {"en": "We have trouble with the government.", "zh": "没 我们搞不定政府那关"},
+        {"en": "Trouble?", "zh": "麻烦"}
+      ]
+    },
+    {
+      "title": "陷入麻烦/困境",
+      "structure": "in trouble / get (in/into) trouble",
+      "note": "表示某人处于不利处境、招致惩罚或危险，不可数。",
+      "examples": [
+        {"en": "I just told you. Now I could get in trouble.", "zh": "我刚刚告诉你了 现在我有麻烦了"},
+        {"en": "I think Dinesh may be in some serious trouble.", "zh": "我觉得迪尼希可能会有不小的麻烦"},
+        {"en": "and when they ran into trouble, they pivoted to something new.", "zh": "中途遇到困境才转型的"},
+        {"en": "Look, my network is in trouble.", "zh": "我的网络出问题了"}
+      ]
+    },
+    {
+      "title": "不费事/费心（客套用语）",
+      "structure": "no trouble (at all) / save sb the trouble",
+      "note": "常用于客套回应或表示省去麻烦，不可数。",
+      "examples": [
+        {"en": "There's no trouble.", "zh": "一点不麻烦"},
+        {"en": "Save me the trouble?", "zh": "省下不必要的麻烦"},
+        {"en": "It's no trouble at all, and there's no need to send a negotiator.", "zh": "没什么麻烦的 也不需派谈判代表过来"}
+      ]
+    },
+    {
+      "title": "具体的困境/问题（可数复数）",
+      "structure": "...troubles",
+      "note": "指某个具体领域反复出现的问题，可数复数，语料中仅一例。",
+      "examples": [
+        {"en": "because we seem to be having minor money troubles.", "zh": "因为我们在资金方面有些小问题"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have trouble (doing sth)", "meaning": "做某事有困难"},
+    {"phrase": "in trouble", "meaning": "惹上麻烦/陷入困境"},
+    {"phrase": "get in/into trouble", "meaning": "招致麻烦"},
+    {"phrase": "no trouble (at all)", "meaning": "不麻烦，不费事"},
+    {"phrase": "save sb the trouble", "meaning": "省得某人费事"},
+    {"phrase": "run into trouble", "meaning": "遇到困境"},
+    {"phrase": "money troubles", "meaning": "经济问题/资金困境"}
+  ],
+  "sample_note": "trouble及其词形（trouble/troubled/troubles/troubling）共命中25条，其中\"still trouble me\"为动词用法（打扰/使烦恼）、\"troubling\"3处均为形容词用法（令人不安的），共4条已按要求排除，最终名词用法21条。"
+}

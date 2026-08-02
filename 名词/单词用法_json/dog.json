@@ -1,0 +1,150 @@
+{
+  "word": "dog",
+  "grammar": {
+    "countability": "可数",
+    "note": "指字面\"狗\"这一动物本义时为可数名词（a dog / the dog / dogs）；作前置修饰语构成复合词（dog-friendly、no dog policy、hot dog、dog shit）或俚语称呼（dog=哥们）、俚语比喻（a dog=表现差的产品/公司）时不再区分单复数，按不可数/固定短语处理。"
+  },
+  "core_meaning": "dog 本源指\"狗\"这种家养动物；由此引申出多个俚语/习语义项，包括称呼朋友（哥们）、形容表现差劲的产品或公司、以及构成\"hot dog（热狗）\"等固定复合食物名词。",
+  "categories": [
+    {
+      "title": "字面义：宠物狗/动物本义",
+      "structure": "(a/the/my) dog / dogs / no dog policy / dog-friendly",
+      "note": "本语料中最主要的用法，既有单独使用，也有构成 dog-friendly、no dog policy 这类前置修饰复合词",
+      "examples": [
+        {
+          "en": "And I need to bring my dog to work.",
+          "zh": "我得带狗来上班"
+        },
+        {
+          "en": "Nice pool. Can my dog go in?",
+          "zh": "泳池不错 我的狗能用吗"
+        },
+        {
+          "en": "Yeah, yeah, we're very dog-friendly.",
+          "zh": "当然 我们很喜欢狗"
+        },
+        {
+          "en": "Say, is that your dog?",
+          "zh": "那是你的狗吗"
+        },
+        {
+          "en": "Well at Optimoji, we had a no dog policy.",
+          "zh": "我们爆绘文字是有无狗政策的"
+        },
+        {
+          "en": "He's violently allergic to dogs.",
+          "zh": "他对狗严重过敏"
+        },
+        {
+          "en": "A dog is not a child!",
+          "zh": "狗不是孩子"
+        }
+      ]
+    },
+    {
+      "title": "复合词：hot dog（热狗，食物）",
+      "structure": "hot dog(s)",
+      "note": "剧中\"Not Hotdog\"识图App情节反复出现，是本词第二高频的用法",
+      "examples": [
+        {
+          "en": "Okay. Let's start with a hot dog.",
+          "zh": "好吧 先用热狗试试"
+        },
+        {
+          "en": "There's Chinese hot dogs,",
+          "zh": "中式热狗"
+        },
+        {
+          "en": "Polish hot dogs, Jewish hot dogs.",
+          "zh": "波兰热狗 犹太热狗"
+        }
+      ]
+    },
+    {
+      "title": "俚语义：对朋友/哥们的称呼",
+      "structure": "(C) Dog / dog（呼语）",
+      "examples": [
+        {
+          "en": "- Oh, yeah. - Oh, dog.",
+          "zh": "-太棒了 -好哥们"
+        },
+        {
+          "en": "C Dog! What's up, homo?",
+          "zh": "C 狗 近来如何 基佬"
+        }
+      ]
+    },
+    {
+      "title": "俚语义：表现差的产品/公司（商业比喻）",
+      "structure": "become a (2x) dog",
+      "note": "该义项仅出现1次，指增长倍数很低、表现平庸/差劲的投资标的或公司",
+      "examples": [
+        {
+          "en": "becomes the 2x dog.",
+          "zh": "最终只能苟延残喘"
+        }
+      ]
+    },
+    {
+      "title": "固定习语/俚语搭配（低频，catch-all）",
+      "note": "多个独立习语，各自出现频次不高但值得单独收录",
+      "examples": [
+        {
+          "phrase": "hair of the dog（以毒攻毒，指用同类饮酒解宿醉）",
+          "en": "Little hair of the dog.",
+          "zh": "以毒攻毒"
+        },
+        {
+          "phrase": "sick as a dog（病得很重）",
+          "en": "It makes me sick as a dog.",
+          "zh": "换做是我 能把胃都吐出来"
+        },
+        {
+          "phrase": "dirty as a dog（黑料/劣迹缠身）",
+          "en": "I mean, this guy is dirty as a dog",
+          "zh": "这人的黑料多到炸"
+        },
+        {
+          "phrase": "dog shit（俚语，形容很烂/一团糟）",
+          "en": "Keenan's tech is dog shit.",
+          "zh": "基南的技术就是狗屎"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "dog-friendly / no dog policy",
+      "meaning": "对狗友好（的场所）/禁止携狗政策"
+    },
+    {
+      "phrase": "hot dog",
+      "meaning": "热狗（食物）"
+    },
+    {
+      "phrase": "hair of the dog",
+      "meaning": "以毒攻毒（解宿醉的饮酒方式）"
+    },
+    {
+      "phrase": "sick as a dog",
+      "meaning": "病得很重"
+    },
+    {
+      "phrase": "dirty as a dog",
+      "meaning": "黑料/劣迹缠身"
+    },
+    {
+      "phrase": "dog shit",
+      "meaning": "俚语：很烂/一团糟（贬义程度词）"
+    },
+    {
+      "phrase": "(C) Dog（呼语）",
+      "meaning": "哥们、老兄（对朋友的俚语称呼）"
+    },
+    {
+      "phrase": "a (2x) dog",
+      "meaning": "商业俚语：表现差的产品/公司/投资标的"
+    }
+  ],
+  "sample_note": "全库命中72条（dog/dogged/dogging/dogs词形展开），但展开出的\"dogged\"\"dogging\"两种词形在语料中实际均未被真正命中（全部标注词形仅为dog或dogs），故不存在误收膨胀问题。其中1条\"Do you raw-dog it?\"为俚语动词用法（指不做防护/准备直接做某事），已按要求排除。因样本量较大（71条有效名词用法），各分类仅展示代表性例句，未逐条罗列全部重复出现的例句（如\"dog shit\"实际出现约7次、\"hot dog\"实际出现约10次，均已在分类中做频次说明）。"
+}

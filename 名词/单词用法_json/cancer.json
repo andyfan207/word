@@ -1,0 +1,52 @@
+{
+  "word": "cancer",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料共14例，全部指'癌症'这一疾病本身，均无冠词、无复数形式，属于典型不可数用法；未见'a cancer'（指具体肿瘤）或'cancers'（泛指多种癌症）的可数用法样本。"
+  },
+  "core_meaning": "癌症，指恶性肿瘤这一疾病本身。本语料中含义单一，未出现比喻引申用法（如常见的'社会毒瘤'等隐喻），均为字面医学含义。",
+  "categories": [
+    {
+      "title": "患病/身患癌症",
+      "structure": "have/get cancer",
+      "note": "表示被诊断出或罹患这种疾病",
+      "examples": [
+        {"en": "I think she has cancer.", "zh": "我看她得了癌症"},
+        {"en": "Cancer? That's still out there.", "zh": "还有癌症 还没有治愈方法呢"},
+        {"en": "\"Hey, I'd like some cancer, please.\" No.", "zh": "\"能让我得癌症吗\" 不了"}
+      ]
+    },
+    {
+      "title": "治疗/攻克癌症",
+      "structure": "cure cancer",
+      "examples": [
+        {"en": "in his mother's name to cure cancer.", "zh": "发起了一个基金会 目的是治疗癌症"},
+        {"en": "and some fucking asshole who can't even cure cancer.", "zh": "还有个癌症都治不好的混蛋了"},
+        {"en": "Pied Piper can help scientists cure cancer.", "zh": "魔笛手可以帮助科学家治愈癌症"}
+      ]
+    },
+    {
+      "title": "泛泛谈论癌症本身/其危害",
+      "structure": "cancer is bad / make cancer smaller",
+      "examples": [
+        {"en": "we can make cancer smaller.", "zh": "我们就能让癌症不值一提"},
+        {"en": "And cancer is bad. Cancer fucking sucks.", "zh": "-得癌不是件好事 -癌症就是洪水猛兽"}
+      ]
+    },
+    {
+      "title": "作为机构名的组成部分",
+      "structure": "Cancer Society",
+      "note": "作专有名词修饰语，非独立义项",
+      "examples": [
+        {"en": "President of Hooli Cancer and AIDS societies?", "zh": "'互利'癌症及艾滋协会主席"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have/get cancer", "meaning": "患癌症"},
+    {"phrase": "cure cancer", "meaning": "治愈癌症"},
+    {"phrase": "cancer society", "meaning": "癌症协会（机构名）"},
+    {"phrase": "cancer is bad/sucks", "meaning": "癌症很可怕（口语化评价）"}
+  ],
+  "sample_note": "语料共14条，全部为'癌症（疾病）'这一单一义项，未出现比喻用法或可数用法（a cancer/cancers）样本，故仅按功能场景划分为4个相近分类。"
+}

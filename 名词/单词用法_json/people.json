@@ -1,0 +1,70 @@
+{
+  "word": "people",
+  "grammar": {
+    "countability": "可数（本身即person的不规则复数）；作\"民族\"讲时可数，单数a/one people、复数peoples",
+    "note": "people绝大多数情况下就是person的复数形式，本身已含复数意义，不再加s，前面可加数词/many/some/these等修饰（173 people, some people）。当表示\"一个民族、一国国民\"这一整体概念时，可作可数单数使用（a fascinating people, one people），此时其复数为peoples（语料中未出现peoples，故不展开）。"
+  },
+  "core_meaning": "people最基本、最高频的含义就是\"人们、人\"，即person的复数形式，泛指不特定的多数人。在此基础上引申出两个方向：一是把一群人当作一个整体单位看待，指\"一个民族/国民\"（a people）；二是所属化用法，指某人手下、团队或亲信（one's people）。",
+  "categories": [
+    {
+      "title": "泛指\"人们、人\"（person的复数）",
+      "structure": "people / these/those/some/many people",
+      "note": "语料中压倒性的主流用法，出现在几乎所有语境中，泛指不特定的多数人。",
+      "examples": [
+        {"en": "Now, that's something people want.", "zh": "那才是人们想要的"},
+        {"en": "We see people like you all the time.", "zh": "像你这种人我们见多了"},
+        {"en": "173 people in North Carolina...", "zh": "北卡罗来纳州有173 人..."},
+        {"en": "Don't invest in products; invest in people.", "zh": "应该投资的不是产品 而是人"}
+      ]
+    },
+    {
+      "title": "某人的手下/团队/亲信",
+      "structure": "my/his/your/their people",
+      "note": "所属格+people，指某人身边的团队、下属或联系人，常见于商务或权力语境。",
+      "examples": [
+        {"en": "In fact, his people just asked", "zh": "实际上 他的人刚问过"},
+        {"en": "Oh, Mr. Grenier's people wanted to do the shoot in your office.", "zh": "格兰尼先生的人想在你的办公室进行拍摄"},
+        {"en": "I believe your people have a concept for it.", "zh": "我相信你们对此是有一种说法的"},
+        {"en": "you're telling your people out there what's really happening.", "zh": "和外面的人说清楚究竟发生了什么"}
+      ]
+    },
+    {
+      "title": "民族、国民（整体概念，可数单数）",
+      "structure": "a/one people",
+      "note": "把一个族群当作统一整体看待时的用法，语料中出现频率不高但独立成义，含林肯葛底斯堡演说的化用。",
+      "examples": [
+        {"en": "They are a fascinating people.", "zh": "真是个神奇的国家"},
+        {"en": "where we come together as one people, as visionaries.", "zh": "作为梦想家 我们齐聚一堂"},
+        {"en": "of the people, by the people, and for the people,", "zh": "民族 民权 民生的互联网"}
+      ]
+    },
+    {
+      "title": "呼语：称呼一群人以引起注意",
+      "structure": "..., people!",
+      "note": "置于句末或句首，类似中文\"各位/大伙儿\"，用于对一群人讲话时引起注意；you people则带有轻微疏离/不满的集体称呼语气。",
+      "examples": [
+        {"en": "But we got a whole hour left, people.", "zh": "但咱们还剩整整一小时"},
+        {"en": "All right, less than a minute to go, people.", "zh": "好了 还有不到一分钟 伙计们"},
+        {"en": "All right, forget it. You people are useless.", "zh": "好吧 当我没说 你们真是没一点用"}
+      ]
+    },
+    {
+      "title": "复合词：特定职能部门的人员",
+      "structure": "sales people / comms people",
+      "note": "与职能名词组合，指某部门的工作人员，语料中样本较少。",
+      "examples": [
+        {"en": "These are our new sales people.", "zh": "这是我们的新销售人员"},
+        {"en": "so I had my comms people pull your press,", "zh": "所以我让公关部搜集了有关你的所有新闻"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "some/many/a lot of people", "meaning": "一些/很多人"},
+    {"phrase": "you people", "meaning": "你们这些人（略带疏离/不满语气）"},
+    {"phrase": "his/her/their people", "meaning": "某人的团队、下属、亲信"},
+    {"phrase": "of the people, by the people, for the people", "meaning": "民有、民治、民享（林肯葛底斯堡演说化用）"},
+    {"phrase": "sales people", "meaning": "销售人员"},
+    {"phrase": "regular/ordinary people", "meaning": "普通人"}
+  ],
+  "sample_note": "people是全语料中命中量最大的高频词，共332条例句，绝大多数（约300+条）属于同一种\"人们\"泛指用法，语义高度同质，未逐条罗列，仅挑选代表性例句；\"民族/国民\"整体概念义项与\"某人的团队/亲信\"义项虽独立成类，但相对样本量小。"
+}

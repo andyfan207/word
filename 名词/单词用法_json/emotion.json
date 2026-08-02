@@ -1,0 +1,46 @@
+{
+  "word": "emotion",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "泛指\"情感\"这一抽象概念、作为一种现象整体谈论时不可数，用 the emotion（单数，无复数）；指某人具体的、个别的情绪感受时可数，常用复数 emotions（如 so many emotions / my emotions）。"
+  },
+  "core_meaning": "emotion 本源指人内心产生的情绪、感受，核心含义是\"内在的情感反应\"，既可抽象地指\"情感\"这种心理现象，也可具体地指某人当下经历的一种种情绪。",
+  "categories": [
+    {
+      "title": "具体的情绪/感受（可数，常用复数）",
+      "structure": "one's emotions / so many emotions",
+      "note": "指某人具体经历或流露的情绪状态。",
+      "examples": [
+        {"en": "It's just so many emotions.", "zh": "百感交集"},
+        {"en": "you might have allowed your emotions", "zh": "你可能让自己的感情"},
+        {"en": "I'm leaving my emotions off the fucking table, baby!", "zh": "我他妈不会再感情用事了 伙计"}
+      ]
+    },
+    {
+      "title": "抽象的情感概念（不可数）",
+      "structure": "the emotion / emotion",
+      "note": "泛指\"情感\"这一心理现象本身，而非某个具体情绪。",
+      "examples": [
+        {"en": "It was all about the emotion.", "zh": "都没有意义了 一切都只关乎情感"},
+        {"en": "emotion, causality.", "zh": "情绪 因果联系"}
+      ]
+    },
+    {
+      "title": "固定搭配：emotion recognition",
+      "structure": "emotion recognition",
+      "note": "低频但独立，剧中AI/科技语境下的专有搭配，指情感识别（技术）。",
+      "examples": [
+        {"phrase": "emotion recognition", "en": "My emotion recognition protocol", "zh": "我的情感认知协议"},
+        {"phrase": "emotion recognition", "en": "Running emotion recognition protocol on subject: Fiona.", "zh": "运行情感认知协议 运行对象 菲奥娜"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "emotion recognition", "meaning": "情感识别（技术）"},
+    {"phrase": "so many emotions", "meaning": "百感交集/情绪复杂"},
+    {"phrase": "allow one's emotions", "meaning": "让情绪主导/流露情感"},
+    {"phrase": "leave emotions off the table", "meaning": "不感情用事、摒弃情绪"},
+    {"phrase": "be all about the emotion", "meaning": "全凭情感、一切关乎情感"}
+  ],
+  "sample_note": "共命中7条例句，可数/不可数两种用法均有实例支撑。"
+}

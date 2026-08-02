@@ -1,0 +1,21 @@
+{
+  "word": "trademark",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料仅命中 1 条，且为单数、无冠词并列结构（the Pied Piper name and trademark），无法据此判断复数/不可数用法，需依常识：trademark 通常作可数名词（a trademark, trademarks）。"
+  },
+  "core_meaning": "trademark 本源指企业或产品用以区别于其他同类商品、受法律保护的专有标识（商标），语料中的用法与该本源含义一致。",
+  "categories": [
+    {
+      "title": "商标（法律意义上的专有标识）",
+      "structure": "the ... name and trademark",
+      "examples": [
+        {"en": "Uh, the Pied Piper name and trademark", "zh": "'魔笛手'这个名字和商标"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "name and trademark", "meaning": "名称和商标（并列表达所有权/知识产权）"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本极少，分类和搭配均基于该单一例句及词汇本身的常识含义，未做扩充或编造。"
+}

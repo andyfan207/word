@@ -1,0 +1,31 @@
+{
+  "word": "shortcut",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中仅有的2条例句均为复数形式 shortcuts，未见单数用法（如 a shortcut），但结合常见用法判断该词属可数名词。"
+  },
+  "core_meaning": "shortcut 本义指比常规路线更短、更快的近路，引申指做某件事更快、更省事的方法或手段，也可指计算机操作中简化步骤的快捷方式/快捷键。",
+  "categories": [
+    {
+      "title": "快捷方式/快捷键（技术操作层面）",
+      "structure": "system shortcut(s)",
+      "note": "指计算机系统中的快捷操作，语料仅1例。",
+      "examples": [
+        {"en": "None of the system shortcuts are responding.", "zh": "系统快捷操作都没有反应"}
+      ]
+    },
+    {
+      "title": "捷径（比喻：更快达成目标的方法）",
+      "structure": "shortcut(s) to (do) sth",
+      "note": "比喻义，指达成某个目的更快更省力的路径，语料仅1例。",
+      "examples": [
+        {"en": "Danny, find shortcuts to deploy a new consensus protocol.", "zh": "丹尼 去找找重设一致性协议的捷径"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "system shortcuts", "meaning": "系统快捷键/快捷操作"},
+    {"phrase": "find a shortcut (to do sth)", "meaning": "找到（做某事的）捷径"}
+  ],
+  "sample_note": "语料中仅命中2条例句，样本量极低，两条恰好分属两个不同义项（技术快捷键 vs 比喻捷径），且都是复数形式，未见单数用法，分类基于极有限样本，可能不够全面。"
+}

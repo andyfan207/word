@@ -1,0 +1,23 @@
+{
+  "word": "orchestration",
+  "grammar": {
+    "countability": "不可数（样本极小，仅供参考）",
+    "note": "语料仅1例：'it's big orchestration stuff'，不加冠词、不用复数，作抽象不可数名词，指统筹协调这类工作/复杂程度。样本量太小，无法排除该词在其他语境（如技术领域 container orchestration）中可能出现的其他用法。"
+  },
+  "core_meaning": "orchestration 本义指音乐上的\"配器、乐队编排\"，引申为对多个部分/系统/任务进行统筹协调、组织调度的抽象过程，常见于技术或项目管理语境。",
+  "categories": [
+    {
+      "title": "统筹调度/协调组织（技术、项目语境）",
+      "structure": "(big/complex) orchestration stuff",
+      "note": "指涉及很多联动部分、需要统筹协调的工作或复杂程度",
+      "examples": [
+        {
+          "en": "it's big orchestration stuff, a lot of moving parts.",
+          "zh": "这个编配比较费劲 有太多动态数据"
+        }
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料库中该词仅命中1条例句，样本量极小，分类与含义总结基于此单例推断，无法验证该词其他可能的搭配或用法（如可数用法、其他固定搭配）。"
+}

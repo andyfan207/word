@@ -1,0 +1,52 @@
+{
+  "word": "message",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的一条信息/留言时可数（a message, messages, identical messages, encrypted messages）；作为动名词转化的名词 messaging，指通讯方式/业务本身时不可数（mobile messaging, secure messaging, internal messaging）。语料中另有 messaged（第三人称过去式）、messaging（现在进行时）两处为动词用法，已排除。"
+  },
+  "core_meaning": "传递给某人的一条具体信息（书面、语音或电子形式的留言/消息）；引申指想要传达的观点、态度或信号。",
+  "categories": [
+    {
+      "title": "具体的留言/消息（书面、语音或电子）",
+      "structure": "leave/get/send/receive a message",
+      "note": "最常见用法，指一条具体收发的信息",
+      "examples": [
+        {"en": "Please leave a message after the beep.", "zh": "滴滴声后请留言"},
+        {"en": "Got your message. Bream-Hall, huh?", "zh": "收到你的消息了 你去了布里姆-霍尔啊"},
+        {"en": "a number of encrypted messages", "zh": "大量加密信息"},
+        {"en": "The total size of all sent messages", "zh": "发送信息的大小总和"},
+        {"en": "Everyone hates him on the message boards.", "zh": "留言板上的所有人都讨厌他", "phrase": "message board(s)"}
+      ]
+    },
+    {
+      "title": "通讯方式/业务（messaging 作名词）",
+      "structure": "messaging / a messaging app",
+      "note": "指“发消息”这项功能或业务本身，多用 messaging 形式，不可数",
+      "examples": [
+        {"en": "I was doing quality assurance for mobile messaging.", "zh": "我当时的任务是对手机短信业务的质量把关"},
+        {"en": "It's a messaging app that lets you send the word \"Bro\"", "zh": "是一款消息应用 用来发送\"哥们\""},
+        {"en": "which will give them access to secure messaging,", "zh": "提供加密的短信"},
+        {"en": "Our internal messaging, based on HooliChat,", "zh": "我们的内部消息系统是在互利聊基础上搭建的"},
+        {"en": "messaging is live.", "zh": "短信功能已经上线了"}
+      ]
+    },
+    {
+      "title": "引申：想要传达的理念/态度/信号",
+      "structure": "sb's message / send a message (to sb)",
+      "note": "不指具体一条信息，而是抽象意义上的立场、宗旨或警示性信号",
+      "examples": [
+        {"en": "our company's message is worth getting out there.", "zh": "我们公司的理念值得我们尽力展示出去"},
+        {"en": "will definitely send a strong message to Colin.", "zh": "绝对能让科林明白我们的态度"},
+        {"en": "My message invigorates me.", "zh": "我带来的消息鼓舞人心"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "leave a message", "meaning": "留言"},
+    {"phrase": "send a (strong) message (to sb)", "meaning": "向某人传递（强烈的）信号/态度"},
+    {"phrase": "message board", "meaning": "留言板"},
+    {"phrase": "text message", "meaning": "短信"},
+    {"phrase": "secure/instant messaging", "meaning": "加密/即时通讯（业务、功能）"}
+  ],
+  "sample_note": "共35条命中，其中2条（\"been messaging\"、\"someone just messaged us\"）为动词用法已排除，实际计入名词分类33条，分类中各选取代表性例句，未逐条收录。"
+}

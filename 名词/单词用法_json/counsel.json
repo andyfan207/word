@@ -1,0 +1,35 @@
+{
+  "word": "counsel",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中的名词用法均不可数：表\"建议/咨询\"时不加冠词或与 legal 等修饰词连用（provide counsel, legal counsel）；表\"法律顾问/律师\"这一头衔时也不加冠词、不用复数（lead counsel, corporate counsel），类似职位称谓的用法。"
+  },
+  "core_meaning": "counsel 本源指\"商议、给出意见\"，由此一方面具体化为抽象的\"建议、忠告\"（尤指专业/法律层面的指导），另一方面转指提供该建议的人，即\"法律顾问、律师\"这一头衔。原始提取命中6条，其中1条（\"Which is why I counsel any young founder today\"，劝告年轻创业者）为动词用法，已按要求剔除，不计入名词总结。",
+  "categories": [
+    {
+      "title": "建议、咨询（尤指法律/专业咨询）",
+      "structure": "provide counsel / legal counsel",
+      "examples": [
+        {"en": "and provide the counsel that you need.", "zh": "为你提供咨询"},
+        {"en": "that I can no longer provide you with legal counsel.", "zh": "我将无法继续为您提供法律咨询服务"}
+      ]
+    },
+    {
+      "title": "法律顾问、律师（头衔）",
+      "structure": "(lead/corporate) counsel",
+      "note": "作头衔使用时不加冠词，类似职位名称的用法；语料中 \"corporate counsel\" 两次出现在不同集数，指同一角色的自我介绍。",
+      "examples": [
+        {"en": "The lead counsel of the company that's suing us", "zh": "正在起诉我们的公司派了他们的首席律师"},
+        {"en": "No. Technically, I'm Pied Piper's corporate counsel,", "zh": "不 理论上讲 我是'魔笛手'的企业律师"},
+        {"en": "I'm Pied Piper's corporate counsel,", "zh": "我是'魔笛手'的公司法律顾问"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "provide counsel", "meaning": "提供建议/咨询"},
+    {"phrase": "legal counsel", "meaning": "法律顾问/法律咨询"},
+    {"phrase": "lead counsel", "meaning": "首席律师"},
+    {"phrase": "corporate counsel", "meaning": "公司法律顾问/企业律师"}
+  ],
+  "sample_note": "脚本原始命中6条，其中1条为动词用法（counsel sb，劝告）已排除，仅保留5条名词用法计入分类；样本量依然偏小。"
+}

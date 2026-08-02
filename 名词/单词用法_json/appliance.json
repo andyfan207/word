@@ -1,0 +1,45 @@
+{
+  "word": "appliance",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均为可数名词，既可单独使用（an appliance）也可作复合名词修饰语（appliance company/maker）。"
+  },
+  "core_meaning": "appliance本义指\"电器/器具\"，泛指为特定用途设计的设备；剧中借用这一日常词汇，转指科技行业里集软硬件于一体的专用硬件设备（\"一体机\"），是本源含义在企业级产品语境下的引申。",
+  "categories": [
+    {
+      "title": "科技/企业语境下的硬件设备（一体机）",
+      "structure": "a/an (形容词)appliance",
+      "note": "语料中最主要的义项，特指Pied Piper所研发的数据压缩/存储专用硬件设备，是全剧appliance一词的核心用法。",
+      "examples": [
+        {"en": "about a rack-mounted server-type appliance?", "zh": "放服务器的那种机架吗"},
+        {"en": "and an appliance may be a good short-term play,", "zh": "这样可能短期是能赚很多钱"},
+        {"en": "that a backup appliance for data centers seems", "zh": "为数据中心做备份"},
+        {"en": "to purchase any appliance", "zh": "享有'魔笛手'"}
+      ]
+    },
+    {
+      "title": "复合名词修饰语，指设备制造商",
+      "structure": "appliance + company/maker",
+      "note": "appliance作前置定语修饰company/maker，表示\"做设备/硬件的公司\"。",
+      "examples": [
+        {"en": "So, basically, we are a fucking mediocre appliance company.", "zh": "所以我们成了一家平庸的设备制造公司"},
+        {"en": "and got a better bid from another appliance maker,", "zh": "发现另一家设备制造方的要价更低"}
+      ]
+    },
+    {
+      "title": "家用电器（本义，日常生活语境）",
+      "structure": "an appliance",
+      "note": "回归appliance最原始的\"家用电器\"含义，与前两类的科技行业术语用法形成对比。",
+      "examples": [
+        {"en": "and I have never been happier with an appliance.", "zh": "简直是我最爱的厨房电器"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a server-type appliance", "meaning": "服务器类型的一体机设备"},
+    {"phrase": "a backup appliance", "meaning": "备份一体机"},
+    {"phrase": "appliance company/maker", "meaning": "设备制造公司/商"},
+    {"phrase": "data storage appliance", "meaning": "数据存储一体机"}
+  ],
+  "sample_note": "语料共命中10条例句，其中9条集中在S03-S04的科技行业语境（Pied Piper硬件产品），仅1条（S05E03）是日常家用电器义项，两种含义在剧中形成明显对照。"
+}

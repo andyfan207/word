@@ -1,0 +1,39 @@
+{
+  "word": "village",
+  "grammar": {
+    "countability": "可数",
+    "note": "本义作可数名词，指具体的乡村聚居地，可加冠词/复数（a village / villages）；语料中也见其用作专名或修饰语（Olympic Village、village idiot）。"
+  },
+  "core_meaning": "本义指规模比城镇（town）小的乡村聚居地，人们在此共同生活的社区；由此可引申指代具有某种共同特征的聚居/群体区域（如 Olympic Village），或作修饰语表示'乡下的、见识浅的'（village idiot）。",
+  "categories": [
+    {
+      "title": "字面义：乡村/村庄",
+      "structure": "a village / villages",
+      "examples": [
+        {"en": "Grow virtual corn to feed virtual starving villages.", "zh": "种植虚拟玉米来养活虚拟的村庄"},
+        {"en": "In the other village, they said that he was here.", "zh": "在之前的村落 他们说他人在这里"}
+      ]
+    },
+    {
+      "title": "引申专名：XX Village（特定聚居区）",
+      "structure": "the [X] Village",
+      "note": "借村庄的'聚居'概念，指代某类人临时或专门聚居的区域，未必是乡下。",
+      "examples": [
+        {"en": "because it is, essentially, the Olympic Village out there,", "zh": "因为淫乱程度都赶上奥运村了"}
+      ]
+    },
+    {
+      "title": "固定短语：village idiot",
+      "structure": "village idiot",
+      "note": "戏称某人愚钝、见识浅薄，字面'村里的傻子'。",
+      "examples": [
+        {"en": "and put my village idiot grandson through six years of Emerson.", "zh": "还让我那乡下来的傻孙子上了六年爱默生学院", "phrase": "village idiot"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "village idiot", "meaning": "乡巴佬/傻瓜（戏称最愚钝的人）"},
+    {"phrase": "Olympic Village", "meaning": "奥运村"}
+  ],
+  "sample_note": "样本量小（仅4条命中），未见更多义项，分类基于有限语料，未做过度引申。"
+}

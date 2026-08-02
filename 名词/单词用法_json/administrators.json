@@ -1,0 +1,24 @@
+{
+  "word": "administrators",
+  "grammar": {
+    "countability": "可数",
+    "note": "administrator 的复数形式，指“负责管理/执行事务的人员”，可数，语料中一次泛指整体“管理层”（the administrators），一次指具体职位（database administrator）。样本仅2条，未能覆盖更完整的搭配规律。"
+  },
+  "core_meaning": "administrators 源自动词 administer（管理、执行），指“负责管理、执行具体事务的人员”，即行政/管理人员这一身份角色的复数形式。",
+  "categories": [
+    {
+      "title": "管理/行政人员（职业身份）",
+      "structure": "administrator(s)",
+      "note": "语料中一处泛指机构里“臃肿的管理层”，一处指具体的“数据库管理员”职位。",
+      "examples": [
+        {"en": "- The bloated administrators... - You are a dangerous man,", "zh": "-那臃肿的管理层... -你这人太危险"},
+        {"en": "The database administrator for Yahoo is becoming a Satanist?", "zh": "雅虎的数据库管理员要皈依撒旦"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "database administrator", "meaning": "数据库管理员"},
+    {"phrase": "bloated administrators", "meaning": "臃肿的管理层"}
+  ],
+  "sample_note": "语料仅命中2条例句（含脚本自动展开出的单数形式 administrator 1条），样本极少，分类判断基于有限证据，未能验证更多语境下的用法。"
+}

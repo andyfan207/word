@@ -1,0 +1,32 @@
+{
+  "word": "preference",
+  "grammar": {
+    "countability": "可数（个人偏好义，样本中带不定冠词）；\"liquidation preference\"作为金融固定术语，语料中均搭配物主代词而无冠词，可数性证据不足，暂按固定术语处理不单独判定。",
+    "note": "\"a slight preference for tabs\" 搭配不定冠词 a，是可数名词单数用法；\"liquidation preference\"两例均搭配物主代词（their/our），未出现冠词或复数，属固定金融术语用法，样本不足以判断其可数性。"
+  },
+  "core_meaning": "本源指在多个选项中对某一项\"更偏爱、更倾向选择\"的态度，引申出金融/法律领域的固定术语\"清算优先权\"（liquidation preference），指公司清算时某类股东优先获得偿付的权利，与个人喜好义在语义上已发生专业化偏移。",
+  "categories": [
+    {
+      "title": "个人偏好/喜好",
+      "structure": "a preference for + n./doing",
+      "note": "表达对某事物或做法的主观偏爱。",
+      "examples": [
+        {"en": "Um, truth be told, I do have a slight preference for tabs.", "zh": "说实话 我确实比较喜欢用跳格键"}
+      ]
+    },
+    {
+      "title": "清算优先权（金融固定术语）",
+      "structure": "liquidation preference",
+      "note": "公司融资/清算语境下的专有法律术语，指特定股东在清算时优先受偿的权利，与\"喜好\"义已无直接关联，整体作固定搭配记忆。",
+      "examples": [
+        {"en": "and Raviga gets all of it because of their liquidation preference", "zh": "'拉维加'以清算优先权获得全部款项"},
+        {"en": "Given our liquidation preference,", "zh": "考虑到清算优先权"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a preference for", "meaning": "对...的偏好"},
+    {"phrase": "liquidation preference", "meaning": "清算优先权（金融/法律固定术语）"}
+  ],
+  "sample_note": "语料中共命中3条例句，样本量偏少；其中2条集中于\"liquidation preference\"这一固定金融术语，个人偏好义仅1例，分类比例可能不能反映该词在通用语境下的真实使用频率分布。"
+}

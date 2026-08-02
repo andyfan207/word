@@ -1,0 +1,54 @@
+{
+  "word": "loss",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表\"程度上的损耗/减少\"（quality loss、packet loss、loss of bone density）时多作不可数名词，不加冠词直接与名词连用或用 loss of/in X 结构；表\"一次具体的损失/失去\"（a total loss、his loss、their loss）时作可数名词，可加 a/the 或所有格。语料中两类用法均有出现。"
+  },
+  "core_meaning": "loss 本源指失去、丢失或损耗，既可指抽象程度上的下降（质量、数据、密度等的流失），也可指具体一次的损失事件（财物、机会、亲人等的失去）。",
+  "categories": [
+    {
+      "title": "数量/程度上的减少、流失（技术或生理指标下降）",
+      "structure": "loss of/in X / X loss",
+      "examples": [
+        {"en": "all transmitting with no quality loss.", "zh": "这些数据在传输时都不会损失品质"},
+        {"en": "Packet loss over Estonian broadband is terrible.", "zh": "爱沙尼亚宽带的丢包率很严重"},
+        {"en": "with no loss in picture quality, even on conventional 3G.", "zh": "也不会影响画质 即使是在3G 网络下"},
+        {"en": "It's a loss of mineral bone density.", "zh": "骨矿密度下降了"}
+      ]
+    },
+    {
+      "title": "失去亲友后的悲伤/遗憾（委婉语）",
+      "structure": "sorry for your loss",
+      "examples": [
+        {"en": "I'm sorry for your loss. Gloria!", "zh": "我很遗憾 格洛丽亚"}
+      ]
+    },
+    {
+      "title": "商业/利益上的损失",
+      "structure": "the loss to X / X's loss is Y's gain",
+      "examples": [
+        {"en": "which may include the loss to Pied Piper", "zh": "潜在的数十亿营业额和市场份额"},
+        {"en": "and compassion for Erlich's loss.", "zh": "还对埃利希的损失感到痛心"},
+        {"en": "Pied Piper's loss is Hooli's gain.", "zh": "'魔笛手'的损失就是'互利'的获益"}
+      ]
+    },
+    {
+      "title": "惯用小句，表\"那是TA自己的损失\"（带无所谓/讽刺语气）",
+      "structure": "His/Their loss. / not a total loss",
+      "examples": [
+        {"en": "one of the cannonballs, so not a total loss, right?", "zh": "一发炮弹 你看 也不算一场空"},
+        {"en": "- I see. Well... - His loss.", "zh": "-我懂了... -是他的损失"},
+        {"en": "I mean, screw those guys for leaving. Their loss.", "zh": "这些人离开了去他妈的 是他们的损失"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "I'm sorry for your loss", "meaning": "请节哀（委婉语）"},
+    {"phrase": "packet loss", "meaning": "丢包（数据传输术语）"},
+    {"phrase": "no loss in quality", "meaning": "无质量损耗"},
+    {"phrase": "X's loss is Y's gain", "meaning": "此消彼长，东边不亮西边亮"},
+    {"phrase": "not a total loss", "meaning": "不算完全失败/白费"},
+    {"phrase": "His/Their loss.", "meaning": "那是TA（们）自己的损失（无所谓语气）"}
+  ],
+  "sample_note": null
+}

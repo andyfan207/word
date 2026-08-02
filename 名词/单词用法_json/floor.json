@@ -1,0 +1,128 @@
+{
+  "word": "floor",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 floor 全部为可数名词单数用法（the floor / a floor / on the floor 等），未出现复数 floors，也未出现 floored/flooring 等动词形式的例句（词形展开虽匹配了这些形式，但语料中实际未命中）。"
+  },
+  "core_meaning": "floor 本源指建筑物内部的\"地面/地板\"这一水平承重面，由此引申出两个方向：一是按楼层划分的\"楼层\"，二是特定场地中人所站立/活动的那片地面（如运动场地板、会场地面），并可进一步虚化为固定表达\"发言权\"。",
+  "categories": [
+    {
+      "title": "楼层（第几层）",
+      "structure": "the second/fourth/fifth floor",
+      "note": "本词最高频用法，指建筑物按层划分的楼层。",
+      "examples": [
+        {
+          "en": "She got off the elevator at the wrong floor",
+          "zh": "她电梯下错楼层了"
+        },
+        {
+          "en": "Yeah, Jack said we have the whole floor.",
+          "zh": "是的 杰克说整层楼都是我们的"
+        },
+        {
+          "en": "There's another men's room on the fourth floor.",
+          "zh": "在四楼还有一个男洗手间"
+        },
+        {
+          "en": "We're up there on the second floor, but yup.",
+          "zh": "我们在二楼 但没错"
+        },
+        {
+          "en": "Now you get to park on the fifth floor.",
+          "zh": "现在你得停到五层去了"
+        },
+        {
+          "en": "Do you guys wanna see the second floor?",
+          "zh": "你们想看看二楼吗"
+        },
+        {
+          "en": "There's another floor?",
+          "zh": "竟然还有一层"
+        }
+      ]
+    },
+    {
+      "title": "地面/地板（物理表面）",
+      "structure": "on the floor",
+      "examples": [
+        {
+          "en": "The measurement that we're looking for, really, is dick to floor.",
+          "zh": "关键指标是小弟弟到地板的高度"
+        },
+        {
+          "en": "Is there dog shit on the floor?",
+          "zh": "地上这是一坨狗屎吗"
+        },
+        {
+          "en": "- On the floor? - We were like two wild animals.",
+          "zh": "-在地板上 -我们就像两只野生动物"
+        }
+      ]
+    },
+    {
+      "title": "特定场馆/会场的\"地面区域\"",
+      "structure": "floor seats / a spot on the floor / the convention floor",
+      "note": "指体育馆场边、会展中心展厅等特定空间里人所在的那片地面区域，常与看台/楼上座位相对。",
+      "examples": [
+        {
+          "en": "We have an extra spot on the floor at Oracle Arena.",
+          "zh": "有张多余的甲骨文球馆的票"
+        },
+        {
+          "en": "and already I have floor seats to watch the Warriors.",
+          "zh": "就已经得到勇士队比赛的前场座位了"
+        },
+        {
+          "en": "the convention floor with Yagi antennas, which are--",
+          "zh": "用八木天线扫一下会议厅"
+        },
+        {
+          "en": "and get them back on the floor.",
+          "zh": "让他们继续工作"
+        }
+      ]
+    },
+    {
+      "title": "引申固定用法：发言权",
+      "structure": "give sb the floor",
+      "note": "把话语/发言机会交给某人，字面\"地面\"虚化为\"（发言者站立的）场子/轮到你了\"。",
+      "examples": [
+        {
+          "en": "Richard, the floor.",
+          "zh": "理查德 交给你了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on the floor",
+      "meaning": "在地板/地面上"
+    },
+    {
+      "phrase": "the second/fourth/fifth floor",
+      "meaning": "第几层楼"
+    },
+    {
+      "phrase": "floor seats / a spot on the floor",
+      "meaning": "（体育场馆的）场边座位"
+    },
+    {
+      "phrase": "convention floor",
+      "meaning": "会展中心展厅/会场地面"
+    },
+    {
+      "phrase": "give sb the floor",
+      "meaning": "把发言权交给某人"
+    },
+    {
+      "phrase": "floor mats",
+      "meaning": "（汽车）脚垫"
+    },
+    {
+      "phrase": "pelvic floor",
+      "meaning": "盆底（肌）"
+    }
+  ],
+  "sample_note": "全部读完 24 条命中（word forms 自动展开出 floored/flooring/floors，但语料中实际未出现这些形式，均为 floor 本身），未发现动词\"floor it（一脚油门踩到底）\"用法。floor mats（脚垫）与 pelvic floor（盆底肌）各只出现 1 次，样本极少，仅列入固定搭配未单独成类。"
+}

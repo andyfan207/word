@@ -1,0 +1,22 @@
+{
+  "word": "accommodations",
+  "grammar": {
+    "countability": "样本不足未判定（唯一例句为复数形式，功能上接近不可数）",
+    "note": "语料中唯一命中的例句为 \"hotel accommodations\"，以复数词形出现表示'住宿设施'这一整体概念，前面未使用数词或不定冠词修饰，功能上接近不可数用法（美式英语中 accommodations 常以复数词形表达不可数的'住宿'概念）。语料未出现单数 accommodation（如'迁就、让步'义）的用法，无法据此判定该词完整的可数/不可数分布。"
+  },
+  "core_meaning": "源自动词 accommodate（使适应、容纳、迁就），复数形式 accommodations 在本语料中指为人提供居住/生活所需的设施，即'住宿（条件/设施）'。",
+  "categories": [
+    {
+      "title": "住宿设施",
+      "structure": "hotel accommodations",
+      "note": "指旅行、出差等场合提供的住宿场所或条件。",
+      "examples": [
+        {"en": "One question, uh, regarding our hotel accommodations?", "zh": "只有一个问题 关于我们的住宿"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "hotel accommodations", "meaning": "酒店住宿（设施）"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低。该词的其他常见义项（如单数 accommodation 表示'调解、让步'，或作可数名词表示'一处住所'）均未在本剧语料中出现，本总结仅覆盖'酒店住宿'这一单一用法，不能代表该词全貌。"
+}

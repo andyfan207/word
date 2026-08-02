@@ -1,0 +1,23 @@
+{
+  "word": "fraction",
+  "grammar": {
+    "countability": "可数，样本中均为单数（a...fraction）",
+    "note": "语料中fraction共命中2条，均为'a...fraction of...'结构，作为可数名词单数出现，未出现复数fractions或数学意义上的\"分数\"用法。"
+  },
+  "core_meaning": "fraction本义是数学中的\"分数\"，在日常口语中更常引申为\"一小部分、一点点\"，强调数量或比例上的微小。",
+  "categories": [
+    {
+      "title": "一小部分/一点点（数量或比例）",
+      "structure": "a (tiny/small) fraction of sth",
+      "note": "强调某个数量相对于整体而言极小，是口语中fraction最常见的引申用法。",
+      "examples": [
+        {"en": "Reducing Intersite server load by a tiny fraction,", "zh": "'色界'的服务器负荷降低一点点"},
+        {"en": "There's no way the box makes us worth a fraction of that.", "zh": "那个盒子绝对不可能让我们价值这么多"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a fraction of sth", "meaning": "……的一小部分/一点点"}
+  ],
+  "sample_note": "fraction在全季语料中仅命中2条，样本量极低，且两条均为同一\"a fraction of\"结构，未见数学\"分数\"义或其他分类，仅供参考，不代表该词完整语义分布。"
+}

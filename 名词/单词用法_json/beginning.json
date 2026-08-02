@@ -1,0 +1,48 @@
+{
+  "word": "beginning",
+  "grammar": {
+    "countability": "可数，但语料中全部为单数the beginning，未出现beginnings复数用法。",
+    "note": "作\"开始阶段\"讲时通常与the连用（the beginning of sth），或用于in/from the beginning等固定介词短语中，均为单数形式。"
+  },
+  "core_meaning": "beginning是动词begin（开始）的名词化，本源含义就是\"某事发生/存在的起点\"，由具体的时间起点延伸出\"事情最初阶段\"的引申义。",
+  "categories": [
+    {
+      "title": "起始阶段/开端",
+      "structure": "the beginning (of sth)",
+      "note": "指某事物开始的那个时间点或最初阶段。",
+      "examples": [
+        {"en": "I thought you got in at the beginning.", "zh": "你们不是创始人吗"},
+        {"en": "Google, right? You said it at the beginning of the story.", "zh": "不是谷歌吗 你一开始就说了"},
+        {"en": "it is the beginning of the era of Erlich Bachman", "zh": "这是埃利希·巴赫曼时代的开始"},
+        {"en": "You know, at the beginning of the presentation,", "zh": "在演讲最开始时"}
+      ]
+    },
+    {
+      "title": "\"起初，一开始\"的状语用法",
+      "structure": "in the beginning / from the beginning",
+      "note": "常置于句首或句中作状语，泛指\"最初的时候\"，不特指某个具体对象。",
+      "examples": [
+        {"en": "but, in fact, really the intention of Hooli from the beginning.", "zh": "这些从一开始就是'互利'的宗旨"},
+        {"en": "Well, all apps in the beginning--", "zh": "所有软件在开始时..."},
+        {"en": "In the beginning, my posture's not that great,", "zh": "在开始的时候 我的姿态不是很好"}
+      ]
+    },
+    {
+      "title": "固定搭配：仅仅是开始",
+      "structure": "just the beginning",
+      "note": "习语，暗示后续还有更多事情将发生。",
+      "examples": [
+        {"phrase": "just the beginning", "en": "But we did it, and that is just the beginning.", "zh": "但我们做到了 而那仅仅是开始"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the beginning of sth", "meaning": "……的开始/开端"},
+    {"phrase": "at the beginning (of)", "meaning": "在……开始时/起初"},
+    {"phrase": "from the beginning", "meaning": "从一开始"},
+    {"phrase": "in the beginning", "meaning": "起初，一开始"},
+    {"phrase": "just the beginning", "meaning": "仅仅是开始（还有更多）"},
+    {"phrase": "get in at the beginning", "meaning": "一开始就加入/参与"}
+  ],
+  "sample_note": "beginning及其词形（began/begin/beginning/beginnings/begins/begun）共命中22条，其中14条为动词begin的各种时态或分词用法（含进行时was beginning to question）已按要求排除，最终名词用法仅8条，且均为单数the beginning，未见beginnings复数实例，样本量中等偏少。"
+}

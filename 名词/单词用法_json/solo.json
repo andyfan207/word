@@ -1,0 +1,47 @@
+{
+  "word": "solo",
+  "grammar": {
+    "countability": "语料样本极小（仅3条），且均非独立名词用法",
+    "note": "语料中'solo'全部作形容词性定语（solo album、solo project，修饰名词表示'独自完成的/个人的'），或单独成句作副词性/感叹语用法（\"Solo.\"译为'私下'，相当于'privately/alone'的省略表达）。未见'a solo'/'solos'这类把solo当作真正独立可数名词使用（如英语中表示'独奏、单人表演'的名词义项）的例子。"
+  },
+  "core_meaning": "solo 本源含义是'单独的、不与他人协作的'。作定语修饰名词时表示该事物是某人独自完成、未经团队合作的；单独使用/成句时表示'独自地、私下地'。该词典型的名词义项（如'一段独奏、一次单人演出'）在本剧语料中未出现实际用例。",
+  "categories": [
+    {
+      "title": "作形容词性定语，修饰名词（非独立名词用法）",
+      "structure": "solo + album/project",
+      "note": "表示某作品/项目是个人独立完成、未与他人合作的，solo在此处功能上是形容词而非名词",
+      "examples": [
+        {
+          "en": "but, uh, the video-chat app, that's my solo album.",
+          "zh": "但视频通话软件是我的个人杰作"
+        },
+        {
+          "en": "I have been cooking up a solo project on the side",
+          "zh": "我这几年一直在自己独立做一个项目"
+        }
+      ]
+    },
+    {
+      "title": "单独成句，表示'私下/独自'（副词性/感叹语用法）",
+      "structure": "Solo.",
+      "note": "整句只有一个词，语境是打断谈话要求私下说，翻译为'私下'，功能接近副词，而非名词",
+      "examples": [
+        {
+          "en": "Solo.",
+          "zh": "私下"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "solo album",
+      "meaning": "个人（独立完成的）专辑/作品"
+    },
+    {
+      "phrase": "solo project",
+      "meaning": "独立/个人项目"
+    }
+  ],
+  "sample_note": "全部命中数仅3条（已用 --exact 思路核实无误收），且均不是词典意义上'solo作可数名词表示独奏/单人表演'的用法，而是形容词性定语或省略副词用法。语料证据不足以支撑'solo'作独立名词使用的分类总结，此处如实呈现语料原貌，未编造名词义项的例句。"
+}

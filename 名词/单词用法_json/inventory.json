@@ -1,0 +1,31 @@
+{
+  "word": "inventory",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"清单/存货清单\"具体所指时可数（可加不定冠词，an inventory）；在固定短语 take inventory（盘点、摸底）中作不可数处理，不加冠词、不用复数。"
+  },
+  "core_meaning": "inventory 本源指对物品/资产逐一清点后形成的\"清单、存货清单\"，由此引申出动词短语 take inventory（清点、盘点），在日常口语中进一步引申为\"摸底、大致了解情况\"。",
+  "categories": [
+    {
+      "title": "清单/存货清单（可数）",
+      "structure": "an inventory",
+      "examples": [
+        {"en": "Did you send him an inventory,", "zh": "你给他发了清单吗"}
+      ]
+    },
+    {
+      "title": "固定短语：take inventory（盘点/摸底，不可数）",
+      "structure": "take inventory (of ...)",
+      "note": "此处 take inventory 由\"清点库存\"引申为口语中的\"大致摸底、了解情况\"。",
+      "examples": [
+        {"en": "so let's do a lap, take inventory,", "zh": "所以我们转一圈 大概认识一下"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "an inventory", "meaning": "一份清单/存货清单"},
+    {"phrase": "take inventory", "meaning": "盘点；（引申）摸底、大致了解情况"},
+    {"phrase": "send an inventory", "meaning": "发送清单"}
+  ],
+  "sample_note": "仅2条命中，样本极小，\"清单\"本义与\"take inventory\"引申义各仅1例，未覆盖 inventory 在商业库存管理场景中的更多常见搭配（如 inventory management、in stock 等），仅供参考。"
+}

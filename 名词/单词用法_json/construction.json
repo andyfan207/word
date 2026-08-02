@@ -1,0 +1,44 @@
+{
+  "word": "construction",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料5条例句中，construction 多作不可数名词，指“建造/施工”这一过程或行为，前面不加冠词（proceed with construction，construction is complete，for hotel construction）；唯一例外是 \"new construction\" 这一房地产行业固定说法，指“新建的房产”这一类别，但仍不加不定冠词，不表现为可数用法（未见 a construction / constructions 复数）。"
+  },
+  "core_meaning": "construction 本源指“建造、施工”这一动作或过程（对应动词 construct），由具体的房屋/建筑工程逐渐抽象延伸到非实体事物的“构建、搭建”（如软件、系统的构建），并可转喻指代“建成的房产/建筑物”这一类别。",
+  "categories": [
+    {
+      "title": "建造/施工（过程，不可数）",
+      "structure": "construction of..., proceed with construction, ... construction is complete",
+      "note": "指房屋、道路等实体工程的建造过程，是该词最基本、最高频的用法。",
+      "examples": [
+        {"en": "to proceed with construction,", "zh": "可以继续进行建设"},
+        {"en": "I'll move you in as soon as construction is complete.", "zh": "等这里完工我就让你们搬进来"},
+        {"en": "She flooded an area being surveyed for hotel construction.", "zh": "她还放水淹了一片正在做宾馆用地勘测的地区"}
+      ]
+    },
+    {
+      "title": "抽象构建（非实体事物的搭建）",
+      "structure": "the construction of + 抽象/技术事物",
+      "note": "从盖房子的具体建造引申到软件、系统等非实体事物的“构建/开发”。",
+      "examples": [
+        {"en": "in the construction of this image recognition software,", "zh": "帮我开发这个图像识别软件"}
+      ]
+    },
+    {
+      "title": "新建房产（房地产行业用语）",
+      "structure": "new construction",
+      "note": "转喻用法，指“新建成的房子/物业”这一类别，是房地产领域的固定说法。",
+      "examples": [
+        {"en": "The house is new construction.", "zh": "这房子是新建的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "proceed with construction", "meaning": "继续施工/动工"},
+    {"phrase": "construction is complete", "meaning": "施工完成/完工"},
+    {"phrase": "hotel construction", "meaning": "酒店建设工程"},
+    {"phrase": "new construction", "meaning": "新建房产（房地产用语）"},
+    {"phrase": "the construction of + 事物", "meaning": "……的构建/建造"}
+  ],
+  "sample_note": "语料中仅命中5条例句，样本量较小，以上分类基于全部5条例句归纳，未额外编造用例；构建搭配表中的短语均直接来自语料原句。"
+}

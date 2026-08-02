@@ -1,0 +1,85 @@
+{
+  "word": "effort",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "兼有可数与不可数用法。指抽象的\"努力\"精神/尝试过程时不可数，常见于 in an effort to do sth 结构；指具体的一次努力/尝试或某种性质的努力时可数，可加冠词或用复数（a team effort, every effort, best efforts）。"
+  },
+  "core_meaning": "effort 本源指为达成某个目标而付出的体力或脑力上的\"努力\"，既可以指抽象的\"尽力\"这种状态/精神，也可以具体化为某一次、某种性质的努力或尝试（一件可数的\"事\"）。",
+  "categories": [
+    {
+      "title": "尽力做某事（动词短语 make + effort）",
+      "structure": "make every/a concerted/best effort(s)",
+      "note": "effort 作宾语与 make 搭配，强调主观上尽力去做，语料中出现 every effort、concerted effort、best efforts（法律文书用语）等修饰形式。",
+      "examples": [
+        {
+          "en": "No, he made every effort,",
+          "zh": "不是的 他已经尽力了"
+        },
+        {
+          "en": "If you really make a concerted effort",
+          "zh": "如果你真心在人际关系和"
+        },
+        {
+          "en": "promise to make best efforts to,\" blah, blah, blah.",
+          "zh": "保证做出最大的努力...\" 省略一万字"
+        },
+        {
+          "en": "Best efforts, Richard. It's totally toothless.",
+          "zh": "最大的努力 理查德 非常假大空"
+        }
+      ]
+    },
+    {
+      "title": "为达成某目的而做的尝试",
+      "structure": "in an effort to do sth",
+      "note": "以\"为了做某事\"为目的的一次具体尝试，effort 前常有 in an，不可数用法。",
+      "examples": [
+        {
+          "en": "In an effort to hardwire",
+          "zh": "为了体现出"
+        }
+      ]
+    },
+    {
+      "title": "集体协作 / 徒劳的努力（形容词+effort 的低频修饰用法）",
+      "structure": "a team effort / a futile effort",
+      "examples": [
+        {
+          "en": "we figured it should probably be a team effort.",
+          "zh": "我们觉得大家一起分担会好受一点"
+        },
+        {
+          "en": "I support you, Richard, no matter how futile the effort.",
+          "zh": "我支持你 理查德 不管这招有多没用"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "make every effort",
+      "meaning": "尽一切努力"
+    },
+    {
+      "phrase": "make a concerted effort",
+      "meaning": "齐心协力、共同努力"
+    },
+    {
+      "phrase": "best efforts",
+      "meaning": "（法律文书常用语）尽最大努力"
+    },
+    {
+      "phrase": "in an effort to do sth",
+      "meaning": "为了做某事而尝试"
+    },
+    {
+      "phrase": "a team effort",
+      "meaning": "团队协作、集体努力的成果"
+    },
+    {
+      "phrase": "a futile effort",
+      "meaning": "徒劳的努力"
+    }
+  ],
+  "sample_note": "命中样本量较小（共7条，均为名词用法），分类基于全部例句得出，未做筛除。"
+}

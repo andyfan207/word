@@ -1,0 +1,40 @@
+{
+  "word": "precision",
+  "grammar": {
+    "countability": "不可数",
+    "note": "不可数抽象名词，指\"精确度、准确性\"这一性质，不加冠词、不用复数。"
+  },
+  "core_meaning": "precision 指做事或数值达到的精确、准确的程度，强调不出差错、丝毫不差。",
+  "categories": [
+    {
+      "title": "精确度/准确性",
+      "structure": "be about precision / care about precision / prefer precision",
+      "examples": [
+        {
+          "en": "Look, Richard, we're about precision, about shaving yocto seconds off latency at every layer in the stack.",
+          "zh": "听着 理查德 我们的工作在于准确度 在于在堆栈空间中节省10 的24 次方分之一秒的速度"
+        },
+        {
+          "en": "precision.",
+          "zh": "准确",
+          "phrase": "I prefer... precision.（承接上句\"I prefer...\"）"
+        },
+        {
+          "en": "but if you really care about precision, wouldn't you use spaces?",
+          "zh": "如果你真在乎准确 难道不该用空格吗"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "care about precision",
+      "meaning": "在乎精确度"
+    },
+    {
+      "phrase": "with precision",
+      "meaning": "精确地（语料未直接出现，为常见搭配参考，未纳入例句）"
+    }
+  ],
+  "sample_note": "全部命中仅 3 条，均出自同一集（S03E06）关于代码风格（tabs vs. spaces）的讨论，样本量小且语境单一，未覆盖 precision 在其他语境（如工程测量、科学仪器）中的常见用法。"
+}

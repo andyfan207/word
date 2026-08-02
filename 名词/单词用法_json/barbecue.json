@@ -1,0 +1,22 @@
+{
+  "word": "barbecue",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一例句中 barbecue 作定语修饰 sauce，构成复合名词，未见其单独作可数/不可数名词使用的语料，无法判断其常见义项（如'烧烤聚会'常作可数名词、'烧烤/烤肉'作烹饪方式时不可数）的具体用法。"
+  },
+  "core_meaning": "本义指'烧烤'（一种户外烤肉的方式或聚会），引申可作定语修饰其他名词构成与烧烤相关的复合词。",
+  "categories": [
+    {
+      "title": "作定语修饰其他名词（复合名词）",
+      "structure": "barbecue + 名词",
+      "note": "唯一命中例句中 barbecue 修饰 sauce，构成'烧烤酱'。",
+      "examples": [
+        {"en": "Is there cumin in this barbecue sauce?", "zh": "这烤肉酱里放小茴香了吗", "phrase": "barbecue sauce"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "barbecue sauce", "meaning": "烧烤酱/烤肉酱"}
+  ],
+  "sample_note": "语料仅命中1条，且仅覆盖'barbecue sauce'这一复合名词用法，无法覆盖该词更常见的'烧烤聚会/活动'义项，分类结论基于单一样本，仅供参考。"
+}

@@ -1,0 +1,11 @@
+{
+  "word": "expenditure",
+  "grammar": {
+    "countability": "样本不足未判定（语料中无命中）",
+    "note": "语料中未找到任何包含 expenditure 及其词形变化（expenditure/expenditures）的例句（词形展开匹配、--exact 精确匹配、以及对原始文件 grep 子串搜索三种方式均为0命中），因此可数性无法通过语料证据判定。以下为通用词典参考：expenditure 表示'总体支出/花费行为'时通常不可数，表示某一笔具体支出（尤用复数 expenditures）时可数。"
+  },
+  "core_meaning": "（此条为通用词典释义，非语料实证）expenditure 本源指'花费、支出'的行为或金额，与动词 expend 同源，多用于财务、预算等正式语境，指资金、时间、精力等资源的支出。",
+  "categories": [],
+  "collocations": [],
+  "sample_note": "《硅谷》全季中英对照字幕语料中该词零命中（已用词形展开匹配、--exact 精确匹配、及原始文件 grep 子串搜索三重确认，均为0），因此本文件不包含任何分类和例句，以避免编造凑数。以上语法特性和核心含义仅为通用词典参考，非语料证据支撑。"
+}

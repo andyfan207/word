@@ -1,0 +1,52 @@
+{
+  "word": "language",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体某种语言时可数（a language、every language、the English language）；指合同文本中的\"措辞/条款文字\"或习语中的抽象用法（strong language, body language, language barrier/gap）时不可数，不加不定冠词、不用复数，可用 this/that 限定。"
+  },
+  "core_meaning": "language 本源指人类用于交流的\"语言\"本身（一种具体语言，可数），由此抽象延伸出\"言辞、措辞、表述方式\"这一不可数用法，尤其在合同/法律文本语境中，language 常特指文本中具体的条款/表述文字。",
+  "categories": [
+    {
+      "title": "合同/协议文本中的措辞、条款文字（不可数）",
+      "structure": "the language in/of a contract",
+      "note": "语料中出现频率最高的义项，均来自剧中谈判/法务相关情节，指合同或投资意向书里具体的措辞、条款文字，可修改（change the language）、可评价宽泛与否（far broader），但不加冠词、不用复数。",
+      "examples": [
+        {"en": "Mr. Belson, there is language in this contract", "zh": "贝尔森先生 合同中有一条款"},
+        {"en": "Right, but this language is far broader.", "zh": "但这里的措辞要宽泛得多"},
+        {"en": "and just change the language here.", "zh": "修改一下措辞"},
+        {"en": "Because that was the specific language which Maleant requested", "zh": "因为那是'蚁穴'明确要求的"},
+        {"en": "However, that language is not part of their term sheet.", "zh": "然而这些话并没写到投资意向书里"}
+      ]
+    },
+    {
+      "title": "其他固定搭配（低频习语）",
+      "structure": "strong/body language, language barrier/gap",
+      "note": "各1例，均为独立固定搭配，不可数。",
+      "examples": [
+        {"phrase": "strong language", "en": "by such strong language. Lawsuits happen.", "zh": "较激烈的言辞有笑点 这就会引发纠纷"},
+        {"phrase": "Language barrier", "en": "- No. - Sorry. Language barrier.", "zh": "-不是 -不好意思 语言障碍"},
+        {"phrase": "language gap", "en": "and bridge the language gap,", "zh": "并且连接起语言的鸿沟"},
+        {"phrase": "body language", "en": "by mimicking their body language", "zh": "并重复他们说的话"}
+      ]
+    },
+    {
+      "title": "具体某种语言（可数）",
+      "structure": "a language / every language / the English language",
+      "examples": [
+        {"en": "That's not the language I speak.", "zh": "我的母语不是波斯语"},
+        {"en": "'Cause every language to me has its own...", "zh": "因为每种语言对我来说都有自己独特的"},
+        {"en": "his work on the English language is comprehensive,", "zh": "他在英语这门语言上的影响是广泛的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "language in a contract", "meaning": "合同/文本中的措辞条款"},
+    {"phrase": "strong language", "meaning": "措辞强烈（含粗话）"},
+    {"phrase": "body language", "meaning": "肢体语言"},
+    {"phrase": "language barrier", "meaning": "语言障碍"},
+    {"phrase": "language gap", "meaning": "语言鸿沟/差距"},
+    {"phrase": "speak a language", "meaning": "说某种语言"},
+    {"phrase": "change the language", "meaning": "修改措辞/条款文字"}
+  ],
+  "sample_note": "语料共12条，其中5条集中在合同/协议措辞语境（剧中谈判/法务情节），可数的\"具体语言\"义项相对较少；虽然《硅谷》是科技题材剧，但本批语料未直接命中 language 表示\"编程语言\"的用法。"
+}

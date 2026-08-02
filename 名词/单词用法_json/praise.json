@@ -1,0 +1,35 @@
+{
+  "word": "praise",
+  "grammar": {
+    "countability": "不可数",
+    "note": "作名词时为不可数抽象名词，指\"赞誉、称赞\"这一整体概念，不加冠词、不用复数（deserve no praise, heap praise on sb）。语料中另有 1 条祈使句 \"Praise the Dark Lord\" 为动词用法（赞美），已排除。"
+  },
+  "core_meaning": "praise 作名词，指对某人某事表示肯定、赞许的言语或态度，即\"赞誉、称赞\"。",
+  "categories": [
+    {
+      "title": "赞誉/称赞",
+      "structure": "heap praise on sb / deserve (no) praise",
+      "examples": [
+        {
+          "en": "the more praise and promotion we heap on this person,",
+          "zh": "我们给这人越多的赞誉和升职机会"
+        },
+        {
+          "en": "\"In doing what we ought, we deserve no praise because it is our duty.\"",
+          "zh": "\"做我们该做的事时 我们不需要赞誉 因为这是我们的责任所在\""
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "heap praise on sb",
+      "meaning": "给予某人大量赞誉"
+    },
+    {
+      "phrase": "deserve (no) praise",
+      "meaning": "应得（不应得）赞誉"
+    }
+  ],
+  "sample_note": "全部命中仅 3 条，其中 1 条 \"Praise the Dark Lord\" 为动词祈使句用法已排除，名词用法样本仅剩 2 条，样本量很小，未见更多搭配变体，不排除语料外有其他常见用法（如 in praise of）未被收录。"
+}

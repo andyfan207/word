@@ -1,0 +1,32 @@
+{
+  "word": "fence",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中2条命中均出自同一固定短语 on the fence（表'犹豫不决/持中立态度'），未见表示实体'栅栏、围栏'义的可数用法（如 a fence、build a fence）。仅凭习语用法无法判断该词在本剧字幕中完整的可数性分布（通用英语中 fence 作实体义时为可数名词）。"
+  },
+  "core_meaning": "fence 本源指分隔两块地或两个区域的'栅栏、围栏'，由此引申出习语 on the fence，字面'骑在栅栏上、两边都不属于'，比喻对某事犹豫不决、态度中立、尚未做出选择。",
+  "categories": [
+    {
+      "title": "固定短语：on the fence（犹豫不决/持中立）",
+      "structure": "be on the fence",
+      "note": "语料中fence唯一出现的用法，均为该习语，表示对某事拿不准主意或持观望态度。",
+      "examples": [
+        {
+          "en": "Which do you think it is? I'm on the fence.",
+          "zh": "你觉得是哪一个 我还真拿不准"
+        },
+        {
+          "en": "Richard,I expect a lot of us are on the fence here.",
+          "zh": "理查德 我们很多人都进退两难"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on the fence",
+      "meaning": "犹豫不决、拿不准主意、持中立态度"
+    }
+  ],
+  "sample_note": "仅命中2条例句，且均为同一固定短语 on the fence 的不同场景，语料未见fence表示实体'栅栏'义的用法，也未见与动词fence（如fence someone in）相关的例句，样本量极低，仅供参考。"
+}

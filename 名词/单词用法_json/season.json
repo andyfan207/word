@@ -1,0 +1,39 @@
+{
+  "word": "season",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 season 均作可数名词使用：既可指气候意义上的具体季节（monsoon season），也可指某类活动集中发生的时段（the social event of the season），还可作专有名词的一部分（Four Seasons）；未见不可数用法迹象。"
+  },
+  "core_meaning": "season 本义指一年中因气候/天文规律划分出的一个时段（如春夏秋冬之一），由此引申指某类活动集中发生、达到高潮的时期（如社交季），也常出现在专有名词中。",
+  "categories": [
+    {
+      "title": "气候/天文意义上的季节",
+      "structure": "monsoon season",
+      "note": "指由气候规律决定的具体时段，语料中与复合词 monsoon 连用。",
+      "examples": [
+        {"en": "We'd have to break ground before monsoon season", "zh": "我们得赶在季风季到来之前破土动工"}
+      ]
+    },
+    {
+      "title": "引申：某类活动集中/达到高潮的时段",
+      "structure": "the season / the social event of the season",
+      "note": "指某类社交、社会活动最活跃、最受关注的一段时期，非气候意义。",
+      "examples": [
+        {"en": "the social event of the season.", "zh": "本季度最佳社交活动"}
+      ]
+    },
+    {
+      "title": "专有名词中的用法（低频catch-all）",
+      "note": "season 作为专有名词一部分出现，非独立普通名词用法，仅1条例句，用 phrase 标注。",
+      "examples": [
+        {"phrase": "Four Seasons（酒店品牌专名）", "en": "and geotagging the Four Seasons.", "zh": "并地理标注了四季酒店"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "monsoon season", "meaning": "季风季"},
+    {"phrase": "the season", "meaning": "（某活动的）当季/旺季"},
+    {"phrase": "Four Seasons", "meaning": "四季酒店（专名）"}
+  ],
+  "sample_note": "season 在语料中共命中3条，均已核实为名词用法（未见'season the food'一类调味动词用法），但三条分属三个不同义项、各仅1条，样本非常薄，相关分类判断基于有限证据。"
+}

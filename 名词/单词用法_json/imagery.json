@@ -1,0 +1,28 @@
+{
+  "word": "imagery",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中 imagery 均以不可数形式出现（medical imagery, penile imagery, sexual imagery），前面不加不定冠词、不用复数；需要表达单个/多个具体图片时用 image(s)，imagery 表示图像内容作为整体的统称。"
+  },
+  "core_meaning": "imagery 本源指\"（成组、整体意义上的）图像/影像内容\"，强调图像作为一个不可分割集合的属性，而非单张具体图片（image）；因此常直接搭配领域限定词（medical/penile/sexual imagery）表示某一类图像内容的整体。",
+  "categories": [
+    {
+      "title": "图像/影像内容（不可数，统称图片、影像素材）",
+      "structure": "medical/penile/sexual imagery",
+      "note": "语料集中在两类场景：一次\"医学影像\"提及，三次围绕剧中\"检测/过滤色情图片\"App情节展开，均把 imagery 当作图像内容的整体统称，前不加冠词。",
+      "examples": [
+        {"en": "mobile medical imagery,", "zh": "在移动设备上传输医学影像"},
+        {"en": "and filtering of penile imagery.", "zh": "过滤老二图片的绝佳工具"},
+        {"en": "for the real-time detection of penile imagery.", "zh": "能实时探测老二图片的绝佳工具"},
+        {"en": "of keeping the Internet free of graphic sexual imagery.", "zh": "色情图片而做着自己的贡献"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "medical imagery", "meaning": "医学影像"},
+    {"phrase": "sexual imagery", "meaning": "色情图像"},
+    {"phrase": "penile imagery", "meaning": "（剧中特指）阴茎图片"},
+    {"phrase": "filtering/detection of imagery", "meaning": "图像过滤/检测"}
+  ],
+  "sample_note": "语料仅4条命中，且集中在剧中\"Hot Dog\"App相关情节（检测/过滤色情图片）与一次\"医学影像\"提及，未覆盖 imagery 在文学修辞（意象）等其他常见义项，仅供剧集语境参考。"
+}

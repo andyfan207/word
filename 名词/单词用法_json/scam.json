@@ -1,0 +1,25 @@
+{
+  "word": "scam",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以 a scam / the scam 单数可数形式出现，指一次具体的骗局/诈骗行为；未出现复数 scams。"
+  },
+  "core_meaning": "scam 作名词指为骗取钱财而设计的骗局、诈骗手段，强调该行为本身带有欺骗性和非法/不道德性质。",
+  "categories": [
+    {
+      "title": "骗局/诈骗行为",
+      "structure": "a scam / sounds like a scam / the scam",
+      "note": "语料中3条名词用法均属此类，指某件事本质上是骗局。",
+      "examples": [
+        {"en": "Whole thing's a scam, little scumbags.", "zh": "就是骗人的 小人渣"},
+        {"en": "That sounds like a scam.", "zh": "听着像诓钱的啊"},
+        {"en": "It's how I bought my condo. The scam came after", "zh": "我买房时就这样 诓钱是后来的事儿"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a scam", "meaning": "一个骗局"},
+    {"phrase": "sound like a scam", "meaning": "听起来像是骗局"}
+  ],
+  "sample_note": "共命中4条例句（scam/scammed/scamming/scams），其中1条'we got scammed'是动词被动用法（被骗），已按要求甄别排除，仅保留3条真正的名词用法。样本量偏少。"
+}

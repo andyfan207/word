@@ -1,0 +1,44 @@
+{
+  "word": "disaster",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中全部为可数单数用法（a (total) disaster / the disaster），常作表语，泛指\"一场灾难/彻底的失败\"；未见复数 disasters 或不可数泛指用法。"
+  },
+  "core_meaning": "disaster 本源指突发的重大灾难性事件，口语中高频引申为夸张修辞，泛指任何彻底失败、一团糟的事情或结果。",
+  "categories": [
+    {
+      "title": "口语引申：彻底的失败/一团糟（表语）",
+      "structure": "be a (total/fucking) disaster",
+      "note": "语料中4条命中全部属于此类夸张口语用法，用来评价讲话、作品等表现极差，而非真实的灾难事件。",
+      "examples": [
+        {
+          "en": "This is a total fucking disaster.",
+          "zh": "这真是场灾难"
+        },
+        {
+          "en": "Your speech was a disaster.",
+          "zh": "你的讲话简直是灾难"
+        },
+        {
+          "en": "My book is a fucking disaster.",
+          "zh": "我这书出得也太糟糕了"
+        },
+        {
+          "en": "in exchange for a front-row seat to the disaster seems fair.",
+          "zh": "换来在你大祸临头时能看个痛快 挺值的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a total disaster",
+      "meaning": "彻头彻尾的灾难/失败"
+    },
+    {
+      "phrase": "a front-row seat to the disaster",
+      "meaning": "近距离围观某人的惨败/出丑"
+    }
+  ],
+  "sample_note": "已用grep核实，disaster及其词形共命中4条，均为口语化的\"彻底失败/一团糟\"引申义，未出现自然灾害等本义用法（如earthquake disaster、disaster relief）及复数形式，如实标注，未编造额外例句。"
+}

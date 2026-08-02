@@ -1,0 +1,40 @@
+{
+  "word": "copyright",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指某一具体作品所享有的版权项时可数，可用复数（existing copyrights, music copyrights）；指某作品所拥有的版权这一法律权利整体概念时接近不可数，单数不加不定冠词（used the copyright on this song）。"
+  },
+  "core_meaning": "copyright 本义指对作品（音乐、文字等创作）享有的法律意义上的\"版权/著作权\"，既可具体化为可数的\"某一项版权\"（可以被侵犯、被拍卖、失效），也可抽象指代\"版权\"这一法律权利本身。",
+  "categories": [
+    {
+      "title": "具体版权项（可数，常复数）",
+      "structure": "existing/music copyrights",
+      "examples": [
+        {"en": "if your music is infringing on any existing copyrights.", "zh": "你的音乐是否侵犯他人版权的版权网站"},
+        {"en": "But sadly, all the good music copyrights are gone.", "zh": "但遗憾的是 所有好音乐的版权都失效了"},
+        {"en": "back when it was just some stupid search app for music copyright...s.", "zh": "那时的魔笛手还是个搜索音乐版权的破软件"}
+      ]
+    },
+    {
+      "title": "版权作前置定语",
+      "structure": "copyright + 名词",
+      "examples": [
+        {"en": "This is a song I bought at a copyright auction.", "zh": "这是我在一次版权拍卖会买的歌"}
+      ]
+    },
+    {
+      "title": "抽象版权权利（单数，定冠词）",
+      "structure": "use the copyright on sth",
+      "examples": [
+        {"en": "No. I used the copyright on this song", "zh": "不 我用这首歌的版权"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "infringe on a copyright", "meaning": "侵犯版权"},
+    {"phrase": "copyright auction", "meaning": "版权拍卖（会）"},
+    {"phrase": "use the copyright on sth", "meaning": "使用某作品的版权"},
+    {"phrase": "music copyrights", "meaning": "音乐版权"}
+  ],
+  "sample_note": "共6条命中，其中1条\"copyrighted material\"是动词 copyright 的过去分词作形容词修饰语（已获版权保护的资料），非名词 copyright 本身用法，已剔除；名词用法实际样本共5条，量偏少。"
+}

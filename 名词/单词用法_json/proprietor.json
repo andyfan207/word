@@ -1,0 +1,36 @@
+{
+  "word": "proprietor",
+  "grammar": {
+    "countability": "可数（多用单数，指人）",
+    "note": "语料中两例均为单数形式，与 owner 并列使用（owner and proprietor / owner and sole proprietor），指代具体的某一个人，属可数名词；语料中未见复数 proprietors 用法。"
+  },
+  "core_meaning": "proprietor 本源指对某项产业/场所拥有所有权并亲自经营的人，强调“业主兼经营者”的双重身份，区别于单纯的投资人或不参与经营的普通所有者（owner）。",
+  "categories": [
+    {
+      "title": "业主兼经营者",
+      "structure": "owner and (sole) proprietor of sth",
+      "note": "语料中两例都强调“既拥有又经营”这一身份，常与 owner 连用形成同义强调，第二例中的 sole proprietor 还带有法律/商业术语色彩（对应 sole proprietorship 独资经营）。",
+      "examples": [
+        {
+          "en": "I am the owner and proprietor of this house.",
+          "zh": "我是这里的房主兼经营者"
+        },
+        {
+          "en": "You are the owner and sole proprietor",
+          "zh": "你是亨德里克斯和达头蒂先生"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "owner and proprietor",
+      "meaning": "业主兼经营者（强调所有权与经营权集于一身）"
+    },
+    {
+      "phrase": "sole proprietor",
+      "meaning": "独资经营者/个体业主（法律、商业术语，对应 sole proprietorship）"
+    }
+  ],
+  "sample_note": "语料中仅命中2条例句，样本量极低，仅能体现“owner and (sole) proprietor”这一种固定搭配用法，其他常见义项（如泛指旅馆/商店的老板但不与owner连用的独立用法）语料未覆盖。"
+}

@@ -1,0 +1,34 @@
+{
+  "word": "advantage",
+  "grammar": {
+    "countability": "可数",
+    "note": "advantage作\"优势\"解时为可数名词，常见an advantage/the advantage的用法；但在固定短语take advantage of中不加冠词，是习语搭配，不单独构成不可数用法。"
+  },
+  "core_meaning": "advantage本义指相对他人或既有状态而言更有利的\"优势/有利条件\"，既可作可数名词直接指某项具体优势，也常出现在固定动词短语take advantage of中，表示中性的\"利用\"或引申出贬义的\"占……的便宜\"。",
+  "categories": [
+    {
+      "title": "利用/占便宜",
+      "structure": "take advantage of sb/sth",
+      "note": "该短语中advantage不加冠词，是固定习语，视语境可表中性的\"利用\"或贬义的\"占便宜\"。",
+      "examples": [
+        {"en": "I was drunk! You took advantage of me!", "zh": "我当时喝醉了 你借机利用我"},
+        {"en": "And three, I sense that people are taking advantage of you.", "zh": "三 我能感觉到大家在占你便宜"},
+        {"en": "We should take advantage of it.", "zh": "我们应该利用这点优势"}
+      ]
+    },
+    {
+      "title": "优势/有利条件",
+      "structure": "an/the advantage",
+      "examples": [
+        {"en": "top litigators, we feel this gives us the advantage", "zh": "顶尖的律师 这让我们在对抗\"魔笛手\"时"},
+        {"en": "But it provides an advantage.", "zh": "但这也有好处"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "take advantage of", "meaning": "利用；占……的便宜"},
+    {"phrase": "give sb the advantage", "meaning": "给予某人优势"},
+    {"phrase": "provide an advantage", "meaning": "带来优势"}
+  ],
+  "sample_note": "语料中仅命中5条例句，其中3条为take advantage of固定短语，2条为an/the advantage具体优势用法，样本量较小但两类用法边界清晰。"
+}

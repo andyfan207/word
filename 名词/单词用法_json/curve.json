@@ -1,0 +1,28 @@
+{
+  "word": "curve",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中两条例句均为可数名词单数用法（the curve / Curve 25519），未出现复数或不可数用法，样本太少不足以覆盖全部语法特征。"
+  },
+  "core_meaning": "弯曲的线条或形状；引申指数学/工程领域中具有特定曲率的曲线。",
+  "categories": [
+    {
+      "title": "具体的弯曲形状",
+      "structure": "the curve in/of sth",
+      "note": "指实物（如坡道、路面）上的弧形部分。",
+      "examples": [
+        {"en": "He doesn't account for the curve in the ramp.", "zh": "没考虑匝道的弧度"}
+      ]
+    },
+    {
+      "title": "数学/密码学术语中的曲线",
+      "structure": "Curve + 数字/名称",
+      "note": "作为专有名词的一部分，指代特定的数学曲线（此处为椭圆曲线密码学中的 Curve25519）。",
+      "examples": [
+        {"en": "Curve 25519,", "zh": "25519 曲线"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中仅命中2条例句，样本量极小，未能覆盖 curve 的其他常见义项（如“学习曲线”“体形曲线”等），分类仅基于现有例句，不做延伸编造。"
+}

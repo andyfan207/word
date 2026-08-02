@@ -1,0 +1,100 @@
+{
+  "word": "goal",
+  "grammar": {
+    "countability": "可数",
+    "note": "goal 在语料中始终作可数名词使用，单数常与物主代词/定冠词连用（his goal, our goal, one's goals），复数形式 goals 表示多个目标；未见不可数用法。"
+  },
+  "core_meaning": "goal 本源指体育比赛中的\"球门/球门线\"，引申为射入球门得分的动作即\"进球\"；由此进一步抽象为一般意义上想要达成的\"目标/目的\"，即人生、事业或某项行动希望到达的终点。",
+  "categories": [
+    {
+      "title": "目标/目标数额（尤指筹款、指标等具体量化目标）",
+      "structure": "shy of/under/away from one's goal",
+      "note": "常见于谈论筹款进度或业绩指标，强调与目标数值的差距",
+      "examples": [
+        {
+          "en": "Well, he's still shy of his goal.",
+          "zh": "他还没完成筹款目标"
+        },
+        {
+          "en": "because we're way, way under our goal.",
+          "zh": "因为我们离目标实在太远"
+        },
+        {
+          "en": "As you can see, we're just $5,000 away from our goal.",
+          "zh": "如你们所见 我们离目标只差5000 元了"
+        }
+      ]
+    },
+    {
+      "title": "抽象目标/目的（个人或组织的追求方向）",
+      "structure": "the goal of sth is to do sth / one's goals",
+      "note": "泛指人或组织想要达成的宗旨、抱负，不限于量化指标",
+      "examples": [
+        {
+          "en": "the goal of companies is to make money.",
+          "zh": "最主要的目标是赚钱"
+        },
+        {
+          "en": "Gavin Belson started out with lofty goals too,",
+          "zh": "盖文·贝尔森一开始也是向着崇高目标努力的",
+          "phrase": "lofty goals"
+        },
+        {
+          "en": "a willingness to hurt others to achieve one's goals.",
+          "zh": "为达个人目的不择手段",
+          "phrase": "achieve one's goals"
+        }
+      ]
+    },
+    {
+      "title": "体育比赛中的\"进球/得分\"",
+      "structure": "next goal wins",
+      "note": "回归 goal 的本源体育义项，指比赛中射入的一球",
+      "examples": [
+        {
+          "en": "Yeah, next goal wins.",
+          "zh": "马上决胜球了"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：goal line（引申为\"最后关头/终点\"）",
+      "structure": "push sth over the goal line",
+      "note": "字面指球门线，比喻推动某事最终达成",
+      "examples": [
+        {
+          "en": "who really pushed it over the goal line.",
+          "zh": "促使这件事达成的",
+          "phrase": "push it over the goal line"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "shy of one's goal",
+      "meaning": "尚未达到目标"
+    },
+    {
+      "phrase": "under/away from one's goal",
+      "meaning": "离目标还差（多少）"
+    },
+    {
+      "phrase": "lofty goals",
+      "meaning": "崇高的目标"
+    },
+    {
+      "phrase": "achieve one's goals",
+      "meaning": "达成目标/目的"
+    },
+    {
+      "phrase": "next goal wins",
+      "meaning": "（比赛中）下一球定胜负"
+    },
+    {
+      "phrase": "push sth over the goal line",
+      "meaning": "推动某事最终达成"
+    }
+  ],
+  "sample_note": "全语料共命中8条，样本不大但已通读，涵盖\"量化目标\"\"抽象目的\"\"体育进球\"\"goal line 引申义\"四类，均为名词用法，未见误判。"
+}

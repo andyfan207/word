@@ -1,0 +1,34 @@
+{
+  "word": "maintenance",
+  "grammar": {
+    "countability": "不可数名词",
+    "note": "语料4条例句中有3条为不可数名词的直接使用（on-site maintenance / no maintenance / routine maintenance，均无冠词、无复数），符合不可数名词的一般规律；另1条（“high-maintenance”）是由该词派生的复合形容词，修饰人，不属于纯名词用法。"
+  },
+  "core_meaning": "maintenance 指为使设备、系统或某种状态持续正常运转而进行的维护、保养工作，核心是“维持、保持”所需的持续投入与照料。",
+  "categories": [
+    {
+      "title": "指对设备/系统的维护保养工作",
+      "structure": "(on-site/routine) maintenance",
+      "note": "语料中的典型用法，均指技术/设备层面的维护保养，不可数。",
+      "examples": [
+        {"en": "promised 24-hour-a-day, on-site maintenance...", "zh": "保证会有全天24 小时 现场维护"},
+        {"en": "no new versions, no maintenance, nothing.", "zh": "不出新版 不保修 什么也不提供"},
+        {"en": "just for a little bit for some routine maintenance,", "zh": "我们会断网一小段时间"}
+      ]
+    },
+    {
+      "title": "派生复合形容词 high-maintenance：形容人/事物“难伺候、需要大量精力维护”",
+      "structure": "high-maintenance + (人/事物)",
+      "note": "严格来说是形容词化用法而非纯名词，因直接由 maintenance 派生且在口语中很常见，一并收录供参考。",
+      "examples": [
+        {"en": "Why are you so high-maintenance?", "zh": "你怎么什么都说"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "routine maintenance", "meaning": "日常维护，例行保养"},
+    {"phrase": "on-site maintenance", "meaning": "现场维护"},
+    {"phrase": "high-maintenance", "meaning": "（形容词，由该名词派生）难伺候的，需要大量精力维护的"}
+  ],
+  "sample_note": "语料中仅命中4条例句，样本量偏低；其中1条为形容词化用法（high-maintenance），非典型名词用例，该词“不可数”的判断主要基于剩余3条。"
+}

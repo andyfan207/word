@@ -1,0 +1,32 @@
+{
+  "word": "channel",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中的名词用法均为可数（channels复数、weather channel单数、multi-channel作定语修饰），未见不可数用法。"
+  },
+  "core_meaning": "本源指水流通过的河道/沟渠，引申为信息、资源或广播信号传递的specific路径或媒介，如电视频道、数据传输通道。",
+  "categories": [
+    {
+      "title": "电视/广播频道",
+      "structure": "the weather channel",
+      "note": "指具体的电视广播频道。",
+      "examples": [
+        {"en": "Well, aren't you-- aren't you watching the weather channel?", "zh": "难道你没看气象频道吗"}
+      ]
+    },
+    {
+      "title": "信息/数据传输渠道",
+      "structure": "multi-channel + N; a ton of channels",
+      "note": "指数据、信号传输的多条路径或通道，常见于技术语境。",
+      "examples": [
+        {"en": "We're playing the multi-channel router team in five minutes.", "zh": "我们五分钟后就要跟多频路由器队开战了"},
+        {"en": "that doesn't strip away a ton of channels and metadata.", "zh": "那为什么要重写我们的旧代码呢"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "weather channel", "meaning": "气象频道"},
+    {"phrase": "multi-channel", "meaning": "多频道的（复合修饰词）"}
+  ],
+  "sample_note": "共命中5条例句，其中2条'back channel'/'back-channel'（'I'm gonna back channel'、'if I back-channel some of the information'）为动词用法（意为私下/非正式沟通传递信息），按要求已排除；仅剩3条名词用法，样本量很低，分类结论有限，未覆盖channel在传播学/生物学（如离子通道）等其他常见义项。"
+}

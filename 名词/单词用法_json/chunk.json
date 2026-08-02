@@ -1,0 +1,36 @@
+{
+  "word": "chunk",
+  "grammar": {
+    "countability": "可数",
+    "note": "chunk是可数名词，语料中全部以单数a/your chunk形式出现，常作为分隔词(partitive)与of短语连用，指某个不可数整体（钱、股份、资产等）中的一大部分。"
+  },
+  "core_meaning": "chunk本义指从整体上切割/分离出的一大块、一大部分，字面可指实物的块状物，引申后常用于金钱、股份、资产等抽象整体中\"一大部分\"的含义。",
+  "categories": [
+    {
+      "title": "抽象：金钱/股份/资产等的一大部分",
+      "structure": "a (big/huge) chunk of + 不可数名词",
+      "note": "全部6例中的5例都是这一用法，of后接钱、股票、资产、版权收益等。",
+      "examples": [
+        {"en": "If you succeed, he gets a huge chunk of Pied Piper", "zh": "如果你成功了 他会分得很大一部分"},
+        {"en": "Yep. If I stay a year, I vest a big chunk of Twitter stock.", "zh": "一年就可以行权不少推特的股票"},
+        {"en": "or give me a chunk of their song.", "zh": "或者给我他们歌曲的一部分权益"},
+        {"en": "Amazon can take a chunk of our assets,", "zh": "亚马逊可以夺走我们大部分资产"},
+        {"en": "Well, in order to get the cash, we have to sell a chunk", "zh": "要想拿到现金 我们得把自己的股份"}
+      ]
+    },
+    {
+      "title": "其他低频用法",
+      "structure": "—",
+      "note": "字面的物理块状物，以及口语中指分派给自己的一份工作/任务量，各仅1例，需结合语境理解。",
+      "examples": [
+        {"en": "and your shitty jeans with fucking metal chunks on them,", "zh": "以及挂满金属扣叮当作响的破牛仔裤", "phrase": "metal chunks（字面：金属块状物）"},
+        {"en": "Are you done with... your chunk yet?", "zh": "你做完你那坨了吗", "phrase": "your chunk（口语：分派给自己的一份工作/任务）"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a (big/huge) chunk of money/stock/assets", "meaning": "一大部分的钱/股份/资产"},
+    {"phrase": "sell/vest a chunk", "meaning": "出售/行权一部分（股份）"}
+  ],
+  "sample_note": "共7条例句，样本量偏小；\"其他低频用法\"分类下2例各只有1条实证，含义依赖具体语境推断，未做过度引申。"
+}

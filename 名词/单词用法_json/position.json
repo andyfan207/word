@@ -1,0 +1,68 @@
+{
+  "word": "position",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中position作名词均为可数用法，常与不定冠词连用（a position）或复数（positions），无不可数用例；\"in a/that position (to do sth)\"是固定的可数单数结构。"
+  },
+  "core_meaning": "position本义指物体所处的\"位置\"，引申为人在组织/社会中所处的\"职位\"，再进一步抽象为对某事所持的\"立场/观点\"，以及所处的\"境地/状况\"。",
+  "categories": [
+    {
+      "title": "职位/岗位",
+      "structure": "a position (as/of/with...)",
+      "note": "指具体的工作职位或岗位。",
+      "examples": [
+        {"en": "You offering me a position", "zh": "可恶 去你妈的 你说过让我进董事会"},
+        {"en": "I thought they offered you another position.", "zh": "他们不是给了你另一个职位吗"},
+        {"en": "Richard, the position of CEO is...", "zh": "理查德 CEO 这个位置"},
+        {"en": "Your position's been filled.", "zh": "你的职位已经给了别人了"}
+      ]
+    },
+    {
+      "title": "处境/状况（尤指有无资格/能力做某事）",
+      "structure": "in a/that position (to do sth) / put sb in a position",
+      "note": "\"in a position to do sth\"表示\"有能力/有资格做某事\"，\"put sb in a position\"表示\"使某人陷入某种境地\"。",
+      "examples": [
+        {"en": "Don't ask me. I'm hardly in a position to judge.", "zh": "别问我 我无权评判"},
+        {"en": "you're not really in a position to talk, all due respect.", "zh": "恕我直言 其实你没资格说这些"},
+        {"en": "How dare he put me in this position?", "zh": "他怎么能让我陷入如此境地"},
+        {"en": "I know we're not in the strongest position right now,", "zh": "我知道 我们现在状况不是很好"}
+      ]
+    },
+    {
+      "title": "立场/观点",
+      "structure": "sb's position (on sth)",
+      "note": "指某人在某个议题上持有的态度或看法。",
+      "examples": [
+        {"en": "and I appreciate your position.", "zh": "而且我也尊重你的立场"},
+        {"en": "You know that my default position", "zh": "你知道我的默认立场"},
+        {"en": "Yes. I understand that is their current position.", "zh": "是 我明白他们现状如此"}
+      ]
+    },
+    {
+      "title": "权威/地位（职权层级）",
+      "structure": "position of authority / high-level position",
+      "note": "指所处的权力或地位层级。",
+      "examples": [
+        {"en": "would never accept a position of authority", "zh": "他绝不会接受任何官方机构的"},
+        {"en": "Someone who has held high-level positions", "zh": "而且曾经在全硅谷顶尖的"}
+      ]
+    },
+    {
+      "title": "（低频）投资/项目仓位",
+      "structure": "pursue a position",
+      "note": "商业/金融语境下引申指所投入或持有的项目、交易。语料中仅1例，样本极低，仅供参考。",
+      "examples": [
+        {"phrase": "pursuing dubious positions", "en": "He was pursuing a number of extremely dubious positions.", "zh": "他投的好几个项目也太不靠谱了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in a position to do sth", "meaning": "有能力/有资格做某事"},
+    {"phrase": "put sb in a position", "meaning": "使某人陷入某种境地"},
+    {"phrase": "position of authority", "meaning": "权威/职权地位"},
+    {"phrase": "the position of + 职位名", "meaning": "……这个职位"},
+    {"phrase": "sb's default/current position", "meaning": "某人一贯/目前的立场"},
+    {"phrase": "high-level position", "meaning": "高层职位"}
+  ],
+  "sample_note": "position共命中23条，其中\"We position ourselves\"（第4集S04E09）为动词\"部署/安插\"用法，已按任务要求排除，最终名词用法22条。"
+}

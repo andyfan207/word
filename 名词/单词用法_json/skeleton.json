@@ -1,0 +1,20 @@
+{
+  "word": "skeleton",
+  "grammar": {
+    "countability": "样本不足未判定（唯一例句中作可数名词单数使用）",
+    "note": "语料中仅1条例句，用法是 my skeleton（物主代词+单数名词），符合可数名词的常规形式，但样本过少，无法据此判断该词完整的单复数分布规律。"
+  },
+  "core_meaning": "skeleton 本义指人或动物体内的骨骼架构，即支撑身体的整体骨架。语料中唯一的例句正是取其字面解剖学含义。",
+  "categories": [
+    {
+      "title": "字面本义（人体骨骼架构）",
+      "structure": "one's skeleton",
+      "note": "语料中仅此1条命中，属于字面解剖学意义上的“骨架”，未见其他引申用法（如 skeleton crew 精简人手团队、skeleton key 万能钥匙、skeletons in the closet 不可告人的秘密等）在本语料中出现。",
+      "examples": [
+        {"en": "I simply imagine that my skeleton is me,", "zh": "我就把我的骨架看作是我"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "该词在语料中命中仅1条，样本极度稀薄，无法据此归纳该词的完整语义谱系，也未编造额外例句凑数。skeleton 的其他常见引申义（如 skeleton crew/skeleton key 等）未在本语料中出现，本总结仅如实反映语料中出现的唯一用法。"
+}

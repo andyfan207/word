@@ -1,0 +1,28 @@
+{
+  "word": "advertisement",
+  "grammar": {
+    "countability": "可数",
+    "note": "唯一命中例句中以不定冠词修饰（an advertisement），符合其作为可数名词的一般用法（指一则具体的广告/宣传）。"
+  },
+  "core_meaning": "advertisement 本源指为宣传产品、公司或个人形象而发布的\"广告\"，语料中被引申用于比喻——把一个人的言行举止比作\"活广告\"，即代表着某种形象、起到宣传作用。",
+  "categories": [
+    {
+      "title": "比喻用法：像广告一样（代表/宣传某种形象）",
+      "structure": "be like an advertisement (to/for sb/sth)",
+      "note": "并非指真实的商业广告，而是比喻某人的言行会给别人留下印象、代表着自己和公司的形象。",
+      "examples": [
+        {
+          "en": "man, that's like an advertisement to you and the company and everything.",
+          "zh": "那可代表着你自己 和公司形象什么的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "be like an advertisement",
+      "meaning": "就像一则广告（比喻起到宣传/代表形象的作用）"
+    }
+  ],
+  "sample_note": "全语料仅命中1条（已用自动词形展开，grep 交叉核实结果一致），样本量极小，且该例句为比喻用法而非典型商业广告场景，不能代表该词的全部常规用法，仅如实记录语料中的实际情况。"
+}

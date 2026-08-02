@@ -1,0 +1,20 @@
+{
+  "word": "improvement",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中唯一例句 \"anything's an improvement\" 前带不定冠词 an，是典型的可数名词用法，指一次具体的'改进/进步'。"
+  },
+  "core_meaning": "源自动词 improve（改进、改善），指使某事物变得更好的行为或由此达到的更好状态，即'改进、进步（的具体结果）'。",
+  "categories": [
+    {
+      "title": "具体的改进/进步（可数）",
+      "structure": "an improvement (on/over sth)",
+      "note": "指相对于原状态而言更好的一个具体结果或状态。",
+      "examples": [
+        {"en": "anything's an improvement.", "zh": "任何地方都是进步"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，只能确认该词在此处作可数名词、与不定冠词 an 连用的这一种用法；其余常见搭配（如 room for improvement、show improvement 等）未在本剧语料中出现，未列入速查表以免臆造。"
+}

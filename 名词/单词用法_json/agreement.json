@@ -1,0 +1,44 @@
+{
+  "word": "agreement",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的合同/协议文件时可数，单数用an/the/this agreement，复数agreements（如employment agreements）；表达抽象的'达成一致/共识'状态时常作不可数用，多见于固定短语，如'in agreement'（意见一致）、'agreement in principle'（原则上达成一致，不加冠词）。"
+  },
+  "core_meaning": "本源含义是双方或多方就某事达成的一致意见，既可指这一致意见所形成的具体书面合同/协议文件（可数），也可指'意见一致、达成共识'这一抽象状态本身（不可数）。",
+  "categories": [
+    {
+      "title": "具体的合同/协议文件（可数）",
+      "structure": "[modifier] + agreement(s)",
+      "note": "最常见用法，指各类正式书面合同，常带修饰语说明合同类型，语料中出现频率最高。",
+      "examples": [
+        {"en": "service-level agreements like that are enormously complex,", "zh": "那种服务级别协议非常复杂"},
+        {"en": "a valid employment agreement with Hooli.", "zh": "从未与'互利'存在真正的雇佣关系"},
+        {"en": "You signed a very aggressive Non-Disclosure Agreement...", "zh": "你签过一份非常严格的保密协议"},
+        {"en": "my lawyer has actually drafted a partnership agreement.", "zh": "我的律师已经起草了一份合作协议"}
+      ]
+    },
+    {
+      "title": "抽象的一致/共识状态（不可数固定短语）",
+      "structure": "in agreement / an agreement in principle",
+      "note": "不特指某份书面文件，而是描述双方意见一致或口头/原则上达成共识的状态。",
+      "examples": [
+        {"en": "So we're in agreement.", "zh": "那我们说好了"},
+        {"en": "Look, we already have an agreement in principle.", "zh": "听着 我们已经达成原则性协议了"},
+        {"en": "- We had a deal. - We had an agreement,", "zh": "-我们有约定的 -我们口头上同意过"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "employment agreement", "meaning": "雇佣协议"},
+    {"phrase": "service-level agreement", "meaning": "服务级别协议"},
+    {"phrase": "nondisclosure agreement / NDA", "meaning": "保密协议"},
+    {"phrase": "stock purchase agreement", "meaning": "股权收购协议"},
+    {"phrase": "partnership agreement", "meaning": "合作协议"},
+    {"phrase": "plea agreement", "meaning": "认罪协议"},
+    {"phrase": "in agreement", "meaning": "意见一致"},
+    {"phrase": "agreement in principle", "meaning": "原则性协议/原则上达成一致"},
+    {"phrase": "as per our agreement", "meaning": "根据我们的协议/约定"},
+    {"phrase": "ratify the agreement", "meaning": "批准/表决通过协议"}
+  ],
+  "sample_note": null
+}

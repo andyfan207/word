@@ -1,0 +1,45 @@
+{
+  "word": "shame",
+  "grammar": {
+    "countability": "不可数（在'a shame'固定句式中以'a + 不可数名词'的惯用搭配形式出现）",
+    "note": "shame 作'羞耻、耻辱'这一情感/状态讲时是不可数名词（no shame, my shame）；在'it's a shame (that/if...)'这一固定惯用句式中虽带不定冠词'a'，但这是英语中表达'憾事、可惜的事'的惯用搭配，不代表 shame 一般可数，语料中未出现 shames 复数形式。语料中未见 shame 作动词（shamed/shames/shaming）的用法，均为名词。"
+  },
+  "core_meaning": "shame 的核心含义是'羞耻、羞愧'这种因做错事或表现不佳而产生的负面情感/状态；由此引申出'it's a shame'这一固定句式，表示'（某事）令人遗憾、可惜'。",
+  "categories": [
+    {
+      "title": "'It's/would be a shame (that/if...)' 固定句式，表示遗憾、可惜",
+      "structure": "It's/would be a shame (that.../if...)",
+      "note": "此处 shame 与'羞耻'的情感义无关，整体是表达惋惜的惯用句式。",
+      "examples": [
+        {"en": "It's a shame, Bell Biv Dinesh, but unfortunately, that chain is... Poison.", "zh": "真抱歉 大歌星迪尼希 不过说句难听的 那金链子简直辣眼"},
+        {"en": "And it would be a shame if that went away.", "zh": "要是错失了 就太可惜了"},
+        {"en": "You know what else would be a shame... is if I couldn't find my flash drive.", "zh": "你知道还有什么会挺可惜的吗 比如 如果我弄丢了我的闪存"}
+      ]
+    },
+    {
+      "title": "'There's no shame (in sth)' 固定句式，表示某事不丢人/不必羞愧",
+      "structure": "there's no shame (in doing sth)",
+      "examples": [
+        {"en": "Look, if you can't crack this idea, there's no shame.", "zh": "你想不出来也没什么好羞愧的"},
+        {"en": "There's no shame in it. Musk built PayPal and sold.", "zh": "这没什么丢脸的 马斯克卖掉了他创造的贝宝"}
+      ]
+    },
+    {
+      "title": "作抽象名词，指羞耻/耻辱这一情感或状态",
+      "structure": "sb's shame; shame on you",
+      "examples": [
+        {"en": "Your shame is my paradise.", "zh": "你的羞耻就是我的天堂"},
+        {"en": "Richard, shame on you.", "zh": "理查德 丢人啊你"},
+        {"en": "My shame will linger even after my voting rights are restored.", "zh": "就算我的投票权利恢复了 耻辱也将伴随我"},
+        {"en": "Here come the shame spirals.", "zh": "彻底爬不出耻辱无底洞了", "phrase": "shame spiral(s)"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "it's/would be a shame (that/if...)", "meaning": "真遗憾、太可惜了"},
+    {"phrase": "there's no shame in (doing) sth", "meaning": "做某事不丢人/不必感到羞愧"},
+    {"phrase": "shame on you", "meaning": "你真该感到羞愧、丢人啊你（责备用语）"},
+    {"phrase": "shame spiral", "meaning": "（非正式）陷入持续的羞耻/自责情绪中"}
+  ],
+  "sample_note": "共命中9条例句，语料中未出现 shame 作动词的用法（shamed/shames/shaming 均为0命中），故全部9条均按名词处理，无需甄别动词误判问题。"
+}

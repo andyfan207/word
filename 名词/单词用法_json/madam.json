@@ -1,0 +1,23 @@
+{
+  "word": "madam",
+  "grammar": {
+    "countability": "可数名词",
+    "note": "语料中2条例句均为单数形式，均作独立称呼语；未出现复数 madams 用例。"
+  },
+  "core_meaning": "madam 是对女性的正式尊称，用于礼貌称呼不知姓名或需表示尊重（或反讽）的女性，对应中文“女士/夫人”。",
+  "categories": [
+    {
+      "title": "作独立称呼语，直接称呼对方",
+      "structure": "Madam, ... / ..., madam, ...",
+      "note": "既可用于礼貌尊称，也可如例句2那样用于带讽刺意味的强调语气。",
+      "examples": [
+        {"en": "- No. All I meant was... - Madam,", "zh": "-不 我只是想说 -女士"},
+        {"en": "Well, you, madam, are a shrew of the first order.", "zh": "女士 您可真是顶级悍妇啊"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "madam", "meaning": "女士，夫人（正式尊称，可礼貌可反讽）"}
+  ],
+  "sample_note": "样本量极低，仅命中2条例句，均为直接称呼用法，无法覆盖该词的其他潜在义项或搭配，仅供参考。"
+}

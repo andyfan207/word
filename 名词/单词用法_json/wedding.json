@@ -1,0 +1,45 @@
+{
+  "word": "wedding",
+  "grammar": {
+    "countability": "可数",
+    "note": "wedding在语料中均为可数名词，常与物主代词/所属结构连用（my wedding、her sister's wedding），也可见复数weddings泛指婚礼这类场合。"
+  },
+  "core_meaning": "wedding指婚礼仪式/婚礼庆典这一具体事件。",
+  "categories": [
+    {
+      "title": "邀请/参加某人的婚礼",
+      "structure": "invite sb to one's wedding / be invited to sb's wedding",
+      "examples": [
+        {"en": "He was invited to my wedding.", "zh": "他应邀参加我的婚礼"},
+        {"en": "I was here for nine. He was invited to my wedding.", "zh": "我待了九年 我还请他去了我的婚礼"},
+        {"en": "I invited you to my wedding, Gavin.", "zh": "我结婚的时候邀请过你 盖文"},
+        {"en": "disinviting you from my sister's wedding.", "zh": "参加我姐姐的婚礼"},
+        {"en": "I was a bridesmaid at Sean Parker's wedding", "zh": "我是肖恩·帕克婚礼上的伴娘"}
+      ]
+    },
+    {
+      "title": "婚礼作为事件本身（举办/发生/描述）",
+      "structure": "a/the (...) wedding",
+      "examples": [
+        {"en": "ends up like a Hasidic wedding.", "zh": "都像是犹太教婚礼"},
+        {"en": "because now you can imagine that wedding however you want.", "zh": "因为你现在就能任意想象那场婚礼了"},
+        {"en": "Well, Saturday is her sister's wedding.", "zh": "周六要参加她姐姐的婚礼"},
+        {"en": "Wait. Her sister's wedding?", "zh": "等下 她姐姐的婚礼"},
+        {"en": "Well, I mean, weddings are very public events", "zh": "婚礼是很公开的场合"},
+        {"en": "The wedding got raided.", "zh": "婚礼上出事了"}
+      ]
+    },
+    {
+      "title": "固定搭配（catch-all，电影名引用）",
+      "examples": [
+        {"phrase": "My Best Friend's Wedding", "en": "from \"My Best Friend's Wedding\"?", "zh": "在《我最好朋友的婚礼》中一样吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "invite sb to one's wedding", "meaning": "邀请某人参加婚礼"},
+    {"phrase": "sb's wedding", "meaning": "某人的婚礼"},
+    {"phrase": "bridesmaid at sb's wedding", "meaning": "在某人婚礼上做伴娘"}
+  ],
+  "sample_note": "共命中12条，均为清晰的名词用法，其中1条出自电影片名《My Best Friend's Wedding》，单独列为固定搭配/引用类，不计入主要分类的统计口径。"
+}

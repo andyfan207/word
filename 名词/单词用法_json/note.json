@@ -1,0 +1,151 @@
+{
+  "word": "note",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "note 兼有名词与动词两种词性。作名词指\"笔记/便条/票据\"时可数（a note, notes）；动词 note 表示\"记下、注意到\"，常见 be noted / it is noted 的被动结构，以及口语中独立成句的 \"Noted.\"（表示\"知道了/记下了\"）。语料中未出现\"纸币\"或\"音乐音符\"这两个常见义项，也未出现不可数名词用法，如实说明，不做推测延伸。"
+  },
+  "core_meaning": "note 本源指用符号/文字\"记下\"的行为或其载体——由此一方面具体化为各种物理或书面记录（笔记、便条、票据），另一方面动词化为\"记下、留意\"这一动作本身。",
+  "categories": [
+    {
+      "title": "笔记/记录（名词，可数）",
+      "structure": "notes, take notes, note-taker",
+      "examples": [
+        {
+          "en": "This box is filled with napkins covered with notes",
+          "zh": "这还有一盒子写满字的纸巾"
+        },
+        {
+          "en": "look at some notes, and we'll get to it.",
+          "zh": "查查会议记录 然后我们再细谈"
+        },
+        {
+          "en": "Wait. Peter was a compulsive note-taker. Right?",
+          "zh": "彼得有记笔记强迫症 对吧"
+        },
+        {
+          "en": "I read Peter's notes, all of them,",
+          "zh": "我读过彼得的笔记 所有笔记"
+        },
+        {
+          "en": "Is anyone taking notes?",
+          "zh": "有人在做记录吗"
+        },
+        {
+          "en": "by your notes on some of these people.",
+          "zh": "写的备注有些困惑"
+        }
+      ],
+      "note": "语料中最高频用法，指书面记录、会议纪要或备注。"
+    },
+    {
+      "title": "动词：记下/注意到",
+      "structure": "note that, be noted, \"Noted.\"",
+      "examples": [
+        {
+          "en": "I think my absence would be noted.",
+          "zh": "我想他们一定会注意到我的缺席"
+        },
+        {
+          "en": "Noted. Thank you for your diligence.",
+          "zh": "记下了 感谢你们的努力"
+        },
+        {
+          "en": "Noted.",
+          "zh": "了解"
+        }
+      ]
+    },
+    {
+      "title": "便条/便利贴（名词，可数）",
+      "structure": "a note, Post-it note",
+      "examples": [
+        {
+          "en": "I specifically posted a note on the refrigerator",
+          "zh": "我特地在冰箱上贴了便条"
+        },
+        {
+          "en": "on a Post-it note on your desk,",
+          "zh": "写在了桌上的便利贴上"
+        },
+        {
+          "en": "sign there by the Post-It note,",
+          "zh": "在便利贴旁边签个名"
+        }
+      ],
+      "note": "指手写留言或粘贴式便签，与\"笔记\"类似但更强调\"留言\"功能。"
+    },
+    {
+      "title": "金融票据（名词，可数，商业术语）",
+      "structure": "convertible note, demand note",
+      "examples": [
+        {
+          "en": "the convertible note for funding",
+          "zh": "是注资兑现票据"
+        },
+        {
+          "en": "Yeah, the demand note is structured as a loan.",
+          "zh": "是的 需求条款确实是贷款"
+        }
+      ]
+    },
+    {
+      "title": "固定短语：顺带一提/从…角度说",
+      "structure": "on a (...) personal note",
+      "examples": [
+        {
+          "en": "On a personal note, his death is very sad.",
+          "zh": "从私人角度看 这件事令人悲伤"
+        },
+        {
+          "en": "On a more personal note,",
+          "zh": "还有我个人的事"
+        }
+      ],
+      "note": "用于话轮转换，引出个人化的评论。"
+    },
+    {
+      "title": "其他（专有名词，低频）",
+      "structure": "Samsung Galaxy Note 7",
+      "examples": [
+        {
+          "en": "at the gate about Samsung Galaxy Note 7 being banned.",
+          "zh": "禁止携带三星Galaxy Note 7 登机（此处为产品型号专有名词，非核心词义，仅供参考）"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "take notes",
+      "meaning": "做笔记"
+    },
+    {
+      "phrase": "note-taker",
+      "meaning": "记笔记的人"
+    },
+    {
+      "phrase": "Post-it note",
+      "meaning": "便利贴"
+    },
+    {
+      "phrase": "Noted.",
+      "meaning": "（口语独立句）知道了/记下了"
+    },
+    {
+      "phrase": "on a personal note",
+      "meaning": "从个人角度说、顺带一提"
+    },
+    {
+      "phrase": "convertible note",
+      "meaning": "可转换票据（融资术语）"
+    },
+    {
+      "phrase": "demand note",
+      "meaning": "即期票据/需求票据"
+    },
+    {
+      "phrase": "post a note",
+      "meaning": "张贴便条"
+    }
+  ]
+}

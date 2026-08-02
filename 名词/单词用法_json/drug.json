@@ -1,0 +1,40 @@
+{
+  "word": "drug",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作违禁药物/毒品泛指时常用复数且无冠词（do drugs, have any drugs, hiding drugs），接近类别性、不加区分的用法；特指某一种/某一次给的药物时用单数可数形式并加定冠词或指示词（the drug you just gave me, that drug）。"
+  },
+  "core_meaning": "drug 本义指具有药理作用、摄入人体后会产生生理或精神效果的物质，可以是医用的\"药物\"，也可特指使人上瘾、非法持有或使用的\"毒品\"；本语料中的例句几乎全部指向毒品/违禁药物这一义项。",
+  "categories": [
+    {
+      "title": "毒品/违禁药物（复数泛指，常无冠词）",
+      "structure": "do/have/hide drugs",
+      "examples": [
+        {"en": "No, no. I'm not gonna eat a bunch of drugs", "zh": "不 我才不会磕一堆药"},
+        {"en": "And who's hiding drugs? Shocker, it's the illegal immigrant.", "zh": "谁藏匿了毒品 竟然是这位非法移民"},
+        {"en": "Hey, buddy. Do you have any drugs?", "zh": "哥们 卖毒品吗"},
+        {"en": "Tell them you got the wrong illegal drugs from a kid?", "zh": "告诉他们你从孩子那买来的违法禁药是假的"},
+        {"en": "You have any weapons or drugs on your person at this time?", "zh": "你现在身上是否携带了什么武器或药物"},
+        {"en": "he does drugs at work", "zh": "他上班时候嗑药"},
+        {"en": "I'm doing blow, so it's lighting up drugs", "zh": "我在吸食毒品 这上面就高亮了毒品"}
+      ]
+    },
+    {
+      "title": "特指某种/某次给的药物（单数可数）",
+      "structure": "the drug (sb gave sb) / that drug",
+      "examples": [
+        {"en": "but not half as high as the drug you just gave me.", "zh": "但远不及你这次给我的毒品爽"},
+        {"en": "You know what that drug's called?", "zh": "你知道是什么毒品吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "do drugs", "meaning": "嗑药、吸毒"},
+    {"phrase": "hide drugs", "meaning": "藏匿毒品"},
+    {"phrase": "have/take any drugs", "meaning": "持有/服用毒品"},
+    {"phrase": "illegal drugs", "meaning": "违禁药物、违法毒品"},
+    {"phrase": "weapons or drugs on one's person", "meaning": "随身携带的武器或毒品"},
+    {"phrase": "the drug (sb) gave (sb)", "meaning": "某人给的那种药/毒品"}
+  ],
+  "sample_note": "共9条命中，全部为名词\"毒品/药物\"义项，语料中未出现\"drug someone\"（给某人下药）这一动词用法。"
+}

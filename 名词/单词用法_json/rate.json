@@ -1,0 +1,80 @@
+{
+  "word": "rate",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中的名词用法均可数（a rate, rates, the rate of..., a ... rate），常与形容词或名词定语连用（burn rate, interest rate, compression rate）。原始命中中有两处需排除：\"highly rated\"（rated 是过去分词作形容词，不是 rate 的名词形态）、\"rate-limit\"（rate-limit 是复合动词，意为限速，不是名词）。"
+  },
+  "core_meaning": "rate 本源指衡量\"某变化/某事发生的速度或程度\"的比率，由此分化出两条主要引申线：一是表\"速度/频率\"（增长率、消耗率、心率等），二是表\"（按某标准定的）价格/收费标准\"（报价、利率等）。",
+  "categories": [
+    {
+      "title": "速度/频率（变化率）",
+      "structure": "growth rate / burn rate / compression rate / at this rate",
+      "examples": [
+        {"en": "right? Everyone has been talking about your compression rate.", "zh": "所有人都在讨论你们的压缩率"},
+        {"en": "at a two-dick rate.", "zh": "总共是撸400 人的时间"},
+        {"en": "At the current rate, the world's data storage capacity", "zh": "按照这个速度 这个世界的数据储存能力"},
+        {"en": "compression rate, but let's not be naive here.", "zh": "压缩率 但这不是过家家"},
+        {"en": "achieve escape velocity on your growth rate...", "zh": "怎么让你的增长速度超过逃逸速度"},
+        {"en": "I think we're going to have to crunch our burn-rate again.", "zh": "我觉得得再次降低我们的开销比率"},
+        {"en": "but even if we set our burn-rate conservatively,", "zh": "但就算保守估计我们的资金消耗"},
+        {"en": "We set your burn rate and", "zh": "我们要给你们设置一个资金消耗率"},
+        {"en": "they found the rate of birth defects in that territory", "zh": "那片地区畸形儿出生率"},
+        {"en": "at a third of the bit rate.", "zh": "高出三分之一"},
+        {"en": "at a rate that until now was unthinkable...", "zh": "删除了那些文件"},
+        {"en": "I already have a five-year run rate", "zh": "我的设备已规划好"},
+        {"en": "Our burn rate is astronomical,", "zh": "我们的资金消耗率的确非常高"},
+        {"en": "and we're growing at a rate of 18 percent,", "zh": "而且以百分之十八的速度增长"},
+        {"en": "that even though your user rates are skyrocketing", "zh": "即使你们现在的用户数飞速增长"},
+        {"en": "with this kind of growth rate and never hit it.", "zh": "能有你们这样的增长率 但从未企及"},
+        {"en": "At this rate, I'll be dead by the age of 120.", "zh": "照这样下去 我只能活到120 岁"},
+        {"en": "At this rate, half that.", "zh": "在这样的速度下 那的一半"}
+      ]
+    },
+    {
+      "title": "价格/收费标准",
+      "structure": "a ... rate（killer/competitive/flat rate）",
+      "examples": [
+        {"en": "We'll give you a killer rate.", "zh": "给你们个超低价"},
+        {"en": "And we can offer you a very competitive rate.", "zh": "我们的报价也非常有竞争力"},
+        {"en": "Yeah, I-- I'm trying to negotiate a lower cloud storage rate", "zh": "是的 我想让他们给个低点的云存储价位"},
+        {"en": "a great cloud storage rate from Azure,", "zh": "为'魔笛手'拿到了超低的云存储费"},
+        {"en": "I offered them a very, very reasonable rate.", "zh": "我给了他们一个非常合理的价格"},
+        {"en": "You agreed to store our data for a flat rate.", "zh": "你同意以统一价格存储我们的数据"}
+      ]
+    },
+    {
+      "title": "利率（金融固定搭配）",
+      "structure": "interest rate",
+      "examples": [
+        {"en": "At an interest rate of 3.65 percent,", "zh": "假设利率是3.65%"},
+        {"en": "that interest rate is accurate because...", "zh": "应该没那么高"}
+      ]
+    },
+    {
+      "title": "生理指标：心率",
+      "structure": "heart rate",
+      "examples": [
+        {"en": "blood pressure, body temperature, heart rate.", "zh": "血压体温和脉搏"}
+      ]
+    },
+    {
+      "title": "rating 作独立名词（评分/评级，低频）",
+      "structure": "rating",
+      "note": "rating 是 rate 的动名词化名词形态，表\"评分/评级\"，与前述\"rate=比率/价格\"是不同的名词用法分支。",
+      "examples": [
+        {"en": "But, it's your interpersonal rating I'd like to drill down on.", "zh": "但是 我想讨论一下你的人际分数"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "burn rate", "meaning": "资金消耗率"},
+    {"phrase": "growth rate", "meaning": "增长率"},
+    {"phrase": "compression rate", "meaning": "压缩率"},
+    {"phrase": "interest rate", "meaning": "利率"},
+    {"phrase": "heart rate", "meaning": "心率"},
+    {"phrase": "at this rate / at the current rate", "meaning": "照这样下去/按这个速度"},
+    {"phrase": "flat rate", "meaning": "统一/固定价格"},
+    {"phrase": "competitive rate", "meaning": "有竞争力的价格"}
+  ],
+  "sample_note": "原始脚本命中30条，其中2条为非名词用法（\"highly rated\"是形容词，\"rate-limit\"是动词），已排除，实际计入名词分类的例句共28条。"
+}

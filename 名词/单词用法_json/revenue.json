@@ -1,0 +1,59 @@
+{
+  "word": "revenue",
+  "grammar": {
+    "countability": "多作不可数名词",
+    "note": "语料中 revenue 绝大多数以不可数单数形式出现（no revenue / show revenue / generate revenue），泛指公司整体的营收/收入这一概念；仅一处出现 revenue streams 的复数形式，指多条不同的收入来源渠道，此时是可数用法。未见 a revenue / revenues（表泛指收入本身）的单数可数用法。"
+  },
+  "core_meaning": "revenue 指企业/组织从经营活动中获得的收入、营收总额，是商业语境下的核心财务概念，常与'是否盈利''是否该追求营收'等创业话题搭配出现，可进一步抽象为公司增长策略讨论中的一个关键指标。",
+  "categories": [
+    {
+      "title": "有/无营收——创业公司是否该追求营收",
+      "structure": "no revenue / have (no) revenue / show revenue",
+      "note": "语料中最集中的一类，出自 S02E03 关于'创业公司该不该展示营收'的讨论，反复出现 no revenue 与 revenue 单独使用的对比。",
+      "examples": [
+        {"en": "No revenue. I'll call you back.", "zh": "不要收益 我再打给你"},
+        {"en": "Why would you go after revenue?", "zh": "你为什么要追求收益"},
+        {"en": "But if you have no revenue,", "zh": "但如果你没有收益"},
+        {"en": "There's no revenue. No one wants to see revenue.", "zh": "不要收益 没人关心收益"}
+      ]
+    },
+    {
+      "title": "创造/预计营收",
+      "structure": "generate/project revenue",
+      "note": "指公司实际产生营收，或对未来营收做出预测。",
+      "examples": [
+        {"en": "If you wish, I could tap that projected revenue", "zh": "如果你们愿意 我可以从那笔预计收入中"},
+        {"en": "But you said generating revenue", "zh": "但你说过创造利润"},
+        {"en": "and you projected it'll be four years until we get to revenue?", "zh": "你打算四年后再考虑盈利吗"}
+      ]
+    },
+    {
+      "title": "营收相关的抽象名词短语",
+      "structure": "revenue model / revenue streams / pre-revenue",
+      "note": "revenue 作定语修饰其他名词，构成商业术语；pre-revenue 是形容词化用法，指公司尚未产生营收的阶段。",
+      "examples": [
+        {"en": "and start a subscription-revenue model.", "zh": "就可以抵消很多费用"},
+        {"en": "Protecting existing revenue streams...", "zh": "在当今的大环境下"},
+        {"en": "you can say you're pre-revenue.", "zh": "你可以自称处于预营收模式"}
+      ]
+    },
+    {
+      "title": "营收作句子主语（泛指营收规模）",
+      "structure": "revenue and share value",
+      "note": "唯一一处与 share value 并列，指公司未来可能产生的营收与股票价值总额。",
+      "examples": [
+        {"en": "of potentially billions in revenue and share value,", "zh": "'科技博客'要对此负责"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "generate/create revenue", "meaning": "创造营收"},
+    {"phrase": "have no revenue", "meaning": "没有营收"},
+    {"phrase": "show revenue", "meaning": "展示/公开营收数据"},
+    {"phrase": "projected revenue", "meaning": "预计营收"},
+    {"phrase": "revenue model", "meaning": "营收模式"},
+    {"phrase": "revenue stream(s)", "meaning": "收入来源/渠道"},
+    {"phrase": "pre-revenue", "meaning": "（公司）尚未产生营收的阶段"}
+  ],
+  "sample_note": ""
+}

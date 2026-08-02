@@ -1,0 +1,52 @@
+{
+  "word": "proof",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中proof作\"证据\"义时均为不可数用法（无冠词的proof，或与burden of/form of等搭配），未见a proof或复数proofs这类可数指代\"一份证据\"的用法。语料中出现的\"proofs\"实为动词proof的变位（proofed/proofing），\"tamper-proof\"则是\"-proof\"构成的复合形容词（表\"防...的\"），均已排除，不计入名词proof的用法。"
+  },
+  "core_meaning": "proof本义指能够证明某事为真的\"证据、证明\"，是一种不可数的抽象概念，常搭配that从句或of短语说明证明的具体内容，并由此衍生出burden of proof（举证责任）、living proof（活生生的证明）等固定搭配。",
+  "categories": [
+    {
+      "title": "证据（核心义，不可数）",
+      "structure": "proof (that.../of...)",
+      "note": "最高频用法，常作宾语或表语，表示\"证据、证明\"这一抽象概念。",
+      "examples": [
+        {"en": "This is proof that you stole it from us.", "zh": "就是你从我们这里剽窃的证据"},
+        {"en": "as proof that he's a genius,", "zh": "可以作为他是天才的证据"},
+        {"en": "Hold on. We need proof.", "zh": "等等 我们还没证据"},
+        {"en": "They have no proof it was us. Ignore them.", "zh": "他们没有证据能证明是我们 无视他们"}
+      ]
+    },
+    {
+      "title": "活生生的证明（固定搭配）",
+      "structure": "living proof",
+      "note": "字面\"活着的证据\"，引申为\"某人本身就是......的活证明\"。",
+      "examples": [
+        {"en": "whereas I'm living proof", "zh": "但我就是最好的证据"}
+      ]
+    },
+    {
+      "title": "举证责任（法律固定搭配）",
+      "structure": "the burden of proof",
+      "note": "法律术语，指\"举证责任\"，falls on sb表示责任归属。",
+      "examples": [
+        {"en": "The burden of proof falls on Hooli here.", "zh": "举证的责任在'互利'身上"}
+      ]
+    },
+    {
+      "title": "证据的形式（catch-all）",
+      "structure": "form of proof / the proof",
+      "examples": [
+        {"en": "- or any-- any form of proof of... - Yes.", "zh": "-或是任何形式的证据呢 -有的", "phrase": "form of proof"},
+        {"en": "The new Internet works, and this is the proof.", "zh": "新型网络成功了 这就是证据", "phrase": "the proof"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "burden of proof", "meaning": "举证责任"},
+    {"phrase": "living proof", "meaning": "活生生的证明"},
+    {"phrase": "form of proof", "meaning": "证据的形式"},
+    {"phrase": "proof that...", "meaning": "证明......的证据"}
+  ],
+  "sample_note": "\"proof\"在语料中共命中10条含该词的例句，其中1条（tamper-proof storage）实为\"-proof\"构成的复合形容词而非名词proof，经甄别后剩余9条为真正的名词用法。"
+}

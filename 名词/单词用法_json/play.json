@@ -1,0 +1,56 @@
+{
+  "word": "play",
+  "grammar": {
+    "countability": "可数",
+    "note": "play 作名词时在本剧语料中几乎均可数，如 a play、the play、compression plays、a desperate play、a play on the name、a shadow play；固定短语 at play、on free play 中不加冠词，接近不可数的短语化用法。语料中 play 的动词用法（玩、播放、扮演）远比名词用法高频，需要人工甄别剔除。"
+  },
+  "core_meaning": "play 本义是\"玩耍/游戏\"，动词用法在本剧字幕中占绝大多数；作为名词，一方面保留其本源的\"戏剧作品\"含义，另一方面在硅谷创投语境中高度俚语化，借用打牌/博弈的比喻，引申为\"招数、策略、投资项目方向\"，是该剧字幕中名词 play 出现最多的用法。",
+  "categories": [
+    {
+      "title": "商业招数/策略（创投俚语）",
+      "structure": "a/the play, a X play, compression play, pure play",
+      "note": "源自牌局或球场上的\"一步棋/一次出招\"，被借用为硅谷创投圈黑话，指代投资方向、商业策略或项目定位，是语料中最高频的名词义项。",
+      "examples": [
+        {"en": "You're one of Peter's compression plays, huh?", "zh": "彼得也给你们这压缩算法投资了啊"},
+        {"en": "You're a potential pure play.", "zh": "那你的业务就简单多了"},
+        {"en": "It's a desperate play.", "zh": "这是孤注一掷"},
+        {"en": "Fuck yes, I want to talk business. What's the play?", "zh": "必须的 我想谈生意 什么情况"}
+      ]
+    },
+    {
+      "title": "双关语/文字游戏",
+      "structure": "a play on the name/words",
+      "note": "指利用文字的谐音或双重含义制造的\"文字游戏\"，是常见固定搭配。",
+      "examples": [
+        {"en": "Yeah, it was, like, a play on the name.", "zh": "是的 就稍微改下名字"},
+        {"en": "Is it a play on the name? PissFare would be way better.", "zh": "稍微改下名字 撒尿大业更好"}
+      ]
+    },
+    {
+      "title": "戏剧/剧目",
+      "structure": "a play",
+      "note": "该词最原始的\"舞台剧\"义项，本剧语料中仅一例，但属于独立且经典的词义，不应遗漏。",
+      "examples": [
+        {"en": "but that is one Javanese shadow play that I cannot perform.", "zh": "生你气这种荒诞剧情我也演不出来"}
+      ]
+    },
+    {
+      "title": "固定短语：at play / free play",
+      "structure": "at play, on free play",
+      "note": "at play 表示某种因素\"在起作用、涉及其中\"；free play 是街机/游戏语境下的\"免费模式\"，两者都不加冠词，短语化程度高。",
+      "examples": [
+        {"en": "There's a lot at play that you are not privy to.", "zh": "很多内情你并不知晓"},
+        {"en": "It's on free play, duh.", "zh": "这是免费游戏 傻啊"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "What's the play?", "meaning": "什么计划/什么招数"},
+    {"phrase": "a pure play", "meaning": "纯粹型公司/标的（商业术语）"},
+    {"phrase": "a desperate play", "meaning": "孤注一掷的招数"},
+    {"phrase": "a play on words/the name", "meaning": "双关语/文字游戏"},
+    {"phrase": "at play", "meaning": "在起作用，涉及其中"},
+    {"phrase": "compression play", "meaning": "（压缩技术领域的）投资项目/标的"},
+    {"phrase": "free play", "meaning": "免费模式"}
+  ]
+}

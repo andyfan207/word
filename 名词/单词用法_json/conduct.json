@@ -1,0 +1,70 @@
+{
+  "word": "conduct",
+  "grammar": {
+    "countability": "不可数",
+    "note": "不可数名词。语料中 conduct 均不加冠词、不用复数形式（code of conduct, his conduct, my conduct as CEO），全部搭配物主代词或直接构成固定短语，符合\"品行/行为表现\"这一抽象不可数概念的语法特征。\n**样本量提示**：脚本按词形自动匹配了 conduct/conducted/conducting/conducts 四种形式，但全剧字幕中命中数仅 6 条，且全部是名词用法；语料中未出现 conduct 作动词（如 conduct a meeting / conduct a study，意为\"进行、主持、指挥\"）的用例，如实说明，不做编造。"
+  },
+  "core_meaning": "conduct 源自拉丁词根 conducere（引导、带领），本义与\"引导、带领\"相关；作名词时抽象为一个人在特定情境下\"被引导、表现出来\"的行为方式，即\"品行、举止、作风\"。语料中集中体现为对个人或组织\"行为规范\"和\"行为表现\"的评判。",
+  "categories": [
+    {
+      "title": "code of conduct（行为准则/规范）",
+      "structure": "固定搭配",
+      "examples": [
+        {
+          "en": "harassment policy and workplace code of conduct.",
+          "zh": "骚扰条例还有工作环境规范的问题"
+        },
+        {
+          "en": "A code of conduct, authored by me,",
+          "zh": "由我发起的行为准则"
+        },
+        {
+          "en": "if Gavin stole his entire code of conduct",
+          "zh": "如果这个傻逼基金会的行为准则"
+        }
+      ],
+      "note": "指组织制定的成文行为规范，语料中反复出现，涉及职场骚扰政策及基金会治理场景。"
+    },
+    {
+      "title": "conduct（个人的行为表现，常与 as/in 搭配）",
+      "structure": "his conduct / my conduct as CEO",
+      "examples": [
+        {
+          "en": "I have been impressed by his conduct in a tough situation.",
+          "zh": "他在困境时的举动给我留下了印象"
+        },
+        {
+          "en": "of my conduct as CEO of Hooli...",
+          "zh": "调查我作为'互利'CEO 期间的行为"
+        },
+        {
+          "en": "of my conduct as CEO of Hooli.",
+          "zh": "调查我作为'互利'CEO 期间的所作所为"
+        }
+      ],
+      "note": "指某人在特定身份或处境下的具体行为表现，常用于评价或调查语境。"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "code of conduct",
+      "meaning": "行为准则/行为规范"
+    },
+    {
+      "phrase": "workplace code of conduct",
+      "meaning": "职场行为规范"
+    },
+    {
+      "phrase": "sb's conduct",
+      "meaning": "某人的行为/举止"
+    },
+    {
+      "phrase": "conduct as CEO",
+      "meaning": "担任CEO期间的行为表现"
+    },
+    {
+      "phrase": "impressed by sb's conduct",
+      "meaning": "对某人的行为印象深刻"
+    }
+  ]
+}

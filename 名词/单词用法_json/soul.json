@@ -1,0 +1,40 @@
+{
+  "word": "soul",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中出现的3条有效例句均为单数用法（如 sell my soul、in your soul），未见复数 souls 的用法；结合常识判断该词属可数名词（a soul / souls）。"
+  },
+  "core_meaning": "soul 本义指灵魂，即人的精神/非物质本质，与肉体相对；引申指人内心深处的真实自我、情感与道德良知的所在，也可用于表达对身心/精神层面有益的抽象说法。",
+  "categories": [
+    {
+      "title": "出卖灵魂（比喻：为利益牺牲道德/良知）",
+      "structure": "sell one's soul (to sb)",
+      "note": "比喻义，指为了利益而放弃自己的原则或良知。",
+      "examples": [
+        {"en": "So you'd rather me sell my soul to Gavin Belson", "zh": "所以你宁愿让我将灵魂出卖给盖文·贝尔森"}
+      ]
+    },
+    {
+      "title": "内心/精神深处（真实自我）",
+      "structure": "deep in one's soul",
+      "note": "指一个人内心最真实、最深层的想法或本性。",
+      "examples": [
+        {"en": "Deep in your soul, you know you would rather be plowing a dude!", "zh": "在你的灵魂深处 你知道自己宁可去操汉子"}
+      ]
+    },
+    {
+      "title": "心灵慰藉（惯用表达）",
+      "structure": "(be) good for the soul",
+      "note": "固定说法，形容某事对身心/精神有滋养作用。",
+      "examples": [
+        {"en": "It's good for the soul.", "zh": "净化下我的心灵"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sell one's soul (to sb)", "meaning": "出卖灵魂/良知（为利益）"},
+    {"phrase": "deep in one's soul", "meaning": "灵魂深处/内心深处"},
+    {"phrase": "good for the soul", "meaning": "有益身心/滋养心灵"}
+  ],
+  "sample_note": "提取脚本命中4条，但经核对原始字幕文件（硅G_中英对照_全季.txt 第56382-56386行），其中1条 \"as the soul beneficiary\"（巴赫曼先生遗产的唯一受益人）实为原字幕将 sole（唯一的）误拼为 soul 所致，并非 soul（灵魂）的真实用法，已剔除。最终仅3条有效例句，样本量偏小，分类可能不够全面。"
+}

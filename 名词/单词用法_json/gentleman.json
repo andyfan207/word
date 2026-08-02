@@ -1,0 +1,74 @@
+{
+  "word": "gentleman",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，单数 a/this/that gentleman，复数 gentlemen；语料中绝大多数是复数 gentlemen 用作面向在场男士的敬称呼语（相当于中文\"先生们\"），单数形式则多用于具体指代某个特定的男子。"
+  },
+  "core_meaning": "gentleman 本源指有教养、有绅士风度的男子，由此一方面用于正式场合对男性听众的礼貌称呼（先生们），另一方面保留其字面本义，指代具体的某位男士，或形容一个人举止得体、有绅士风度。",
+  "categories": [
+    {
+      "title": "敬称/称呼语：面向在场男士的正式称呼",
+      "structure": "Gentlemen, ... / Ladies and gentlemen, ...",
+      "note": "全剧中最高频用法，几乎都出现在会议、演讲、发布会等正式场合开场白，常与 Ladies and 连用；单复数上恒为复数 gentlemen。",
+      "examples": [
+        {
+          "en": "Gentlemen, we are valued at 75 million,",
+          "zh": "先生们 我们的估值是7500 万"
+        },
+        {
+          "en": "Ladies and gentlemen, Gavin Belson.",
+          "zh": "女士们 先生们 有请盖文·贝尔森"
+        },
+        {
+          "en": "Gentlemen, welcome to the big show.",
+          "zh": "先生们 欢迎来到大舞台"
+        },
+        {
+          "en": "Ladies and gentlemen, welcome to the future.",
+          "zh": "女士们先生们 欢迎来到未来"
+        }
+      ]
+    },
+    {
+      "title": "字面指代：具体的某位/某些男士",
+      "structure": "this/that gentleman / these gentlemen",
+      "note": "不作为呼语，而是实指某个或某几个具体的男性（第三人称叙述中提到），单复数均有。",
+      "examples": [
+        {
+          "en": "saying that this gentleman",
+          "zh": "上面说这位先生"
+        },
+        {
+          "en": "That gentleman next door has the power to ruin us.",
+          "zh": "那位邻居先生有能力毁了我们"
+        },
+        {
+          "en": "What the hell are these gentlemen doing in my office?",
+          "zh": "这些先生们在我办公室干什么"
+        },
+        {
+          "en": "And while the gentlemen from Facebook, Google, and Amazon",
+          "zh": "脸书 谷歌和亚马逊"
+        }
+      ]
+    },
+    {
+      "title": "品格：绅士风度",
+      "structure": "be a (total) gentleman",
+      "note": "指一个人表现得彬彬有礼、有绅士风范，强调行为品质而非单纯指代身份。",
+      "examples": [
+        {
+          "en": "I've been a total gentleman about this.",
+          "zh": "这件事上我一直表现得很绅士"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "Ladies and gentlemen", "meaning": "女士们先生们（正式开场白）"},
+    {"phrase": "Gentlemen, ...", "meaning": "先生们……（会议/发布会开场敬称）"},
+    {"phrase": "be a (total) gentleman", "meaning": "表现得很绅士/有绅士风度"},
+    {"phrase": "this/that gentleman", "meaning": "这位/那位先生（实指某人）"}
+  ],
+  "sample_note": null
+}

@@ -1,0 +1,34 @@
+{
+  "word": "tendency",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单数 a tendency（后接 sometimes to 引出具体行为倾向）与复数 tendencies（前接形容词修饰，指某类心理/性格特征上的倾向）均有出现，是典型的可数名词用法，无不可数用例。"
+  },
+  "core_meaning": "指某人或某事物表现出的一种倾向性、习惯性行为模式或趋势，即'容易做某事/呈现某种状态'的特点。",
+  "categories": [
+    {
+      "title": "某人有做某事的倾向",
+      "structure": "have a tendency to do sth",
+      "note": "描述某人习惯性地容易做出某种行为。",
+      "examples": [
+        {"en": "you have a tendency sometimes to--", "zh": "你有的时候"}
+      ]
+    },
+    {
+      "title": "形容词+复数 tendencies，描述性格/心理层面的倾向性特征",
+      "structure": "adj. + tendencies",
+      "note": "常用于描述某人性格、信仰或心理层面带有某种倾向性特质，语料中的形容词均带有一定评判/标签色彩（宗教信仰、反社会人格）。",
+      "examples": [
+        {"en": "I'm a LaVeyan Satanist with some theistic tendencies.", "zh": "我是有少许有神论倾向的勒维撒旦教徒", "phrase": "theistic tendencies"},
+        {"en": "Oh, some theistic tendencies.", "zh": "少许有神论倾向", "phrase": "theistic tendencies"},
+        {"en": "- conclusively indicative of sociopathic tendencies.\" - What?", "zh": "-很明显地显示出反社会倾向\" -什么", "phrase": "sociopathic tendencies"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a tendency to do sth", "meaning": "有做某事的倾向/习惯"},
+    {"phrase": "theistic tendencies", "meaning": "有神论倾向"},
+    {"phrase": "sociopathic tendencies", "meaning": "反社会（人格）倾向"}
+  ],
+  "sample_note": "语料共命中4条，样本量偏小；其中2条theistic tendencies来自同一场景的连续对话，实际语义场覆盖只有'个人习惯倾向'和'被形容词修饰的性格/心理倾向'两类。"
+}

@@ -1,0 +1,28 @@
+{
+  "word": "occasion",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中的 occasion 全部以可数名词形式出现，前面搭配 a/an、no、such、形容词+复数-s 等限定词（an occasion, no special occasion, such an occasion, important occasions），表示某个具体的\"场合、时刻\"。语料中未出现\"on occasion\"（偶尔，不加冠词的副词性习语）这一常见搭配。"
+  },
+  "core_meaning": "occasion 本源指某个特定发生的\"场合、时机\"，常带有值得纪念或需要特别对待的意味，因此语料中几乎总是与 special/important 等形容词连用，指\"值得庆祝或特殊对待的时刻\"。",
+  "categories": [
+    {
+      "title": "特殊场合/重要时刻",
+      "structure": "a/an/no/such...occasion(s)",
+      "note": "语料8条例句全部属于这一用法，其中\"special occasion\"这一固定搭配反复出现，多带调侃意味。",
+      "examples": [
+        {"en": "you give a gift on important occasions,", "zh": "你需要送出一份礼物来庆祝重大时刻"},
+        {"en": "I've had a board ready for just such an occasion.", "zh": "我已经为这种情况专门准备好了一个板子"},
+        {"en": "There's no special occasion ever happen in your house.", "zh": "没有 你房子里根本没发生过什么重大时刻"},
+        {"en": "Why would you do that? Why? - It's a special occasion.", "zh": "-为什么那么做 -那是重大时刻"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "special occasion(s)", "meaning": "特殊场合/重大时刻"},
+    {"phrase": "important occasions", "meaning": "重要场合"},
+    {"phrase": "such an occasion", "meaning": "这种场合"},
+    {"phrase": "no special occasion", "meaning": "没有什么特别的场合/事由"}
+  ],
+  "sample_note": "命中例句仅8条，且语义高度集中重复（多次出现同一句\"Special occasion.\"作为剧中梗），未见到该词表\"偶尔\"义的常见习语 on occasion（不加冠词），语料样本不足以覆盖该词全部常见用法，如实标注。"
+}

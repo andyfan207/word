@@ -1,0 +1,44 @@
+{
+  "word": "role",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中所有实例均带冠词或物主代词（your/the/a/an role），符合role作可数名词的用法；脚本展开出roles词形但语料中未见复数实例出现。"
+  },
+  "core_meaning": "某人或某事物在特定情境（组织、事件、体系）中所扮演的位置、承担的职责或所起的作用。",
+  "categories": [
+    {
+      "title": "职位/职责（组织内的岗位）",
+      "structure": "sb's role in/within the company / assume the role of X",
+      "note": "指某人在公司或组织架构中所处的具体岗位或承担的职责。",
+      "examples": [
+        {"en": "what you see as your role in the company?", "zh": "你觉得你在公司里的职责是什么"},
+        {"en": "while you assume the role of Chief Technology Officer.", "zh": "而你则是首席技术官"},
+        {"en": "a bigger leadership role in the company.", "zh": "承担更多的领导职责"},
+        {"en": "You know, restructure your role,", "zh": "重建你在公司的角色"}
+      ]
+    },
+    {
+      "title": "作用（抽象义，某事物在某情境中所起的作用）",
+      "structure": "sth's role in doing sth",
+      "note": "不特指职位，而是指某事物在某个过程或议题中所发挥的作用。",
+      "examples": [
+        {"en": "to tackle tech's role in counter-terrorism,", "zh": "即将为我们讲解科技在反恐中的角色"}
+      ]
+    },
+    {
+      "title": "榜样（固定搭配role model）",
+      "structure": "role model",
+      "note": "role与model组成固定搭配，专指被效仿、学习的榜样人物，是该词的一个独立常用引申搭配。",
+      "examples": [
+        {"phrase": "role model", "en": "but I suppose being abandoned by a role model", "zh": "但我觉得被自己的人生榜样抛弃"},
+        {"phrase": "role model", "en": "Role model.", "zh": "该学习的榜样"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "role model", "meaning": "榜样、学习的对象"},
+    {"phrase": "leadership role", "meaning": "领导职责/领导角色"},
+    {"phrase": "assume the role of X", "meaning": "担任X的角色/职位"}
+  ],
+  "sample_note": ""
+}

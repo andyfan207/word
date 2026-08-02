@@ -1,0 +1,59 @@
+{
+  "word": "outreach",
+  "grammar": {
+    "countability": "不可数",
+    "note": "7条例句均无复数或不定冠词单数形式（无 'an outreach'/'outreaches'），修饰词为 do/a little/some of that 等不可数名词常见搭配，动词化形式（outreached/outreaching）在语料中也未实际出现。"
+  },
+  "core_meaning": "outreach 指主动面向公众/社区/潜在用户进行接触、宣传、推广的活动，强调主动拓展影响力或联系范围，是不可数抽象名词。",
+  "categories": [
+    {
+      "title": "外展/推广活动（媒体公关、社区拓展、用户增长等）",
+      "structure": "do/a little/some + outreach",
+      "examples": [
+        {
+          "en": "You seem to be well-versed in media outreach.",
+          "zh": "而你似乎在媒体领域有两下子"
+        },
+        {
+          "en": "Okay, we use that money to do outreach, tutorials,",
+          "zh": "我们用这些钱去做拓展 使用指导"
+        },
+        {
+          "en": "all of our outreach, the Dodge Challenger...",
+          "zh": "我们所有的外展业务 道奇挑战者..."
+        },
+        {
+          "en": "I don't know if it was the outreach or the tutorials,",
+          "zh": "不知道是宣传活动还是教程起效了"
+        },
+        {
+          "en": "Well, I... I think a little outreach would be in the company's best interest.",
+          "zh": "我认为 至少稍微主动一点 对公司最有利"
+        },
+        {
+          "en": "at outreach and team building,",
+          "zh": "团队建设上共同努力"
+        },
+        {
+          "en": "Maybe you should try some of that outreach.",
+          "zh": "也许你应该试试扩展一下"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "media outreach",
+      "meaning": "媒体公关/宣传"
+    },
+    {
+      "phrase": "do outreach",
+      "meaning": "做外展/推广工作"
+    },
+    {
+      "phrase": "a little outreach",
+      "meaning": "稍微主动联系/做点公关"
+    }
+  ],
+  "sample_note": "样本量中等（7条），均为不可数用法，未见该词的单复数或动词形态（outreached/outreaches/outreaching）在本剧语料中实际出现。"
+}

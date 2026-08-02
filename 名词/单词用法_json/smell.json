@@ -1,0 +1,35 @@
+{
+  "word": "smell",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示“嗅觉”这一感官能力时不可数，固定用 (a) sense of smell；表示“某种气味”时可数，语料中出现的均为单数形式（that smell / the smell of X），未见复数 smells 作为名词独立出现。"
+  },
+  "core_meaning": "smell 本源指嗅觉这一感官功能，即感知气味的能力；由此引申指某种具体的气味/味道本身。语料中该词形还大量作动词使用（表示“闻起来像/闻到”），需与名词用法区分。",
+  "categories": [
+    {
+      "title": "嗅觉（感官能力）",
+      "structure": "(a) sense of smell",
+      "note": "指感知气味的能力本身，为不可数抽象名词，固定搭配 sense of smell。",
+      "examples": [
+        {"en": "a more keen sense of smell", "zh": "主要原因就是"},
+        {"en": "I could easily have as keen a sense of smell as a dog's.", "zh": "我就能拥有和狗同样敏锐的嗅觉"}
+      ]
+    },
+    {
+      "title": "气味/味道（具体的某种气味）",
+      "structure": "the/that smell",
+      "note": "指某个具体来源散发出的气味本身，为可数名词，语料中均以单数出现。",
+      "examples": [
+        {"en": "What's that smell?", "zh": "什么味道"},
+        {"en": "What's that smell?", "zh": "这是什么味"},
+        {"en": "I love the smell of fresh spackle and hope.", "zh": "我最爱新鲜的抹墙粉和希望的味道了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sense of smell", "meaning": "嗅觉"},
+    {"phrase": "What's that smell?", "meaning": "那是什么味道？"},
+    {"phrase": "the smell of X", "meaning": "X的气味/味道"}
+  ],
+  "sample_note": "提取脚本命中15条，其中10条为动词用法（smell/smells/smelled 作连系动词或实义动词，如 smell like sth、smell of doing 等，例：muffins smell like shit、the campfire smells sad），按任务要求已剔除，仅保留5条真正的名词用法（嗅觉/气味义），有效样本偏少。"
+}

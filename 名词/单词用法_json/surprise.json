@@ -1,0 +1,49 @@
+{
+  "word": "surprise",
+  "grammar": {
+    "countability": "可数（也有 no surprise 等半固定无冠词用法）",
+    "note": "语料中多以 a surprise / the surprise 等单数可数形式出现；“no surprise”作固定短语使用时不加冠词，接近习语化用法；作感叹词“Surprise!”时不涉及可数性。"
+  },
+  "core_meaning": "surprise 本义指出乎意料、令人感到意外的事情或时刻，可指令人惊讶的事，也可指精心准备、出人意料带来惊喜的事物；揭晓惊喜的瞬间可直接用作感叹词。",
+  "categories": [
+    {
+      "title": "意外/令人惊讶（惊喜）之事（一般用法）",
+      "structure": "a surprise / no surprise / have a surprise for sb.",
+      "note": "作主语、宾语或表语，指某件出乎意料或带来惊喜的事情。",
+      "examples": [
+        {"en": "No surprise.", "zh": "一点也不意外"},
+        {"en": "Sorry about the surprise.", "zh": "抱歉 剧透了"},
+        {"en": "I just wanted them to be a surprise, Jared.", "zh": "我只是想要惊喜 贾里德"},
+        {"en": "Yeah, but that shouldn't be a surprise.", "zh": "对 但也没什么可惊讶的"},
+        {"en": "A happy surprise.", "zh": "一个开心的惊喜"},
+        {"en": "I have a surprise for everybody,", "zh": "我有个惊喜送给大家"}
+      ]
+    },
+    {
+      "title": "揭晓惊喜时的感叹词",
+      "structure": "Surprise!",
+      "note": "单独成句，用于惊喜揭晓/吓人的瞬间，相当于感叹词。",
+      "examples": [
+        {"en": "Surprise!", "zh": "惊喜"},
+        {"en": "Surprise!", "zh": "吓到了吧"}
+      ]
+    },
+    {
+      "title": "构成复合词作定语",
+      "structure": "surprise + 名词",
+      "note": "修饰其他名词，表示“意外准备的/惊喜性质的”。",
+      "examples": [
+        {"en": "I wanted surprise waffles.", "zh": "我想吃惊喜华夫饼", "phrase": "surprise waffles"},
+        {"en": "So, no more surprise waffles.", "zh": "所以取消惊喜华夫饼", "phrase": "surprise waffles"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "no surprise", "meaning": "不出所料/不意外"},
+    {"phrase": "a surprise", "meaning": "一个惊喜/意外的事"},
+    {"phrase": "have a surprise for sb.", "meaning": "给某人准备了一个惊喜"},
+    {"phrase": "Surprise!", "meaning": "（揭晓惊喜时的感叹词）惊喜/吓到了吧"},
+    {"phrase": "surprise waffles", "meaning": "惊喜华夫饼（临时想出的带惊喜性质的华夫饼）"}
+  ],
+  "sample_note": "脚本共命中21条，其中10条为形容词 surprised（be/seem surprised）、1条为动词 surprise（surprise us），均非名词用法已剔除，最终保留10条真正的名词例句。"
+}

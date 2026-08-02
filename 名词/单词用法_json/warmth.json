@@ -1,0 +1,21 @@
+{
+  "word": "warmth",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中唯一例句作不可数抽象名词使用（with warmth and compassion），前面无冠词、无复数形式；warmth本身作为抽象性质名词一般也不可数。"
+  },
+  "core_meaning": "warmth本义指物理上的温暖/暖意，引申指待人接物中流露出的热情、亲切、温暖的态度或感觉。",
+  "categories": [
+    {
+      "title": "引申义：待人接物中的热情/温暖态度",
+      "structure": "with warmth (and ...)",
+      "examples": [
+        {"en": "and deliver the information with warmth and compassion.", "zh": "以关怀和同情的姿态告知对方"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "with warmth and compassion", "meaning": "以温暖和同情心（对待/告知）"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本极少，仅此一条可供参考，未见warmth的其他义项（如物理温暖）用法，不做扩展编造。"
+}

@@ -1,0 +1,19 @@
+{
+  "word": "spark",
+  "grammar": {
+    "countability": "可数（单数，常与 that/a 连用）",
+    "note": "语料中唯一的名词用法为单数 \"that spark\"，未见复数 sparks 或不可数用法的实际例句，可数性判断依据词典常识而非语料实证。"
+  },
+  "core_meaning": "spark 本义指火花（燃烧或摩擦产生的火星），引申指瞬间迸发的强烈情感、灵感或吸引力，常用来比喻恋爱中的心动感觉或工作中的热情/兴致。",
+  "categories": [
+    {
+      "title": "情感/热情的火花（引申义）",
+      "structure": "that spark / a spark",
+      "note": "比喻瞬间涌现的兴奋感或心动感觉。",
+      "examples": [
+        {"en": "I felt that spark again.", "zh": "我又感受到了工作的激情"}
+      ]
+    }
+  ],
+  "sample_note": "语料中 \"spark\" 仅命中2条，其中1条（They spark solutions / 致力于解决问题）为动词用法已排除，最终仅剩1条名词例句，样本极低，无法归纳更多分类或固定搭配，未列出 collocations 表以免编造。"
+}

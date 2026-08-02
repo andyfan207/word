@@ -1,0 +1,56 @@
+{
+  "word": "need",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "need 表示具体的“需求/要求”且可数时，常以复数 needs 出现（如 emotional needs, different needs, the company's needs）；而在“no need (to do/for sth)”和“the need to do sth”这类固定结构中，need 多为单数、不加复数，功能上更接近不可数/固定短语。"
+  },
+  "core_meaning": "need 名词义与动词“需要”同源，指“需要的状态或需要的事物”。复数 needs 常指具体的、个体化的需求（情感需求、公司需求等）；单数 the need to do sth 表示“做某事的必要性”；no need (to/for) 则固化为口语中“没有必要”的表达。",
+  "categories": [
+    {
+      "title": "习语：no need (to do sth / for sth) 没必要",
+      "structure": "no need to do / no need for sth",
+      "note": "语料中最高频的名词用法，用来表达“完全没有必要做某事/要某物”，语气比 don't need to 更委婉正式，need 在此不加冠词，接近固定短语。",
+      "examples": [
+        {"en": "It's no trouble at all, and there's no need to send a negotiator.", "zh": "没什么麻烦的 也不需派谈判代表过来"},
+        {"en": "Mr. Jian, there's absolutely no need", "zh": "建先生 你完全没有必要"},
+        {"en": "I have no need for compute power", "zh": "我就不需要做任何运算"},
+        {"en": "therefore no need for your compute credits.", "zh": "所以就不需要你的算力"}
+      ]
+    },
+    {
+      "title": "具体的需求（复数 needs）",
+      "structure": "sb's / adj + needs",
+      "note": "指个人、公司等具体的、可枚举的需求，恒用复数形式。",
+      "examples": [
+        {"en": "imaginary friends to meet their emotional needs.", "zh": "假想的朋友来满足自己的情感需求"},
+        {"en": "but I think the company's needs are better suited", "zh": "可我觉得 给你升职"},
+        {"en": "She has different needs now.", "zh": "她现在的需求变了"},
+        {"en": "She has different needs now,", "zh": "她的需求变了"}
+      ]
+    },
+    {
+      "title": "the need to do sth 做某事的必要性",
+      "structure": "the need to do sth",
+      "note": "单数、加定冠词 the，后接不定式，表示做某事这一行为本身的必要性，语域偏书面。",
+      "examples": [
+        {"en": "and the need to contain them.", "zh": "控制流言的也差不多"}
+      ]
+    },
+    {
+      "title": "习语：in need 身处困境、需要帮助",
+      "structure": "(sb/sth) in need",
+      "note": "不加冠词的固定短语，修饰名词表示“身处困境、需要帮助”。",
+      "examples": [
+        {"en": "to give tasty beverages to kids in need.", "zh": "为口渴的孩子们提供美味的饮品"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "no need to do sth", "meaning": "没必要做某事"},
+    {"phrase": "no need for sth", "meaning": "不需要某物"},
+    {"phrase": "meet sb's needs", "meaning": "满足某人的需求"},
+    {"phrase": "in need", "meaning": "身陷困境，需要帮助"},
+    {"phrase": "the need to do sth", "meaning": "做某事的必要性"}
+  ],
+  "sample_note": "need/needs/needed/needing 语料共命中445条，但绝大多数是动词“需要”的高频用法（I need, you need to...），已用关键词初筛+逐条复核的方式排除；确认的名词用法仅10条左右，集中在 no need 和复数 needs 两类结构，“a need for sth”（带不定冠词单数）这一常见用法在本剧语料中未出现。"
+}

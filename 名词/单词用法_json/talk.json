@@ -1,0 +1,50 @@
+{
+  "word": "talk",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "单数 a talk 可数，指一次具体的演讲/讲座或一次交谈（a long talk, this talk, a pep talk, guy talk）；复数 talks 特指正式的会谈/谈判，通常固定用复数形式，不接单数 a talk 表达该义。语料中 talk 作动词（let's talk / talk about / he talks）远比作名词常见。"
+  },
+  "core_meaning": "talk 的核心含义是“言语交流”这一行为或事件；作名词时指一次具体的讲话——可以是公开的演讲，也可以是私下的交谈，复数 talks 则指正式的会谈/谈判过程。",
+  "categories": [
+    {
+      "title": "一次演讲、讲座",
+      "structure": "a/the talk",
+      "note": "指公开场合的一次讲话，如 TED 演讲。",
+      "examples": [
+        {"en": "Anyway, he's doing a TED TALKS in Palo Alto tonight.", "zh": "总之他今晚要在帕罗奥图做一次TED演讲"}
+      ]
+    },
+    {
+      "title": "一次（私下的）交谈",
+      "structure": "have/had a talk",
+      "note": "指两人或多人之间进行的一次谈话。",
+      "examples": [
+        {"en": "I just had a long talk", "zh": "我刚刚跟我的朋友（长谈了一次）"},
+        {"en": "I'm glad we had this talk.", "zh": "很高兴我们谈了这件事"}
+      ]
+    },
+    {
+      "title": "会谈、谈判（复数）",
+      "structure": "talks（恒用复数）",
+      "note": "特指正式的会谈或谈判进程。",
+      "examples": [
+        {"en": "The talks are still preliminary,", "zh": "我们仍处于前期谈判阶段"}
+      ]
+    },
+    {
+      "title": "特定类型的谈话（固定搭配，catch-all）",
+      "examples": [
+        {"phrase": "pep talk", "en": "Save it, Jared. I'm not in the mood for a pep talk.", "zh": "省省吧 贾里德 我没心情听人鼓劲"},
+        {"phrase": "guy talk", "en": "Jared, I-- I don't really want to talk about guy talk.", "zh": "贾里德 我不想跟你聊这些男人的话题"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "TED Talk", "meaning": "TED演讲"},
+    {"phrase": "have/had a talk", "meaning": "谈一次话"},
+    {"phrase": "pep talk", "meaning": "鼓劲/打气的讲话"},
+    {"phrase": "guy talk", "meaning": "男人之间的闲聊话题"},
+    {"phrase": "talks（复数）", "meaning": "会谈；谈判"}
+  ],
+  "sample_note": "talk 在语料中共命中326条，但绝大多数是动词用法（let's talk / talk about / he talks 等），逐条通读甄别后真正作名词的仅约6条，样本量很小，以上分类和例句均基于这6条实际语料，未额外补充语料中不存在的搭配（如 small talk、talk show 均未在本剧语料中出现，故未列入）。"
+}

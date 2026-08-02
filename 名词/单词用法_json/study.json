@@ -1,0 +1,44 @@
+{
+  "word": "study",
+  "grammar": {
+    "countability": "可数，样本中未出现不可数用法",
+    "note": "表示\"一项研究/调查报告\"时用a study/the study（可数单数）；表示\"学科/研究领域\"时常用复数形式...studies；\"a quick study\"是固定搭配，指学得快的人，同样可数。"
+  },
+  "core_meaning": "study作名词的本源含义是\"钻研、探究\"这一行为本身，由此向两个方向抽象：一是钻研后产出的具体成果（一项研究/调查），二是被钻研的对象领域（某门学科）。",
+  "categories": [
+    {
+      "title": "研究/调查报告",
+      "structure": "a study / the study",
+      "note": "指一次具体的科学研究或调查及其成果，可数。",
+      "examples": [
+        {"en": "I read a study. The less sexual interest they feel for you,", "zh": "我读过一个研究 他们越对你不感\"性\"趣"},
+        {"en": "But when our scientists did the study,", "zh": "我们的科学家经过研究后发现"}
+      ]
+    },
+    {
+      "title": "学科/研究领域",
+      "structure": "...studies（复数）",
+      "note": "指某个学术科目或研究方向，常以复数形式出现在课程名/学科名中。",
+      "examples": [
+        {"en": "While you were busy minoring in gender studies,", "zh": "当你在莎拉劳伦斯学院忙着辅修性别研究"},
+        {"en": "It's \"Calisthenic Studies.\"", "zh": "是艺术体操学习[缩写同CS]"},
+        {"en": "loves Bible studies, right?", "zh": "他喜欢研究圣经 对吗"}
+      ]
+    },
+    {
+      "title": "固定搭配：学得快的人",
+      "structure": "a quick study",
+      "note": "习语，字面\"很快能研读明白的人\"，引申为\"学习/上手很快的人\"。",
+      "examples": [
+        {"phrase": "a quick study", "en": "that your new assistant is a quick study.", "zh": "你的新助理学得很快"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "do/conduct a study", "meaning": "做一项研究/调查"},
+    {"phrase": "gender studies", "meaning": "性别研究（学科）"},
+    {"phrase": "Bible study/studies", "meaning": "查经，圣经研读"},
+    {"phrase": "a quick study", "meaning": "学得很快的人"}
+  ],
+  "sample_note": "study及其词形（studied/studies/study/studying）共命中7条，其中1条（Jane Goodall studied chimpanzees）为动词\"研究\"用法已按要求排除，最终名词用法仅6条，样本量偏少。"
+}

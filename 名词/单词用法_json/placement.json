@@ -1,0 +1,25 @@
+{
+  "word": "placement",
+  "grammar": {
+    "countability": "不可数为主",
+    "note": "语料中3条例句均以不可数抽象名词形式出现（logo placement、prominent placement），未见a placement或placements这类可数用法，故按现有证据判定为不可数。"
+  },
+  "core_meaning": "placement本义指\"放置、安置\"这一动作或其结果，即把某物放在某个位置。语料中集中用于\"logo placement\"这一商业语境，指品牌标志在产品界面中的放置/植入位置。",
+  "categories": [
+    {
+      "title": "标志/品牌的放置位置（商业植入）",
+      "structure": "logo placement / prominent placement",
+      "note": "语料中placement全部出现在\"logo placement\"这一商业语境下，指品牌标志在界面或场合中的展示位置，类似\"product placement（植入式广告）\"的概念。",
+      "examples": [
+        {"en": "for the logo placement of the player window?", "zh": "在用户界面上放置标志的模板"},
+        {"en": "about the mockup for the logo placement...", "zh": "说到放置标志的样板..."},
+        {"en": "that we would have prominent placement", "zh": "我们会在一个显眼的位置"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "logo placement", "meaning": "标志/品牌植入位置"},
+    {"phrase": "prominent placement", "meaning": "显眼的位置"}
+  ],
+  "sample_note": "\"placement\"在语料中仅命中3条例句，样本量非常小，且全部集中于\"logo placement\"这一单一商业语境，未覆盖该词在其他语境（如人员安置job placement、学生分班等）下的用法，不能反映词义全貌。"
+}

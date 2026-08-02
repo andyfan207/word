@@ -1,0 +1,33 @@
+{
+  "word": "routine",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中作名词的 routine 均可数，须带冠词或所有格（a ... routine, his \"Aw, shucks\" Routine, the routine we were trying to use）。另有1条 routine maintenance 中 routine 作形容词（意为\"常规的\"）修饰 maintenance，不属于名词用法，已排除，如实说明。"
+  },
+  "core_meaning": "routine 作名词本源指反复使用、已成套路的一整套动作或做法，语料中主要体现为两类引申：一是贬义的\"（惯用的）套路、戏码\"，指某人惯于表演的一套言行以博取同情或蒙骗他人；二是技术语境下的\"程序、子程序\"。",
+  "categories": [
+    {
+      "title": "套路/戏码",
+      "structure": "a(n) [形容词/名词修饰语] routine（惯用的一套言行、伎俩）",
+      "note": "多带贬义，指某人惯用的、被识破的一套言行套路。",
+      "examples": [
+        {"en": "googly-eyed routine again.", "zh": "以及瞪大眼睛的把戏所骗了"},
+        {"en": "with your dress-shitty- to-ease-the-pain routine.", "zh": "好让我们好受点的手段根本骗不了我们"},
+        {"en": "Dinesh, don't fall for his \"Aw, shucks\" Routine.", "zh": "迪尼希 别被他的羞涩少年形象蒙蔽了"},
+        {"en": "Like, pull the whole Johnny Law routine with you?", "zh": "像拉你去庭审什么的似的"}
+      ]
+    },
+    {
+      "title": "（计算机）程序/子程序",
+      "structure": "the routine（技术语境下指代码中的一段程序）",
+      "examples": [
+        {"en": "and then we tethered it to the routine we were trying to use--", "zh": "然后套用进我们一直想用的这套进程"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "fall for sb.'s routine", "meaning": "被某人的套路/伎俩骗到"},
+    {"phrase": "pull the ... routine", "meaning": "耍……那一套/来那一套"}
+  ],
+  "sample_note": "共命中6条，其中5条为名词用法（4条\"套路/戏码\"义，1条\"程序\"义），另有1条 routine maintenance 中 routine 为形容词用法（常规的），按任务要求只统计名词用法，已排除；未见到 routine 更常见的\"日常惯例、常规\"这一核心义项（如 daily routine），如实说明。"
+}

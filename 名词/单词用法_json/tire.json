@@ -1,0 +1,52 @@
+{
+  "word": "tire",
+  "grammar": {
+    "countability": "动词义不涉及可数性；名词义（轮胎）通常可数，但语料样本仅1例，不足以验证其完整搭配规律",
+    "note": "动词'tire'（使疲倦）在语料中几乎全部以过去分词'tired'作表语形容词出现（be/get/feel tired），未见主动语态直接及物用法（如'this tires me'）的样本。名词'tire'（轮胎）本语料仅1例，无法据此判断其单复数/冠词搭配的完整规律，只能合理推测为常规可数名词。"
+  },
+  "core_meaning": "'tire'本义为(使)疲倦/疲惫（动词），语料中绝大多数以'tired'形容词形式出现，表身体或心理上的疲乏，并进一步引申出'对某事感到厌倦/不耐烦'(tired of...)以及形容事物'陈旧过时'(the tired, bloated, old web)的比喻用法。作名词时另有'轮胎'一义，与'疲倦'义纯属拼写读音相同的同形词，词源和含义完全无关，本语料中仅1例样本。",
+  "categories": [
+    {
+      "title": "身体疲乏",
+      "structure": "be/feel tired",
+      "examples": [
+        {"en": "I don't know. Uh... I'm just very tired.", "zh": "我不知道 我太累了"},
+        {"en": "Not really. I'm so fucking tired,", "zh": "也不是 我累得快死了"},
+        {"en": "But then I had lunch, and after that I was a little tired,", "zh": "但我吃了午饭 觉得有点累"}
+      ]
+    },
+    {
+      "title": "厌倦/不耐烦某事",
+      "structure": "be tired of + n./doing",
+      "examples": [
+        {"en": "I'm getting a little tired of this bias", "zh": "对于这种针对行业领袖的偏见"},
+        {"en": "and I'm tired of getting slapped for it.", "zh": "却还要忍受批评 我心累了"},
+        {"en": "But I'm tired of doing what I should do,", "zh": "但我不想再做应该做的事情了"},
+        {"en": "and he was tired of getting shit from his CEO,", "zh": "那时他不满他自己的首席执行官"}
+      ]
+    },
+    {
+      "title": "比喻：陈旧过时、老套乏味（形容事物而非人）",
+      "structure": "tired + n.",
+      "examples": [
+        {"en": "What's your end game here? You think after your tired rap,", "zh": "你到底想刷什么花招 你觉得你这样贫几句"},
+        {"en": "not on the tired, bloated, old web,", "zh": "发布在未来的新网络上"}
+      ]
+    },
+    {
+      "title": "名词：轮胎",
+      "note": "与动词'tire(使疲倦)'纯属拼写相同的同形词，词源、含义完全不同，本语料中仅此1例样本，量极少",
+      "examples": [
+        {"phrase": "change your tire", "en": "Richard, that's like asking a robot to change your tire", "zh": "理查德 这就好像开着车跑高速的时候"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "be/feel tired", "meaning": "感到疲倦"},
+    {"phrase": "be tired of + n./doing", "meaning": "厌倦某事"},
+    {"phrase": "tired rap", "meaning": "老套的说辞（贬义）"},
+    {"phrase": "tired, bloated, old (web)", "meaning": "陈旧臃肿过时的（网络）"},
+    {"phrase": "change a tire", "meaning": "换轮胎"}
+  ],
+  "sample_note": "语料共11条，其中10条均为动词'tire'的过去分词形容词用法'tired'（疲倦/厌倦及引申的'陈旧'义），仅1条为名词'轮胎'用法，名词义样本极度不足，无法据此归纳其可数性或搭配全貌，使用时需谨慎参考。"
+}

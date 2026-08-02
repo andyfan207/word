@@ -1,0 +1,60 @@
+{
+  "word": "size",
+  "grammar": {
+    "countability": "两者皆有（单数为主，复数表多个具体规格值）",
+    "note": "size 在语料中绝大多数以单数形式出现，常见结构 the size of X / this·that·our·that size / 物主代词+size，也可完全不加冠词直接作主语表通则（size matters）；作复数 sizes 时表示多个具体规格值（如多份文件的大小、多人的服装尺码），可数性明显。语料中还出现由 size 派生的复合形容词 king-sized（如 king-sized assholes），这已不是 size 本身的名词用法，未计入本总结的名词例句。"
+  },
+  "core_meaning": "size 本义指某事物在体积/数量/规模维度上的具体量度，即“大小/尺寸”。语料中最常用于表达文件、账单等具体测量值，并由此引申出团队、公司、社区等抽象规模义，以及服装/身材尺码义；复数 sizes 则指多个具体规格值。",
+  "categories": [
+    {
+      "title": "具体测量值（文件、账单、数据等物理/数值大小）",
+      "structure": "the size of X / this/that size / twice the size",
+      "note": "语料中出现频率最高的用法，多与文件大小、列表长度、账单金额等具体数值挂钩，偶尔用夸张比较（如与小国GDP相比）。",
+      "examples": [
+        {"en": "What is this file size?", "zh": "文件多大"},
+        {"en": "The file size is like, half.", "zh": "文件大小几乎只有一半"},
+        {"en": "It's just half the size I thought it would be.", "zh": "压缩文件大小只有我预想的一半"},
+        {"en": "And sorted list size is greater than plus, plus index?", "zh": "已排序列表的大小大于索引加1"},
+        {"en": "The total size of all sent messages", "zh": "发送信息的大小总和"}
+      ]
+    },
+    {
+      "title": "抽象规模（公司/团队/社区等组织规模）",
+      "structure": "a company/team/community of our/that/this size",
+      "note": "由具体尺寸义引申出的隐喻用法，表示组织或群体的规模大小，是语料中第二常见的分类。",
+      "examples": [
+        {"en": "Apparently, every company our size has to have one of those.", "zh": "显然 我们这样规模的公司都必须有"},
+        {"en": "I mean, you saw the size of that team at EndFrame.", "zh": "我是说 你看到'尾帧'销售团队的规模了"},
+        {"en": "Yeah! Yeah, partnering with a company of that size this early", "zh": "没错 这么早就与这样规模的公司合作"},
+        {"en": "is not remotely workable for a community of our size.", "zh": "对我们这个规模的社区很不可行"}
+      ]
+    },
+    {
+      "title": "身材/服装尺码及泛化的“大小”双关",
+      "structure": "size matters / the same size as sb",
+      "note": "size matters 在剧中带有性暗示双关，具体所指随语境浮动，非严格意义上的“大小”；the same size as 则是身材/服装尺码的直接用法。",
+      "examples": [
+        {"en": "No matter what you may have heard, size matters.", "zh": "不管大家怎么说 大小很重要"},
+        {"en": "Well, fortunately, you're the same size as the robot.", "zh": "幸运的是 你跟机器人的码数一样"}
+      ]
+    },
+    {
+      "title": "复数 sizes（多个具体规格值）",
+      "structure": "file sizes / your sizes",
+      "note": "复数形式印证 size 的可数性，具体指代多份文件的大小或多人的服装尺码。",
+      "examples": [
+        {"en": "Tabs create smaller file sizes, all right?", "zh": "用制表键的文件更小"},
+        {"en": "I've devoted my life to minimalizing file sizes.", "zh": "我这辈子都致力于缩小文件体积"},
+        {"en": "but once I have your sizes, we can all have them.", "zh": "但我知道你们的号码后就能一人一件"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the size of X", "meaning": "某物的大小/规模"},
+    {"phrase": "of our/that/this size", "meaning": "……规模的"},
+    {"phrase": "size matters", "meaning": "尺寸/大小很重要（剧中含双关）"},
+    {"phrase": "file size(s)", "meaning": "文件大小"},
+    {"phrase": "king-sized", "meaning": "加大号的（由 size 派生的复合形容词，非 size 本身的名词用法）"}
+  ],
+  "sample_note": "--exact 精确匹配 size 本身共20条；另有 sized/sizes 展开词形4条，其中 king-sized（1条）是复合形容词，不计入名词用法，file sizes/your sizes（3条）为 size 的复数形式，计入本总结。有效名词例句合计23条，未见verb“size up”的用法。"
+}

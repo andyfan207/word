@@ -1,0 +1,46 @@
+{
+  "word": "proposition",
+  "grammar": {
+    "countability": "可数",
+    "note": "样本仅3条，均为可数用法：a ... proposition。"
+  },
+  "core_meaning": "proposition 指提出来供讨论或权衡的一件事情/一个提议，既可以是抽象的\"事情、局面\"（如 a high-risk proposition），也可以是具体的\"商业提议\"。",
+  "categories": [
+    {
+      "title": "（有某种性质的）事情、局面",
+      "structure": "a ... proposition",
+      "note": "常与形容词连用，形容某件事本身的风险/性质，接近\"这是一件……的事\"。",
+      "examples": [
+        {
+          "en": "Funding any early-stage company is a high-risk proposition,",
+          "zh": "投资任何刚起步的公司风险都很大"
+        }
+      ]
+    },
+    {
+      "title": "商业提议、建议",
+      "structure": "a business proposition",
+      "examples": [
+        {
+          "en": "I have a business proposition I'd like to discuss with you.",
+          "zh": "我有一个生意上的提议 想和你讨论一下"
+        },
+        {
+          "en": "Laurie, I have a business proposition I'd like",
+          "zh": "劳丽，我有一个商业建议"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a high-risk proposition",
+      "meaning": "一件高风险的事"
+    },
+    {
+      "phrase": "a business proposition",
+      "meaning": "商业提议"
+    }
+  ],
+  "sample_note": "全剧仅命中3条，样本量很小，未见其他义项（如逻辑学\"命题\"），分类结论仅供参考。"
+}

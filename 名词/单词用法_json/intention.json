@@ -1,0 +1,46 @@
+{
+  "word": "intention",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "单数 intention 常用于表达\"（某人/某机构的）本意、宗旨、目的\"这一具体单一的意图，多接 of doing / to do；复数 intentions 常与 good/true/ultimate 等形容词连用，表达\"（一系列/整体上的）动机、居心\"，语料中两种形式均高频出现。"
+  },
+  "core_meaning": "intention 本源指\"心中打算要做某事的想法\"，即行动之前的意图/目的。单数形式偏向陈述具体的\"打算做什么\"，复数形式则更多用于评价某人真实/深层的\"用心、动机\"（尤其在怀疑对方是否表里如一时）。",
+  "categories": [
+    {
+      "title": "陈述具体意图/打算",
+      "structure": "sb's intention is to do / declare one's intention to do / make clear one's intentions",
+      "examples": [
+        {"en": "Our intention is not to push you out.", "zh": "我们的本意不是把你赶出去"},
+        {"en": "and you just declared your intention to walk.", "zh": "而你刚宣布了辞职意向"},
+        {"en": "Our intention is simply to transition you", "zh": "我们只打算把你调到一个"},
+        {"en": "This adorable little wombat made clear his intentions", "zh": "这个小可爱明确表示"}
+      ]
+    },
+    {
+      "title": "have (no) intention of doing：表示有/没有做某事的打算",
+      "structure": "have no intention of doing",
+      "examples": [
+        {"en": "You realize I have no intention of ever putting you on the stand?", "zh": "你知道我并没有打算让你出庭作证吧"},
+        {"en": "but, in fact, really the intention of Hooli from the beginning.", "zh": "这些从一开始就是'互利'的宗旨"}
+      ]
+    },
+    {
+      "title": "good/true/ultimate intentions：评价深层动机、真实居心",
+      "structure": "good intentions / true intentions / ultimate intentions",
+      "note": "复数+评价性形容词的搭配，常带有\"表面之下的真实用意\"这层潜台词，呼应英语俗语 the road to hell is paved with good intentions。",
+      "examples": [
+        {"en": "You-- you had good intentions, Jared.", "zh": "你是出于好心 贾里德"},
+        {"en": "and not really talking about our ultimate intentions.", "zh": "先不设计我们的终极目标"},
+        {"en": "she started to recognize the true intentions", "zh": "她开始意识到她的主人和创造者"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have no intention of doing", "meaning": "没有做某事的打算"},
+    {"phrase": "declare one's intention to do", "meaning": "宣布/表明做某事的意向"},
+    {"phrase": "good intentions", "meaning": "良好的初衷/好心"},
+    {"phrase": "true/ultimate intentions", "meaning": "真实/最终的动机、居心"},
+    {"phrase": "make clear one's intentions", "meaning": "表明自己的意图"}
+  ],
+  "sample_note": "9条命中全部为名词用法，样本量适中，单复数用法分布均衡，可以支持上述分类判断。"
+}

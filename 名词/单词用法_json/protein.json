@@ -1,0 +1,36 @@
+{
+  "word": "protein",
+  "grammar": {
+    "countability": "不可数",
+    "note": "两条语料均作不可数物质/营养素名词使用（泛指蛋白质这一类营养成分），无冠词、无复数形式，未见可数用法证据。"
+  },
+  "core_meaning": "protein 本源指人体所需的\"蛋白质\"这一营养物质，既可作为身体需要摄入的营养素泛称，也可构成复合名词指具体的蛋白质制品（如 protein powder 蛋白粉）。",
+  "categories": [
+    {
+      "title": "蛋白质（营养素/蛋白质制品）",
+      "structure": "need protein / protein powder",
+      "note": "两条例句分别是\"作为营养素被摄入\"与\"蛋白粉这一具体制品\"，本质仍是同一种物质，未单独拆分类别。",
+      "examples": [
+        {
+          "en": "Are you feeling unwell? Do you need protein?",
+          "zh": "你不舒服吗 需要摄入蛋白质吗"
+        },
+        {
+          "en": "Just some creatine, protein powder, soy extract.",
+          "zh": "只有什么肌酸 蛋白粉 大豆萃取物"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "need protein",
+      "meaning": "需要摄入蛋白质"
+    },
+    {
+      "phrase": "protein powder",
+      "meaning": "蛋白粉"
+    }
+  ],
+  "sample_note": "全语料仅命中2条（已用自动词形展开，grep 交叉核实结果一致），样本量极小，仅能确认其作不可数营养物质名词使用，未见其他义项或搭配。"
+}

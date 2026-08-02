@@ -1,0 +1,46 @@
+{
+  "word": "path",
+  "grammar": {
+    "countability": "可数名词，单数 a path / 复数 paths 均常见。",
+    "note": "语料中14条命中均为名词用法，未见动词用法；单复数均有出现（如 paths 表多条路径/多种方案）。"
+  },
+  "core_meaning": "path 的本源含义是\"供人行走的道路/路径\"，由具体的\"路\"引申为抽象的（人生、事业、技术等的）\"发展方向、前进的路线\"，是语料中最主要的用法；此外剧中还发展出固定的黑客文化梗\"the left-hand path\"，以及技术语境下指网络路由路径的用法。",
+  "categories": [
+    {
+      "title": "抽象引申：前进方向/发展道路",
+      "structure": "path forward / a...path / down a path",
+      "note": "全语料中最主要的用法，指人生选择、公司战略或技术发展的方向。",
+      "examples": [
+        {"en": "to be able to see the best path forward.", "zh": "才能看到最好的前进道路"},
+        {"en": "As we forge our new path together,", "zh": "既然我们要共同开辟新的道路"},
+        {"en": "will send us down a path to technological irrelevance", "zh": "会让我们走上一条与主流技术脱节的"},
+        {"en": "to pursue a more conventional path.", "zh": "开始过上更传统的生活"}
+      ]
+    },
+    {
+      "title": "剧中固定说法：the left-hand path",
+      "structure": "walk / welcome to the left-hand path",
+      "note": "剧中黑客文化梗，字面\"左手之路\"，隐喻\"邪道/暗黑之路\"，特指走向不正当竞争手段。",
+      "examples": [
+        {"en": "Stu Burns decided to walk the Left-Hand path with us.", "zh": "斯图·伯恩斯要与我们一起踏上黑魔法之路"},
+        {"en": "It's time to walk the left-hand path, Richard.", "zh": "是时候加入暗黑界了 理查德"},
+        {"en": "Welcome to the left-hand path, my friend.", "zh": "暗黑界欢迎你 我的朋友"}
+      ]
+    },
+    {
+      "title": "技术语境：网络/系统路径",
+      "structure": "a series of paths",
+      "note": "低频用法，指网络架构中的路由路径，比喻式描述技术方案。",
+      "examples": [
+        {"en": "that our network is kind of like a series of paths,", "zh": "我们的网络有点像一系列的路径"},
+        {"en": "But then, I thought that we don't need better paths.", "zh": "然后我又想到 我们需要的不是更好的路径"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "path forward", "meaning": "前进的道路/方向"},
+    {"phrase": "forge a path", "meaning": "开辟一条道路"},
+    {"phrase": "down a...path", "meaning": "走上……的道路"},
+    {"phrase": "the left-hand path", "meaning": "（剧中固定说法）邪道/暗黑之路"}
+  ]
+}

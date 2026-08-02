@@ -1,0 +1,74 @@
+{
+  "word": "fire",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体一场火/火灾/篝火时可数（a fire / fires / the fire），如 \"a pretty big fire\"、\"No fires in here\"；在 on fire、catch fire 等固定搭配中作不可数的状态名词使用，不带冠词。"
+  },
+  "core_meaning": "本义指“火”这一自然现象，既可指具体发生的一场火/火灾（可数），也可指作为物质/状态的“火”本身（不可数，常见于 on fire、catch fire 等搭配），并由此引申出“情绪/状态高涨”“走红、爆火”等比喻义。",
+  "categories": [
+    {
+      "title": "本义：具体的火/火灾",
+      "structure": "a/the fire, fires, fire hazard",
+      "note": "指现实中真实发生的火焰、火灾、篝火等，是最基础、最高频的名词义项。",
+      "examples": [
+        {"en": "It's a pretty big fire.", "zh": "你这火也太猛了点"},
+        {"en": "That's not a huge fucking fire hazard?", "zh": "难道不会有很大可能引起火灾吗"},
+        {"en": "No. No fires in here.", "zh": "不行 家里不能生火"},
+        {"en": "It says, \"Aim at the base of the fire.\"", "zh": "这上面写着 瞄准火源"},
+        {"en": "it is the safest room in the event, unlikely, of a fire.", "zh": "而且万一起火的话 这个房间是最安全的"},
+        {"en": "when it could've been a literal fire.", "zh": "这把火还可以真点呢"},
+        {"en": "Guys, there's a fire!", "zh": "着火了"},
+        {"en": "Well, concrete's still pretty warm from the fire.", "zh": "火后的混凝土还挺暖和"},
+        {"en": "and the rags smoldered and caught fire.", "zh": "破布慢燃 起火了"},
+        {"en": "survived the fire.", "zh": "未被大火焚毁"},
+        {"en": "the locals that were there to fight the fire", "zh": "本来之前赶来救火的居民"}
+      ]
+    },
+    {
+      "title": "固定搭配 on fire / catch fire：着火（字面义）",
+      "structure": "be on fire / catch (fucking) fire",
+      "note": "字面指“正在燃烧/着火了”，此时 fire 作不可数状态名词，不带冠词。",
+      "examples": [
+        {"en": "and lighting it on fire?", "zh": "丢火里烧成灰吗"},
+        {"en": "It caught fucking fire! ...until your shit software", "zh": "但它着火了 在你的烂软件"},
+        {"en": "Gilfoyle's shit hardware caught fire.", "zh": "吉尔弗约尔的烂硬件着火了"}
+      ]
+    },
+    {
+      "title": "固定搭配 on fire / catch fire：引申义（状态爆棚、爆红/走红）",
+      "structure": "be on fire / catch fire",
+      "note": "由“着火”引申出“(表现)状态火热、情绪高涨”或“(事物)突然走红、爆火”的比喻义。",
+      "examples": [
+        {"en": "I'm on fucking fire right now. Oh! She likes me, right?", "zh": "我简直火力全开 她喜欢我 对吧"},
+        {"en": "when we caught fire,", "zh": "后来我们一炮走红后"}
+      ]
+    },
+    {
+      "title": "习语：light a fire under sb.('s ass) —— 激励/催促某人行动",
+      "structure": "light a fire under sb.('s ass)",
+      "examples": [
+        {"en": "when there's a fire lit under his ass.", "zh": "表现就越好的那种人"},
+        {"en": "light a fire under this reporter's ass, won't I?", "zh": "点把火为这位记者促促驾了 对吧"}
+      ]
+    },
+    {
+      "title": "复合名词：fire department / fire guys —— 消防部门/消防员",
+      "structure": "fire + department/guys",
+      "note": "fire 作定语修饰后面的名词，指“消防”相关的机构或人员。",
+      "examples": [
+        {"en": "We need the fire guys.", "zh": "我们得找消防队"},
+        {"en": "Someone call the fire guys!", "zh": "给消防队打电话"},
+        {"en": "You could have a volunteer fire department.", "zh": "你可以搞个志愿消防部门"},
+        {"en": "And because of cuts to the fire department,", "zh": "由于消防经费缩减"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on fire", "meaning": "着火了；（引申）状态火热/表现出色"},
+    {"phrase": "catch fire", "meaning": "着火；（引申）走红、爆火"},
+    {"phrase": "fire hazard", "meaning": "火灾隐患"},
+    {"phrase": "fire department", "meaning": "消防部门"},
+    {"phrase": "light a fire under sb.", "meaning": "激励/催促某人赶紧行动"}
+  ],
+  "sample_note": "fire 在剧中是极高频多义词，共命中102条，其中约75条是动词“解雇（员工）”（fire sb.）或命令式“开火！”（Fire!，指开枪/开炮），已逐条通读甄别予以排除，本总结仅保留约27条真正的名词用法。另有个别孤例（如 S05E08 的 \"fire sale-ing\"、S04E10 的玩笑话 \"Dick fire\"）因语境特殊或过于孤立未纳入分类示例。"
+}

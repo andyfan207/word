@@ -1,0 +1,19 @@
+{
+  "word": "paradox",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中仅1条命中（'the paradox that...'，带定冠词单数），可数性主要依据常识判定，语料本身证据极为有限。"
+  },
+  "core_meaning": "指看似自相矛盾、却可能蕴含某种真实性的说法或情形，即'悖论、矛盾'。",
+  "categories": [
+    {
+      "title": "悖论/自相矛盾的情形",
+      "structure": "the paradox that...",
+      "examples": [
+        {"en": "the paradox that we're up against is", "zh": "我们要面对的主要矛盾是"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "样本量极少，语料中仅命中1条，无法覆盖该词的完整用法谱系（如'paradox of choice'等常见搭配未出现），分类和固定搭配表仅基于这一条例句，如需更充分证据建议扩充语料来源。"
+}

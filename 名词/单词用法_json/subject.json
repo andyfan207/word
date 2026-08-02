@@ -1,0 +1,88 @@
+{
+  "word": "subject",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词，用于\"话题\"\"对象\"义时搭配冠词（the subject, a subject）。语料中还高频出现形容词性短语 be subject to（受……约束/取决于……），此时 subject 不再是独立名词，而是构成固定的表语结构。未见明显的不可数用法。"
+  },
+  "core_meaning": "subject 本源指\"被置于……之下、被支配/被讨论的对象\"（拉丁词源 sub- \"在下\" + jacere \"放置\"），由此延伸出两个方向：一是话语/讨论层面的\"话题\"，二是被动、受制层面的\"对象/受支配者\"（研究对象、受审查/受批准的对象）。",
+  "categories": [
+    {
+      "title": "话题/议题",
+      "structure": "change the subject",
+      "examples": [
+        {
+          "en": "Let me change the subject. I have--",
+          "zh": "我们换个话题吧 我这"
+        },
+        {
+          "en": "Stop trying to change the subject, Richard!",
+          "zh": "别转移话题了 理查德"
+        }
+      ],
+      "note": "指谈话中讨论的内容，语料中最高频。"
+    },
+    {
+      "title": "形容词短语：受制于/需经……",
+      "structure": "be subject to",
+      "examples": [
+        {
+          "en": "Your code will be subject to private review.",
+          "zh": "你们的代码都会被私下审查"
+        },
+        {
+          "en": "It's subject to his approval.",
+          "zh": "这需要他的许可"
+        }
+      ],
+      "note": "表示某事的成立取决于另一条件，或需接受某种审查/批准，语料中出现频率与话题义并列靠前。"
+    },
+    {
+      "title": "名词：（研究/实验）对象",
+      "structure": "subject: Fiona, the subject will...",
+      "examples": [
+        {
+          "en": "Running emotion recognition protocol on subject: Fiona.",
+          "zh": "运行情感认知协议 运行对象 菲奥娜"
+        },
+        {
+          "en": "and the subject will reciprocate: Pets names,",
+          "zh": "工程对象就会给他反馈 比如宠物名"
+        }
+      ],
+      "note": "指被观察、被测试的人或事物，常见于科研、心理测评语境。"
+    },
+    {
+      "title": "名词：（成为……的）对象/主体",
+      "structure": "the subject of X",
+      "examples": [
+        {
+          "en": "until he became the subject of a bidding war?",
+          "zh": "你不是正要驱逐他吗（成为竞购战的对象）"
+        }
+      ],
+      "note": "指某人或某事成为某种事件、议论的对象。"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "change the subject",
+      "meaning": "转移话题"
+    },
+    {
+      "phrase": "be subject to",
+      "meaning": "受制于/需经批准"
+    },
+    {
+      "phrase": "the subject of X",
+      "meaning": "成为X的对象"
+    },
+    {
+      "phrase": "subject: [名字]",
+      "meaning": "（实验/测试中的）对象"
+    },
+    {
+      "phrase": "on subject",
+      "meaning": "针对某研究对象"
+    }
+  ]
+}

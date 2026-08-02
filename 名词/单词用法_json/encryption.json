@@ -1,0 +1,44 @@
+{
+  "word": "encryption",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中全部作不可数名词使用，前面不加冠词、无复数形式出现，指\"加密\"这一技术/过程本身（bypassing encryption, weak encryption standard）。"
+  },
+  "core_meaning": "encryption 指对数据进行加密处理的技术或过程，使信息在传输或存储时无法被未授权方读取。",
+  "categories": [
+    {
+      "title": "加密技术/过程本身",
+      "structure": "encryption（不可数，单独作主语或宾语）",
+      "examples": [
+        {
+          "en": "is by bypassing encryption.",
+          "zh": "就是绕过加密"
+        },
+        {
+          "en": "uses a weak encryption standard",
+          "zh": "靠的是一个叫做P‐256 的"
+        },
+        {
+          "en": "What encryption does Tesla use?",
+          "zh": "特斯拉用的什么加密技术"
+        }
+      ]
+    },
+    {
+      "title": "作定语，修饰其他技术名词",
+      "structure": "encryption + key/standard",
+      "examples": [
+        {
+          "en": "with providing me your TLS encryption key,",
+          "zh": "向我提供你的TLS 密钥"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "bypass encryption", "meaning": "绕过加密"},
+    {"phrase": "encryption standard", "meaning": "加密标准"},
+    {"phrase": "encryption key", "meaning": "加密密钥"}
+  ],
+  "sample_note": "全部命中仅4条，且集中在同一集（S06E07）的同一段剧情（讨论特斯拉/TLS加密）中，样本量很小，未覆盖到encryption的其他常见搭配（如end-to-end encryption），结论仅供参考。"
+}

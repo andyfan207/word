@@ -1,0 +1,36 @@
+{
+  "word": "panel",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以单数panel出现（'a panel of...'、'the panel'、'this panel'等），未见复数panels，但作为具体面板/小组的常规可数名词用法。"
+  },
+  "core_meaning": "本义为一块独立的平面板材（如面板、嵌板），引申为由若干人组成的小组，尤指评审团、座谈讨论小组等。",
+  "categories": [
+    {
+      "title": "实物面板（电气/建筑/家具）",
+      "structure": "power panel / breaker panel / modesty panel",
+      "examples": [
+        {"en": "I can run cable through the drop panel in the ceiling", "zh": "我可以将电缆从天花板的托板后面"},
+        {"en": "all the way to the building's main power panel.", "zh": "一直穿过去接到主电源板上"},
+        {"en": "but I think I might invest in a modesty panel for your desk.", "zh": "但我想我应该给你的桌子加块遮脚板"}
+      ]
+    },
+    {
+      "title": "专家组/座谈讨论小组",
+      "structure": "a panel (of sb) / (be) on a/the panel",
+      "note": "指由多人组成的评审团、用户调研小组或公开座谈讨论小组，常见于会议、评审、访谈等场合。",
+      "examples": [
+        {"en": "I put together a panel of the most active users", "zh": "组建了一个由最活跃用户组成的小组", "phrase": "a panel of users"},
+        {"en": "the night before he was our judge on the TechCrunch panel,", "zh": "还是他担任创业展会评委前一夜"},
+        {"en": "Women in Tech Empowerment panel. Kara's moderating.", "zh": "以此互相提升 卡拉负责主持"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "breaker/power panel", "meaning": "断路器/电源面板"},
+    {"phrase": "panel discussion", "meaning": "座谈会/小组讨论"},
+    {"phrase": "be/do a panel", "meaning": "参加座谈会/担任小组成员"},
+    {"phrase": "panel of judges", "meaning": "评审团"}
+  ],
+  "sample_note": "'a panel of the most active users'一句中文字幕原文有截断，中文翻译为编者据上下文与英文原意补全概括，非逐字对照原字幕。"
+}

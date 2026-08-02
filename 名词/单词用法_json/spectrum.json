@@ -1,0 +1,32 @@
+{
+  "word": "spectrum",
+  "grammar": {
+    "countability": "样本极少（仅2条），可数性未能充分验证",
+    "note": "两条命中均为单数the/some spectrum，出现在同一种口语习语'on the spectrum'及其变体中，未见spectrum作'光谱/频谱/范围'本义时的可数用法（如a spectrum / spectrums/spectra），无法据此判断典型可数性。"
+  },
+  "core_meaning": "spectrum本源指一个连续变化的范围/序列（如光谱、频谱），引申指抽象特质或行为表现的连续区间。口语中'on the spectrum'是对'自闭症谱系（autism spectrum）'一词的省略/戏谑说法，用来调侃某人行为古怪、不合常规。",
+  "categories": [
+    {
+      "title": "口语习语：on the spectrum，戏谑指某人行为怪异/不合常规",
+      "structure": "on the spectrum / on some end of some spectrum",
+      "note": "均省略了autism等限定词，是对'自闭症谱系'说法的调侃式引用，而非科学意义上'光谱/频谱'的字面用法",
+      "examples": [
+        {
+          "en": "Boy, is she on the spectrum.",
+          "zh": "老天 她还真是敢写"
+        },
+        {
+          "en": "is definitely on some end of some spectrum,",
+          "zh": "绝对不是什么正常人"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on the spectrum",
+      "meaning": "（戏谑口语）行为异于常人，暗指'自闭症谱系'的调侃说法"
+    }
+  ],
+  "sample_note": "全剧仅命中2条，且都是同一种口语习语（'on the spectrum'及其变体），未出现spectrum表示'光谱/频谱/范围'本义的用法。样本量过低，不足以覆盖该词的常规义项，分类仅反映语料原貌，请谨慎参考。"
+}

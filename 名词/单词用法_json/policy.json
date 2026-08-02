@@ -1,0 +1,39 @@
+{
+  "word": "policy",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单数 policy 与复数 policies（自动词形展开中列出，但未实际命中）均属常规可数名词，通常与 a/the/our/company 等限定词连用，如 \"the policy\"、\"our policy\"、\"a no dog policy\"。"
+  },
+  "core_meaning": "policy 本义指'一套明文或约定俗成的规定、方针'，既可以是公司/机构内部的规章制度，也可以延伸指保险合同中的'保险单'。",
+  "categories": [
+    {
+      "title": "公司/机构规章制度",
+      "structure": "company/office policy / a policy on X / no dog policy",
+      "note": "语料中最主要的用法，涵盖骚扰条例、匿名举报规定、禁狗规定、员工约会政策、私人飞机使用条例等具体规章。",
+      "examples": [
+        {"en": "harassment policy and workplace code of conduct.", "zh": "骚扰条例还有工作环境规范的问题"},
+        {"en": "Actually, our policy guarantees anonymity,", "zh": "实际上 我们的政策是匿名制"},
+        {"en": "Well at Optimoji, we had a no dog policy.", "zh": "我们爆绘文字是有无狗政策的"},
+        {"en": "that we need to revise the office dating policy,", "zh": "我们需要修改员工约会政策"},
+        {"en": "I thought that was the company policy ‐these days.", "zh": "我认为现在这是公司政策了"}
+      ]
+    },
+    {
+      "title": "保险单/保险政策",
+      "structure": "insurance policy",
+      "note": "延伸至保险合同语境，指一份具体的保单。",
+      "examples": [
+        {"en": "and an umbrella insurance policy if that does not go well.", "zh": "还需要伞护式责任保险以防万一"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "company policy", "meaning": "公司政策/规定"},
+    {"phrase": "no dog policy", "meaning": "禁止携狗规定"},
+    {"phrase": "insurance policy", "meaning": "保险单"},
+    {"phrase": "policy on X", "meaning": "关于X的规定"},
+    {"phrase": "waive a policy", "meaning": "废除/取消一项政策"},
+    {"phrase": "revise a policy", "meaning": "修改政策"}
+  ],
+  "sample_note": "全库共命中 16 条例句，均已通读；其中'no dog policy'一个搭配在 S05E02 单集中重复出现约 7 次（人物反复争论该规定），本文件只选取其中 1 条代表性例句，未逐条列出，以免速查内容冗余。"
+}

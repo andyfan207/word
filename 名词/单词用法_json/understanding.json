@@ -1,0 +1,40 @@
+{
+  "word": "understanding",
+  "grammar": {
+    "countability": "两者皆有：表示\"对某事物的掌握/看法\"时多接近可数（a great understanding of...），表示\"体谅/宽容\"时不可数",
+    "note": "语料中understanding的绝大多数命中（88条自动展开结果中的大部分）都是动词understand/understood的各种形态（明白、理解），真正作名词用的只有极少数：'a great understanding of humanity'（可数，加不定冠词a）、'It's my understanding that...'（固定句式，前面用my限定，不可数）、'thanks for understanding'（不可数，表体谅/宽容义，等同于thanks for your understanding）。"
+  },
+  "core_meaning": "understanding作名词的本源含义是\"理解、领会\"，由动词understand（理解）加后缀-ing名词化而来；可指对某事物的认知/掌握程度，也可指人与人之间的体谅、包容。",
+  "categories": [
+    {
+      "title": "对某事物的理解/掌握（认知）",
+      "structure": "have a(n) (形容词) understanding of sth",
+      "note": "表示对某个领域或对象的知识、领悟程度，可数，常与形容词连用。",
+      "examples": [
+        {"en": "You clearly have a great understanding of humanity.", "zh": "看来你已经深谙人性之道"}
+      ]
+    },
+    {
+      "title": "\"据我了解/我的看法是\"（固定句式）",
+      "structure": "It's my understanding (that)...",
+      "note": "口语中用来引出自己了解到的情况或个人判断，语气比\"I think\"更正式、更谨慎，不可数。",
+      "examples": [
+        {"en": "It's my understanding you did in fact instruct Nucleus engineers", "zh": "我认为你好像确实指示纽核力工程师"}
+      ]
+    },
+    {
+      "title": "体谅/宽容",
+      "structure": "thanks for (your) understanding",
+      "note": "表示对方的耐心、包容，常用于致谢或致歉场合；语料中该句省略了物主代词your，但含义与\"thank you for your understanding\"一致，不可数。",
+      "examples": [
+        {"en": "All right. Well, thanks for understanding.", "zh": "好吧 谢谢理解"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have an understanding of sth", "meaning": "对某事有所了解/掌握"},
+    {"phrase": "it's my understanding that...", "meaning": "据我了解……"},
+    {"phrase": "thanks for your understanding", "meaning": "感谢你的体谅"}
+  ],
+  "sample_note": "understanding自动展开后共命中88条例句，但绝大多数是动词understand/understood（明白、理解）的各种时态，经逐条排除动词、形容词（如'she'll be very understanding'中understanding是形容词\"通情达理的\"）和动名词作宾语（如'not understanding'、'a hard time understanding'属于动词ing形式而非名词短语）后，真正的名词用法仅剩3条，样本量很低，三个分类各只有1例，供参考，不代表完整语义分布。"
+}

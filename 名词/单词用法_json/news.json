@@ -1,0 +1,81 @@
+{
+  "word": "news",
+  "grammar": {
+    "countability": "不可数",
+    "note": "不可数名词，无复数形式；作主语时谓语动词用单数，如\"the good news is...\"、\"it's news\"。常与good/bad/big/breaking等形容词搭配表示某一条/类消息，但news本身不可数、不能说\"a news\"或\"two news\"。"
+  },
+  "core_meaning": "news 本义指\"新近发生、值得告知的事情\"，作不可数集合名词使用，既可指日常口语中的\"消息/信息\"，也可指媒体行业意义上的\"新闻报道\"。",
+  "categories": [
+    {
+      "title": "（好/坏/大）消息，口语通知",
+      "structure": "good/bad/big news, have (some) news for sb",
+      "note": "语料中最高频的用法，多为角色之间告知某件事情的进展。",
+      "examples": [
+        {
+          "en": "OK, that's great news.",
+          "zh": "很好 这是个好消息"
+        },
+        {
+          "en": "Yeah, uh, bad news.",
+          "zh": "对 有个坏消息"
+        },
+        {
+          "en": "And lastly, I have big news.",
+          "zh": "最后 我还要宣布一个重要的消息"
+        },
+        {
+          "en": "I got news for you, Jared.",
+          "zh": "我有事要告诉你 贾里德"
+        }
+      ]
+    },
+    {
+      "title": "新闻报道（媒体/新闻行业意义）",
+      "structure": "news alert/website/aggregation, breaking news, on the news",
+      "examples": [
+        {
+          "en": "location-based mobile news aggregation as you know it.",
+          "zh": "基于位置的移动新闻汇聚的及时程度"
+        },
+        {
+          "en": "Obviously, you don't have your Hooli news alerts up to date.",
+          "zh": "看来你对最近'互利'的新闻不怎么关注啊"
+        },
+        {
+          "en": "Breaking news.",
+          "zh": "最新消息"
+        },
+        {
+          "en": "Why is the television on the news?",
+          "zh": "为什么电视在播新闻"
+        }
+      ]
+    },
+    {
+      "title": "引申：值得关注/被报道的事",
+      "structure": "it's news / everything sb does is news",
+      "note": "低频引申用法，指某人某事本身具有新闻价值、会引发媒体关注。",
+      "examples": [
+        {
+          "en": "Richard, when I do something, it's news.",
+          "zh": "理查德 我干什么都是新闻"
+        },
+        {
+          "en": "I told you, Richard, everything I do is news.",
+          "zh": "我说过 理查德 我做什么都是新闻"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "good news / bad news", "meaning": "好消息/坏消息"},
+    {"phrase": "breaking news", "meaning": "最新/突发新闻"},
+    {"phrase": "news alert", "meaning": "新闻提醒"},
+    {"phrase": "news website", "meaning": "新闻网站"},
+    {"phrase": "news aggregation", "meaning": "新闻聚合"},
+    {"phrase": "on the news", "meaning": "在新闻中/电视新闻播出"},
+    {"phrase": "any news?", "meaning": "有什么消息/进展吗"},
+    {"phrase": "have news for sb", "meaning": "有事/有消息要告诉某人"}
+  ],
+  "sample_note": "该词初步匹配到298条，但绝大多数（约249条）实为形容词\"new\"（及比较级newer/newest）被脚本词形展开误召回（news与new共享匹配前缀），已逐条排查并剔除，仅保留49条真正的名词\"news\"用例进行分类归纳，分类例句为代表性摘选。"
+}

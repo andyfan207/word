@@ -1,0 +1,39 @@
+{
+  "word": "diseases",
+  "grammar": {
+    "countability": "可数",
+    "note": "disease 是可数名词，单数 a disease（某种具体的病）、复数 diseases（多种疾病，常用于泛指'各类疾病'），语料中三条命中分别是复数泛指（congenital diseases 先天性疾病）和单数具体所指（a wasting disease、what kind of disease，均加了限定词/疑问词）。"
+  },
+  "core_meaning": "disease 本源指身体机能因病原体、遗传或退化而出现的持续性异常状态，即'疾病'，强调有明确病理机制、可被诊断命名的病症（区别于泛指身体不适的 illness/sickness）。",
+  "categories": [
+    {
+      "title": "具体的某种疾病",
+      "structure": "a disease / what kind of disease",
+      "examples": [
+        {
+          "en": "with a wasting disease because of my slender frame.",
+          "zh": "指责我吃东西就是浪费粮食"
+        },
+        {
+          "en": "I don't care what kind of disease she had!",
+          "zh": "我不在乎她得的什么病"
+        }
+      ]
+    },
+    {
+      "title": "泛指各类疾病（复数）",
+      "structure": "congenital diseases",
+      "examples": [
+        {
+          "en": "in some babies with congenital diseases,",
+          "zh": "在有先天疾病的孩子身上找到的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "congenital disease", "meaning": "先天性疾病"},
+    {"phrase": "wasting disease", "meaning": "消耗性疾病（导致消瘦）"}
+  ],
+  "sample_note": "命中3条，样本量很小，分类结论仅供参考，未覆盖其他常见引申用法（如 disease 用于比喻社会问题、Alzheimer's disease 等专有病名）。"
+}

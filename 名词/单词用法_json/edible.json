@@ -1,0 +1,22 @@
+{
+  "word": "edible",
+  "grammar": {
+    "countability": "可数（几乎总以复数edibles出现）",
+    "note": "语料中唯一一条名词用法为复数形式edibles；edible本身绝大多数场合是形容词（意为'可食用的'，如edible food），只有在非正式/俚语语境下才名词化，指'（尤指含大麻成分的）食品'，通常用复数edibles，单数an edible也存在但本语料未出现。"
+  },
+  "core_meaning": "作名词时，edible（常用复数edibles）指可以吃的食品，在美剧口语语境中特指经大麻浸制、混有大麻成分的零食/食品（marijuana edibles），是形容词edible（可食用的）的非正式名词化用法。",
+  "categories": [
+    {
+      "title": "（俚语）大麻食品/零食",
+      "structure": "some edibles / edibles",
+      "note": "非正式口语用法，指含大麻成分的可食用零食，与作形容词的'可食用的'（如edible food）需严格区分，语料中仅此一种名词用法。",
+      "examples": [
+        {"en": "I mean, they have some edibles there.", "zh": "倒是的确有卖吃的东西"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have some edibles", "meaning": "有一些（大麻）食品/零食"}
+  ],
+  "sample_note": "edible作名词在语料中仅命中1条（且需排除大量作形容词使用的edible food等无关命中），样本量极小，不足以覆盖该词名词用法的全貌，仅供参考。"
+}

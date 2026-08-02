@@ -1,0 +1,71 @@
+{
+  "word": "cap",
+  "grammar": {
+    "countability": "视具体义项而定：帽子/胶囊义可数；cap table作固定复合名词短语通常带定冠词the cap table；market cap作抽象概念不可数、不加冠词，语料中未见复数caps用于此二义。",
+    "note": "该词在语料中另外高频作及物动词使用（capped=限制/设上限，caps=以…为上限），本文件已排除动词用例，只收名词。"
+  },
+  "core_meaning": "cap本源指盖子/顶部覆盖物（帽子、瓶盖等），引申出\"上限\"之义（market cap、封顶），并在创投语境中固化为cap table这一专有金融术语（资本化表/股权结构表）。",
+  "categories": [
+    {
+      "title": "cap table（股权/资本结构表，创投术语）",
+      "structure": "the cap table",
+      "note": "全语料最高频用法，特指公司股权分配明细表",
+      "examples": [
+        {
+          "en": "Can I see your cap table, investment deck,",
+          "zh": "我能看一下你们的资产表 投资分析"
+        },
+        {
+          "en": "- to see if I can defend our cap table. - OK.",
+          "zh": "-看如何合理分配股权 -好的"
+        },
+        {
+          "en": "So, we need to get this cap table done tout de suite.",
+          "zh": "所以我们得马上搞定这个资产表"
+        }
+      ]
+    },
+    {
+      "title": "帽子（字面义）",
+      "structure": "a cap",
+      "examples": [
+        {
+          "en": "Flank that little fucker in the black cap!",
+          "zh": "从侧翼包夹那个戴黑帽子的混蛋"
+        },
+        {
+          "en": "Where's the dunce cap?",
+          "zh": "怎么没戴你的傻瓜帽"
+        }
+      ]
+    },
+    {
+      "title": "market cap（市值，低频）",
+      "structure": "market cap",
+      "examples": [
+        {
+          "en": "And while I know their market cap is seven billion dollars-plus,",
+          "zh": "尽管我知道他们市值有七十多亿美元"
+        }
+      ]
+    },
+    {
+      "title": "低频catch-all：药丸/胶囊俚语",
+      "note": "gold caps为毒品俚语，指某种胶囊状毒品",
+      "examples": [
+        {
+          "phrase": "gold caps",
+          "en": "He ate the whole bag of gold caps.",
+          "zh": "他把那袋黄金胶囊[毒品]全吃了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cap table", "meaning": "股权/资本结构表"},
+    {"phrase": "market cap", "meaning": "市值"},
+    {"phrase": "dunce cap", "meaning": "傻瓜帽（惩罚性尖顶帽）"},
+    {"phrase": "gold caps", "meaning": "（俚语）胶囊状毒品"}
+  ],
+  "sample_note": "语料命中11条，其中2条(capped用作\"设上限\"、caps用作\"限制在…\"的及物动词)为动词用法已排除，仅保留9条名词用法参与分类。cap table重复出现5次，示例已适当去重。"
+}

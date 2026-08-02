@@ -1,0 +1,22 @@
+{
+  "word": "dawn",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一的普通名词用法是不可数的抽象义（the dawn of time，习语结构 the dawn of + N），未见其字面义'拂晓/黎明'的可数或不可数用法实例。"
+  },
+  "core_meaning": "dawn 本义指黎明/拂晓（一天中天刚亮的时刻），引申可指某事物的开端/起源，常见于 the dawn of + 名词 这一习语结构。",
+  "categories": [
+    {
+      "title": "抽象引申义：开端/起源",
+      "structure": "the dawn of + N",
+      "note": "语料中唯一一条真正的普通名词用法，属于固定习语，未见字面'黎明'义的例句。",
+      "examples": [
+        {"en": "Since the dawn of time,", "zh": "从创世之初"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the dawn of time/a new era", "meaning": "某事物的开端/起源（时间的开端/新纪元的开端）"}
+  ],
+  "sample_note": "脚本共命中5条，其中4条实为人名'Dawn Simon'（公关角色）或专有名词'Bovine Dawn'（黑客组织名），均非普通名词'dawn'的真实用法，已排除。真正可用的普通名词例句仅1条（'the dawn of time'的习语用法），样本量严重不足，无法支撑多义项分类，且字面义'黎明/拂晓'在本剧语料中完全没有出现，仅供极有限参考。"
+}

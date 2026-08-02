@@ -1,0 +1,67 @@
+{
+  "word": "repository",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中既有单数（a central repository、a retired repository、their repository）也有复数（code repositories），且常带定冠词/不定冠词，是典型的可数名词。"
+  },
+  "core_meaning": "repository 本义指存放、收藏事物的场所或容器，在技术语境中引申指集中存储代码、数据等信息的仓库。",
+  "categories": [
+    {
+      "title": "代码仓库",
+      "structure": "(the) code repository / repositories",
+      "note": "指存放程序代码的版本库，可被克隆、删除",
+      "examples": [
+        {
+          "en": "As soon as we run it, it will delete the entire code repository.",
+          "zh": "只要运行它 就会清除整个代码库"
+        },
+        {
+          "en": "Plus, we cloned their repository,",
+          "zh": "我们还复制了她们的代码库"
+        },
+        {
+          "en": "deleting its code repositories,",
+          "zh": "删除公司的代码库"
+        }
+      ]
+    },
+    {
+      "title": "数据/信息存储库",
+      "structure": "a (central/retired) repository (of data)",
+      "note": "指集中存放数据或旧版本资源的存储库",
+      "examples": [
+        {
+          "en": "The player I gave them was from a retired repository",
+          "zh": "我只给了他们老版播放器"
+        },
+        {
+          "en": "It requires a central repository of data, right?",
+          "zh": "它需要集中储存数据 对吧"
+        },
+        {
+          "en": "for the video chat data repository.",
+          "zh": "我进入视频聊天数据库的权限"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "code repository",
+      "meaning": "代码仓库/代码库"
+    },
+    {
+      "phrase": "central repository",
+      "meaning": "中央/集中存储库"
+    },
+    {
+      "phrase": "clone a repository",
+      "meaning": "克隆代码库"
+    },
+    {
+      "phrase": "data repository",
+      "meaning": "数据仓库/数据库"
+    }
+  ],
+  "sample_note": "共找到6条真实命中，全部为技术语境下的\"代码/数据仓库\"义项，未见其他义项，样本量适中但集中于同一场景（Pied Piper 相关的技术剧情）。"
+}

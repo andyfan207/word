@@ -1,0 +1,31 @@
+{
+  "word": "surface",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均搭配 the/a + surface (of ...) 结构，指具体某个物体或液体的表层，属可数名词单数形式；未出现复数 surfaces。"
+  },
+  "core_meaning": "surface 本义指物体或液体的最外层/表层，引申可比喻事物表面呈现出来、尚未深入观察到的样子（即“表象”）。",
+  "categories": [
+    {
+      "title": "物体/液体的表层（本义）",
+      "structure": "the surface of ...",
+      "examples": [
+        {"en": "that can heat the surface of a person's skin instead,", "zh": "可以加热人类皮肤表面的微波技术"},
+        {"en": "floating on the surface of your pool.", "zh": "浮着一坨巨型的臭狗屎"}
+      ]
+    },
+    {
+      "title": "表面现象/表象（比喻引申义）",
+      "structure": "on the surface",
+      "note": "固定短语 on the surface 表示“从表面上看”，暗示与实际情况可能不同。",
+      "examples": [
+        {"en": "in spite of what it may seem like on the surface,", "zh": "不管表象如何"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the surface of ...", "meaning": "……的表面"},
+    {"phrase": "on the surface", "meaning": "表面上看"}
+  ],
+  "sample_note": "语料仅命中3条，比喻义 on the surface 仅1条，样本量很小，分类仅供参考。"
+}

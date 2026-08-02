@@ -1,0 +1,40 @@
+{
+  "word": "circumstances",
+  "grammar": {
+    "countability": "多用复数形式（表整体状态，非数量意义上的复数）",
+    "note": "语料中绝大多数用复数 circumstances 泛指客观情况/处境，是一种整体状态描述而非可数个体的堆叠；也可见罕见的单数 a circumstance（例句3），此时表示\"一种具体的境况/遭遇\"，可数。"
+  },
+  "core_meaning": "circumstance 本源指围绕某件事情、某个人所处的客观条件和情境的总和，即\"境况/处境\"；由此发展出固定短语 under no circumstances（无论何种情况下都不），强调排除一切可能的客观条件例外。",
+  "categories": [
+    {
+      "title": "泛指客观情况/处境（复数 circumstances）",
+      "structure": "the circumstances",
+      "examples": [
+        {"en": "regarding the unfortunate circumstances that have forced me", "zh": "我放弃这大好公司的股份背后"},
+        {"en": "which considering the current circumstances,", "zh": "考虑到现在的情况"}
+      ]
+    },
+    {
+      "title": "under no circumstances（固定短语，无论如何都不）",
+      "structure": "under no circumstances",
+      "examples": [
+        {"en": "Now, you are under no circumstances to order any movie on demand,", "zh": "无论如何 都不许通过有线电视点播电影"}
+      ]
+    },
+    {
+      "title": "a circumstance（单数，较少见，指一种具体境况/遭遇）",
+      "structure": "a circumstance",
+      "note": "惯用语通常写作 a victim of circumstance（不加冠词于circumstance），语料中此处用了 a circumstance。",
+      "examples": [
+        {"en": "Sorry. You are victims of a circumstance.", "zh": "抱歉 你们是时代浪潮的受害者"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "under no circumstances", "meaning": "无论如何都不；决不"},
+    {"phrase": "the current circumstances", "meaning": "当前形势/处境"},
+    {"phrase": "unfortunate circumstances", "meaning": "不幸的处境"},
+    {"phrase": "a victim of circumstance(s)", "meaning": "时运不济的受害者"}
+  ],
+  "sample_note": "自动匹配共4条，样本量很小，各分类仅1-2条例句，已全部通读并如实标注，未编造额外例句。"
+}

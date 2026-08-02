@@ -1,0 +1,31 @@
+{
+  "word": "viewers",
+  "grammar": {
+    "countability": "可数",
+    "note": "viewer(s)在两种义项下均为可数名词：单数the viewer可指某个具体的播放/观看界面；复数viewers常与具体数字连用，表示观看人数。"
+  },
+  "core_meaning": "viewer本义指\"观看者/观众\"，引申可指供人观看内容的界面或设备（如视频播放窗口）；复数viewers在剧中多用于统计某直播/视频的实时观看人数。",
+  "categories": [
+    {
+      "title": "观看界面/播放窗口（设备义，罕见）",
+      "structure": "the viewer",
+      "note": "指代产品界面里用于播放视频的窗口本身，而非\"观众\"，语料中仅1例，属罕见义项。",
+      "examples": [
+        {"en": "Okay, look, you have to put our logo in the viewer.", "zh": "你一定要在界面内放上我们的商标"}
+      ]
+    },
+    {
+      "title": "观众/观看人数（可数复数，常接具体数字）",
+      "structure": "数字 + viewers",
+      "examples": [
+        {"en": "We're up over 20,000 viewers.", "zh": "已经有超过两万人在观看了"},
+        {"en": "We're up over 300,000 viewers!", "zh": "在线观看人数超过30 万了"},
+        {"en": "We're now at 78 viewers,", "zh": "我们现在有78 位观众"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "数字 + viewers", "meaning": "多少观看人数/多少位观众"}
+  ],
+  "sample_note": "语料仅命中4条例句，样本量偏低；其中\"设备/播放窗口\"义项仅1例，难以充分验证其典型用法，仅作参考。"
+}

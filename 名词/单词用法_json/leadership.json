@@ -1,0 +1,83 @@
+{
+  "word": "leadership",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中全部作不可数抽象名词使用，前面不加不定冠词（question your leadership, a failure of leadership），未见复数形式 leaderships；指\"领导层/领导集体\"这一集合概念时（the previous leadership）依然按不可数处理，不加复数。"
+  },
+  "core_meaning": "leadership 本源指\"处于领导地位、带领他人\"这一行为和能力，由此既可指个人的领导才能/领导风格，也可指领导这一职责/地位本身，还可引申指担任领导角色的那群人（领导层）。",
+  "categories": [
+    {
+      "title": "领导能力、领导力（个人素质）",
+      "structure": "question/discuss one's leadership",
+      "examples": [
+        {
+          "en": "Well, then I question your leadership.",
+          "zh": "那我就要质疑你的领导力了"
+        },
+        {
+          "en": "to my team and to my leadership,",
+          "zh": "和我的领导能力"
+        },
+        {
+          "en": "and the rumors swirling about your leadership.",
+          "zh": "面对关于你领导力四起的谣言"
+        },
+        {
+          "en": "looks like leadership.",
+          "zh": "这叫领导力"
+        }
+      ]
+    },
+    {
+      "title": "领导地位、领导职责",
+      "structure": "price/role of leadership",
+      "examples": [
+        {
+          "en": "But that is the price of leadership.",
+          "zh": "但这就是领导的代价"
+        },
+        {
+          "en": "a bigger leadership role in the company.",
+          "zh": "承担更多的领导职责"
+        },
+        {
+          "en": "is a failure of leadership.",
+          "zh": "正是你作为领导者无能的表现"
+        }
+      ]
+    },
+    {
+      "title": "领导层、领导集体（低频）",
+      "structure": "the [modifier] leadership",
+      "examples": [
+        {
+          "en": "But enough about the previous leadership,",
+          "zh": "但是对以前的领导已经聊差不多了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "question one's leadership",
+      "meaning": "质疑某人的领导力"
+    },
+    {
+      "phrase": "leadership role",
+      "meaning": "领导职责/角色"
+    },
+    {
+      "phrase": "the price of leadership",
+      "meaning": "领导者要付出的代价"
+    },
+    {
+      "phrase": "a failure of leadership",
+      "meaning": "领导层面的失职/失败"
+    },
+    {
+      "phrase": "the previous leadership",
+      "meaning": "前任领导层"
+    }
+  ],
+  "sample_note": "共命中8条，样本量偏小，但已覆盖\"领导能力\"\"领导地位/职责\"\"领导层\"三种主要义项，未见复数或其他特殊用法。"
+}

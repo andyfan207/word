@@ -1,0 +1,62 @@
+{
+  "word": "pants",
+  "grammar": {
+    "countability": "固有复数名词（pluralia tantum），永远以复数形式出现，无单数形式指代“一条裤子”（若要表达单件需用 a pair of pants）。",
+    "note": "类似 jeans/scissors/glasses，pants 本身没有单数对应词；代词/物主限定语与之搭配也一律用复数一致（my pants, our pants, these pants）。语料共32条例句全部验证了这一特点，未出现单数形式，也未出现脚本词形展开中列出的动词 pant（喘气）/panted/panting 的实际用例。"
+  },
+  "core_meaning": "pants 字面指裤子这一衣物本身；语料中大量衍生出以\"裤子\"为载体的俚语和委婉表达——用裤子里发生的意外（失禁、呕吐、勃起等）来隐喻恐惧、搞砸、丢脸或性方面的尴尬情境，是《硅谷》台词中高频的低俗幽默来源。",
+  "categories": [
+    {
+      "title": "字面意义：裤子（衣物本身）",
+      "structure": "wear/change/get pants on",
+      "note": "最基础的字面用法，单纯指代作为衣物的裤子。",
+      "examples": [
+        {"en": "OK, let's get your pants on.", "zh": "好吧 先把裤子穿上"},
+        {"en": "Must be the rivet in my pants. These are cool pants, too.", "zh": "肯定是我裤子上的铆钉刮的 这裤子也很酷"},
+        {"en": "Why did I wear these pants?", "zh": "我知道 我为什么要穿这条裤子"},
+        {"en": "Fuck, I'm gonna change my pants!", "zh": "妈的 我得去换条裤子"}
+      ]
+    },
+    {
+      "title": "俚语固定搭配：shit/cake/vomit (one's) pants",
+      "structure": "shit/cake/wet/throw up in one's pants",
+      "note": "以\"裤子里发生意外\"（吓得/拉/吐在裤子里）为核心意象，既可字面描述滑稽的失禁/呕吐情节，也高频引申为\"极度恐惧、搞砸、认怂、一败涂地\"；cake one's pants 是剧中借 shit 谐音生造的委婉俚语，专指\"搞砸/怂了\"。",
+      "examples": [
+        {"en": "He'll be gone soon when his company cakes its pants.", "zh": "等他的公司一败涂地后 他很快就会搬走了"},
+        {"en": "Just tell him that you shit your pants and have weak knees.", "zh": "就跟他说你拉裤子了而且膝盖不好"},
+        {"en": "But you didn't. You caked your pants.", "zh": "但你没有 你怂了"},
+        {"en": "I threw up in my pants.", "zh": "我吐到裤子里了"},
+        {"en": "Did you evacuate in your pants?", "zh": "你有没有拉在裤子里"}
+      ]
+    },
+    {
+      "title": "性暗示委婉语：in one's pants / keep it in one's pants",
+      "structure": "boner/ejaculate in one's pants / keep it in one's pants",
+      "note": "用\"裤子里\"这一委婉说法指代与性有关的生理反应或行为约束。",
+      "examples": [
+        {"en": "and we're all sitting there with boners in our pants?", "zh": "然后大家都坐在那撑着帐篷是个什么场景"},
+        {"en": "ejaculating in your own pants all over your leg...", "zh": "就是射在了自己的裤子和大腿上"},
+        {"en": "I get pissed at Erlich for not keeping it in his pants,", "zh": "我之前因为埃利希到处撩妹而生气"}
+      ]
+    },
+    {
+      "title": "语境化比喻（非标准通用俗语）",
+      "structure": "pants are around one's ankles / wear pants you can kneel in",
+      "note": "这两处是结合具体剧情临时生造的比喻（分别喻指\"措手不及/处于脆弱状态\"和\"准备卑躬屈膝讨好\"），并非英语中的标准固定俗语，仅作语境参考，不建议当通用搭配记忆。",
+      "examples": [
+        {"en": "Our pants are basically around our ankles", "zh": "在文件下载完成之前"},
+        {"en": "Wear pants you can kneel in.", "zh": "准备好跪舔吧"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "shit one's pants", "meaning": "吓/丢人到失禁；引申为极度恐惧或出糗"},
+    {"phrase": "cake one's pants", "meaning": "（硅谷剧自造俚语）搞砸/认怂/一败涂地"},
+    {"phrase": "keep it in one's pants", "meaning": "（委婉语）克制自己不乱来，尤指性方面"},
+    {"phrase": "boner in one's pants", "meaning": "裤裆里勃起（俚语）"},
+    {"phrase": "throw up/vomit in one's pants", "meaning": "吐在裤子里"},
+    {"phrase": "pants are around one's ankles", "meaning": "措手不及/处于脆弱暴露的状态（剧情化比喻，非标准俗语）"},
+    {"phrase": "get one's pants on", "meaning": "把裤子穿上"}
+  ],
+  "sample_note": "语料中 pants 共命中32条，样本充分；脚本词形展开还列出了 pant/panted/panting（喘气义动词）等变体，但全部32条命中均为 pants（裤子）名词用法，未出现该动词的实际例句。俚语类（shit/cake pants）重复较多，已挑选代表性例句，其余同义反复的句子从略。"
+}

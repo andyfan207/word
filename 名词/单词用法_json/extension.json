@@ -1,0 +1,31 @@
+{
+  "word": "extension",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "语料中出现两种用法：作固定短语“by extension”（因此，连带地）时是不可数抽象用法，不加冠词；作具体物品“extension cord(s)”（延长线）时是可数名词，可加复数-s。"
+  },
+  "core_meaning": "extension本源指“延伸、延长”的动作或其结果，具体化为可数的实物（如extension cord延长线），抽象化为逻辑推理上“顺势延伸出的结论”，即固定短语by extension（因此，引申而言）。",
+  "categories": [
+    {
+      "title": "逻辑引申/连带（因此）",
+      "structure": "by extension",
+      "note": "由“延伸”引申出逻辑上的连带关系，表示“因此、进而、连带地”。",
+      "examples": [
+        {"en": "and, by extension, your career here,", "zh": "而莫妮卡 你作为助理合伙人"}
+      ]
+    },
+    {
+      "title": "物理延伸物",
+      "structure": "extension cord(s)",
+      "note": "具体指用于延长的实物，如电线。",
+      "examples": [
+        {"en": "But instead, you walked away to wrangle extension cords", "zh": "你却扭头到这里来给一个没准30 小时后"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "by extension", "meaning": "因此，引申而言，连带地"},
+    {"phrase": "extension cord", "meaning": "延长线，接线板"}
+  ],
+  "sample_note": "语料中仅命中2条例句，未见“延期”（如deadline extension）、“分机号”等extension常见的其他义项，如实反映语料实际情况，未做推测扩展。"
+}

@@ -1,0 +1,31 @@
+{
+  "word": "benchmark",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中两条例句均以复数 benchmarks 出现，指多个可衡量的达标指标/里程碑，属可数名词。"
+  },
+  "core_meaning": "benchmark 本义指用来衡量进度或性能的\"基准、参照标准\"，在项目管理语境中常指需要达成的具体指标或里程碑。",
+  "categories": [
+    {
+      "title": "衡量标准/达标指标",
+      "structure": "realistic benchmarks / delivery dates, benchmarks",
+      "examples": [
+        {
+          "en": "to hit more realistic benchmarks",
+          "zh": "实现起来会更容易"
+        },
+        {
+          "en": "delivery dates, benchmarks.",
+          "zh": "传输日期 测试评分"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "hit a benchmark / benchmarks",
+      "meaning": "达到（既定）标准/指标"
+    }
+  ],
+  "sample_note": "仅命中2条，样本极少，均为名词用法（标准/指标）。已知 benchmark 也有动词义项（如 benchmark the performance，意为\"对……进行基准测试/比较\"），但本剧语料中未出现动词用法，未纳入。"
+}

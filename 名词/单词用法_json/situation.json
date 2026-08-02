@@ -1,0 +1,42 @@
+{
+  "word": "situation",
+  "grammar": {
+    "countability": "可数",
+    "note": "可加不定冠词、可复数（a situation, situations, the X situation），语料中20例全部符合可数名词用法，未见不可数用法。"
+  },
+  "core_meaning": "situation 本源指某一时刻客观存在的\"状况、处境\"；由此衍生出口语中极高频的\"the + 名词 + situation\"占位结构，用来笼统指代\"关于某事的最新情况/进展/状态\"，语义相对空泛，具体含义靠前置修饰词决定。",
+  "categories": [
+    {
+      "title": "一般性\"情况/处境/状况\"",
+      "structure": "a/the situation, in a ... situation",
+      "note": "最常见用法，泛指当下的客观处境，常与tough、fucked、control、resolve、extricate等词搭配，表达对局面的评价或应对。",
+      "examples": [
+        {"en": "in almost the exact same situation,", "zh": "和你的状况几乎一样"},
+        {"en": "You're in control of the situation.", "zh": "这个完全由你决定"},
+        {"en": "I have been impressed by his conduct in a tough situation.", "zh": "他在困境时的举动给我留下了印象"},
+        {"en": "Then, we just need to extricate you from this situation.", "zh": "这样我们只需想办法让你抽身而退"},
+        {"en": "but, um, given the situation...", "zh": "但 基于我们现在的处境"}
+      ]
+    },
+    {
+      "title": "口语占位结构：\"the X situation\"",
+      "structure": "the [名词] situation",
+      "note": "剧中高频口语句式，用\"the+名词+situation\"笼统指代某方面的情况/进展，前置词决定具体所指（约占语料的四分之一）。",
+      "examples": [
+        {"en": "So, um... last night, what was the girl situation?", "zh": "这个 昨晚上的姑娘们如何"},
+        {"en": "where we are on the video situation?", "zh": "我们的视频技术进展到哪一步了"},
+        {"en": "what the bathroom situation's like?", "zh": "洗手间的条件怎么样吧"},
+        {"en": "about this Jian-Yang situation?", "zh": "靳阳这个烂摊子"},
+        {"en": "about the solar situation for the house...", "zh": "房屋的太阳能改造情况的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in control of the situation", "meaning": "掌控局面"},
+    {"phrase": "given the situation", "meaning": "鉴于目前的状况"},
+    {"phrase": "a tough/fucked situation", "meaning": "困境/糟糕的处境"},
+    {"phrase": "extricate sb from a situation", "meaning": "帮某人脱离困境"},
+    {"phrase": "resolve the situation", "meaning": "解决问题/摆平局面"},
+    {"phrase": "the X situation（口语占位）", "meaning": "关于X的情况/进展（如girl situation, video situation, bathroom situation）"}
+  ]
+}

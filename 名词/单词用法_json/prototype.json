@@ -1,0 +1,40 @@
+{
+  "word": "prototype",
+  "grammar": {
+    "countability": "可数",
+    "note": "指具体的原型产品/样机时可数，可加冠词、用复数（a/the prototype, prototypes, 40 prototypes）；唯一的不可数用法是作前置定语构成 \"prototype phase\"（原型阶段），此时不加冠词，属名词修饰名词的固定搭配，非独立不可数用法。"
+  },
+  "core_meaning": "prototype 本源指产品正式量产前最先制作出来、用于验证设计和功能的\"原型/样机\"，可以是硬件装置，也可以是软件/算法层面的雏形版本。",
+  "categories": [
+    {
+      "title": "产品原型/样机（硬件或软件，核心用法）",
+      "structure": "a/the prototype, prototypes（可数）",
+      "examples": [
+        {"en": "I put the prototype up on Github.,", "zh": "我把原始算法放到Github 上了"},
+        {"en": "Oh shit. They probably hacked the prototype", "zh": "妈的 他们可能破解了源程序"},
+        {"en": "And since this phone's os is a stolen prototype", "zh": "而且因为这手机是被偷走的原型机"},
+        {"en": "we're going to present her a prototype of that box.", "zh": "我们要向她提交一台样机"},
+        {"en": "to complete a working prototype before the deal expires.", "zh": "完成一个产品原型 否则协议取消"},
+        {"en": "is we stand up the prototype, that's it.", "zh": "做个基础的原型 就这样"},
+        {"en": "Oh, it is. I tested the prototype last night at his house.", "zh": "的确是 我昨晚在他家亲自测试了样品"},
+        {"en": "Well, we have the 40 prototypes,", "zh": "我们有40 部原型机"},
+        {"en": "Listen, John. Do we still have the prototypes", "zh": "约翰 我签名版盒子三的"}
+      ]
+    },
+    {
+      "title": "名词作定语：prototype phase（阶段）",
+      "structure": "prototype phase",
+      "note": "prototype 直接修饰 phase，表示\"还在原型/试验阶段\"，不加冠词。",
+      "examples": [
+        {"en": "Because it's still in prototype phase right now,", "zh": "因为现在这个装置还处于试验阶段"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "prototype phase", "meaning": "原型/试验阶段"},
+    {"phrase": "working prototype", "meaning": "能正常运作的原型"},
+    {"phrase": "stolen prototype", "meaning": "被偷走的原型（机）"},
+    {"phrase": "test the prototype", "meaning": "测试原型/样品"}
+  ],
+  "sample_note": null
+}

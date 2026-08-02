@@ -1,0 +1,28 @@
+{
+  "word": "latency",
+  "grammar": {
+    "countability": "不可数",
+    "note": "本剧语料中均作不可数用法（the latency、latency issues等），未见复数latencies的实际使用。"
+  },
+  "core_meaning": "延迟，计算机网络/系统领域术语，指数据传输、处理或响应过程中的滞后时间。",
+  "categories": [
+    {
+      "title": "技术延迟（网络/系统）",
+      "structure": "the latency / reduce latency / latency issues",
+      "note": "全部命中均围绕IT技术语境下的'延迟'这一义项；其中一处（shaving...off latency那句）出现在讲黄色笑话时借用技术术语打双关，语义仍是同一个'延迟'。",
+      "examples": [
+        {"en": "We're using a crappy plug-in, so the latency is bad.", "zh": "插件不咋地 所以延迟太高"},
+        {"en": "What'd you do? Did you reduce the latency?", "zh": "你做了什么 降低了延迟吗"},
+        {"en": "that's solving all my latency issues.", "zh": "能解决我的延迟问题", "phrase": "latency issues"},
+        {"en": "Our network's shit latency", "zh": "网络太烂总是延迟"},
+        {"en": "about shaving yocto seconds off latency", "zh": "在于在堆栈空间中节省", "phrase": "shave...off latency"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "reduce latency", "meaning": "降低延迟"},
+    {"phrase": "latency issues", "meaning": "延迟问题"},
+    {"phrase": "shave...off latency", "meaning": "削减延迟（时间）"}
+  ],
+  "sample_note": "样本量较小（6条），但语义高度一致，均为IT技术'延迟'这一义项，其中1处用于双关玩笑语境。"
+}

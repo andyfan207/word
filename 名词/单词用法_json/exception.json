@@ -1,0 +1,21 @@
+{
+  "word": "exception",
+  "grammar": {
+    "countability": "可数（样本极少，仅1例，为 the exception 形式）",
+    "note": "语料中唯一例句用 the exception（定冠词+单数），符合 exception 作可数名词的一般用法（an exception / the exception / exceptions），但样本量不足以进一步归纳。"
+  },
+  "core_meaning": "exception 本源指\"不符合普遍规则、被排除在规则之外的个别情况\"，即\"例外\"。语料中唯一例句正体现这一本义：某条普遍规则不适用于 Pied Piper 这一特例。",
+  "categories": [
+    {
+      "title": "例外（不适用于普遍规则的情况）",
+      "structure": "the exception",
+      "examples": [
+        {"en": "The exception shall be for Pied Piper.\"", "zh": "\"魔笛手\"例外"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the exception", "meaning": "例外（的情况）"}
+  ],
+  "sample_note": "该词在语料中仅命中1条例句（\"The exception shall be for Pied Piper.\"），样本极少，不足以全面归纳其可数性、复数形式或搭配规律。常见搭配如 exception to the rule、with the exception of、make an exception 等未在本剧字幕语料中命中，为避免编造未列入固定搭配表。"
+}

@@ -1,0 +1,31 @@
+{
+  "word": "involvement",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料两例均无冠词、无复数形式（\"of involvement\" / \"any involvement\"），符合involve派生的抽象不可数名词特征，表示'参与/介入'的程度或事实，而非可数的具体事物。"
+  },
+  "core_meaning": "本源含义是'参与/介入'的状态或程度，由动词involve（使卷入、涉及）派生而来，既可指投入某事的程度深浅，也可指是否插手/牵涉某事这一事实。",
+  "categories": [
+    {
+      "title": "参与/投入的程度",
+      "structure": "level/degree of involvement",
+      "note": "强调投入某项工作或关系的深浅程度。",
+      "examples": [
+        {"en": "It was kind of the-- the perfect level of involvement for me, I think.", "zh": "就是那种能让我全情投入的感觉"}
+      ]
+    },
+    {
+      "title": "是否参与/插手某事（常见于否定句，与from搭配）",
+      "structure": "without any involvement from sb",
+      "note": "强调某人是否插手、牵涉某事，常用于撇清关系的语境。",
+      "examples": [
+        {"en": "that without any involvement from Gavin Belson,", "zh": "即便没有盖文·贝尔森的任何参与"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "level of involvement", "meaning": "参与/投入的程度"},
+    {"phrase": "without any involvement from", "meaning": "未经...的任何参与/插手"}
+  ],
+  "sample_note": "语料仅2条，样本极小，仅能确认involvement作不可数抽象名词、表示'参与程度'与'参与事实'这两个核心用法，其常见搭配（如community involvement、get involvement等）未出现，结论存在局限。"
+}

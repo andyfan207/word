@@ -1,0 +1,37 @@
+{
+  "word": "challenge",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中的名词用法均为可数形式，可用不定冠词/指示代词修饰单数（a challenge / this challenge），也可用复数challenges泛指多项困难，未见不可数用法。"
+  },
+  "core_meaning": "本源含义是'向权威/现状发起质疑或对抗'（动词challenge），名词引申指'需要付出努力才能应对或克服的困难、艰巨任务'，也可保留'对某事物合法性/正当性发起正式质疑'的原始对抗义。",
+  "categories": [
+    {
+      "title": "困难/艰巨任务",
+      "structure": "a/this challenge; challenges",
+      "note": "指工作、技术或生活中需要克服的困难，是语料中最常见的用法。",
+      "examples": [
+        {"en": "Our hosting fees could become a challenge as we scale.", "zh": "如果我们扩大规模 租赁费会是个问题"},
+        {"en": "gonna be quite of a technological challenge.", "zh": "会是一个技术性挑战"},
+        {"en": "Building the platform is the real challenge.", "zh": "建平台才是真有难度"},
+        {"en": "It's always a challenge...", "zh": "总是很难"},
+        {"en": "with vastly different technical and business challenges.", "zh": "会面对不同的技术和商业挑战"}
+      ]
+    },
+    {
+      "title": "正式的质疑/对抗（多用于法律、竞争场景）",
+      "structure": "mount a challenge against sth",
+      "note": "指对某项权利（如专利）正式提出异议或发起对抗。",
+      "examples": [
+        {"en": "to mount a challenge against this guy's patent.", "zh": "对那家伙的专利发起挑战"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "become a challenge", "meaning": "成为一个难题"},
+    {"phrase": "face/weather challenges", "meaning": "面对/挺过困难"},
+    {"phrase": "mount a challenge against", "meaning": "对...发起正式挑战/质疑"},
+    {"phrase": "ready for this challenge", "meaning": "准备好迎接这项挑战"}
+  ],
+  "sample_note": "共命中15条例句，其中6条为形容词challenging（如'less challenging'、'a very challenging business partner'）或动词用法（'challenging sensibilities'、'sleep-challenged'），按要求已排除，仅保留9条名词用法用于分类。"
+}

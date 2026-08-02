@@ -1,0 +1,20 @@
+{
+  "word": "pamphlets",
+  "grammar": {
+    "countability": "可数",
+    "note": "pamphlet 是可数名词，语料唯一例句即使用复数形式 pamphlets，与可数名词用法一致。样本量极小（仅1条），无法验证单数形式 a pamphlet 及更多语境搭配。"
+  },
+  "core_meaning": "pamphlet 指未装订成书的小册子或宣传单页，通常用于向他人介绍、说明或宣传某产品、机构、政策或立场，内容简短、印刷简易。",
+  "categories": [
+    {
+      "title": "说明/宣传性小册子",
+      "structure": "in one's pamphlets",
+      "note": "语料样本极少，仅能确认该词用于指代某类介绍性/说明性印刷材料，具体语境（是招股说明、公司简介还是其他）无法从单句完全判断。",
+      "examples": [
+        {"en": "Well, you know, in your pamphlets it says that we are", "zh": "你们拿到的小册子上写着"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中 pamphlets 仅命中1条例句，样本量极小，不具备统计意义，无法覆盖该词其他常见语境（如法律/政治宣传册等），结论仅供参考，未编造例句凑数，也未提炼固定搭配（唯一例句中无可独立成条的固定短语）。"
+}

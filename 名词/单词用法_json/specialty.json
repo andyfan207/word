@@ -1,0 +1,22 @@
+{
+  "word": "specialty",
+  "grammar": {
+    "countability": "可数，样本中命中单数 specialty，未见复数 specialties",
+    "note": "全季语料仅1条命中，样本不足以全面判断可数性使用规律。"
+  },
+  "core_meaning": "某人擅长、专精的领域或技能；也可指招牌菜/特产（本剧语料未体现该义项）。",
+  "categories": [
+    {
+      "title": "名词：个人擅长的领域/专长",
+      "structure": "sb's specialty",
+      "note": "字幕中该句实际指代 Java 编程这一擅长领域。",
+      "examples": [
+        {"en": "Are you kidding? It's like my specialty.", "zh": "你搞笑吗 我最擅长Java"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sb's specialty", "meaning": "某人的专长/擅长领域"}
+  ],
+  "sample_note": "全季语料仅命中1条，样本极少，未见该词其他常见义项（如医学专科、餐厅招牌菜）在本剧语料中出现，如实仅呈现这1条真实例句，不编造凑数。"
+}

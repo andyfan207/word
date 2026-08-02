@@ -1,0 +1,26 @@
+{
+  "word": "funeral",
+  "grammar": {
+    "countability": "可数",
+    "note": "指具体的一场葬礼/丧礼仪式，可加冠词（a funeral），也可用复数（funerals），语料中该词形太少，未观察到不可数用法。"
+  },
+  "core_meaning": "funeral 指为悼念逝者而举行的葬礼仪式本身（如追悼会、出殡等），是具体的、可以参加/举办的一场活动。",
+  "categories": [
+    {
+      "title": "葬礼/丧礼仪式",
+      "structure": "go to a funeral / open-casket funeral",
+      "note": "语料中仅有的一条命中，属于开馆瞻仰遗容形式的葬礼。",
+      "examples": [
+        {
+          "en": "Anyone who goes to an open-casket funeral is a murderer.",
+          "zh": "所有去了开馆葬礼的人都是凶手"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "open-casket funeral", "meaning": "开棺/开馆瞻仰遗容的葬礼"},
+    {"phrase": "go to a funeral", "meaning": "参加葬礼"}
+  ],
+  "sample_note": "该词在语料中仅命中1条例句，样本量极少，仅能确认字面本义（葬礼），无法归纳其他义项或搭配，请谨慎参考。"
+}

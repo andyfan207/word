@@ -1,0 +1,33 @@
+{
+  "word": "environment",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "environment指自然环境整体时几乎总以the environment的形式出现，是不可数的特指用法（help/save the environment）；指某种具体场合下的氛围时则是可数名词，常与office、work等词构成复合结构（an office environment、a work environment）。"
+  },
+  "core_meaning": "environment本源指围绕某个主体的\"周遭状况/氛围\"，最常见的用法特指人类赖以生存的自然界整体（the environment，不可数），此外也可用于具体的工作、办公等场合语境，表示某种\"环境氛围\"，此时为可数名词。",
+  "categories": [
+    {
+      "title": "大自然环境",
+      "structure": "the environment（不可数）",
+      "examples": [
+        {"en": "and helping the environment,", "zh": "并且更加环保"},
+        {"en": "saves the environment, they will be sold.", "zh": "如何保护环境时 他们会买的"}
+      ]
+    },
+    {
+      "title": "场合环境/氛围",
+      "structure": "an/the ... environment（可数）",
+      "examples": [
+        {"en": "but in an office environment,", "zh": "但在办公环境下"},
+        {"en": "We found that the more humane work environment we have,", "zh": "我们发现我们的工作环境越人性化"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "help the environment", "meaning": "帮助保护环境"},
+    {"phrase": "save the environment", "meaning": "拯救/保护环境"},
+    {"phrase": "office environment", "meaning": "办公环境"},
+    {"phrase": "work environment", "meaning": "工作环境"}
+  ],
+  "sample_note": "语料中\"environment\"共命中5条例句，其中1条（Department of Planning and Community Environment）为机构专有名词，非普通名词用法，已排除；剩余4条分为\"自然环境\"（不可数）与\"场合环境氛围\"（可数）两类，样本量较小。"
+}

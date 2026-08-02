@@ -1,0 +1,40 @@
+{
+  "word": "restriction",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中的 3 条用例全部以复数 restrictions 出现（dietary restrictions / those restrictions），未见不可数或单数不加限定词的用法。"
+  },
+  "core_meaning": "restriction 本源指\"施加的限制、约束条件\"，即对某事物的范围、行为设定边界或规定，语料中集中用于\"饮食限制\"和\"对某事物施加的限制\"两个具体场景。",
+  "categories": [
+    {
+      "title": "限制/规定",
+      "structure": "dietary restrictions; restrictions on sth（可数，常用复数）",
+      "note": "语料中全部用例，覆盖\"饮食限制\"和\"对……的限制\"两种搭配。",
+      "examples": [
+        {
+          "en": "I have too many dietary restrictions",
+          "zh": "我饮食有太多限制了"
+        },
+        {
+          "en": "of phony dietary restrictions just to cause a scene.",
+          "zh": "一份假的饮食限制清单 就为了出点风头"
+        },
+        {
+          "en": "‐ With all those restrictions on it? ‐ Right.",
+          "zh": "-有诸多限制的应用 -是啊"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "dietary restrictions",
+      "meaning": "饮食限制"
+    },
+    {
+      "phrase": "restrictions on sth",
+      "meaning": "对某事物的限制"
+    }
+  ],
+  "sample_note": "全词形共命中 3 条例句，样本量偏小，仅覆盖 dietary restrictions 与 restrictions on sth 两种搭配，未见其他义项或单数用法，未编造例句补充。"
+}

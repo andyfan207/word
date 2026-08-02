@@ -1,0 +1,22 @@
+{
+  "word": "profile",
+  "grammar": {
+    "countability": "样本不足未判定，唯一用例为可数单数（a profile）",
+    "note": "语料中仅1条名词用例，为\"a profile\"（一篇人物专栏），未见其他数/格形式，无法全面判定可数性规律，但符合profile通常作可数名词使用的常识。"
+  },
+  "core_meaning": "profile本义指对某人（或事物）所做的侧面描写/概括介绍，语料中唯一出现的用法即媒体语境下的\"人物专栏报道\"，属于该核心含义的直接体现。",
+  "categories": [
+    {
+      "title": "人物专栏/特写报道",
+      "structure": "do a profile on sb",
+      "note": "媒体为某人撰写的介绍性报道文章。",
+      "examples": [
+        {"en": "for the profile they're doing on you.", "zh": "他们要为您制作人物专栏"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "do a profile on sb", "meaning": "为某人做人物专栏报道"}
+  ],
+  "sample_note": "全季语料中profile及其词形（profile/profiled/profiles/profiling）仅命中1条（已grep核实与脚本输出一致，非脚本bug），样本量极低，无法归纳出多个分类，仅供参考。"
+}

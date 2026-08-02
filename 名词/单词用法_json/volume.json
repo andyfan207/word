@@ -1,0 +1,29 @@
+{
+  "word": "volume",
+  "grammar": {
+    "countability": "不可数（本语料出现的'音量'与'总量/数据量'两个义项均不可数）",
+    "note": "volume 作'卷/册'讲时可数，但该义项在本剧语料中未出现，故不纳入分类。"
+  },
+  "core_meaning": "本义指三维空间中物体所占据的'体积/容量'，由此引申出两个抽象方向：声音强弱的'音量'，以及事物聚集起来的'总量/数量'。",
+  "categories": [
+    {
+      "title": "音量（声音大小）",
+      "structure": "turn the volume up/down",
+      "examples": [
+        {"en": "Sir, you know you can turn the volume down on that.", "zh": "先生 你知道那东西的音量能调小吧"}
+      ]
+    },
+    {
+      "title": "总量/数量（尤指数据量）",
+      "structure": "the volume of + 名词",
+      "examples": [
+        {"en": "the volume of data moving through the system", "zh": "系统中海量的数据"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "turn the volume up/down", "meaning": "调高/调低音量"},
+    {"phrase": "the volume of data", "meaning": "数据总量/数据量"}
+  ],
+  "sample_note": "样本仅2条，恰好各对应一个引申义（音量、总量），未见'体积'本义或'卷/册'义在本剧语料中出现。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "homework",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中4例均以不可数形式出现（无冠词a/an，无复数homeworks），符合homework作为不可数名词的通用语法规则。"
+  },
+  "core_meaning": "本义指\"家庭作业、课外作业\"；引申义指做事前的\"功课、准备工作、调研\"（do (one's) homework on sth）。",
+  "categories": [
+    {
+      "title": "字面义：学校作业",
+      "structure": "homework",
+      "examples": [
+        {"en": "And then I said, \"Is there gonna be homework?\"", "zh": "然后我又问 \"会有作业吗\""},
+        {"en": "which kinda already feels like homework,", "zh": "这事就已经有点像作业了"},
+        {"en": "students in the homework gap, refugees, genomic research.", "zh": "作业遇到困难的学生 难民 基因组研究"}
+      ]
+    },
+    {
+      "title": "引申义：事前功课/调研准备",
+      "structure": "do (one's) homework on sth",
+      "note": "指做某事之前充分了解、做好准备工作，而非字面的学校作业。",
+      "examples": [
+        {"en": "I've done my homework on this.", "zh": "这件事我仔细研究过"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "do (one's) homework on sth", "meaning": "对某事做足功课/调研"},
+    {"phrase": "homework gap", "meaning": "（因缺乏网络/设备等条件导致的）作业鸿沟"}
+  ],
+  "sample_note": "语料仅命中4条例句，量偏少，但字面义与引申义均有真实例句支撑，未编造。"
+}

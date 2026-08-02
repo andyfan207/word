@@ -1,0 +1,25 @@
+{
+  "word": "alternative",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均为可数名词用法，既可单数（an alternative/a functional alternative）也可复数（alternatives），常与介词to搭配表示\"…之外的另一选择\"。"
+  },
+  "core_meaning": "alternative本义指与现有选项并列、可供替换的\"另一个选择/替代方案\"，强调在多个可能性中做取舍。",
+  "categories": [
+    {
+      "title": "替代方案/可选项",
+      "structure": "an alternative (to sth) / alternatives",
+      "note": "既可指抽象的方案，也可像语料中一样借指\"人选\"（Laurie Bream的替代人选），核心都是\"备选的另一个\"。",
+      "examples": [
+        {"en": "Fair enough. There are plenty of good alternatives on this list.", "zh": "好吧 这个表上还有许多很好的可选之人"},
+        {"en": "until someone iterates a functional alternative.", "zh": "除非有人开发出可用的替代方案"},
+        {"en": "You wanted an alternative to Laurie Bream.", "zh": "你想要劳里·布里姆之外的选项"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "an alternative to sb/sth", "meaning": "……之外的另一个选择/替代人选"},
+    {"phrase": "a functional alternative", "meaning": "可用的替代方案"}
+  ],
+  "sample_note": "语料仅命中4条例句，其中第3、4条（S05E07/S05E08）为同一句台词的重复出现，实际语义场景只有2类，样本量偏小，未出现其他分类用法。"
+}

@@ -1,0 +1,37 @@
+{
+  "word": "update",
+  "grammar": {
+    "countability": "可数，可用a/an update单数指一次具体的更新，也可用复数updates指多份更新内容。",
+    "note": "语料中名词用法均为可数：a software update（单数）、deliverables updates（复数）。"
+  },
+  "core_meaning": "update作名词的本源含义是\"更新后的产物/信息\"，从动词\"更新\"引申而来，既可指软件/系统更新后的版本或补丁，也可指对某事最新状况的通报。",
+  "categories": [
+    {
+      "title": "软件/系统版本更新",
+      "structure": "a/an (software) update",
+      "note": "指软件、系统、设备发布的一次具体更新或补丁，可数。",
+      "examples": [
+        {"en": "launches a new software update to fix the phones,", "zh": "发布新软件升级来修复这些手机"},
+        {"en": "and let me know when Jack announces the HooliPhone update.", "zh": "杰克公布互利手机更新后通知我"},
+        {"en": "What do you mean you're not issuing a software update?", "zh": "你不准备发布更新软件是什么意思"},
+        {"en": "Other smart fridges must've seen this as an update.", "zh": "其他智能冰箱肯定以为是系统更新"}
+      ]
+    },
+    {
+      "title": "最新情况/进展通报",
+      "structure": "the update on sth / ...updates",
+      "note": "指对某项工作或事务最新状况的汇报，非软件本身，可数。",
+      "examples": [
+        {"en": "Gentlemen, what's the update on the apps?", "zh": "先生们 你们的应用有何进展"},
+        {"en": "purchase orders, deliverables updates,", "zh": "假采购订单 假更新"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "software update", "meaning": "软件更新"},
+    {"phrase": "issue/launch an update", "meaning": "发布/推送更新"},
+    {"phrase": "the update on sth", "meaning": "关于……的最新情况"},
+    {"phrase": "deliverables update", "meaning": "交付物进度更新"}
+  ],
+  "sample_note": "update及其词形（update/updated/updates/updating）共命中10条，其中4条（forgot to update your software / Update those Hooli news alerts / update your HooliPhone OS / update your system）为动词用法已排除，最终名词用法仅6条，样本量偏少。"
+}

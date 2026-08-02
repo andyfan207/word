@@ -1,0 +1,38 @@
+{
+  "word": "form",
+  "grammar": {
+    "countability": "可数",
+    "note": "form在'表格/文件'义下为可数名词，单复数均有出现（form/forms），常见fill out/sign/send/bring a form等结构；在'形式/方式'义下同样为可数名词，多见于a form of / in the form of固定结构，语料中以单数为主。另有1处'formed a partnership'为动词用法，不计入本词的名词统计。"
+  },
+  "core_meaning": "form本义指事物呈现出的具体形态或结构，具体化为'表格/文件'（供人填写、签署的固定格式文件），抽象化则引申为'形式/方式'，表某事物存在或发生的具体样态（in the form of / a form of）。",
+  "categories": [
+    {
+      "title": "表格/文件（可填写签署的文件）",
+      "structure": "fill out/sign/send/bring a form",
+      "examples": [
+        {"en": "and they say they need an extra form for your payroll,", "zh": "他们说因为你的签证"},
+        {"en": "Do you mind just sending them the form", "zh": "你能把表发给他们"},
+        {"en": "I'll have those forms to you by 11.", "zh": "十一点前我会把表格交给你"},
+        {"en": "I remember he filled out this whole form for me,", "zh": "我记得他帮我填完了整张表"}
+      ]
+    },
+    {
+      "title": "形式/方式",
+      "structure": "in the form of sth; a form of sth",
+      "examples": [
+        {"en": "in the form of equity,", "zh": "进行债转股"},
+        {"en": "Kegels are a form of exercise", "zh": "凯格尔运动是一种"},
+        {"en": "non-lethal form of crowd control.", "zh": "非致命驱散人群的方法"},
+        {"en": "to use the underlying algorithm in any form.", "zh": "能以任何形式使用所有算法"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "fill out a form", "meaning": "填表"},
+    {"phrase": "sign a form", "meaning": "签署表格/文件"},
+    {"phrase": "in the form of", "meaning": "以…的形式"},
+    {"phrase": "a form of", "meaning": "一种…（的形式）"},
+    {"phrase": "in any form", "meaning": "以任何形式"}
+  ],
+  "sample_note": "语料共命中17条，其中16条为名词用法（表格义9条、形式义7条），另1条（'the general partnership that you formed with Erlich'）为动词'组建/成立'用法，已排除在名词分类之外。"
+}

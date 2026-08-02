@@ -1,0 +1,26 @@
+{
+  "word": "jeans",
+  "grammar": {
+    "countability": "固有复数形式（pluralia tantum），类似 pants/trousers/scissors，语法上永远以复数形式出现，指一条牛仔裤时也用 jeans（谓语用复数），没有对应单数形式表示同一件衣物；若要单独计数需借助 a pair of jeans 这类量词结构（本语料未出现该结构）。",
+    "note": "语料中3条有效例句（my jeans / your jeans）均为复数形式，未出现 a pair of jeans 或单数 jean 指衣物的用法，符合 pluralia tantum 特点。"
+  },
+  "core_meaning": "jeans 指用斜纹粗棉布（denim）制成的牛仔裤这一具体衣物，本身固有复数形态，无引申抽象义。",
+  "categories": [
+    {
+      "title": "牛仔裤（具体衣物）",
+      "structure": "my/your jeans",
+      "note": "语料中全部3条有效例句均为字面指代牛仔裤这件衣物，无引申或搭配变体。",
+      "examples": [
+        {"en": "and your shitty jeans with fucking metal chunks on them,", "zh": "以及挂满金属扣叮当作响的破牛仔裤"},
+        {"en": "I mean, I slept in my jeans.", "zh": "我穿着牛仔裤睡着了"},
+        {"en": "threw out my jeans, 'cause they were ripped.", "zh": "扔掉了我那条破洞牛仔裤"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sleep in one's jeans", "meaning": "穿着牛仔裤睡觉"},
+    {"phrase": "shitty jeans", "meaning": "破旧的牛仔裤"},
+    {"phrase": "ripped jeans", "meaning": "破洞牛仔裤"}
+  ],
+  "sample_note": "脚本自动提取共命中4条，但其中1条 'Jean, do you have the report?' 是人名“珍”（Jean），非目标词 jeans，已排除；实际有效例句仅3条，样本量很小，'a pair of jeans' 等常见搭配在本语料中未出现，未纳入固定搭配表。"
+}

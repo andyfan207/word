@@ -1,0 +1,40 @@
+{
+  "word": "equipment",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料9条例句中equipment均无复数形式、无不定冠词，前面若有限定成分也是the/our/Hooli/所有格等，是典型的不可数集合名词（统称'设备'这一整体，不分个体计数）；脚本自动匹配的复数形式equipments在语料中未实际出现。"
+  },
+  "core_meaning": "指为完成某项工作、活动而配备的成套器材、装置的统称（设备/装备），核心是'工具的集合体'而非单件物品，因此作为不可数名词使用，强调整体而非个体数量。",
+  "categories": [
+    {
+      "title": "机构/公司所属的设备",
+      "structure": "[所有格/机构名] equipment",
+      "note": "指某公司或个人名下配备使用的设备，语料中反复出现\"Hooli equipment\"这一固定搭配，指互利公司的设备资源。",
+      "examples": [
+        {"en": "or use Hooli equipment to develop it in any way", "zh": "或使用'互利'的设备进行过"},
+        {"en": "fines, or even the seizure and impounding of our equipment.", "zh": "罚款 甚至扣押或没收我们的设备"},
+        {"en": "used Hooli equipment to facilitate the development of Pied Piper,", "zh": "使用了'互利'的设备开发'魔笛手'"}
+      ]
+    },
+    {
+      "title": "泛指各类器材/装置",
+      "structure": "[adj] equipment",
+      "note": "泛指某一类用途的设备总称，常被形容词修饰限定种类（如sound、digital）或表示状态（unauthorized）。",
+      "examples": [
+        {"en": "People are setting up equipment everywhere,", "zh": "大家都在到处安装设备"},
+        {"en": "I know that Fiona is a man-made piece of digital equipment...", "zh": "我知道菲奥娜是人造的数字设备"},
+        {"en": "and the sound equipment,", "zh": "还有音效设备"},
+        {"en": "with three tons of unauthorized equipment?", "zh": "大头能接受吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "Hooli equipment", "meaning": "互利公司的设备"},
+    {"phrase": "seizure of equipment", "meaning": "没收/扣押设备"},
+    {"phrase": "sound equipment", "meaning": "音响/音效设备"},
+    {"phrase": "digital equipment", "meaning": "数字设备"},
+    {"phrase": "unauthorized equipment", "meaning": "未经授权的设备"},
+    {"phrase": "set up equipment", "meaning": "安装/布置设备"}
+  ],
+  "sample_note": "语料共命中9条例句，均围绕'设备'这一核心义，未见其他引申用法；不可数属性在9条例句中表现一致。"
+}

@@ -1,0 +1,26 @@
+{
+  "word": "artwork",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料三例均无复数形式（未见artworks），即使指代具体的画作/设计物，也作为不可数的类别名词使用，如your artwork（你们的艺术设计/美术作品，泛指整体而非单件）。"
+  },
+  "core_meaning": "本源含义是绘画、设计等视觉艺术类的创作物/美术作品，强调其作为一类视觉艺术制作物的整体属性，常用于描述logo设计、装饰画、包装美术等语境。",
+  "categories": [
+    {
+      "title": "美术设计/视觉艺术作品（不可数）",
+      "structure": "N + artwork",
+      "note": "既可指logo等设计素材，也可指墙面装饰画作，均作不可数处理。",
+      "examples": [
+        {"en": "And that's without wasting ten thousand dollars on artwork.", "zh": "这还不算你浪费了一万在标志上"},
+        {"en": "We've had a number of complaints about your artwork here.", "zh": "不少人投诉过你们这个艺术品"},
+        {"en": "hopefully with more tasteful artwork,", "zh": "希望他们艺术品味能好点"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "waste money on artwork", "meaning": "把钱浪费在美术设计上"},
+    {"phrase": "complaints about artwork", "meaning": "对某艺术品/美术设计的投诉"},
+    {"phrase": "tasteful artwork", "meaning": "有品位的艺术设计"}
+  ],
+  "sample_note": "语料仅3条，样本量较小，未覆盖artwork在出版、游戏、专辑封面等领域的其他常见语境，结论存在一定局限性。"
+}

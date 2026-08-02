@@ -1,0 +1,23 @@
+{
+  "word": "sink",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中仅有的名词用例均为单数、加定冠词 the sink，指家中固定的某一个水槽；未见复数或不可数用法的证据。"
+  },
+  "core_meaning": "sink 作名词本义指用于洗涤、带排水管的固定盆状器具，即厨房/洗手间的\"水槽\"；与作动词表示\"下沉\"的义项完全不同，本语料中动词/分词形容词用法（sink、sinking、sunk 表船只下沉）占多数，名词\"水槽\"义样本很少。",
+  "categories": [
+    {
+      "title": "厨房/家用水槽",
+      "structure": "in/to the sink",
+      "examples": [
+        {"en": "You can't leave the fish head and guts and shit in the sink.", "zh": "不能把鱼头、内脏什么的留在水槽里"},
+        {"en": "I would've taken that plate to the sink for you.", "zh": "我可以帮你把那盘子拿到水槽的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "leave sth in the sink", "meaning": "把某物留在水槽里"},
+    {"phrase": "take sth to the sink", "meaning": "把某物拿到水槽"}
+  ],
+  "sample_note": "\"sink\"共命中6条，其中4条（a sinking ship / probably sink / sink beneath the waves / our ship is sinking）均为动词\"下沉\"或其分词形容词用法，已按要求剔除；名词\"水槽\"义实际仅2条，样本量非常小，本总结的分类和搭配基于极有限证据，可能不够全面。"
+}

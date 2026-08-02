@@ -1,0 +1,20 @@
+{
+  "word": "sky",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一例句中作 \"the sky\" 使用，指天空整体，属常见的不可数式用法；语料未出现 a sky / skies 等可数用法，无法据此判断其可数情形。"
+  },
+  "core_meaning": "天空，指地面上方可见的广阔空间/大气层。",
+  "categories": [
+    {
+      "title": "天空（字面本义）",
+      "structure": "the (adj.) sky",
+      "note": "指头顶上方的天空整体；此句借用美国蒙大拿州绰号 \"Big Sky Country\"（大天空之州）玩梗，字面指该州天空辽阔。",
+      "examples": [
+        {"en": "Even better. The big blue sky state. Yeah.", "zh": "那更好 蓝天之州 太棒了"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "语料中仅命中1条例句（已核实非误标注），样本量极小，仅能确认字面本义用法，无法覆盖其他义项或可数情形，未编造额外例句或搭配。"
+}

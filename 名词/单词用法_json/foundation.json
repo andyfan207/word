@@ -1,0 +1,34 @@
+{
+  "word": "foundation",
+  "grammar": {
+    "countability": "可数",
+    "note": "foundation作\"基金会/机构\"解和作\"基础/根基\"解时在语料中均以可数形式出现（a/the foundation），未见明显不可数用法。"
+  },
+  "core_meaning": "foundation本义指建筑物的\"地基\"，引申出两条常见用法：一是抽象层面事物赖以存在的\"基础/根基\"，二是具体化为出资设立的\"基金会\"这一组织机构。",
+  "categories": [
+    {
+      "title": "基金会（机构/组织）",
+      "structure": "a/the (...) Foundation",
+      "note": "多作专有名词或与start/erect等动词搭配，指代实际设立的慈善或资助机构。",
+      "examples": [
+        {"en": "Welcome to the Peter Gregory Foundation's", "zh": "欢迎来到彼得·格里高利基金会"},
+        {"en": "Looks like he started a foundation", "zh": "看起来他以他母亲的名义"},
+        {"en": "Yeah, that's probably why he started the foundation.", "zh": "是 正因此他才成立基金会的吧"},
+        {"en": "for this stupid fucking foundation,", "zh": "全是盖文抄来的"},
+        {"en": "erect a foundation the likes of this.", "zh": "创建一个同样的基金会"}
+      ]
+    },
+    {
+      "title": "基础/根基（抽象）",
+      "structure": "the foundation of sth",
+      "examples": [
+        {"en": "The foundation of the whole thing.", "zh": "一切的基础"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "start/erect a foundation", "meaning": "成立/建立一个基金会"},
+    {"phrase": "the foundation of sth", "meaning": "某事物的基础/根基"}
+  ],
+  "sample_note": "共命中6条例句，5条为\"基金会\"机构义，1条为\"基础/根基\"抽象义，后者样本量极小，仅能确认用法存在，不足以归纳更多细分模式。"
+}

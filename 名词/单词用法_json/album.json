@@ -1,0 +1,42 @@
+{
+  "word": "album",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"相册/文件夹\"或比喻义\"（音乐）专辑\"讲均为可数名词，语料中出现单数（the album, my solo album），未见复数 albums。"
+  },
+  "core_meaning": "album 本源指用于收纳、汇编一组内容（照片、录音等）的集合体，最初指相册/影集，引申为音乐专辑，也可比喻指某人集中呈现的一组\"作品\"。",
+  "categories": [
+    {
+      "title": "相册/照片文件夹",
+      "structure": "the/a(n) ... album",
+      "examples": [
+        {
+          "en": "It's the wrong album, just give me a sec...",
+          "zh": "我进错文件夹了 你等一下"
+        },
+        {
+          "en": "but when I clicked back to the album,",
+          "zh": "但我回到相册里时"
+        }
+      ]
+    },
+    {
+      "title": "比喻用法：把某作品称作自己的\"专辑\"（代表作/心血之作）",
+      "structure": "sb's solo album",
+      "note": "借用音乐专辑的说法，比喻自己独立完成的代表性作品",
+      "examples": [
+        {
+          "en": "but, uh, the video-chat app, that's my solo album.",
+          "zh": "但视频通话软件是我的个人杰作"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "solo album",
+      "meaning": "个人（独立完成的）专辑/代表作"
+    }
+  ],
+  "sample_note": "全语料仅命中3条，样本量很小，且第3条为比喻/双关用法（把软件项目比作\"专辑\"），未见音乐专辑本义的直接用例，分类结论可信度一般。"
+}

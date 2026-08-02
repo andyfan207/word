@@ -1,0 +1,43 @@
+{
+  "word": "metaphor",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词：单数须搭配a（a metaphor），复数metaphors。语料中未见不可数用法。"
+  },
+  "core_meaning": "metaphor指\"隐喻/比喻\"，用一个具体或熟悉的事物来类比另一个抽象、复杂或不便直说的事物，以便理解或表达；语料中多出现在角色讨论\"该用什么比喻\"或吐槽\"这个比喻用滥了/不合适\"的口语场景。",
+  "categories": [
+    {
+      "title": "选定/使用某个比喻",
+      "structure": "what metaphor to use / a metaphor (that) we've been using",
+      "examples": [
+        {"en": "what metaphor to use to agree with each other.", "zh": "却在争论用什么样的比喻更好"},
+        {"en": "- Hawaii? - It's a metaphor we've been using.", "zh": "-夏威夷 -是我们一直在用的比喻"}
+      ]
+    },
+    {
+      "title": "带修饰语评价某类比喻（常带吐槽语气）",
+      "structure": "[adj.] + metaphor(s)",
+      "note": "用形容词限定比喻的类型或风格，常见于抱怨某类比喻被过度使用。",
+      "examples": [
+        {"en": "OK, I hate that metaphor, but Erlich is right.", "zh": "我讨厌这个比喻 但埃利希说得没错"},
+        {"en": "pretty assertive vaginal metaphors last round,", "zh": "相当侮辱人 跟阴道有关的比喻"},
+        {"en": "Enough with the maritime metaphors.", "zh": "航海比喻差不多就得了"}
+      ]
+    },
+    {
+      "title": "判断/说明\"这是一个比喻\"",
+      "structure": "It's a metaphor (for sth)",
+      "examples": [
+        {"en": "Yes. Tables. I see. It's a metaphor.", "zh": "桌子 我懂了 这是个隐喻"},
+        {"en": "the biblical Satan as a metaphor for rebellion against tyranny,", "zh": "用圣经中的撒旦来隐喻反抗暴政的行为"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "use a metaphor", "meaning": "使用一个比喻"},
+    {"phrase": "hate/love a metaphor", "meaning": "讨厌/喜欢某个比喻"},
+    {"phrase": "a metaphor for sth", "meaning": "……的隐喻"},
+    {"phrase": "it's a metaphor", "meaning": "这是个比喻/隐喻"}
+  ],
+  "sample_note": "样本共7条，规模偏小，但均为清晰的名词用法（metaphor本身在语料中无常见动词/其他词性用法），已全部通读并分类，未省略任何一条。"
+}

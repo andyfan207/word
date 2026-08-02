@@ -1,0 +1,33 @@
+{
+  "word": "achievement",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中单数形式均带不定冠词（a remarkable scientific achievement / a far greater achievement），复数形式（achievements）也自然出现，是典型的可数名词用法；未见不可数抽象用法（如泛指\"achievement\"这一概念本身）。"
+  },
+  "core_meaning": "指经过努力后取得的、值得肯定的成果或成就；核心是\"通过付出努力达成的具体成绩\"，既可指某一次具体的成就（可数单数），也可泛指某人一生或某领域积累的一系列成就（复数）。",
+  "categories": [
+    {
+      "title": "（具体的）成就/成果",
+      "structure": "a(n) [adj] achievement",
+      "note": "指单一、具体的一项成就或成果，常与形容词连用强调其分量。",
+      "examples": [
+        {"en": "is a remarkable scientific achievement.", "zh": "是重大的科研成果"},
+        {"en": "What I have built is a far greater achievement,", "zh": "我所建造的东西是远比任何一个古代世界"}
+      ]
+    },
+    {
+      "title": "（累积的）成就（复数）",
+      "structure": "[sb's] achievements",
+      "note": "指某人或人类整体长期积累下来的多项成就。",
+      "examples": [
+        {"en": "that he had everything to do with all of these achievements.", "zh": "他与这些成就密不可分"},
+        {"en": "from mankind's greatest achievements--", "zh": "寻找灵感"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a remarkable/great achievement", "meaning": "了不起的成就"},
+    {"phrase": "mankind's achievements", "meaning": "人类的成就"}
+  ],
+  "sample_note": "语料中共命中4条例句（自动匹配achievem/achievement/achievements词形），样本量偏小，但可数用法（单数带冠词、复数）在语料内表现一致。"
+}

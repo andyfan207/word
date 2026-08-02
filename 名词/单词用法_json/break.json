@@ -1,0 +1,55 @@
+{
+  "word": "break",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词时均可数：表\"休息/暂停\"用 a break（take a break）；复合词 break-up（分手）、break-even（收支平衡点）、breakthrough（语料中拆写为 a break through，突破）均以 a/an 修饰的单数形式出现；\"give somebody a break\"表\"通融/优惠\"时同样可数。"
+  },
+  "core_meaning": "break 本源指\"打破/折断\"这一物理动作，由实体的断裂引申出抽象层面的\"中断\"：中断工作后的\"暂停/休息\"（take a break）、人际关系的\"断裂\"（break-up 分手）、财务或数据曲线上的临界点（break-even 收支平衡），以及认知/技术上突破原有限制的\"突破\"（breakthrough）。",
+  "categories": [
+    {
+      "title": "休息/暂停（take a break）",
+      "structure": "take a break",
+      "examples": [
+        {"en": "We're just taking a little break.", "zh": "现在就是休息会儿"},
+        {"en": "I think I'll take a break.", "zh": "我先不了"}
+      ]
+    },
+    {
+      "title": "通融/优惠（give somebody a break）",
+      "structure": "(kind of) a break",
+      "note": "口语中表示对方给予的通融、让步或折扣，接近\"give me a break\"这一习语中的用法。",
+      "examples": [
+        {"en": "Kind of break you can...?", "zh": "有什么优惠吗"}
+      ]
+    },
+    {
+      "title": "break-even（收支平衡，复合名词）",
+      "structure": "break-even",
+      "examples": [
+        {"en": "and reach cash flow break-even.", "zh": "从而达到收支平衡"}
+      ]
+    },
+    {
+      "title": "break-up（分手，复合名词）",
+      "structure": "a break-up",
+      "examples": [
+        {"en": "It's a classic chick break-up move,", "zh": "这是典型的分手把戏"}
+      ]
+    },
+    {
+      "title": "breakthrough（突破，语料中写作 a break through）",
+      "structure": "a break through",
+      "examples": [
+        {"en": "I might have made a break through.", "zh": "我本可以突破的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "take a break", "meaning": "休息一下"},
+    {"phrase": "give somebody a break", "meaning": "通融一下/给点优惠"},
+    {"phrase": "break-even", "meaning": "收支平衡（点）"},
+    {"phrase": "break-up", "meaning": "分手"},
+    {"phrase": "breakthrough", "meaning": "突破（性进展）"}
+  ],
+  "sample_note": "自动匹配共72条，绝大多数（约67条）为动词用法（break the law/break up with her/break down/break in 等）或表语形容词 broke（破产的）、broken（坏了的），已逐条通读甄别后排除。真正的名词用法仅5条，样本量很小，各分类各仅1条例句，如实标注，未编造额外例句凑数。"
+}

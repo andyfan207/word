@@ -1,0 +1,36 @@
+{
+  "word": "audience",
+  "grammar": {
+    "countability": "可数",
+    "note": "audience 是集合名词，单数形式指'一群观众/听众'这一整体，语料中全部以单数形式出现（in the audience / an audience of thousands），未见复数 audiences 的实际例句。"
+  },
+  "core_meaning": "audience 指观众、听众，即观看演出/直播或收听讲话的一群人的整体，也可引申指作品或言论所面向的受众群体。",
+  "categories": [
+    {
+      "title": "现场/直播观众（字面义）",
+      "structure": "in the audience / an audience of...",
+      "note": "指实际在场或通过直播观看的一群人，是语料中最主要的用法。",
+      "examples": [
+        {"en": "- and a live-streamed audience? - Yeah.", "zh": "-在现场直播时丢人呢 -就是"},
+        {"en": "and personally jerk off every guy in the audience.", "zh": "给每位观众亲手撸一炮"},
+        {"en": "every guy in the audience.", "zh": "观众中的每个人"},
+        {"en": "in front of an audience of thousands,", "zh": "面对数千观众"},
+        {"en": "Priyanka, are you in this audience?", "zh": "朴雅卡现在在观众席吗"}
+      ]
+    },
+    {
+      "title": "引申义：迎合的对象/受众",
+      "structure": "play to your audience",
+      "note": "由'台下观众'引申为'你言行所面向、试图取悦的对象群体'，不一定是现场观众。",
+      "examples": [
+        {"en": "but you certainly knew how to play to your audience.", "zh": "但显然你非常清楚该如何迎合你的听众"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in the audience", "meaning": "在观众/听众之中"},
+    {"phrase": "an audience of + 数量", "meaning": "多少人的观众/听众"},
+    {"phrase": "play to your audience", "meaning": "迎合观众/受众"}
+  ],
+  "sample_note": "命中6条例句，样本量偏低，均为单数形式，未见复数 audiences 用法。"
+}

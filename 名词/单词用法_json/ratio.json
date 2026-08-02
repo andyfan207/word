@@ -1,0 +1,21 @@
+{
+  "word": "ratio",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中唯一例句以复数形式 'compression ratios' 出现，属常规可数名词复数用法；样本仅 1 条，未能覆盖单数用法及其他常见搭配（如 aspect ratio, ratio of A to B）。"
+  },
+  "core_meaning": "ratio 指两个数量之间相比而得出的比率、比例关系。",
+  "categories": [
+    {
+      "title": "比率/比例（技术语境）",
+      "structure": "compression ratio(s)",
+      "examples": [
+        {"en": "Look at their compression ratios.", "zh": "看他们的压缩率"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "compression ratio", "meaning": "压缩率/压缩比"}
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，仅反映本剧中'压缩率'这一技术语境下的单一用法，无法覆盖该词其他常见搭配。"
+}

@@ -1,0 +1,35 @@
+{
+  "word": "module",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中全部作可数名词使用：单数搭配 a/this/the/next/ticketing module，复数搭配 all/50/our/edge/kernel modules，未见不加限定词裸用或不可数用法。"
+  },
+  "core_meaning": "module 本源指一个较大系统中可独立拆分、编写、组合的一个组成部分/单元，语料中特指软件或产品开发中的一个功能模块。",
+  "categories": [
+    {
+      "title": "软件/系统的功能模块（全部命中均属此义）",
+      "structure": "a/this/the/next module；all/50/kernel/edge/our/ticketing modules",
+      "note": "11条命中语义高度单一，均围绕编程或产品开发语境下的“模块”，指系统中可独立编写、集成、删除、检查的一个单元",
+      "examples": [
+        {"en": "We each ripped through a full module this morning.", "zh": "我们俩早上各创建了一整个模块"},
+        {"en": "the next module and I can forget you ever existed.", "zh": "下一个模块 我可以永远忘掉你的存在"},
+        {"en": "OK, I'm gonna do this module by module.", "zh": "好吧 我一个模块一个模块地检查"},
+        {"en": "If we integrate one module every two hours", "zh": "如果我们能每两个小时整合一个模块"},
+        {"en": "Yeah, all the edge modules are humming.", "zh": "所有模块都运转正常"},
+        {"en": "I mean, they have 50 modules, and they're all awesome.", "zh": "他们有五十个模块 都完美无缺"},
+        {"en": "OK, well, anyway, I deleted all our modules last night,", "zh": "总之 我昨晚删掉了我们所有的模块"},
+        {"en": "Unauthorized kernel modules, yes.", "zh": "未授权的内核模块吗 查了"},
+        {"en": "No wonder our modules aren't running at the same speed.", "zh": "怪不得这些元件无法同速度运行"},
+        {"en": "How dost thou fair with the ticketing module?", "zh": "票务模块进展如何了"},
+        {"en": "Gabe just told me that the ticketing module got deleted.", "zh": "盖布刚跟我说被删除的是售票模块"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "module by module", "meaning": "一个模块一个模块地（逐个模块）"},
+    {"phrase": "integrate a module", "meaning": "整合/接入一个模块"},
+    {"phrase": "kernel module", "meaning": "内核模块"},
+    {"phrase": "ticketing module", "meaning": "票务/售票模块"}
+  ],
+  "sample_note": "共命中11条，词义高度单一，全部为技术语境下的“（软件）模块”，未见其他引申义（如飞行器“舱段”等义项在本剧语料中未出现）。"
+}

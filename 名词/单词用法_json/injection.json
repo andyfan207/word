@@ -1,0 +1,34 @@
+{
+  "word": "injection",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中'an injection'（saline injection）、'the injection'均以单数可数名词形式出现，未见不可数或复数用法，故判定为可数名词。"
+  },
+  "core_meaning": "本源指医学上用针筒将药液注入体内的动作或该药剂本身（打针/注射），由此引申比喻为向某事物（如资金、活力）中'注入'一份补给的抽象动作。",
+  "categories": [
+    {
+      "title": "医学注射（打针的动作或药剂）",
+      "structure": "administer/give an injection",
+      "note": "指真实的医学注射行为或注射用的药剂本身。",
+      "examples": [
+        {"en": "Oh, it's, uh, just a light saline injection.", "zh": "只是稍微注射了一点生理盐水"},
+        {"en": "do we administer the injection.", "zh": "我们才能注射"}
+      ]
+    },
+    {
+      "title": "比喻用法：资金注入",
+      "structure": "capital injection",
+      "note": "金融语境下比喻性地把注入资金比作打针注射。",
+      "examples": [
+        {"en": "about the emergency capital injection.", "zh": "探讨有关紧急注资的事"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "saline injection", "meaning": "生理盐水注射"},
+    {"phrase": "administer an injection", "meaning": "实施注射/打针"},
+    {"phrase": "capital injection", "meaning": "资金注入/注资"},
+    {"phrase": "emergency (capital) injection", "meaning": "紧急注资"}
+  ],
+  "sample_note": "语料仅3条命中，样本偏少，但恰好分别覆盖'医学注射'与'资金注入'两个核心义项，分类结论有一定代表性但例句数量有限。"
+}

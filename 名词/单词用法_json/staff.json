@@ -1,0 +1,50 @@
+{
+  "word": "staff",
+  "grammar": {
+    "countability": "集合名词，通常不加s表示\"全体员工\"这一整体；语料中未见staffs用作复数的实际用例",
+    "note": "staff作\"员工整体\"讲时是集合名词（the staff / a staff of 50），一般不加s；staffing则是由动词staff（配备人员）名词化而来的抽象、不可数用法，表示\"人员配置/招聘\"这一行为或状态。"
+  },
+  "core_meaning": "本义指为某机构、公司工作的全体员工/职员这一群体整体，可作定语修饰其他名词表示\"员工的、内部的\"；由动词staff（配备人手）派生出的staffing则表示招聘、配置人员这一抽象行为。",
+  "categories": [
+    {
+      "title": "全体员工/职员（集合体）",
+      "structure": "the staff; a staff of N; staff's...",
+      "note": "指某机构、公司全体工作人员这一整体，可与限定词、数量搭配。",
+      "examples": [
+        {"en": "hire a staff, rent offices, get an assistant.", "zh": "雇员工 租办公室 找助理"},
+        {"en": "Richard, you're talking about absorbing a staff of 50.", "zh": "理查德 这可意味着新增五十名员工"},
+        {"en": "I skimmed through all 40,000 of the staff's outgoing emails.", "zh": "我查看了员工发送的四万封邮件"},
+        {"en": "And the staff to support them.", "zh": "还有其他后勤人员"}
+      ]
+    },
+    {
+      "title": "作定语修饰其他名词",
+      "structure": "staff + N（staff meeting / support staff / custodial staff / staff only area）",
+      "note": "staff直接放在另一名词前，表示\"员工的/内部的/为员工服务的\"。",
+      "examples": [
+        {"en": "The guys are in a staff meeting right now though.", "zh": "不过他们现在在开会"},
+        {"en": "with someone who treats support staff with such contempt?", "zh": "如此轻蔑的人一起做生意呢"},
+        {"en": "for the custodial staff.", "zh": "帮保洁人员收拾一下"},
+        {"en": "And why does she have access to the staff only area?", "zh": "她为什么能进员工区"}
+      ]
+    },
+    {
+      "title": "staffing：人员配置/招聘（抽象名词化）",
+      "structure": "staffing (up)",
+      "note": "由动词staff派生的动名词，在语料中用作抽象不可数名词，指\"招聘、配备人手\"这件事本身，与作动词的\"staff up/staffing up\"（招人这个动作）需区分。",
+      "examples": [
+        {"en": "Speaking of staffing, how about all those coders you lost, man?", "zh": "说到招人 你丢掉的那些程序员怎么样了"},
+        {"en": "we provide you with marketing, networking, staffing.", "zh": "我们还能提供销售 人脉及人员配置"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a staff of N", "meaning": "共N名员工的团队"},
+    {"phrase": "support staff", "meaning": "支持/后勤人员"},
+    {"phrase": "custodial staff", "meaning": "保洁人员"},
+    {"phrase": "staff meeting", "meaning": "员工会议"},
+    {"phrase": "staff only (area)", "meaning": "员工专用（区域）"},
+    {"phrase": "staffing", "meaning": "人员配置/招聘"}
+  ],
+  "sample_note": "语料共命中13条，其中\"staff up\"/\"staffing up\"（2条）为staff作动词（招人）的用法，未计入名词分类；其余11条均为名词/名词性用法。"
+}

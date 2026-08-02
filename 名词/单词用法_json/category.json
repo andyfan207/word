@@ -1,0 +1,27 @@
+{
+  "word": "category",
+  "grammar": {
+    "countability": "可数（样本不足，仅凭1例判断）",
+    "note": "语料中仅1条命中，用于 by category（按类别）这一固定说法，未出现冠词或复数形式，无法据此判断该词在其他语境下的可数性表现，暂按常见词典义标注为可数名词。"
+  },
+  "core_meaning": "category 指依据某种共同特征对事物进行分组后形成的\"类别、范畴\"。",
+  "categories": [
+    {
+      "title": "类别/范畴",
+      "structure": "by category",
+      "examples": [
+        {
+          "en": "all of your misdeeds by category,",
+          "zh": "不法行为分门别类"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "by category",
+      "meaning": "按类别（分类）"
+    }
+  ],
+  "sample_note": "语料中仅命中1条例句（已通读全部结果，非漏检），样本量极低，无法覆盖该词常见的其他义项（如比赛分组、产品分类等），仅供参考，不构成对该词完整用法的总结。"
+}

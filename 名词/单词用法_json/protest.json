@@ -1,0 +1,30 @@
+{
+  "word": "protest",
+  "grammar": {
+    "countability": "可数（作\"抗议活动\"义时）；\"under protest\"为固定不可数用法",
+    "note": "语料中一例为可数名词复数（protests，指具体的抗议游行活动），另一例为固定短语\"under protest\"（不加冠词，作不可数抽象用法）。语料中未见 protest 作动词（如 protest sth / protest against sth）的用例。"
+  },
+  "core_meaning": "抗议——对某事公开表达反对、不满，或采取行动表示反对。",
+  "categories": [
+    {
+      "title": "名词：抗议活动/游行",
+      "structure": "the ~ protests",
+      "note": "指具体的、有组织的抗议游行事件。",
+      "examples": [
+        {"en": "He left to go sell cocaine at the Keystone Pipeline protests.", "zh": "他去吉斯通输油管抗议游行卖可卡因了"}
+      ]
+    },
+    {
+      "title": "固定短语：under protest（在抗议/不情愿中）",
+      "structure": "under protest",
+      "note": "表示\"虽然不情愿/表示反对，但仍然照做\"，protest 在此不可数、不加冠词。",
+      "examples": [
+        {"en": "I'll fulfill my duties under protest,", "zh": "我会抗议 但也会履行义务", "phrase": "under protest"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "under protest", "meaning": "在抗议/不情愿的情况下（仍然做某事）"}
+  ],
+  "sample_note": "语料中仅命中 2 条（且集中在同一集 S04E10），样本量极小；均为名词用法，未见\"protest the decision\"这类动词用法的实际例句，故未单列动词分类，仅在此如实说明该义项在本剧语料中缺失，不代表该词不能作动词使用。"
+}

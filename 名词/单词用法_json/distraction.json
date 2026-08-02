@@ -1,0 +1,22 @@
+{
+  "word": "distraction",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一例句为 \"a vortex of distraction\"，distraction 在此作不可数抽象名词（指分心这一状态/现象），未见复数形式。"
+  },
+  "core_meaning": "指让人分心、转移注意力的事物，或分心这一状态本身；由具体“分心的东西”可引申指代任何扰乱专注力的因素。",
+  "categories": [
+    {
+      "title": "令人分心的诱惑/事物（喻体用法）",
+      "structure": "a vortex of distraction",
+      "note": "以“漩涡”作喻，形容某个环境里到处都是让人分心的诱惑。",
+      "examples": [
+        {"en": "OK, guys, this place is a vortex of distraction.", "zh": "好了 各位 这里诱惑太多了", "phrase": "a vortex of distraction"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a vortex of distraction", "meaning": "令人分心的漩涡（喻指到处充满诱惑）"}
+  ],
+  "sample_note": "仅命中1条例句，样本极少；未见 distraction from work 等更常规搭配，无法全面归纳该词用法，请谨慎参考。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "reckoning",
+  "grammar": {
+    "countability": "可数（a reckoning）",
+    "note": "语料唯一例句“There must be a reckoning.”中 reckoning 前有不定冠词 a，为可数名词单数，指“一次清算/必须面对后果的时刻”这一具体事件；常见固定搭配 day of reckoning（清算之日）语料中未出现完整形式。"
+  },
+  "core_meaning": "reckoning 本源指清算、核算，引申指必须直面后果、接受审判或付出代价的关键时刻，语料例句体现的正是这种“清算即将到来”的引申义。",
+  "categories": [
+    {
+      "title": "清算/必须面对后果的时刻",
+      "structure": "a reckoning",
+      "note": "指某种后果或审判终将到来、无法逃避的时刻，语气较为严肃/带有警示意味。",
+      "examples": [
+        {
+          "en": "There must be a reckoning.",
+          "zh": "必须清算后果"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a reckoning",
+      "meaning": "一次清算/必须面对后果的时刻"
+    },
+    {
+      "phrase": "day of reckoning（语料未出现完整搭配，仅供参考）",
+      "meaning": "清算之日/审判日"
+    }
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极低，只能体现“清算时刻”这一种义项，未见 day of reckoning 完整搭配或其他义项（如“估算、计算”的本义），不作编造。"
+}

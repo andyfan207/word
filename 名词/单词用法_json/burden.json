@@ -1,0 +1,35 @@
+{
+  "word": "burden",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中两条例句均为单数可数用法（the burden of proof, the heavy burden of their failure），可加冠词/形容词修饰；英语通用用法中也可用复数 burdens，本剧语料未出现。"
+  },
+  "core_meaning": "burden 本义指扛在身上的\"重担\"，引申为需要承担的责任、义务或精神压力，常见固定搭配 burden of proof（举证责任）、bear a burden（承担重担）。",
+  "categories": [
+    {
+      "title": "责任/负担",
+      "structure": "the burden of proof / bear the burden of",
+      "examples": [
+        {
+          "en": "The burden of proof falls on Hooli here.",
+          "zh": "举证的责任在'互利'身上"
+        },
+        {
+          "en": "and bear the heavy burden of their failure.",
+          "zh": "承受他们失败的重担"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "burden of proof",
+      "meaning": "举证责任"
+    },
+    {
+      "phrase": "bear the burden (of)",
+      "meaning": "承担（……的）重担/责任"
+    }
+  ],
+  "sample_note": "仅命中2条，样本极少，均为名词用法。已知 burden 也有动词义项（如 burden sb with sth，意为\"使某人负担……\"），但本剧语料中未出现动词用法，未纳入。"
+}

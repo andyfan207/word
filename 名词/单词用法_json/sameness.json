@@ -1,0 +1,11 @@
+{
+  "word": "sameness",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中0条例句，无法从语料本身判断可数性；一般词典中 sameness 通常作不可数抽象名词使用。"
+  },
+  "core_meaning": "sameness 指'相同、一致、单调不变'的抽象性质或状态，一般词典义项（本剧字幕语料中未出现该词，以下仅为背景说明，不构成语料结论）。",
+  "categories": [],
+  "collocations": [],
+  "sample_note": "extract_sentences_v3.py 检索《硅谷》全季中英字幕语料，sameness 及其词形变体（samenesses）命中0条例句，该词未在本剧语料中出现，故无法给出基于语料的分类和例句，也不编造例句凑数。"
+}

@@ -1,0 +1,28 @@
+{
+  "word": "altitude",
+  "grammar": {
+    "countability": "样本不足未判定（唯一例句为不可数用法 get up to altitude）",
+    "note": "全语料仅命中1条，用法为 get up to altitude（不加冠词，指飞行达到巡航高度这一惯用不可数表达）。样本过少，无法判断该词在其他语境下（如具体高度数值 an altitude of X）是否可数。"
+  },
+  "core_meaning": "altitude 指海拔或距地面/海平面的垂直高度。",
+  "categories": [
+    {
+      "title": "高度（尤指飞行/海拔高度）",
+      "structure": "get up to altitude / at altitude",
+      "note": "航空语境下的惯用表达，指飞机爬升到（巡航）高度",
+      "examples": [
+        {
+          "en": "Fantastic. I tell you, when we get up to altitude",
+          "zh": "太棒了 我们飞到一定高度"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "get up to altitude",
+      "meaning": "（飞机）爬升到（巡航）高度"
+    }
+  ],
+  "sample_note": "全语料仅命中1条例句，样本极小，不足以支撑完整的语义分类或可数性判断，未编造额外例句凑数，仅如实呈现该唯一命中。"
+}

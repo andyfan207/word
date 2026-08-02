@@ -1,0 +1,47 @@
+{
+  "word": "traffic",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料14例中'traffic'作'交通/流量'解时均为不可数用法，无冠词、无复数形式；脚本词形展开列出的trafficked/trafficking（贩运，动词义）在本剧语料中未实际出现例句，故不据此判断该动词义项的语法特性。"
+  },
+  "core_meaning": "本义指车辆、人员在道路上的往来流动（交通），在硅谷剧的科技语境中高频引申为网络环境里数据/用户访问的流动量（网络流量、点击量）。",
+  "categories": [
+    {
+      "title": "网络/数据流量（互联网点击量、带宽负荷）",
+      "structure": "handle/get traffic, X% of ... traffic",
+      "note": "本语料中最高频的用法，硅谷剧集科技语境特有",
+      "examples": [
+        {"en": "Pornography accounts for 37% of all Internet traffic.", "zh": "成人影片贡献了37%的网络流量"},
+        {"en": "My servers can handle 10 times the traffic", "zh": "我的服务器可以搞定现在流量的十倍"},
+        {"en": "Well, that kind of data traffic is costing us a fortune.", "zh": "这种数据流量会花我们一大笔钱"},
+        {"en": "Uh, Facebook owns 80% of mobile social traffic.", "zh": "脸书拥有80%的移动社交流量"}
+      ]
+    },
+    {
+      "title": "人流密集程度（修饰语用法）",
+      "structure": "high-traffic + noun",
+      "examples": [
+        {"en": "with proximity to high-traffic corridor.", "zh": "在人流密集的通道旁边"},
+        {"en": "Start with high-traffic areas, so that means entrances.", "zh": "从人流密集的地方开始 也就是入口"}
+      ]
+    },
+    {
+      "title": "道路交通（字面本义：车辆通行）",
+      "structure": "traffic laws / stop traffic / traffic is moving",
+      "examples": [
+        {"en": "No, bikes still have to follow traffic laws!", "zh": "不 自行车也得遵守交通规则"},
+        {"en": "Well, look, it won't be the last time you stop traffic, huh?", "zh": "肯定还会有人为你停车的 是吧"},
+        {"en": "Traffic is moving, so GPS must be working.", "zh": "交通也畅通 所以GPS 应该也没问题"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "handle traffic", "meaning": "承载/处理流量"},
+    {"phrase": "internet/data traffic", "meaning": "网络/数据流量"},
+    {"phrase": "high-traffic area/corridor", "meaning": "人流密集区域"},
+    {"phrase": "traffic laws", "meaning": "交通法规"},
+    {"phrase": "stop traffic", "meaning": "让交通为之停滞（形容引人注目）"},
+    {"phrase": "mobile/social traffic", "meaning": "移动端/社交流量"}
+  ],
+  "sample_note": "语料共14条，其中11条为网络/数据流量这一引申义，仅3条为传统道路交通义；脚本词形展开列出的trafficking/trafficked（贩运）动词义项在本剧语料中未出现实际例句，故未编造该分类。"
+}

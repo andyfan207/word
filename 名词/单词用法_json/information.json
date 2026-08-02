@@ -1,0 +1,61 @@
+{
+  "word": "information",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料30条例句全部为单数形式，前面从不加 a/an，也无复数 -s（脚本自动匹配了 informations 词形，但语料中一次都未出现），可加 this/that/critical/private/personal/public/nutritional 等修饰语，是典型的不可数抽象名词。"
+  },
+  "core_meaning": "information 指被告知、获取或掌握的关于某事物的内容，即'信息、消息、资料'，可以是口头告知的消息，也可以是具体的资料/数据。",
+  "categories": [
+    {
+      "title": "一般消息/情报（最常见）",
+      "structure": "(this/new/definitive) information",
+      "note": "泛指别人告知或掌握的消息、情报，语境不限于书面数据。",
+      "examples": [
+        {"en": "In light of this new information, who gets Big Head's equity?", "zh": "鉴于这个消息 大头的股权归谁"},
+        {"en": "or do you actually have this information?", "zh": "还是你真有那些信息"},
+        {"en": "We're not trading on stolen information. It's not worth it.", "zh": "我们不能交易偷来的信息 不值得"},
+        {"en": "And if you get definitive information back and it's bad,", "zh": "如果你得到确切消息说他们搞砸了"}
+      ]
+    },
+    {
+      "title": "个人/机密性信息（private/personal/public搭配）",
+      "structure": "private/personal/public information",
+      "note": "常与表隐私程度的形容词连用，强调信息的机密或公开属性。",
+      "examples": [
+        {"en": "Private information.", "zh": "那是私人信息"},
+        {"en": "I'm just looking at your very embarrassing personal information.", "zh": "我在看你那令人尴尬的个人信息"},
+        {"en": "That is not public information.", "zh": "这可不是公开信息"},
+        {"en": "We will never collect or sell your information.", "zh": "我们不会搜集或售卖你的个人信息"}
+      ]
+    },
+    {
+      "title": "具体资料/数据类信息",
+      "structure": "[X] information (登录/文件/营养等)",
+      "note": "指以文件、账号资料、营养成分表等具体形式存在的数据。",
+      "examples": [
+        {"en": "that left his login information on a post-it,", "zh": "把自己的登录信息写在便利贴上"},
+        {"en": "So this is a box of files with companies' information on it?", "zh": "这是一箱子各种公司的信息文件吗"},
+        {"en": "the app returns nutritional information, or recipes,", "zh": "应用就会给出营养信息或者做法"}
+      ]
+    },
+    {
+      "title": "固定口语插入语",
+      "structure": "for your information",
+      "note": "口语中用于强调'让你知道/告诉你一声'，常带有提醒或轻微反驳语气（书面可缩写 FYI，语料中未出现缩写形式）。",
+      "examples": [
+        {"phrase": "for your information", "en": "And for your information, we've been trading texts.", "zh": "而且让你们知道 我们俩一直在互发短信"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for your information", "meaning": "供你参考/让你知道（常缩写FYI，语料中未出现缩写）"},
+    {"phrase": "private information", "meaning": "私人信息"},
+    {"phrase": "personal information", "meaning": "个人信息"},
+    {"phrase": "public information", "meaning": "公开信息"},
+    {"phrase": "critical information", "meaning": "关键信息"},
+    {"phrase": "definitive information", "meaning": "确切消息"},
+    {"phrase": "login information", "meaning": "登录信息"},
+    {"phrase": "nutritional information", "meaning": "营养信息"}
+  ],
+  "sample_note": "共命中30条例句，已全部通读；全部集中在'信息/消息/资料'这一核心义项，未见该词转化为可数名词或其他引申义的用法。"
+}

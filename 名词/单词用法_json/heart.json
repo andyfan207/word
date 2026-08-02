@@ -1,0 +1,135 @@
+{
+  "word": "heart",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"心脏\"或引申义时均可数，可加不定冠词或用复数（a big heart, break a lot of hearts）；语料中未见不可数用法。"
+  },
+  "core_meaning": "heart 本源指人体的心脏器官，由此引申出三条常见路径：一是作为情感、内心的所在处（内心深处、爱意所系）；二是围绕\"心碎/心暖\"等固定搭配表达情感状态；三是比喻某事物的核心、中心。",
+  "categories": [
+    {
+      "title": "字面：心脏（身体器官）",
+      "structure": "heart attack / heart rate / heart condition / listen to one's heart",
+      "examples": [
+        {
+          "en": "whether you're having a panic attack or an actual heart attack?",
+          "zh": "你是要恐慌发作 还是心脏病发作"
+        },
+        {
+          "en": "or a heart attack?",
+          "zh": "还是心脏病发作"
+        },
+        {
+          "en": "with a congenital heart condition,",
+          "zh": "以残缺之体来到充满污秽与痛苦的世界"
+        },
+        {
+          "en": "Is it okay if I listen to his heart?",
+          "zh": "我能听听他的心跳吗"
+        },
+        {
+          "en": "blood pressure, body temperature, heart rate.",
+          "zh": "血压体温和脉搏"
+        },
+        {
+          "en": "Caspian's heart cracked open",
+          "zh": "凯斯宾的心脏好似被劈成两半"
+        }
+      ]
+    },
+    {
+      "title": "比喻：内心，情感所在处",
+      "structure": "in your heart / deep down in your heart",
+      "examples": [
+        {
+          "en": "But there's always been a hole in my heart.",
+          "zh": "但我的心里一直有一个洞"
+        },
+        {
+          "en": "of doing things with love and compassion in your heart,",
+          "zh": "无论何时都要心怀慈悲"
+        },
+        {
+          "en": "but deep down in your heart you know you're gay.",
+          "zh": "但在你内心深处 你知道你是同性恋"
+        },
+        {
+          "en": "And I know that deep down, in your heart, what you...",
+          "zh": "我知道你内心深处..."
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：break sb's heart（伤心，心碎）",
+      "structure": "break sb's heart",
+      "examples": [
+        {
+          "en": "Well, it's gonna break a lot of hearts on Sand Hill Road, (hearts)",
+          "zh": "这将让沙山路上的很多人伤心"
+        },
+        {
+          "en": "but watching you end up over there would break my heart.",
+          "zh": "但眼看那里成为你的归宿 真的很让我心碎"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配：have a big/enormous heart（心胸宽广，慷慨）",
+      "structure": "have a big/enormous heart",
+      "examples": [
+        {
+          "en": "You've got a big heart.",
+          "zh": "你心可真大"
+        },
+        {
+          "en": "Well, it seems the smallest of us has the biggest heart.",
+          "zh": "看来我们之中最矮的家伙胸襟最宽广啊"
+        },
+        {
+          "en": "Richard, you have an enormous heart.",
+          "zh": "理查德 你心很大[有气度]"
+        }
+      ]
+    },
+    {
+      "title": "比喻：核心，中心",
+      "structure": "the (beating) heart of...",
+      "note": "指某事物/群体的核心地带或中心，与\"心脏\"的literal功能类比。",
+      "examples": [
+        {
+          "en": "Do they mean \"Heart\"?",
+          "zh": "他们是想说\"核心\""
+        },
+        {
+          "en": "a connection with the beating heart of",
+          "zh": "跟科技产业"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "heart attack",
+      "meaning": "心脏病发作"
+    },
+    {
+      "phrase": "break sb's heart",
+      "meaning": "让某人伤心/心碎"
+    },
+    {
+      "phrase": "have a big/enormous heart",
+      "meaning": "心胸宽广，慷慨"
+    },
+    {
+      "phrase": "deep down in one's heart",
+      "meaning": "内心深处"
+    },
+    {
+      "phrase": "the heart of...",
+      "meaning": "……的核心/中心"
+    },
+    {
+      "phrase": "heart rate",
+      "meaning": "心率"
+    }
+  ]
+}

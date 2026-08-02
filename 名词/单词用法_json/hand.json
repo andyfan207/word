@@ -1,0 +1,237 @@
+{
+  "word": "hand",
+  "grammar": {
+    "countability": "可数",
+    "note": "绝大多数用法为可数名词，单数 a/one hand 或复数 hands，并大量固化在习语中（如 in the hands of、shake hands、a hand of cards），习语中单复数形式通常固定，不能随意替换。"
+  },
+  "core_meaning": "hand 本源指人体末端可抓握操作的器官\"手\"，由此引申出\"掌控/托付对象\"（某事物落在谁的手中即由谁负责）、纸牌游戏中\"手里的牌\"及其比喻延伸（摊牌、被迫行动），以及围绕手部动作形成的各种社交礼仪与固定短语（握手、举手、发誓等）。",
+  "categories": [
+    {
+      "title": "掌控/责任/托付对象（最高频）",
+      "structure": "in the/one's hand(s) / on one's hands / off sb's hands / in good/wise hands",
+      "note": "语料中最主要的用法：某事物、责任或人身处于谁的\"手中\"，引申为由谁掌控、负责或照料。",
+      "examples": [
+        {
+          "en": "In the hands of a lesser person, perhaps.",
+          "zh": "恨意若在平凡人手中 也许是错的"
+        },
+        {
+          "en": "if my phone ends up in the hands of a journalist,",
+          "zh": "如果我的手机到了某位记者的手里"
+        },
+        {
+          "en": "Well, then it appears we're in good hands,",
+          "zh": "看来我们还真是找了位好帮手"
+        },
+        {
+          "en": "but we may have a healthy brood on our hands.",
+          "zh": "但是 咱真的可能会拥有一大窝的鸡仔"
+        },
+        {
+          "en": "And they traded hands a few more times,",
+          "zh": "然后又几经转手"
+        }
+      ]
+    },
+    {
+      "title": "身体部位（本义）",
+      "structure": "hand(s) 作身体器官",
+      "examples": [
+        {
+          "en": "My hands are tingling. I have this metal taste in my mouth.",
+          "zh": "我现在手发麻 嘴里一股金属味"
+        },
+        {
+          "en": "I built this company with my bare hands in my fucking garage.",
+          "zh": "我自己一个人用双手在车库里建了这家公司"
+        },
+        {
+          "en": "Move your hand off your fucking mouse, now.",
+          "zh": "现在 把手从你那该死的鼠标上拿开"
+        },
+        {
+          "en": "What happened to your hand?",
+          "zh": "你的手怎么了"
+        }
+      ]
+    },
+    {
+      "title": "握手（社交礼节）",
+      "structure": "shake hands (with sb) / shake sb's hand",
+      "examples": [
+        {
+          "en": "I didn't even shake a woman's hand until I was 17-years-old.",
+          "zh": "我直到十七岁才摸过女人的手"
+        },
+        {
+          "en": "Who was this woman that you shook hands with for the first time?",
+          "zh": "夺走你处女握的女人是谁"
+        },
+        {
+          "en": "We are shaking hands.",
+          "zh": "我们在握手"
+        },
+        {
+          "en": "Traditionally the offender shakes the offendee's hand,",
+          "zh": "按照传统 冒犯者应与被冒犯者握手"
+        }
+      ]
+    },
+    {
+      "title": "纸牌游戏隐喻：一手牌 / 摊牌 / 被迫行动",
+      "structure": "a hand (of cards) / tip one's hand / force sb's hand",
+      "note": "均源自纸牌游戏中\"手里的牌\"这一具象概念，向外引申为策略、意图暴露、被迫做出决定等。",
+      "examples": [
+        {
+          "en": "You played your best hand, Richard, and you lost.",
+          "zh": "你已经出了你的王牌 理查德 你输了"
+        },
+        {
+          "en": "That's like a hand of blackjack. All in favor?",
+          "zh": "简直白给 同意的举手"
+        },
+        {
+          "en": "And when he did, he tipped his hand.",
+          "zh": "于是他暴露他的底牌"
+        },
+        {
+          "en": "I am not saying that we will force their hand on this issue.",
+          "zh": "我不是说要在这个问题上强迫他们"
+        }
+      ]
+    },
+    {
+      "title": "复合名词：all-hands（全员大会）",
+      "structure": "an all-hands / an all-hands meeting",
+      "examples": [
+        {
+          "en": "Just, uh, set an all-hands for tomorrow at 9 A.M.",
+          "zh": "让大家明早九点来开会吧"
+        },
+        {
+          "en": "for the fucking all-hands meeting.",
+          "zh": "提前闪亮登场"
+        },
+        {
+          "en": "And then call an all-hands.",
+          "zh": "然后召集一次全员会议"
+        }
+      ]
+    },
+    {
+      "title": "举手/致意（投票、鼓掌等身体动作）",
+      "structure": "raise one's hands / a show of hands / put one's hands together",
+      "examples": [
+        {
+          "en": "Y'all put your hands together for my brother!",
+          "zh": "热烈欢迎我的拜把子"
+        },
+        {
+          "en": "A lot of people have raised their hands, uh,",
+          "zh": "贯穿这整场研讨会"
+        },
+        {
+          "en": "it's true. In fact, I could ask for a show of hands,",
+          "zh": "是的没错 其实我可以要求举手表决"
+        }
+      ]
+    },
+    {
+      "title": "誓言惯用语",
+      "structure": "hand to God/Satan",
+      "examples": [
+        {
+          "en": "if you had been there, hand to God.",
+          "zh": "被喷出来 我对天发誓"
+        },
+        {
+          "en": "My hand to Satan.",
+          "zh": "对撒旦发誓"
+        }
+      ]
+    },
+    {
+      "title": "其他固定短语（低频，catch-all）",
+      "examples": [
+        {
+          "phrase": "talk to the hand",
+          "en": "Talk to the hand, Monica.",
+          "zh": "跟爪子解释吧 莫妮卡"
+        },
+        {
+          "phrase": "the matter at hand",
+          "en": "Ah yes, to the matter at hand.",
+          "zh": "对 要紧的事"
+        },
+        {
+          "phrase": "count sth on one hand",
+          "en": "Plus I could count on one hand the number of people on earth",
+          "zh": "而且我觉得这个地球上"
+        },
+        {
+          "phrase": "hand-wringing",
+          "en": "Just-- just stop with the second-guessing, hand-wringing,",
+          "zh": "别再事后诸葛亮 畏首畏尾"
+        },
+        {
+          "phrase": "Left-Hand path",
+          "en": "Stu Burns decided to walk the Left-Hand path with us.",
+          "zh": "斯图·伯恩斯要与我们一起踏上黑魔法之路"
+        },
+        {
+          "phrase": "wash one's hands of",
+          "en": "She needs to wash her hands of any Pied Piper business.",
+          "zh": "她想把'魔笛手'撇得一干二净"
+        },
+        {
+          "phrase": "have a hand in",
+          "en": "that he had a huge hand in it.",
+          "zh": "他与之大有关系"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "in the hands of",
+      "meaning": "掌握/控制在……手中"
+    },
+    {
+      "phrase": "have/get sth on one's hands",
+      "meaning": "落在……身上（要处理的责任/问题）"
+    },
+    {
+      "phrase": "in good hands",
+      "meaning": "得到妥善照顾/托付给可靠的人"
+    },
+    {
+      "phrase": "shake hands (with sb)",
+      "meaning": "握手"
+    },
+    {
+      "phrase": "a hand (of cards)",
+      "meaning": "一手牌"
+    },
+    {
+      "phrase": "tip one's hand",
+      "meaning": "泄露底牌/意图"
+    },
+    {
+      "phrase": "force sb's hand",
+      "meaning": "迫使某人仓促行动/摊牌"
+    },
+    {
+      "phrase": "all-hands (meeting)",
+      "meaning": "全员大会"
+    },
+    {
+      "phrase": "hand to God",
+      "meaning": "对天发誓"
+    },
+    {
+      "phrase": "wash one's hands of",
+      "meaning": "与……撇清关系"
+    }
+  ],
+  "sample_note": "语料库共命中84条 hand 相关例句。其中约10条为动词用法（hand/hand over/hand out/handed，如\"把某物递交/移交给某人\"）已按要求排除；另有约5条为形容词复合词（hands-on、hands-off、hand-picked、cow-handed）因功能上是形容词而非名词，也已排除。以上分类基于剩余的纯名词用法归纳，'in the hands of / on one's hands'等掌控类习语出现频率最高，同一习语的重复例句已做代表性精简，未逐条罗列。"
+}

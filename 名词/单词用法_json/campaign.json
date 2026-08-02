@@ -1,0 +1,51 @@
+{
+  "word": "campaign",
+  "grammar": {
+    "countability": "可数",
+    "note": "通常用 a campaign / campaigns，指一场有组织、有明确目标的持续性行动（营销、政治、社会倡议等），语料中未见不可数用法。"
+  },
+  "core_meaning": "campaign 本源为军事术语，指一场有计划、持续一段时间的军事行动（战役）；引申到现代英语中，泛指任何为达成某一目标而组织的持续性系列行动，涵盖商业营销、众筹、政治竞选、社会倡议等场景。",
+  "categories": [
+    {
+      "title": "营销/推广活动（marketing campaign）",
+      "structure": "a ... campaign",
+      "examples": [
+        {"en": "in our new campaign heralding the upcoming release", "zh": "在今年一月的国际消费电子展上"},
+        {"en": "on the success of our outdoor media campaign.", "zh": "户外营销上得趁热打铁"},
+        {"en": "user meetups, uh, create a guerrilla marketing campaign", "zh": "用户会议 举办游击战式市场推广活动"}
+      ]
+    },
+    {
+      "title": "众筹活动（Kickstarter campaign）",
+      "structure": "Kickstarter campaign",
+      "examples": [
+        {"en": "I just donated $5,000 to my cousin Wajeed's Kickstarter campaign.", "zh": "我刚给表弟瓦基德的众筹网集资捐了五千刀"},
+        {"en": "I think you should cancel your Kickstarter campaign.", "zh": "我认为你应该取消你的众筹项目"},
+        {"en": "I'm not going to cancel my kickstarter campaign. Fuck 'em.", "zh": "我不会取消众筹竞选的 去他们的"}
+      ]
+    },
+    {
+      "title": "政治竞选活动",
+      "structure": "his/her campaign",
+      "examples": [
+        {"en": "because I contributed half a mil to his campaign.", "zh": "因为我为他的选举捐了五十万"}
+      ]
+    },
+    {
+      "title": "社会倡议/公益运动（a campaign to do sth）",
+      "structure": "a campaign to do sth",
+      "examples": [
+        {"en": "and he's pretty involved in a campaign to eliminate black emojis,", "zh": "他比较积极地参与了消除黑人表情包的活动"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "marketing campaign", "meaning": "营销活动"},
+    {"phrase": "guerrilla marketing campaign", "meaning": "游击式营销活动"},
+    {"phrase": "Kickstarter campaign", "meaning": "众筹活动"},
+    {"phrase": "cancel a campaign", "meaning": "取消一项活动"},
+    {"phrase": "a campaign to do sth", "meaning": "一场以...为目标的行动"},
+    {"phrase": "contribute to somebody's campaign", "meaning": "为竞选捐款"}
+  ],
+  "sample_note": "自动匹配共8条，已全部通读并分类，均为名词用法，未发现不可数或其他独立义项。"
+}

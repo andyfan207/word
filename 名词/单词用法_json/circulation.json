@@ -1,0 +1,22 @@
+{
+  "word": "circulation",
+  "grammar": {
+    "countability": "样本不足未判定（一般用法为不可数）",
+    "note": "语料中仅1条例句，为固定短语out of circulation，未加冠词或复数，与circulation常见的不可数用法（如血液循环、货币/信息流通）一致，但样本过少不足以充分验证其他用法。"
+  },
+  "core_meaning": "circulation本义指（血液、货币、信息等）在一个系统内流动、传播或流通的状态。",
+  "categories": [
+    {
+      "title": "固定短语：不再流通/退出使用",
+      "structure": "out of circulation",
+      "note": "语料中唯一命中，指产品被回收、停用、退出市场。",
+      "examples": [
+        {"en": "every last affected HooliPhone out of circulation", "zh": "所有有问题的互利手机"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "out of circulation", "meaning": "不再流通/已退出使用"}
+  ],
+  "sample_note": "该词在语料中仅命中1条例句，样本极少，仅能确认out of circulation这一固定短语的用法；circulation更常见的其他义项（如血液循环、货币/信息流通、in circulation）在本剧字幕中未出现实证，未做扩展编造。"
+}

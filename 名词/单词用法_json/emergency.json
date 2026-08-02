@@ -1,0 +1,47 @@
+{
+  "word": "emergency",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作独立名词指具体的紧急事件时可数（an emergency / a major emergency）；在 in case of emergency 这类固定短语中前面不加冠词，接近不可数用法；作定语修饰其他名词（emergency meeting）时不涉及单复数变化。"
+  },
+  "core_meaning": "emergency 本源指突然发生、需要立即处理的危急情况，核心是\"紧迫性\"，由此既可指这个危急状况本身，也可作定语表示\"为应对紧急情况而临时/紧急采取的\"。",
+  "categories": [
+    {
+      "title": "紧急的/应急的（作定语修饰名词）",
+      "structure": "emergency + 名词（meeting / injection / rollback...）",
+      "note": "最高频用法，emergency 放在名词前表示\"紧急召开的、临时应急的\"。",
+      "examples": [
+        {"en": "Well, apparently, Raviga held an emergency meeting", "zh": "'拉维加'对'魔笛手'的董事会成员"},
+        {"en": "Raviga held an emergency meeting.", "zh": "拉维加召开了紧急会议"},
+        {"en": "an emergency meeting of the Hooli board of directors.", "zh": "一次互利董事会的紧急会议"},
+        {"en": "about the emergency capital injection.", "zh": "探讨有关紧急注资的事"}
+      ]
+    },
+    {
+      "title": "紧急状况/突发事件本身",
+      "structure": "an emergency / a major emergency",
+      "note": "作独立可数名词，指危急状况本身，而不是修饰其他名词。",
+      "examples": [
+        {"en": "Richard, there is a major emergency.", "zh": "理查德 现在有个重大危机"},
+        {"en": "This is in case of emergency only.", "zh": "这个是只为紧急情况准备的", "phrase": "in case of emergency"}
+      ]
+    },
+    {
+      "title": "固定搭配：emergency workers",
+      "structure": "emergency workers",
+      "note": "低频但独立，指救援/急救人员。",
+      "examples": [
+        {"phrase": "emergency workers", "en": "Richard, not long ago, emergency workers", "zh": "理查德 不久之前 救援人员"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "emergency meeting", "meaning": "紧急会议"},
+    {"phrase": "emergency capital injection", "meaning": "紧急注资"},
+    {"phrase": "in case of emergency", "meaning": "万一遇到紧急情况"},
+    {"phrase": "emergency workers", "meaning": "救援/急救人员"},
+    {"phrase": "major emergency", "meaning": "重大突发事件/重大危机"},
+    {"phrase": "emergency database rollback", "meaning": "紧急数据库回滚"}
+  ],
+  "sample_note": "共命中8条例句，其中3条为 emergency meeting 的重复用法，已合并展示代表性例句。"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "distortion",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一一例为可数单数用法('our CEO's sexual distortion')，指某人身上具体的一种扭曲/变态倾向，但样本仅1条，不足以判断distortion完整的可数性规律（本义指声音/图像失真时常作不可数用）。"
+  },
+  "core_meaning": "本源含义指(声音、图像、信号等)因外力或缺陷而产生的扭曲、失真；引申可比喻人的心理、性格、观念或行为方式的'扭曲、变态'。",
+  "categories": [
+    {
+      "title": "比喻义：(心理/性格/行为等)扭曲、变态",
+      "structure": "sb's + 领域 + distortion",
+      "note": "比喻人在心理或行为层面偏离正常状态，本例中特指性癖方面的扭曲。",
+      "examples": [
+        {"en": "Yeah, even setting aside our CEO's sexual distortion,", "zh": "对 即使不说首席执行官扭曲的性癖"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sexual distortion", "meaning": "(性方面的)扭曲/变态"}
+  ],
+  "sample_note": "语料中仅命中1条例句，且为比喻义（心理/性癖扭曲），未覆盖distortion最常见的'声音/图像失真'本义用法，样本量极小，归纳仅供参考。"
+}

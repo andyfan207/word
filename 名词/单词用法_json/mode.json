@@ -1,0 +1,48 @@
+{
+  "word": "mode",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"设备/系统预设的运行方式\"时通常以复合名词形式出现，前面不加冠词，呈不可数倾向（sleep mode, safe mode, crisis mode, airplane mode, valet mode, portrait mode）；但当特指\"多个模式中的某一个\"时可数，会加不定冠词（如 there is a mode above Ludicrous Mode）。"
+  },
+  "core_meaning": "mode 本义指机器/系统预先设定好的一种运作方式，如设备的睡眠模式、安全模式；由此引申比喻人或局势所进入的一种特定状态或心理状态，如crisis mode（危机状态）、flirt mode（调情状态）。",
+  "categories": [
+    {
+      "title": "设备/系统运行模式",
+      "structure": "sleep/safe/airplane/valet/portrait mode",
+      "note": "多为设备预设的功能状态，常直接以复合名词形式使用，前面不加冠词。",
+      "examples": [
+        {"en": "103 hours to destination. Entering sleep mode.", "zh": "103 小时后到达目的地 进入睡眠模式"},
+        {"en": "and fuck it in safe mode?", "zh": "在安全模式下操的"},
+        {"en": "you turn off airplane mode, and then--", "zh": "你关掉了飞行模式 然后"},
+        {"en": "Here's portrait mode.", "zh": "这是人像模式"}
+      ]
+    },
+    {
+      "title": "汽车驾驶模式（专有名词）",
+      "structure": "Insane Mode / Ludicrous Mode",
+      "note": "剧中特指特斯拉的加速驾驶模式，作专有名词大写。",
+      "examples": [
+        {"en": "Oh, yeah? Well, does that \"Vehicle\" have \"Insane Mode\"?", "zh": "是吗 你那\"车\"有\"疯狂模式\"吗"},
+        {"en": "But the Tesla that Danny ordered has Ludicrous Mode,", "zh": "但丹尼预定的特斯拉有狂暴模式"},
+        {"en": "Sorry we couldn't find a safe spot to try Insane Mode.", "zh": "很遗憾我们没找到安全的地方试试疯狂模式"}
+      ]
+    },
+    {
+      "title": "比喻：（人/局面所处的）状态",
+      "structure": "in...mode",
+      "note": "从设备状态引申为人的心理或行为状态。",
+      "examples": [
+        {"en": "We were in crisis mode, okay?", "zh": "我们本来身处危机之中 好吗"},
+        {"en": "She's already in total flirt mode.", "zh": "已经开启调情模式了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sleep mode", "meaning": "睡眠模式"},
+    {"phrase": "safe mode", "meaning": "安全模式"},
+    {"phrase": "airplane mode", "meaning": "飞行模式"},
+    {"phrase": "crisis mode", "meaning": "危机状态"},
+    {"phrase": "in ... mode", "meaning": "处于……模式/状态"},
+    {"phrase": "valet mode", "meaning": "代驾模式"}
+  ]
+}

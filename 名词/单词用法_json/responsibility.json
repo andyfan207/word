@@ -1,0 +1,35 @@
+{
+  "word": "responsibility",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体的\"职责/负责事项\"时常用复数可数形式（responsibilities）；指抽象的\"责任（感）\"这一概念本身时用不可数单数（have a lot of responsibility）。"
+  },
+  "core_meaning": "responsibility本义指\"需要负责/承担的事情\"，既可以指具体分派的职责任务，也可以指为某事负责的抽象责任感或义务。",
+  "categories": [
+    {
+      "title": "职责/工作任务（可数复数）",
+      "structure": "(sb's) responsibilities",
+      "note": "指具体的岗位职责或分内工作。",
+      "examples": [
+        {"en": "and you would have responsibilities.", "zh": "你也有明确的职责"},
+        {"en": "her responsibilities at Raviga.", "zh": "她在'拉维加'的责任"}
+      ]
+    },
+    {
+      "title": "责任/义务（抽象，不可数）",
+      "structure": "sb's responsibility / a lot of responsibility",
+      "note": "指为某事负责的抽象责任或义务。",
+      "examples": [
+        {"en": "That is my responsibility.", "zh": "那是我的责任"},
+        {"en": "You graduates have a lot of responsibility.", "zh": "你们这群毕业生身负重担"},
+        {"en": "\"Responsibility.", "zh": "责任"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have responsibilities", "meaning": "有（具体的）职责"},
+    {"phrase": "sb's responsibility", "meaning": "某人的责任"},
+    {"phrase": "have a lot of responsibility", "meaning": "身负重任/责任重大"}
+  ],
+  "sample_note": "responsibility全季语料共命中6条，均为名词用法（该词无对应动词形式），样本量偏低；其中2条（S06E05）为剧中台词接龙时单独说出的\"Responsibility.\"一词，缺乏完整句子语境，已合并计入\"责任/义务\"一类但信息量有限。"
+}

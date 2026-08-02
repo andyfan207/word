@@ -1,0 +1,66 @@
+{
+  "word": "neighborhood",
+  "grammar": {
+    "countability": "可数",
+    "note": "标准可数名词，单数 a/this/the neighborhood 前常加冠词，复数 neighborhoods 也可用于泛指某一类地区（如 one of the hottest neighborhoods in the world）。"
+  },
+  "core_meaning": "neighborhood 本源指城市或社区中一片相邻聚居、彼此认同为同一片区的地理区域（街区/社区），常带有对该区域治安、居民构成、氛围等的评价色彩。",
+  "categories": [
+    {
+      "title": "街区/社区（描述性质、治安、氛围）",
+      "structure": "a sketchy/good neighborhood, this neighborhood is...",
+      "note": "常与形容词搭配，表达对该区域治安好坏、居民构成（如多为家庭、宠物）、整体氛围的评价。",
+      "examples": [
+        {
+          "en": "It's a fucking sketchy neighborhood, man.",
+          "zh": "这街区他妈的乱爆了 伙计"
+        },
+        {
+          "en": "This neighborhood is mostly families.",
+          "zh": "这片大多是住家"
+        },
+        {
+          "en": "Neighborhood's for families, pets.",
+          "zh": "这片街区是给住家和宠物的"
+        },
+        {
+          "en": "about how this is such a good neighborhood.",
+          "zh": "不厌其烦地说这片街区有多好"
+        },
+        {
+          "en": "Do you know why it's such a good neighborhood?",
+          "zh": "你知道为什么这片街区很好吗"
+        }
+      ]
+    },
+    {
+      "title": "街区/区域（中性指代某一片地区或其中的人/事物）",
+      "structure": "in the neighborhood, one of the hottest neighborhoods",
+      "note": "泛指某一片区域，或用复数形式将其归为某一类地区（如全球热门区域），或指该片区域内的居民/事物。",
+      "examples": [
+        {
+          "en": "is one of the hottest neighborhoods in the world.",
+          "zh": "会成为全世界最热门的区域之一"
+        },
+        {
+          "en": "Why does the whole neighborhood smell like bacon?",
+          "zh": "为什么这一片都飘着股培根的味道"
+        },
+        {
+          "en": "in this neighborhood.",
+          "zh": "新早茶店"
+        },
+        {
+          "en": "You're the biggest tiki head guy in the neighborhood.",
+          "zh": "你是街区内拥有最大提基神像的大佬"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "sketchy neighborhood", "meaning": "治安差/可疑的街区"},
+    {"phrase": "good neighborhood", "meaning": "好街区/环境好的社区"},
+    {"phrase": "in the neighborhood", "meaning": "在这一片/这个街区里"}
+  ],
+  "sample_note": "语料共命中9条例句，均已通读并分类，未发现 in the neighborhood of（表\"大约\"）等其他引申用法。"
+}

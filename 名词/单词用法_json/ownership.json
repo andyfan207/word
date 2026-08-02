@@ -1,0 +1,45 @@
+{
+  "word": "ownership",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中 ownership 全部作不可数名词使用，指“所有权”这一抽象权利概念，不加冠词、不用复数，常搭配 of/to 引出所有物，如 ownership of intellectual property、full ownership、10% ownership。"
+  },
+  "core_meaning": "ownership 本源指对某物拥有的“所有权”这一法律/权利关系，既可指知识产权等无形资产的所有权，也可指企业股权层面的所有权（相当于股份）。",
+  "categories": [
+    {
+      "title": "知识产权/资产的所有权",
+      "structure": "ownership of/to sth",
+      "examples": [
+        {"en": "except the ones regarding the ownership of intellectual property.", "zh": "贝尔森先生提出的所有指控"},
+        {"en": "Hooli has a right to ownership of Pied Piper's underlying IP.", "zh": "承认'互利'对'魔笛手'知识产权的所有权"},
+        {"en": "As a result, Hooli has no claim to ownership", "zh": "因此 '互利'对于'魔笛手'的知识产权"},
+        {"en": "calling into question some of our IP ownership.", "zh": "我们的一些知识产权也遭到了质疑"}
+      ]
+    },
+    {
+      "title": "转让/持有全部所有权",
+      "structure": "sign over/full ownership to sb",
+      "examples": [
+        {"en": "He just signed over full ownership to me.", "zh": "他签字把专利全部转给了我"}
+      ]
+    },
+    {
+      "title": "企业股权层面的所有权（股东）",
+      "structure": "ownership group / ...% ownership",
+      "examples": [
+        {"en": "of the ownership group of the Warriors.", "zh": "勇士队的股东"},
+        {"en": "only to his 10% ownership of the business.", "zh": "我才能代表他处理文件"},
+        {"en": "to prevent Foxhole or its ownership", "zh": "阻止代号F 或他们的股东"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "ownership of sth", "meaning": "对某物的所有权"},
+    {"phrase": "claim to ownership", "meaning": "所有权主张"},
+    {"phrase": "full ownership", "meaning": "全部所有权"},
+    {"phrase": "sign over ownership", "meaning": "签字转让所有权"},
+    {"phrase": "ownership group", "meaning": "（企业/球队的）股东群体"},
+    {"phrase": "...% ownership", "meaning": "……%的股权/所有权"}
+  ],
+  "sample_note": "样本量中等（10条），但内容高度集中在知识产权诉讼（Hooli/Pied Piper IP）和股权（勇士队、Foxhole）两条剧情线，未见“主人翁精神”take ownership 这类抽象引申用法，未强行补充。"
+}

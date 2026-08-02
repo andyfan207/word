@@ -1,0 +1,43 @@
+{
+  "word": "signals",
+  "grammar": {
+    "countability": "可数，signal/signals语料中均出现；但在\"signaling risk\"这一固定搭配中，signaling以动名词形式作定语修饰risk，属不可数的抽象用法，不计数量。",
+    "note": "7条命中已逐条核实，均为名词/动名词用法，未发现\"signals a shift\"式限定动词用法，无需排除。"
+  },
+  "core_meaning": "signal本义指通过电子设备传递或接收的通讯信号（如手机信号），引申为用作提示/暗号的动作或标志；固定搭配signaling risk是语料所在硅谷创业语境下的黑话，指某行为向外界（投资人等）传递错误信号所带来的风险。",
+  "categories": [
+    {
+      "title": "通讯信号（电话、网络、设备接收/发送的信号）",
+      "structure": "a/the (cell) signal / signals",
+      "examples": [
+        {"en": "No, I'm getting a signal.", "zh": "不对 我有信号"},
+        {"en": "that can non-invasively detect signals", "zh": "不用植入它身体 即可感知"},
+        {"en": "Is that really just on a cell signal?", "zh": "这真的只是靠移动数据吗"},
+        {"en": "jamming cell signals, knocking out Bluetooth,", "zh": "导致手机信号阻塞 蓝牙失效"}
+      ]
+    },
+    {
+      "title": "信号/暗号（用作提示或约定的动作）",
+      "structure": "as a signal",
+      "examples": [
+        {"en": "Oh, as a signal. Yeah, good thinking.", "zh": "当做信号 这个想法不错"}
+      ]
+    },
+    {
+      "title": "固定搭配：signaling risk（创业黑话，传递错误信号的风险）",
+      "note": "语料所在剧集硅谷特有的商业黑话，指某个行为可能向投资人/外界传递出不利信号所带来的风险。",
+      "examples": [
+        {"phrase": "signaling risk", "en": "which, as you know, is the most flaming signaling risk on earth.", "zh": "这你也清楚将是最严重的后果"},
+        {"phrase": "signaling risk", "en": "'Cause that would be a pretty severe signaling risk.", "zh": "这可是有风险的强烈信号"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cell signal", "meaning": "手机信号"},
+    {"phrase": "get a signal", "meaning": "收到信号"},
+    {"phrase": "detect signals", "meaning": "检测/感知信号"},
+    {"phrase": "as a signal", "meaning": "作为信号/暗号"},
+    {"phrase": "signaling risk", "meaning": "（创业黑话）传递错误信号的风险"}
+  ],
+  "sample_note": "共命中7条，其中2条为\"signaling risk\"固定搭配重复出现，语料对signal作一般通讯信号含义的覆盖有限，样本量偏低，仅供参考。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "requirements",
+  "grammar": {
+    "countability": "可数",
+    "note": "表示某一项具体条件时常用单数（a/the requirement），表示一系列条件、规定时常用复数（requirements）。语料中singular与plural都有出现。"
+  },
+  "core_meaning": "requirement 本源指'必须满足的条件'，由动词 require（需要、要求）派生而来。既可指交易、协议中约定的具体条款，也可指法规、许可等设定的一系列必要条件。",
+  "categories": [
+    {
+      "title": "交易/协议的（最低）条件",
+      "structure": "the basic minimum requirement of the deal",
+      "note": "语料中 S03E04 与 S03E05 出现的是几乎相同的一句台词（重复片段），实际只算一条独立信息。",
+      "examples": [
+        {"en": "the basic minimum requirement of the deal,", "zh": "这份协议的最低最基本要求"}
+      ]
+    },
+    {
+      "title": "泛指一系列要求/条件（复数）",
+      "structure": "satisfy ...'s requirements / [规定项目] requirements",
+      "examples": [
+        {"en": "So, I believe that satisfies your requirements?", "zh": "那应该满足了你们的需求吧"},
+        {"en": "no parental permission requirements in place.", "zh": "适当的家长许可要求"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "satisfy/meet ...'s requirements", "meaning": "满足……的要求"},
+    {"phrase": "minimum requirement", "meaning": "最低要求/条件"},
+    {"phrase": "permission requirements", "meaning": "许可方面的要求/规定"}
+  ],
+  "sample_note": "语料共4条，其中2条（S03E04、S03E05）为几乎相同的重复台词，实际独立用法约3条，样本量偏小，分类结论仅供参考。"
+}

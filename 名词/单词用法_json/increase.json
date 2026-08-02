@@ -1,0 +1,26 @@
+{
+  "word": "increase",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中\"increase\"作名词时均可数，常见\"an/no increase in X\"或\"a...increase\"结构（如10 percent increase、pay increase），未见不可数用法。（increases/increasing 作动词的例句不计入名词统计。）"
+  },
+  "core_meaning": "increase 本源指数量或程度上的\"提升、增长\"这一过程；作名词时聚焦于这一变化的具体结果，常与介词in搭配指明增长发生在哪个方面。",
+  "categories": [
+    {
+      "title": "增长/增加（数量或程度的提升）",
+      "structure": "an increase in X",
+      "examples": [
+        {"en": "Carries with it a significant pay increase.", "zh": "以及巨额加薪"},
+        {"en": "a 10 percent increase in image quality", "zh": "就能提升百分之十"},
+        {"en": "with absolutely no increase in server load whatsoever.", "zh": "而服务器负载丝毫不会提高"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "pay increase", "meaning": "加薪"},
+    {"phrase": "a...increase in X", "meaning": "X方面的...增长"},
+    {"phrase": "percent increase", "meaning": "百分之...的增长"},
+    {"phrase": "no increase in", "meaning": "……没有增长"}
+  ],
+  "sample_note": "语料中\"increase\"相关词形共命中8条，但多数为动词用法（increases/increasing），真正作名词的仅3条（pay increase、10 percent increase、no increase），样本量很小，分类结果仅供参考，未发现除\"an increase in X\"外的其他名词用法类别。"
+}

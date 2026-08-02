@@ -1,0 +1,43 @@
+{
+  "word": "component",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中component始终作可数名词使用，常带数量/性质形容词或用复数形式（key component, critical components, server components），未见不可数用法。"
+  },
+  "core_meaning": "component 本源指构成某个整体（尤指机械、系统）的一个可拆分、可替换的\"零件/部件\"；引申后也可指抽象整体（业务、方案）中的某个组成\"环节/方面\"。",
+  "categories": [
+    {
+      "title": "构成要素/环节（抽象，系统或业务中的一部分）",
+      "structure": "component(s) of...",
+      "examples": [
+        {"en": "Let's break it down into its three component elements.", "zh": "我们把它划分成三个部分"},
+        {"en": "and accidentally sketched out our key components", "zh": "不小心在他们的白板上描述了"},
+        {"en": "guiding critical components of our core business.", "zh": "来带领我们至关重要的核心业务"},
+        {"en": "Components like Nucleus.", "zh": "比如'纽核力'"}
+      ]
+    },
+    {
+      "title": "零件/部件（物理组件）",
+      "structure": "a/the...component(s)",
+      "examples": [
+        {"en": "I make sure that one bad config on one key component", "zh": "我保证了整个公司不会因为"},
+        {"en": "sad stacks of server components", "zh": "服务器零部件都可怜地"}
+      ]
+    },
+    {
+      "title": "（某）方面/维度",
+      "structure": "the...component",
+      "examples": [
+        {"en": "Plus, there's the visual component.", "zh": "再加上这一身丑爆了的衣服"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "key component", "meaning": "关键部件/关键组成部分"},
+    {"phrase": "critical component(s)", "meaning": "至关重要的部分"},
+    {"phrase": "component elements", "meaning": "组成要素"},
+    {"phrase": "server components", "meaning": "服务器部件"},
+    {"phrase": "the visual component", "meaning": "视觉方面"}
+  ],
+  "sample_note": "语料中\"component\"命中仅7条，样本较少，但均为清晰的名词用法（可数），未见特殊歧义或专有名词用法。"
+}

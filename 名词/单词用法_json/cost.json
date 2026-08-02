@@ -1,0 +1,46 @@
+{
+  "word": "cost",
+  "grammar": {
+    "countability": "可数与不可数皆有",
+    "note": "指某一笔具体开支时可数，如the cost（单数，某项费用）、costs（复数，多项开销，常见于server/storage/bandwidth costs等企业运营场景）；泛指抽象整体的'成本'概念时则不加冠词、作不可数用，如reduce cost。"
+  },
+  "core_meaning": "cost本义指为获得某物或完成某事所需花费的金钱数额，即'费用/花费'；引申可指非金钱层面付出的'代价'。语料中该词绝大多数命中是动词用法（it costs.../cost sb sth，意为'花费'），真正作名词的比例明显偏低。",
+  "categories": [
+    {
+      "title": "费用/花费",
+      "structure": "the cost (of sth) / sb's cost",
+      "note": "泛指为某件具体事物所需付出的金钱数额，常接of或所有格。",
+      "examples": [
+        {"en": "You're gonna sweat me about the cost, right? Don't.", "zh": "你怕他们要价太高吗 别怕"},
+        {"en": "Obviously, I had to subtract the cost", "zh": "当然 我扣掉了"},
+        {"en": "The photo, legal, lay-out, plus the cost of the 15 billboards.", "zh": "照片 授权 设计和15 块广告板费用"},
+        {"en": "Well, you should bear 100 percent of the company's cost,", "zh": "你拥有公司百分百的股权"}
+      ]
+    },
+    {
+      "title": "（企业）运营成本",
+      "structure": "server/storage/bandwidth cost(s)",
+      "note": "特指企业运营中某类具体开支项，常与修饰语连用，多见复数形式costs。",
+      "examples": [
+        {"en": "potentially saving millions in heating costs", "zh": "这可以为我们节省数百万元的加热费用"},
+        {"en": "that they can lower your bandwidth and storage costs", "zh": "他们可以实现每秒二十兆的"},
+        {"en": "Right, and every new user increases our server cost.", "zh": "没错 而且每个新用户都会增加服务器开销"},
+        {"en": "our server costs were far higher than we anticipated.", "zh": "我们的服务器费用比我们预计得高很多"}
+      ]
+    },
+    {
+      "title": "代价（引申义）",
+      "structure": "the cost of sth",
+      "note": "不一定指金钱，指为某事付出的非金钱代价，样本极少，仅1例，谨慎参考。",
+      "examples": [
+        {"en": "This is the cost of working with humans, Richard.", "zh": "这就是和人类共事的代价 理查德"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "cost of living", "meaning": "生活成本"},
+    {"phrase": "reduce cost", "meaning": "削减/降低成本（笼统不可数用法）"},
+    {"phrase": "bear the cost (of)", "meaning": "承担……的费用/成本"}
+  ],
+  "sample_note": "语料共命中40条，其中约27条为动词'花费'用法（cost/costs/costing作动词，如it costs $500、you cost us $30,000）已按要求排除，最终名词用法仅13条，样本量偏小，'代价'引申义仅1例。"
+}

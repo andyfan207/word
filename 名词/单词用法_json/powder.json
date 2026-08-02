@@ -1,0 +1,22 @@
+{
+  "word": "powder",
+  "grammar": {
+    "countability": "不可数",
+    "note": "指粉末/粉状物质时为不可数名词，常与具体物质名连用构成复合名词（protein powder）。语料样本极少，未见其他计量方式（如 a powder 指一剂药粉，或复数 powders）。"
+  },
+  "core_meaning": "powder 指研磨成细粒状的粉末物质，可指食品、药品、化妆品等各种粉状物。",
+  "categories": [
+    {
+      "title": "粉末/粉状物（不可数）",
+      "structure": "noun + powder",
+      "note": "语料中唯一一条例句为食品类复合名词 protein powder（蛋白粉），修饰词在前，powder 作中心词。",
+      "examples": [
+        {"en": "Just some creatine, protein powder, soy extract.", "zh": "只有什么肌酸 蛋白粉 大豆萃取物"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "protein powder", "meaning": "蛋白粉"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极低，无法覆盖 powder 的其他常见义项（如化妆用粉、火药、可数的'一剂药粉'等），仅供参考，不代表词义全貌。"
+}

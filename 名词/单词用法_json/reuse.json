@@ -1,0 +1,22 @@
+{
+  "word": "reuse",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中唯一一例无冠词，作抽象名词（code reuse），符合reuse作名词时的不可数用法。"
+  },
+  "core_meaning": "重复使用、再利用（某物），强调不浪费、循环使用。",
+  "categories": [
+    {
+      "title": "（代码/资源）复用",
+      "structure": "code reuse",
+      "note": "技术语境下指代码或组件被重复利用，常作复合名词code reuse。",
+      "examples": [
+        {"en": "for maximum code reuse and extensibility.\"", "zh": "构建完美体系\""}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "code reuse", "meaning": "代码复用"}
+  ],
+  "sample_note": "语料中仅命中1条名词用法（reused/reusing/reuses等动词词形在语料中均未出现），样本量极低，仅覆盖\"代码复用\"这一具体语境，无法判断该词在其他语境下的用法。"
+}

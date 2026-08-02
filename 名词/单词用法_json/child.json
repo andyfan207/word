@@ -1,0 +1,53 @@
+{
+  "word": "child",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，复数为不规则形式children（语料中未见\"childs\"）。单数child常与a/the/物主限定词连用，复数children可单独泛指或加限定词。"
+  },
+  "core_meaning": "child 本源指未成年的孩子，既可泛指儿童这一年龄群体，也可指某人的子女（亲属关系）。",
+  "categories": [
+    {
+      "title": "泛指\"儿童/孩子\"（不强调亲属关系）",
+      "structure": "child / children (泛指未成年人个体或群体)",
+      "examples": [
+        {"en": "who murders children in a cave.", "zh": "把全村的孩子都带进山洞里杀了"},
+        {"en": "They're just children.", "zh": "他们还只是孩子"},
+        {"en": "Most missing children are never found.", "zh": "大多数失踪儿童都没能找回来"},
+        {"en": "that he moved four school-aged children", "zh": "他带着四个学龄儿童"},
+        {"en": "Crimes against children--", "zh": "针对孩子的犯罪"},
+        {"en": "that's like kicking a child who's done nothing to deserve it.", "zh": "就像揍了一个无辜的孩子一样"},
+        {"en": "It's like watching a child take its first steps.", "zh": "就像看小孩子第一次自己走路"},
+        {"en": "Now, these people, a lot of them children,", "zh": "这些人 好多都是儿童"}
+      ]
+    },
+    {
+      "title": "亲属关系中的\"自己的孩子/子女\"",
+      "structure": "my/your/our + child/children",
+      "examples": [
+        {"en": "I can follow your child anywhere,", "zh": "我能在任何地方找到你们的孩子"},
+        {"en": "My wife, my children, and my mother", "zh": "我的妻子 孩子 母亲"},
+        {"en": "Monica, this is my fourth child.", "zh": "莫妮卡 这是我第四个孩子了"},
+        {"en": "Is our child a dancer?", "zh": "我们的小孩是位舞者吗"},
+        {"en": "I was your third child,", "zh": "我是你们的第三个孩子"},
+        {"en": "and not their three other biological children?", "zh": "但没有拒绝他们其他三个亲生孩子"},
+        {"en": "A dog is not a child!", "zh": "狗不是孩子"}
+      ]
+    },
+    {
+      "title": "固定搭配/复合词（低频）",
+      "examples": [
+        {"phrase": "child lock(s)", "en": "Child locks are on.", "zh": "儿童锁打开了"},
+        {"phrase": "child support", "en": "Says the guy who's three months behind in child support.", "zh": "竟然被你这拖了三个月孩子抚养费的人说出来"},
+        {"phrase": "man-child", "en": "You heard the man-child right.", "zh": "这后生说得没错"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "child support", "meaning": "子女抚养费"},
+    {"phrase": "child lock", "meaning": "儿童锁"},
+    {"phrase": "man-child", "meaning": "长不大的男人（贬义，近似\"巨婴\"）"},
+    {"phrase": "missing children", "meaning": "失踪儿童"},
+    {"phrase": "school-aged children", "meaning": "学龄儿童"}
+  ],
+  "sample_note": "共命中35条，样本充足。个别字幕行（如\"tracking the location of your child?\"对应中文\"有多少价值\"）疑为原始语料轴对齐误差，按提取结果原样保留，未作修改，不影响child本身词义判断。"
+}

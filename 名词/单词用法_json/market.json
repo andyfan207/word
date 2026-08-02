@@ -1,0 +1,53 @@
+{
+  "word": "market",
+  "grammar": {
+    "countability": "可数（也可视为不可数集合概念，取决于是否加冠词/复数）",
+    "note": "语料中'the market'（特指某个经济体/行业整体市场）与'a market'/'markets'（可数的、具体细分的市场，如Chinese markets, black markets）都有出现，视语境可数或类似不可数集合体使用。"
+  },
+  "core_meaning": "market本源指'买卖交易发生的场所或行业整体'（经济学意义上的市场），由此引申出'（产品）推向市场/上市'的动态过程义（come/bring/go to market），并在习语中进一步隐喻为'某类人或资源可被获取、竞争、挑选的场域'（如meat market, off the market）。",
+  "categories": [
+    {
+      "title": "市场/行业整体（经济学意义上的\"市场\"）",
+      "structure": "the market; a/the market cap/standard/potential/forecast; market research",
+      "examples": [
+        {"en": "And while I know their market cap is seven billion dollars-plus,", "zh": "尽管我知道他们市值有七十多亿美元"},
+        {"en": "The market has been exceptionally volatile lately.", "zh": "市场最近格外反复无常"},
+        {"en": "It's a programmer's market right now.", "zh": "如今是程序员选公司的时代"},
+        {"en": "Data shortages, data rationing, data black markets.", "zh": "数据不足 数据限额 数据黑市"}
+      ]
+    },
+    {
+      "title": "\"come/bring/take...to market\" 及 \"go-to-market\" 结构——产品推向市场/上市",
+      "structure": "come to market; bring/take sth to market; beat sb. to market; go-to-market strategy",
+      "examples": [
+        {"en": "Yeah, dude, Gavin wants to beat you to market.", "zh": "当然了 伙计 盖文想要抢占你的市场"},
+        {"en": "a clear go-to-market strategy,", "zh": "一个清晰的市场战略"},
+        {"en": "designed to freeze you until after Nucleus comes to market.", "zh": "目的就是绊住你 好让'纽核力'尽早上市"},
+        {"en": "three million until we take a product to market.", "zh": "我们都拿不到剩下的三百万"}
+      ]
+    },
+    {
+      "title": "习语/隐喻用法",
+      "structure": "meat market; off the market; validate the market",
+      "note": "把'市场'的竞争、可获取属性隐喻到婚恋/社交等非经济场景。",
+      "examples": [
+        {"en": "It's a goddamn meat market.", "zh": "简直是酒池肉林"},
+        {"en": "the opportunity to take me off the market.", "zh": "把我招入麾下"},
+        {"en": "He's validated the market so there's...", "zh": "他对市场做出了估值 所以"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "market cap", "meaning": "市值"},
+    {"phrase": "go-to-market (strategy)", "meaning": "市场推广战略"},
+    {"phrase": "come/bring/take sth to market", "meaning": "把产品投放市场/上市"},
+    {"phrase": "beat sb. to market", "meaning": "抢先上市/抢占市场"},
+    {"phrase": "black market", "meaning": "黑市"},
+    {"phrase": "meat market", "meaning": "（贬义）杂乱的约会/社交场所"},
+    {"phrase": "off the market", "meaning": "退出市场（不再可得，如名花有主/职位已定）"},
+    {"phrase": "buyer's market", "meaning": "买方市场"},
+    {"phrase": "market research", "meaning": "市场调研"},
+    {"phrase": "market share/dominance", "meaning": "市场占有率/主导地位"}
+  ],
+  "sample_note": "该词在语料中共命中53条，其中约12条实为派生词'marketing'（营销活动/部门，如marketing team/department/company/campaign），属于不同的派生词形，已按目标词'market'本身排除，不计入本次归纳；另有1条'up on Market'为专有名词（旧金山Market Street街道名），也已排除。最终基于约40条真正的'market/markets'普通名词用法进行分类挑选。"
+}

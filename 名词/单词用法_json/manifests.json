@@ -1,0 +1,26 @@
+{
+  "word": "manifests",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中3条命中全部为可数名词，指软件/部署语境下的'配置清单文件'，单数manifest、复数manifests均有出现；未见'manifests'作动词第三人称单数（如manifests itself）的用法。"
+  },
+  "core_meaning": "manifest本源指'（货物、乘客等的）详细清单/舱单'；在软件工程语境中引申为'描述应用或安装包内容、配置信息的清单文件'。",
+  "categories": [
+    {
+      "title": "科技/软件配置清单文件",
+      "structure": "the manifest(s); compress/cache/host the manifest(s)",
+      "note": "语料中全部3条命中都属于这一类，均出现在开发/部署相关对话中，指代资源配置或安装清单文件。",
+      "examples": [
+        {"en": "If it's just me hosting seeds and manifests,", "zh": "如果只让我负责输入输出"},
+        {"en": "I'm gonna compress the Manifests.", "zh": "我来压缩资源配置文件"},
+        {"en": "to cache the manifest.", "zh": "来缓存资源配置文件"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "compress the manifest(s)", "meaning": "压缩配置清单文件"},
+    {"phrase": "cache the manifest", "meaning": "缓存配置清单文件"},
+    {"phrase": "host manifests", "meaning": "托管清单文件"}
+  ],
+  "sample_note": "样本量极小，仅3条命中，且都出自科技公司代码/部署语境下的'manifest文件'义；未出现'manifest'作动词（如manifests itself）的用法，也未出现'载货清单'等传统本义例句，归纳仅供参考，不构成对该词全部义项的覆盖。"
+}

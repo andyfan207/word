@@ -1,0 +1,34 @@
+{
+  "word": "education",
+  "grammar": {
+    "countability": "通常不可数；表示'一段特定的教育经历/类型'时可与不定冠词连用，视为可数",
+    "note": "语料中\"higher education\"和作定语的\"education class\"均无冠词，属不可数抽象概念用法；而\"a college education\"带不定冠词a，是习语化的可数用法，指'一段大学教育经历'这一具体类型，而非泛指教育概念本身。"
+  },
+  "core_meaning": "指教授与学习知识、技能的过程或体系（教育），核心是抽象的培养/受教过程；可泛指整个教育体系（不可数），也可特指某一类型/阶段的教育经历（可数，常与a连用），还可作定语修饰其他名词。",
+  "categories": [
+    {
+      "title": "教育（体系/概念，不可数）",
+      "structure": "higher education / education + n.（定语）",
+      "note": "泛指教育这一抽象概念或体系，不带冠词；也可直接修饰名词构成'教育+名词'的定语结构。",
+      "examples": [
+        {"en": "What in God's name is the reason to get a higher education?", "zh": "到底为什么要接受高等教育呢"},
+        {"en": "with an underprivileged middle school computer education class,", "zh": "在一个贫困中学计算机教育课上的演讲"}
+      ]
+    },
+    {
+      "title": "一段特定的教育经历（可数）",
+      "structure": "a(n) [adj] education",
+      "note": "指某一类型或阶段的教育经历，习惯上可与不定冠词连用，强调的是'受过的这一段教育'而非教育概念本身。",
+      "examples": [
+        {"en": "The true value of a college education is intangible.", "zh": "大学教育的真正价值是难以估量的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "higher education", "meaning": "高等教育"},
+    {"phrase": "a college education", "meaning": "大学教育（经历）"},
+    {"phrase": "get an education", "meaning": "接受教育"},
+    {"phrase": "education class", "meaning": "教育课"}
+  ],
+  "sample_note": "语料仅命中3条例句，样本量小，可数/不可数两种用法均有体现但各只有1-2例，未见更多语境（如复数educations、education about sth等）的实际使用。"
+}

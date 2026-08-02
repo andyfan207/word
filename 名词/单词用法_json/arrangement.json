@@ -1,0 +1,34 @@
+{
+  "word": "arrangement",
+  "grammar": {
+    "countability": "可数",
+    "note": "arrangement通篇均为可数名词用法，可加不定冠词（an arrangement）、物主代词（our arrangement）或用复数（arrangements）表编曲。"
+  },
+  "core_meaning": "arrangement本义为\"安排、布置\"，由动词arrange（安排/排列）派生而来；具体化后既可指人与人之间达成的\"约定/协议\"，也可指对乐曲等事物重新排列组合后的成果，即\"编曲\"。",
+  "categories": [
+    {
+      "title": "安排/约定",
+      "structure": "an/our arrangement",
+      "examples": [
+        {"en": "To be honest, elements of this arrangement", "zh": "说实话 这整件事的安排"},
+        {"en": "Yeah, I know. I know. I know, Richard, we had an arrangement,", "zh": "对 我知道 理查德 之前是谈好了"},
+        {"en": "To that end, we would like to clarify our arrangement with you.", "zh": "为此我们想和你澄清一下相关安排"},
+        {"en": "an arrangement between YaoNet and Hooli", "zh": "更希望互利跟姚网络合作"}
+      ]
+    },
+    {
+      "title": "编曲（音乐）",
+      "structure": "arrangements（复数）",
+      "note": "特指对乐曲进行重新编排的具体成果，与\"安排/约定\"义共享\"排列组合\"这一核心概念，但语境完全不同。",
+      "examples": [
+        {"en": "before her arrangements got too baroque.", "zh": "在她的曲风走向巴洛克式极端之前"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have an arrangement", "meaning": "有一项约定/安排"},
+    {"phrase": "clarify one's arrangement", "meaning": "澄清某项安排"},
+    {"phrase": "an arrangement between A and B", "meaning": "A和B之间的安排/合作"}
+  ],
+  "sample_note": "语料中仅命中5条例句，4条为\"安排/约定\"义，1条为\"编曲\"义，样本量较小。"
+}

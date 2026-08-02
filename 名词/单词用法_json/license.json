@@ -1,0 +1,49 @@
+{
+  "word": "license",
+  "grammar": {
+    "countability": "两者皆有：作具体证件/许可证（驾照、备案许可、专利授权等）时可数，可加冠词 a/your license；作抽象\"许可、批准\"义时可不可数，不加冠词（如 won't give us license）。",
+    "note": "语料中另有 licensed（动词过去式，专利被授权/许可）与 licensing（动名词/动名词化名词，如 licensing fee）两类衍生形式，动词用法（licensed the patent）已排除在名词例句之外，licensing 作动名词性名词的用法单独归入搭配。"
+  },
+  "core_meaning": "license 本源指官方或权利人授予的\"许可/许可证\"，既可指具体的证件（驾照、执照、备案）,也可指抽象的授权行为或权利（尤其在知识产权语境下指对专利/算法的使用许可）。",
+  "categories": [
+    {
+      "title": "官方证件/资格许可证",
+      "structure": "a/one's ... license",
+      "note": "指驾照、备案等具体的官方证件，可数。",
+      "examples": [
+        {"en": "Three more classes, and I get my boat license.", "zh": "再上三节课 我就能拿到驾船执照"},
+        {"en": "Show them your driver's license.", "zh": "把你的驾照给他们看"},
+        {"en": "My fucking nanny got another DUI and lost her license,", "zh": "我那该死的保姆又酒驾了 被吊销了驾照"},
+        {"en": "you need a government-issued ICP license, right?", "zh": "你得在政府做非经营性网站的备案对吧"}
+      ]
+    },
+    {
+      "title": "知识产权/专利使用许可",
+      "structure": "a license (for/to do sth)",
+      "note": "指对专利、算法等知识产权的使用授权，法律/商业语境常见；也可作不可数抽象名词表\"许可\"这一权利本身（不加冠词）。",
+      "examples": [
+        {"en": "I will grant you guys a perpetual license", "zh": "我会给你们永久使用许可"},
+        {"en": "It's a license... for your peer-to-peer computer communication patent.", "zh": "是个许可证 你的点对点计算机传输专利"},
+        {"en": "Well, as a result, we now have a perpetual royalty-free license for the patent.", "zh": "现在 我们拥有了 专利的永久免费使用权"},
+        {"en": "but government still won't give us license.", "zh": "但政府还是不给我们备案"}
+      ]
+    },
+    {
+      "title": "固定戏仿短语：license to + 动词",
+      "structure": "license to do sth",
+      "note": "仅1例，是对电影《007之杀人执照》(License to Kill) 的戏仿标题，字面意为\"做某事的许可/权利\"，语料中未见其他 license to do 的独立用法，收录仅供参考。",
+      "examples": [
+        {"en": "License to Kill-9. IB Action-dot-Erotica.", "zh": "九号格杀令 行动代号\"激辣\""}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "driver's license", "meaning": "驾照"},
+    {"phrase": "boat license", "meaning": "驾船执照"},
+    {"phrase": "ICP license", "meaning": "(中国)网站备案/许可证"},
+    {"phrase": "grant a (perpetual) license", "meaning": "授予(永久)使用许可"},
+    {"phrase": "royalty-free license", "meaning": "免版税许可"},
+    {"phrase": "licensing fee", "meaning": "授权费/许可费"}
+  ],
+  "sample_note": "共命中12条，其中2条（licensed the patent / licensing fee 中的 licensing 作费用修饰语）偏动词或动名词修饰语用法，已在分类中说明或仅作搭配收录，未强行算作独立名词例句主体；License to Kill-9 一例为电影标题戏仿，样本仅1条，如实标注。"
+}

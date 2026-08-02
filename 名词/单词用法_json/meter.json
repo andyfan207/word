@@ -1,0 +1,24 @@
+{
+  "word": "meter",
+  "grammar": {
+    "countability": "可数（样本极少，只见单数the meter，未见复数meters或其他用法的语料证据）",
+    "note": "两条有效例句均指具体的计量装置（电表、停车计时器），是可数实体名词；样本太少，无法判断该词其他常见义项（如长度单位'米'）在本剧语料中的使用情况。"
+  },
+  "core_meaning": "meter本义为'计量装置'，即用来测量水、电、时间等用量或消耗的仪器；语料中两例分别指电表和停车计时器，都是具体、可数的实体名词。",
+  "categories": [
+    {
+      "title": "计量/计时装置（电表、停车计时器）",
+      "structure": "bypass/put money in the meter",
+      "note": "唯二两条有效例句，分别是私自绕开电表用电、往停车计时器投币",
+      "examples": [
+        {"en": "'Cause I bypassed the meter to save money", "zh": "因为我为了省钱在偷电"},
+        {"en": "Hey, man, did you remember to put money in the meter?", "zh": "哥们 你停车交钱了吗"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "bypass the meter", "meaning": "绕过电表（私自接电/偷电）"},
+    {"phrase": "put money in the meter", "meaning": "往停车计时器投币缴费"}
+  ],
+  "sample_note": "脚本自动词形展开显示命中28条，但绝大多数其实是动词meet的过去式'met'（与meter无关），被词形展开误当作meter的变体收录进来。用--exact精确匹配复核后，真正的名词meter仅2条（电表、停车计时器），样本量极低，未见'米(长度单位)'等其他义项，分类结果仅供参考，不宜据此得出泛化结论。"
+}

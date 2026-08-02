@@ -1,0 +1,76 @@
+{
+  "word": "money",
+  "grammar": {
+    "countability": "不可数：212条例句全部为不可数用法，无冠词单数化（无 a money）、也未出现复数 moneys/monies 的实际命中（脚本预生成的这两个词形变体在语料中未被匹配到）",
+    "note": "语料中 money 前只搭配 how much / a lot of / some / any / no / all that / enough 等修饰不可数名词的限定词，从未出现 a money 或复数 moneys 形式，判定为标准不可数名词，与日常英语用法一致。"
+  },
+  "core_meaning": "本义指用作交换媒介的货币（纸币、硬币等），语料中绝大多数用法都是这一核心义的直接引申——泛指'钱财/资金'这一抽象兼具体的资源，并在创业剧语境下进一步引申出'投资款'、身份/道德标签化的钱（黑钱、新贵之钱）等含义。",
+  "categories": [
+    {
+      "title": "核心用法：赚钱/花钱/存钱/亏钱等日常财务行为",
+      "structure": "make/spend/save/lose/have money",
+      "note": "语料中出现频率最高的一类，money 泛指抽象的'钱财'，与日常动词搭配表达基本的财务行为，占比过半。",
+      "examples": [
+        {"en": "\"OK, you know, we're making a lot of money.", "zh": "\"你们知道 我们正大把赚钱"},
+        {"en": "Companies that lose money.", "zh": "赔钱的公司"},
+        {"en": "'Cause I bypassed the meter to save money", "zh": "因为我为了省钱在偷电"},
+        {"en": "Because we spent all the money on upscaling.", "zh": "因为我们把所有的钱都放在改善场所上了"}
+      ]
+    },
+    {
+      "title": "融资/投资语境：从投资人处拿钱、筹资",
+      "structure": "take/raise money (from sb.) / money guy",
+      "note": "《硅谷》剧情高频语境，指创业公司从投资人处获取或拒绝资金，money guy 是对'金主/投资人'的俚语说法。",
+      "examples": [
+        {"en": "I think I gotta take the money from Gavin Belson.", "zh": "我准备接受盖文·贝尔森的钱了"},
+        {"en": "Are you guys out raising money from someone else?", "zh": "你们在从别处筹资吗"},
+        {"en": "We need money. So, how quickly can we get a series B together?", "zh": "我们需要钱 那我们多快能拿到B 轮融资"},
+        {"en": "You're not our money guy.", "zh": "你不是我们的金主"}
+      ]
+    },
+    {
+      "title": "'钱花光了/没钱了'表达",
+      "structure": "run out of money / out of money / the money is gone",
+      "note": "固定表达资金耗尽的状态，创业公司濒临破产语境下反复出现。",
+      "examples": [
+        {"en": "And in a few weeks, when we run out of money,", "zh": "几周之后 等我们花光了钱"},
+        {"en": "- we are pretty much all out of money. - Follow me!", "zh": "-我们的钱差不多用光了 -跟我来"},
+        {"en": "\" Now, the money is gone.", "zh": "现在钱用光了"}
+      ]
+    },
+    {
+      "title": "修饰复合词：描述'钱'的性质/来源",
+      "structure": "blood money / new money / sound money / post-money valuation",
+      "note": "由 money 与其他词组成复合名词或被形容词修饰，强调钱的道德属性、来源或金融术语含义。",
+      "examples": [
+        {"en": "Look, we cannot take blood money.", "zh": "我们不能接受血腥钱"},
+        {"en": "any one of these bourgeois new money millennial fucks", "zh": "这些贪图享受的千禧世代暴发户傻逼们"},
+        {"en": "Aristotle defined sound money as being", "zh": "亚里士多德把稳定的货币定义为"},
+        {"en": "\"at 25 million post-money valuation.", "zh": "\"融资后估值2500 万"}
+      ]
+    },
+    {
+      "title": "固定习语与隐喻表达",
+      "structure": "give sb. a run for their money / put your money where your mouth is / money talks",
+      "note": "money 出现在若干英语固定习语中，脱离字面'钱'的具体动作，表达竞争力、言行一致、金钱影响力等抽象含义。",
+      "examples": [
+        {"en": "and the donkeys at Nucleus a run for their money.'\"", "zh": "和那些'纽核力'的笨蛋们一较高下"},
+        {"en": "Yeah, I hear you guys are giving Akamai a run for their money.", "zh": "听说你们是阿卡麦强有力的竞争对手"},
+        {"en": "until you ask them to put their money where their mouth is.", "zh": "你才能真正看清一个人的真面目吧"},
+        {"en": "Money just perverts everything.", "zh": "钱真是毒药"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make money", "meaning": "赚钱"},
+    {"phrase": "lose money", "meaning": "亏钱/赔钱"},
+    {"phrase": "save money", "meaning": "省钱"},
+    {"phrase": "run out of money", "meaning": "钱花光了/没钱了"},
+    {"phrase": "raise money", "meaning": "筹资/融资"},
+    {"phrase": "money guy", "meaning": "金主/投资人（俚语）"},
+    {"phrase": "give sb. a run for their money", "meaning": "成为某人的有力对手/竞争者"},
+    {"phrase": "put your money where your mouth is", "meaning": "说到做到/拿出实际行动证明"},
+    {"phrase": "blood money", "meaning": "血腥钱/不义之财"},
+    {"phrase": "post-money valuation", "meaning": "融资后估值（金融术语）"}
+  ]
+}

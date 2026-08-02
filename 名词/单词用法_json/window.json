@@ -1,0 +1,75 @@
+{
+  "word": "window",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中各义项（建筑窗户、软件界面窗口、时间窗口）均为可数用法，如a window/windows/the window。另有1条'Windows Vista'为专有名词（微软操作系统名），已排除，不计入本词条的普通名词统计。"
+  },
+  "core_meaning": "本义指建筑物或车辆上可供采光、观望的窗户；引申指计算机软件界面中的显示区域（窗口），以及抽象意义上短暂可行动的时间段（时间窗口/机会窗口）。",
+  "categories": [
+    {
+      "title": "字面：建筑/实体窗户",
+      "structure": "a/the window",
+      "examples": [
+        {
+          "en": "You can point it at an office window from a mile away",
+          "zh": "只需要在一英里外对准办公室窗户"
+        },
+        {
+          "en": "I was driving next to a store window,",
+          "zh": "之前我开着路过一个商店展示窗"
+        },
+        {
+          "en": "And I might throw myself through a window.",
+          "zh": "我还可能不小心撞向整面玻璃窗"
+        },
+        {
+          "en": "that he walked through a plate-glass window.",
+          "zh": "所以他直接撞穿了一整面玻璃墙"
+        },
+        {
+          "en": "We can easily afford a place with windows",
+          "zh": "我们可以轻松负担起带窗子的地方"
+        }
+      ]
+    },
+    {
+      "title": "引申：软件/界面窗口",
+      "structure": "the player/preview/video window",
+      "examples": [
+        {
+          "en": "So, Richard, in terms of a player window,",
+          "zh": "理查德 播放器窗口"
+        },
+        {
+          "en": "\"Powered by Pied Piper\" underneath the video window.",
+          "zh": "写上\"由魔笛手提供支持\""
+        },
+        {
+          "en": "Do you think you can make the preview window full resolution?",
+          "zh": "预览窗口你觉得也能做到高清分辨率吗"
+        }
+      ]
+    },
+    {
+      "title": "引申：抽象时间窗口/机会窗口",
+      "structure": "a (specific/limited) window (of opportunity/profitability)",
+      "examples": [
+        {
+          "en": "Typically, campus security requires a specific window",
+          "zh": "一般来说 这么大批量的运送"
+        },
+        {
+          "en": "The Box Three has a very limited window of profitability.",
+          "zh": "留给盒子三盈利的时间不多了"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "window of opportunity/profitability",
+      "meaning": "（有限的）机会窗口/获利窗口，指短暂可行动的时间段"
+    }
+  ],
+  "sample_note": "语料中另有1条'Windows Vista'为微软操作系统专有名词，已排除，不计入普通名词'window'的分类统计。"
+}

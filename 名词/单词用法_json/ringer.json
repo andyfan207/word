@@ -1,0 +1,22 @@
+{
+  "word": "ringer",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中仅1条例句，以 the ringer 形式出现，指手机的'响铃/铃声开关'这一具体装置，理论上应为可数名词（a ringer / the ringer），但语料中未出现不定冠词或复数形式，无法从语料本身验证可数性。"
+  },
+  "core_meaning": "ringer 本源指'使物体发出铃声的装置或部件'，语料中唯一用法是手机的'响铃器/铃声开关'，即'the ringer was on'指手机没有调成静音、铃声是开着的。",
+  "categories": [
+    {
+      "title": "手机铃声开关/响铃装置",
+      "structure": "the ringer (is on/off)",
+      "note": "语料唯一用法，指手机响铃功能是否打开。",
+      "examples": [
+        {"en": "I didn't even know the ringer was on.", "zh": "我都不知道没关静音"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the ringer is on/off", "meaning": "（手机）铃声是开着/关着的"}
+  ],
+  "sample_note": "语料中仅命中1条例句（已用grep核实，未见其他真实变体形式，无遗漏），样本极度不足。ringer在英语中还有'冒名顶替者''酷似某人的人（dead ringer）''临时找来的高手选手'等常见义项，但均未出现在本剧字幕语料中，故未纳入分类，不编造例句凑数。"
+}

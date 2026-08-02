@@ -1,0 +1,22 @@
+{
+  "word": "fork",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一有效的名词用例是复合名词 fork bomb 中作定语的 fork（单数，作技术术语的一部分），未见独立作主语/宾语的可数单复数用法，无法据此判断可数性全貌。"
+  },
+  "core_meaning": "fork 本义指'叉子'（餐具或分叉形物体），引申可指程序/进程的'分支、复制'（计算机术语中的名词用法，如 fork bomb 指利用进程复制发起的拒绝服务攻击）。",
+  "categories": [
+    {
+      "title": "计算机技术术语：进程复制/分支",
+      "structure": "fork bomb",
+      "note": "语料中唯一一条真正的名词用法，fork 在复合名词 fork bomb 中作定语，指代操作系统中'复制/派生进程'这一操作本身。",
+      "examples": [
+        {"en": "Now it's basically a fucking fork bomb,", "zh": "根本就是个FORK 炸弹,[利用无线调用FORK 进程实现服务器阻断攻击]"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "fork bomb", "meaning": "（计算机安全术语）利用进程无限复制耗尽系统资源的攻击手段"}
+  ],
+  "sample_note": "脚本共命中5条含 fork/forked/forking/forks 的例句，但除 fork bomb 外的4条（'fork him'、'Forking is when you use your dick...'等）均为剧中反复出现的荤段子，fork/forking 在其中是动词用法（性暗示的俚语'插/上床'），已按题目要求排除，不计入名词分类；最终真正可用的名词例句仅1条，样本极小，无法归纳出更多分类或搭配（未见'餐具叉子'这一常见义项的例句）。"
+}

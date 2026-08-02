@@ -1,0 +1,148 @@
+{
+  "word": "account",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "兼有可数与不可数用法。指\"账户\"（银行/网络/软件登录）时可数，可加冠词或用复数（a bank account, accounts, your account）；指\"做账/会计工作\"（accounting）或出现在 take into account、on account of 等固定短语中时不可数，不加冠词。"
+  },
+  "core_meaning": "account 本源指对钱财往来的\"账目记录\"，由此一方面具体化为存放/管理资金或数字身份的\"账户\"，另一方面抽象化为动词性用法\"说明、占比\"（account for，如账目对得上）以及\"把某事像记账一样纳入考量\"（take into account）。",
+  "categories": [
+    {
+      "title": "账户",
+      "structure": "bank account, email/user/developer account（可数，最高频）",
+      "examples": [
+        {
+          "en": "Not in my pocket, in a bank account.",
+          "zh": "当然装不进我口袋 是在银行账户里"
+        },
+        {
+          "en": "I can't deposit that into a personal account.",
+          "zh": "我不能把它存入个人账户"
+        },
+        {
+          "en": "I mean, shut down his account, obviously.",
+          "zh": "肯定是要关掉他的账号了"
+        },
+        {
+          "en": "Richard, I'm just gonna delete your account.",
+          "zh": "理查德 我把你的账户删掉就行了"
+        },
+        {
+          "en": "Delete my PiperMail account.",
+          "zh": "删除我的魔笛手邮箱账号"
+        }
+      ]
+    },
+    {
+      "title": "会计/做账",
+      "structure": "accounting（不可数，动名词化）",
+      "examples": [
+        {
+          "en": "Okay, so I did a rough accounting",
+          "zh": "我粗略理了下"
+        },
+        {
+          "en": "Now, whoever did your accounting earmarked almost 70 percent",
+          "zh": "之前给你管账的人 从大头的和解金里"
+        },
+        {
+          "en": "So I asked Mr. Bachman for a thorough accounting of his debts, uh,",
+          "zh": "所以我问巴赫曼先生他的总负债是多少"
+        },
+        {
+          "en": "Legal, accounting, HR, government affairs.",
+          "zh": "法务 会计 人事 政府事务"
+        }
+      ]
+    },
+    {
+      "title": "动词：account for",
+      "structure": "占（比例）/说明、考虑到",
+      "examples": [
+        {
+          "en": "Peter Gregory and I account for billions of dollars in assets.\"",
+          "zh": "彼得·格里高利和我将坐拥亿万资产"
+        },
+        {
+          "en": "He doesn't account for the curve in the ramp.",
+          "zh": "没考虑匝道的弧度"
+        },
+        {
+          "en": "Pornography accounts for 37% of all Internet traffic.",
+          "zh": "成人影片贡献了37%的网络流量"
+        }
+      ]
+    },
+    {
+      "title": "固定短语：take into account",
+      "structure": "纳入考虑",
+      "examples": [
+        {
+          "en": "But what they didn't take into account is",
+          "zh": "不过他们没想到的是"
+        },
+        {
+          "en": "Look, when you take it all into account,",
+          "zh": "都考虑上的话"
+        }
+      ]
+    },
+    {
+      "title": "其他固定短语",
+      "structure": "on account of / by ... account",
+      "examples": [
+        {
+          "en": "Put my feelings aside, you know, don't quit on account of me.",
+          "zh": "不要理会我的感受 不要因为我的事退出"
+        },
+        {
+          "en": "So, by our account,",
+          "zh": "根据我们的统计"
+        }
+      ]
+    },
+    {
+      "title": "部门/业务口径（低频）",
+      "structure": "Global Accounts",
+      "examples": [
+        {
+          "en": "Don, Global Accounts and Systems Integration.",
+          "zh": "唐 全球财务与系统整合部"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "bank account",
+      "meaning": "银行账户"
+    },
+    {
+      "phrase": "take into account",
+      "meaning": "把……纳入考虑"
+    },
+    {
+      "phrase": "account for",
+      "meaning": "占（比例）/说明、解释"
+    },
+    {
+      "phrase": "on account of",
+      "meaning": "因为"
+    },
+    {
+      "phrase": "accounting",
+      "meaning": "会计、做账"
+    },
+    {
+      "phrase": "by one's account",
+      "meaning": "据……所说/估计"
+    },
+    {
+      "phrase": "delete/shut down one's account",
+      "meaning": "删除/关闭账户"
+    },
+    {
+      "phrase": "personal/user/admin account",
+      "meaning": "个人/用户/管理员账户"
+    }
+  ]
+}

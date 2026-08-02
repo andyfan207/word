@@ -1,0 +1,24 @@
+{
+  "word": "danger",
+  "grammar": {
+    "countability": "不可数（语料中所见用法）",
+    "note": "两条例句均为不可数抽象用法（without danger / in danger of），未出现 a danger 或复数 dangers 的用法，样本太少不足以判断是否存在可数用法。"
+  },
+  "core_meaning": "危险，可能遭受伤害或损失的状态。",
+  "categories": [
+    {
+      "title": "抽象的“危险”状态",
+      "structure": "without danger / in danger of (doing) sth",
+      "note": "表示处于或伴随某种风险状态，不可数。",
+      "examples": [
+        {"en": "but not without some danger.", "zh": "但又不是完全无害"},
+        {"en": "and you put me in danger of losing it all", "zh": "而你差点害我丢了这一切"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in danger of (doing) sth", "meaning": "面临……的危险"},
+    {"phrase": "without danger", "meaning": "没有危险，安全地"}
+  ],
+  "sample_note": "语料中仅命中2条例句，样本量极小，仅能反映不可数抽象用法，无法覆盖 danger 的其他可能用法（如 a danger to society 等），不做延伸编造。"
+}

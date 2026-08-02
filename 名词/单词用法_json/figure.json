@@ -1,0 +1,56 @@
+{
+  "word": "figure",
+  "grammar": {
+    "countability": "可数",
+    "note": "figure作名词时为可数名词，如\"preorder figures\"（预购数据，复数）、\"a figure of speech\"（一种修辞说法），语料中未出现表示\"人物/身影\"的可数名词用法，与词典常见释义有出入，需如实说明。语料中figure更高频地作动词使用：\"figure out\"表示\"想明白、弄清楚\"，可接名词/代词宾语或wh-从句；\"figure\"单独使用（不加out，常直接跟从句或宾语）是美式口语中\"猜测、估计、认为\"的用法，相当于guess/think/reckon。"
+  },
+  "core_meaning": "figure本义指\"数字、图形\"，由此引申出\"计算、推算\"的动作义，进而虚化为动词短语figure out（通过思考把事情弄清楚）以及口语动词figure（凭猜测、推断而\"认为\"）；作名词时保留\"数字/数据\"及固定短语figure of speech（借喻性说法）等用法。",
+  "categories": [
+    {
+      "title": "动词短语：figure out —— 想明白/弄清楚/解决（问题）",
+      "structure": "figure out + sth / figure out + wh-clause",
+      "note": "语料中出现频率最高的用法，几乎占全部例句的三分之二以上，常用于口语中表达经过思考后弄懂或解决某事。",
+      "examples": [
+        {"en": "they wouldn't be able to figure out how to.", "zh": "他们也搞不明白该怎么用"},
+        {"en": "I just figured it out. It all makes sense.", "zh": "我终于想明白了 这一切都说得通"},
+        {"en": "We just have to figure out how to make it work.", "zh": "我们只要想办法实现这个功能"},
+        {"en": "I'm perfectly capable of figuring it out myself.", "zh": "我自己也完全能搞定"}
+      ]
+    },
+    {
+      "title": "动词：figure（不加out）—— 猜测/估计/认为（口语）",
+      "structure": "figure (that) + clause / figure + 宾语从句",
+      "note": "不带out时相当于guess/think/reckon，用于表达说话人的推测或判断，语气更随意。",
+      "examples": [
+        {"en": "That way I figured no one would really notice.", "zh": "我想这样就没人会注意到了"},
+        {"en": "It's tonight. I figure we're wheels up by 6:00,", "zh": "今晚 如果我们六点前出发"},
+        {"en": "How do you figure?", "zh": "怎么说"},
+        {"en": "I figured we might pass the hat?", "zh": "我觉得我们可以募捐一下"}
+      ]
+    },
+    {
+      "title": "名词：figures —— 数字/数据（可数，常复数）",
+      "structure": "(sales/preorder) figures",
+      "note": "语料中仅出现一例，指代业务统计数据，为可数名词复数形式。",
+      "examples": [
+        {"en": "Did you not see the preorder figures for the Box Two?", "zh": "你没有看到盒子二代的预购统计吗"}
+      ]
+    },
+    {
+      "title": "固定短语：a figure of speech —— 一种修辞/比喻说法",
+      "note": "习语，指语言中的比喻性表达，区别于字面意思。",
+      "examples": [
+        {"en": "It's a figure of speech, an old one.", "zh": "就是个比喻 有年头了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "figure out", "meaning": "想清楚/弄明白/解决"},
+    {"phrase": "figure out how to", "meaning": "想出该怎么做"},
+    {"phrase": "can't figure out", "meaning": "搞不懂"},
+    {"phrase": "I figure (that)...", "meaning": "我猜/我估计..."},
+    {"phrase": "How do you figure?", "meaning": "你怎么这么想的/怎么说"},
+    {"phrase": "figure of speech", "meaning": "比喻说法/修辞手法"},
+    {"phrase": "figure something out", "meaning": "把某事想清楚"}
+  ]
+}

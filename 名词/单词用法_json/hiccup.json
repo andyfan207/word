@@ -1,0 +1,27 @@
+{
+  "word": "hiccup",
+  "grammar": {
+    "countability": "可数（据词典及唯一语料例句判断，样本量极小未能充分验证）",
+    "note": "词典义为可数名词，可加不定冠词/修饰语（a slight hiccup）；语料中唯一一条例句即以 slight 修饰、隐含不定冠词用法，与词典一致，但样本量仅1条，无法进一步验证复数等用法。"
+  },
+  "core_meaning": "hiccup 字面指生理性的\"打嗝\"，引申为计划、进程中出现的\"小差错、小插曲、临时性小问题\"，语料中唯一命中的例句正是取此引申义。",
+  "categories": [
+    {
+      "title": "比喻：小差错，小插曲（临时性小问题）",
+      "structure": "a (slight) hiccup",
+      "examples": [
+        {
+          "en": "So, slight hiccup. I tracked down the woman who bought the drive,",
+          "zh": "费了点周折 我找到了买硬盘的女人"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a slight hiccup",
+      "meaning": "一个小差错/小插曲"
+    }
+  ],
+  "sample_note": "全剧字幕中该词及其词形变化（含 hiccough 异体拼写）总共只命中1条例句，样本量极低，仅能确认\"小差错/小插曲\"这一引申义在语料中出现过，无法覆盖\"打嗝\"这一字面本义或其他用法，未编造额外例句凑数。"
+}

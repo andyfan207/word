@@ -1,0 +1,45 @@
+{
+  "word": "item",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中全部为可数用法（an item, item on the agenda），未见不可数用法，也未出现复数 items 单独作核心例句（仅在 lost items 中出现复数修饰形式）。"
+  },
+  "core_meaning": "item 本源指清单、集合中\"单独的一件、一项\"，既可指具体的实物（东西），也可指列表、议程中列出的一条条目。",
+  "categories": [
+    {
+      "title": "具体的物品、东西",
+      "structure": "an item",
+      "examples": [
+        {
+          "en": "Funny thing about lost items...",
+          "zh": "关于丢失的物品 有意思的是"
+        },
+        {
+          "en": "Oh, that is a fun item.",
+          "zh": "那个东西很有意思"
+        }
+      ]
+    },
+    {
+      "title": "列表/议程中的条目",
+      "structure": "item on the agenda",
+      "examples": [
+        {
+          "en": "The only item on the agenda is,",
+          "zh": "议程表上的唯一项目就是"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "item on the agenda",
+      "meaning": "议程上的一项"
+    },
+    {
+      "phrase": "lost item(s)",
+      "meaning": "遗失的物品"
+    }
+  ],
+  "sample_note": "全剧仅命中3条，样本量很小，仅两种用法（具体物品/清单条目），未见其他义项或复数用法的独立例句。"
+}

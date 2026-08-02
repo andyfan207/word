@@ -1,0 +1,24 @@
+{
+  "word": "topic",
+  "grammar": {
+    "countability": "可数",
+    "note": "三例均可数：on that topic（指示词+单数）、a great topic of conversation（不定冠词+单数）、an interesting topic（隐含单数），未见不可数或复数 topics 的用例。"
+  },
+  "core_meaning": "topic 指谈话、写作或讨论中被聚焦的\"话题/主题\"。",
+  "categories": [
+    {
+      "title": "话题/主题",
+      "structure": "on that topic / a topic of conversation / an interesting topic",
+      "examples": [
+        {"en": "On that topic, what did you think of his app?", "zh": "回归正题 你认为他的软件怎么样"},
+        {"en": "Hey, what a great topic of conversation for you and Dana.", "zh": "你跟达纳可以好好聊聊这个话题"},
+        {"en": "Right? Interesting topic between CEOs.", "zh": "是不是 CEO 之间挺有趣的共同话题"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "on that topic", "meaning": "关于这个话题、说到这个"},
+    {"phrase": "topic of conversation", "meaning": "谈话话题"}
+  ],
+  "sample_note": "语料库中\"topic\"精确命中仅3条，样本量很小，但用法高度一致（均为可数名词\"话题\"），未见 topics 复数形式的实际用例。"
+}

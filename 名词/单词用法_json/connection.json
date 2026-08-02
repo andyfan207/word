@@ -1,0 +1,50 @@
+{
+  "word": "connection",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示具体的一段联系/纽带时可数（a connection, a real connection, the connection）；表示\"人脉、社会关系网\"时习惯用复数 connections（no connections to the Party）；在技术语境中也可作定语修饰其他名词（connection throttling），此时不加冠词，接近不可数用法。"
+  },
+  "core_meaning": "connection 本源指物理或系统层面的\"连接\"（如网络连接），由此抽象延伸出人与人之间\"情感上的联系/心灵相通\"，以及\"人脉、社会关系网络\"（多用复数）等义项。",
+  "categories": [
+    {
+      "title": "情感纽带/心灵相通",
+      "structure": "a/the connection, feel a connection（可数）",
+      "examples": [
+        {"en": "Her and I have, like, a real connection.", "zh": "她跟我 是认真的"},
+        {"en": "But I like to think we built an even greater connection.", "zh": "但是我认为我们创造了更为伟大的纽带"},
+        {"en": "Look, Richard, we felt a connection.", "zh": "听着理查德 我感觉我们心灵相通"}
+      ]
+    },
+    {
+      "title": "网络/技术连接",
+      "structure": "connection throttling, the connection（可数，技术语境）",
+      "examples": [
+        {"en": "Becky, did you run connection throttling", "zh": "贝基 你给最近添加的这些设备"},
+        {"en": "So I don't know where the connection could--", "zh": "所以我不知道这合作关系从何谈起"}
+      ]
+    },
+    {
+      "title": "抽象的关联/共鸣",
+      "structure": "a connection to/with sth（可数）",
+      "examples": [
+        {"en": "where you can maintain a connection to time and space.", "zh": "这样你起码能保持时间和空间的感觉"},
+        {"en": "a connection with the beating heart of", "zh": "跟科技产业"}
+      ]
+    },
+    {
+      "title": "人脉/社会关系",
+      "structure": "connections（复数，指人脉网络）",
+      "examples": [
+        {"en": "and you have no connections to the Party?", "zh": "你跟共产党内部一点关系都没有"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a real connection", "meaning": "真挚的联系/感情"},
+    {"phrase": "feel a connection", "meaning": "感觉到心灵相通"},
+    {"phrase": "connection to/with sth", "meaning": "与某事物的联系/关联"},
+    {"phrase": "connections to sb/an organization", "meaning": "与某人/某组织的人脉关系"},
+    {"phrase": "connection throttling", "meaning": "网络连接限速"}
+  ],
+  "sample_note": "该词命中数较少，共9条，语料覆盖情感联系、技术连接、抽象关联、人脉四个方向，但每个方向下例句数量有限（部分仅1-2条），分类已按语义尽量细分，未做例句凑数或编造。"
+}

@@ -1,0 +1,79 @@
+{
+  "word": "demand",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "在固定短语 on demand（点播/按需）中作不可数名词，不加冠词；作\"具体要求\"讲时可数，可用复数（a list of demands）；也常见于复合名词（demand note）中作定语。"
+  },
+  "core_meaning": "demand 本源指\"强烈要求、索求\"，名词化后一方面指\"（可按需求取用的）需求状态\"（on demand），另一方面指具体提出的\"要求、条件\"（a demand / demands）；动词用法则指\"要求、索取\"这一动作本身。",
+  "categories": [
+    {
+      "title": "固定短语：on demand（点播/按需）",
+      "structure": "video/movie on demand",
+      "examples": [
+        {
+          "en": "Now, you are under no circumstances to order any movie on demand,",
+          "zh": "无论如何 都不许通过有线电视点播电影"
+        },
+        {
+          "en": "digital, video on demand...",
+          "zh": "数字影像 视频点播"
+        }
+      ]
+    },
+    {
+      "title": "复合名词/低频用法（catch-all）",
+      "structure": "demand note / list of demands",
+      "note": "样本各仅1条，低频，用 phrase 标注短语本身，避免与高频分类混淆。",
+      "examples": [
+        {
+          "phrase": "demand note",
+          "en": "Yeah, the demand note is structured as a loan.",
+          "zh": "是的 需求条款确实是贷款"
+        },
+        {
+          "phrase": "list of demands",
+          "en": "Uh, Mr. Belson, I'm sorry, but this list of demands",
+          "zh": "贝尔森先生 抱歉 但这需求清单"
+        }
+      ]
+    },
+    {
+      "title": "动词：demand sth（要求）",
+      "structure": "demand + n./to do",
+      "note": "语料中命中的demand多为动词用法，单独列出以作区分，不计入名词例句统计。",
+      "examples": [
+        {
+          "en": "But Peter Gregory demanded a lean,",
+          "zh": "但彼得·格里高利要的是一个精简"
+        },
+        {
+          "en": "Meanwhile, I've demanded to see internal testing",
+          "zh": "与此同时我已经布置了针对'纽核力'平台"
+        },
+        {
+          "en": "named Stewart Burke has recently demanded",
+          "zh": "名叫斯图尔特·伯克 最近要求我"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on demand",
+      "meaning": "按需/点播"
+    },
+    {
+      "phrase": "demand note",
+      "meaning": "（金融）即期本票、随时可要求偿还的票据"
+    },
+    {
+      "phrase": "a list of demands",
+      "meaning": "一份要求/条件清单"
+    },
+    {
+      "phrase": "demand sth / demand to do sth",
+      "meaning": "（动词）要求、索求"
+    }
+  ],
+  "sample_note": "已用grep核实，demand及其词形（demand/demanded/demanding/demands）在语料中共命中7条，逐条甄别后动词用法3条、名词用法4条（on demand占2条，demand note与list of demands各1条）。demand作动词的高频特性（如'demand an answer'）在本剧语料中同样明显，名词用法占比确实偏低，样本总量也很小，未见'in high demand'等常见搭配，均如实标注，未编造额外例句。"
+}

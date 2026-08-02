@@ -1,0 +1,35 @@
+{
+  "word": "fault",
+  "grammar": {
+    "countability": "可数",
+    "note": "fault作'过错/责任'义时理论上为可数名词（可说whose fault、two faults等），但语料中几乎全部以'it's/that's/this is + 所有格 + fault'句型出现，因已有所有格限定而不加冠词，未见复数或不定冠词用法。"
+  },
+  "core_meaning": "fault本义指造成不良后果应承担的过错/责任，因此语料中高频出现于'it's/that's + 所有格 + fault'句型，用来追究'是谁的错'；同源还引申出技术领域复合形容词fault-tolerant（能容忍故障的，即'容错的'），但该用法已不是fault单独作名词。",
+  "categories": [
+    {
+      "title": "是某人的错（追究责任）",
+      "structure": "it's/that's/this is (not) + 所有格 + fault; whose fault",
+      "examples": [
+        {"en": "It's not your fault, Richard.", "zh": "不是你的错 理查德"},
+        {"en": "Whose fucking fault is that, okay? It's not my-- Shh!", "zh": "这是谁的错 不是我 嘘"},
+        {"en": "We have to tell someone. This was our fault.", "zh": "我们必须说出去 这是我们的错"},
+        {"en": "Without admitting any fault", "zh": "但别承认任何错误"}
+      ]
+    },
+    {
+      "title": "低频复合词（非独立名词用法，供参考）",
+      "note": "fault-tolerant为固定技术复合形容词，fault在此不单独作名词，仅供了解构词来源。",
+      "examples": [
+        {"en": "fault-tolerant distributed databases with asset transactions.", "zh": "资产交易中可容错的分布式数据库", "phrase": "fault-tolerant（容错的）"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "it's/that's sb's fault", "meaning": "是某人的错"},
+    {"phrase": "not sb's fault", "meaning": "不是某人的错"},
+    {"phrase": "whose fault", "meaning": "谁的错"},
+    {"phrase": "admit fault", "meaning": "承认过错"},
+    {"phrase": "fault-tolerant", "meaning": "容错的（复合形容词）"}
+  ],
+  "sample_note": "语料共命中16条，其中14条集中于'sb's fault'追责句型（高度重复，仅选取4条代表性例句），另1条为技术复合词fault-tolerant（非独立名词用法，单独列出仅供参考），未发现fault表'缺陷/断层'等其他常见义项。"
+}

@@ -1,0 +1,31 @@
+{
+  "word": "remnant",
+  "grammar": {
+    "countability": "可数",
+    "note": "样本仅2条，均以复数 remnants 出现，未见单数用例，但该词本身可数（a remnant / remnants）。"
+  },
+  "core_meaning": "remnant 指某事物被消耗、破坏或时间流逝后残留下来的一小部分，即\"残余、遗留物\"。",
+  "categories": [
+    {
+      "title": "残余、遗留物",
+      "structure": "remnants of...",
+      "examples": [
+        {
+          "en": "These are all remnants of a time before I wrote Nucleus down.",
+          "zh": "这都是我砍掉纽核力之前的旧闻"
+        },
+        {
+          "en": "No remnants, nothing,",
+          "zh": "没有程序碎片 什么都没"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "remnants of...",
+      "meaning": "……的残余/遗留物"
+    }
+  ],
+  "sample_note": "全剧仅命中2条，样本量很小，仅够确认核心义项，未见其他引申用法。"
+}

@@ -1,0 +1,42 @@
+{
+  "word": "disclosure",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"披露（这一行为）\"讲时不可数（your disclosure just now 中虽有物主限定但指具体一次披露行为，仍属抽象名词用法）；作具体的\"披露文件/条款/协议\"时可数或用于专有名词短语（the Hooli disclosure，a Non-Disclosure Agreement，non-disclosure clause）。"
+  },
+  "core_meaning": "disclosure 本源指把原本隐藏、未公开的信息公之于众的行为，即\"披露、透露\"，由此一方面指披露这一动作/说话前的坦白姿态（full disclosure），另一方面具体化为承载披露内容或约定不披露的正式文件/条款（disclosure 文件、Non-Disclosure Agreement）。",
+  "categories": [
+    {
+      "title": "\"坦白说/说实话\"（话语标记）",
+      "structure": "Full disclosure: ...",
+      "note": "作为句首插入语使用，表示接下来要坦诚交代一件事，是口语中的固定用法，此时disclosure不加冠词、不可数。",
+      "examples": [
+        {"en": "Full disclosure: I knew all about this.", "zh": "告诉你实话 我早就知道了"},
+        {"en": "Uh, sorry, full disclosure:", "zh": "抱歉 跟你交个底吧"}
+      ]
+    },
+    {
+      "title": "保密协议/禁止披露条款",
+      "structure": "Non-Disclosure (Agreement/clause)",
+      "note": "常以 Non-Disclosure 构成复合词，指法律上约定不得对外透露信息的协议或条款。",
+      "examples": [
+        {"en": "is the non-disclosure, non-disparagement clause,", "zh": "就是保密和禁止恶言条款"},
+        {"en": "You signed a very aggressive Non-Disclosure Agreement...", "zh": "你签过一份非常严格的保密协议"}
+      ]
+    },
+    {
+      "title": "披露（行为或披露出的文件/信息）",
+      "structure": "the ... disclosure / one's disclosure",
+      "examples": [
+        {"en": "It was in the Hooli disclosure.", "zh": "就在'互利'的披露文件里"},
+        {"en": "Even though your disclosure just now", "zh": "尽管你刚刚这一番揭露"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "full disclosure", "meaning": "（说话前用作插入语）坦白说/说实话；也可指\"全面披露\""},
+    {"phrase": "Non-Disclosure Agreement (NDA)", "meaning": "保密协议"},
+    {"phrase": "non-disclosure clause", "meaning": "禁止披露条款"}
+  ],
+  "sample_note": "语料共6条例句，样本量偏低，但覆盖了三个较为独立的用法方向（话语标记、保密协议、具体披露文件/行为），分类依据充分，未编造例句凑数。"
+}

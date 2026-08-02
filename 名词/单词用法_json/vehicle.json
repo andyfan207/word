@@ -1,0 +1,36 @@
+{
+  "word": "vehicle",
+  "grammar": {
+    "countability": "可数",
+    "note": "3条命中均为单数（an electric vehicle、that Vehicle、a vehicle），与不定冠词 a/an 搭配，属可数名词。"
+  },
+  "core_meaning": "vehicle 指用于陆上运输的机动装置，日常口语中常代指汽车，即'交通工具/车辆'。",
+  "categories": [
+    {
+      "title": "字面用法：机动车/汽车",
+      "structure": "a/an (electric) vehicle",
+      "note": "3例全部为字面意义的汽车，其中一例特指电动车，另两例是对'汽车/车'的正式说法（与口语'car'对照使用，带调侃意味）；未见'工具/媒介'（vehicle for/of...）的比喻引申用法。",
+      "examples": [
+        {
+          "en": "that qualified as an electric vehicle.",
+          "zh": "可以归类为电动车的东西"
+        },
+        {
+          "en": "Oh, yeah? Well, does that \"Vehicle\" have \"Insane Mode\"?",
+          "zh": "是吗 你那\"车\"有\"疯狂模式\"吗"
+        },
+        {
+          "en": "they buy a vehicle and, zoop-zoop, you get the wheels.",
+          "zh": "他们一买车 你马上就能得到轮毂"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "electric vehicle (EV)",
+      "meaning": "电动车"
+    }
+  ],
+  "sample_note": "样本量较小（仅3条），全部为字面'汽车/机动车'义，未出现该词常见的比喻引申用法（如'作为...的载体/手段'），不排除语料外该词有其他用法。"
+}

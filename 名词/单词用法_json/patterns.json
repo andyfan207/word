@@ -1,0 +1,28 @@
+{
+  "word": "patterns",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 pattern 均以复数 patterns 形式出现表泛指的\"规律\"（investment patterns, long-range patterns, patterns emerge），是典型的可数名词用法；唯一的单数形式出现在复合词 pattern-matching 中，此处 pattern 作前置定语修饰 matching，属于复合名词构词，不代表该词此处不可数。"
+  },
+  "core_meaning": "pattern 本源指可重复辨认的\"图案/样式\"，语料中全部用法都已抽象化为\"行为、数据或趋势中可被识别的规律/模式\"，尚未出现具体\"图案、花纹\"这一视觉设计义的例句。",
+  "categories": [
+    {
+      "title": "行为/数据规律（模式）",
+      "structure": "...patterns",
+      "note": "语料中该词全部6条例句都属于此抽象\"规律/模式\"义，未见\"图案、纹样\"的具体义用法。",
+      "examples": [
+        {"en": "And based on their recent investment patterns,", "zh": "基于他们最近的投资模式"},
+        {"en": "it will be able to recognize long-range patterns", "zh": "它就能识别出更宏大的模式"},
+        {"en": "that sometimes, patterns emerge.", "zh": "有时候 还是有规律可循的"},
+        {"en": "Undeniable patterns.", "zh": "毋庸置疑的规律"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "investment patterns", "meaning": "投资模式"},
+    {"phrase": "recognize (long-range) patterns", "meaning": "识别（长程）规律"},
+    {"phrase": "patterns emerge", "meaning": "规律浮现/显现出来"},
+    {"phrase": "pattern-matching", "meaning": "模式匹配（复合词，单数作定语）"}
+  ],
+  "sample_note": "命中例句仅6条，且全部集中在\"行为/数据规律\"这一抽象义上，语料中未见pattern表示\"图案、花纹\"的具体视觉义用法，如实标注。"
+}

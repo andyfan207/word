@@ -1,0 +1,76 @@
+{
+  "word": "part",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"零件/独立成分\"或与数量、修饰语搭配时可数（a part, parts, moving parts, auto parts）；但在\"part of X\"这一高频固定结构中习惯直接用 part（不加冠词，如 part of that、part of the team），接近功能化的半固定搭配，而非严格意义上的不可数用法；加不定冠词构成\"a part of\"时同样常见，二者在语料中可互换出现。"
+  },
+  "core_meaning": "part 本源指从整体中分割/划出的\"一份\"，具体化后可指看得见摸得着的机械零件（moving parts, auto parts），抽象化后可指构成群体或事务的一份（be part of a team），并进一步虚化为话语或情境中被单独提及的某一方面/环节（the best part, the worst part）；作动词时表示\"分离、分开\"（part ways）。",
+  "categories": [
+    {
+      "title": "组成部分/成员——part of X",
+      "structure": "(a) part of + 名词",
+      "note": "全语料最高频用法，既可指物理系统的组成部分，也可指群体/计划中的一员，常见于 be part of。",
+      "examples": [
+        {"en": "Part of that is Gavin's commitment to social justice,", "zh": "一半归功于盖文对社会公平的恪守"},
+        {"en": "No, the filter bank is part of the prediction loop.", "zh": "不 滤波器组是预测环的一部分"},
+        {"en": "I would love to be a part of this.", "zh": "我很乐意加入你们"},
+        {"en": "These articles are part of the public record.", "zh": "可这些文章都是公开记录"}
+      ]
+    },
+    {
+      "title": "某一方面/环节——the (adj.) part",
+      "structure": "the + 形容词 + part",
+      "note": "指话语、事件或情境中被单独挑出讨论的某一点，常与最高级/形容词搭配表达\"最好/最糟/最...的一点\"。",
+      "examples": [
+        {"en": "What's the good part?", "zh": "有什么好处"},
+        {"en": "We happened, Richard. And the best part is,", "zh": "是我们一起做的 理查德 最棒的是"},
+        {"en": "You know what the worst part is?", "zh": "你知道最差劲的是什么吗"},
+        {"en": "Tethics is tech ethics. What's the thumb part?", "zh": "技德是技术道德 那手印那部分是什么"}
+      ]
+    },
+    {
+      "title": "机械零件/物理部件",
+      "structure": "parts（可数复数）",
+      "note": "指具体的机械或身体零件，常以复数形式出现。",
+      "examples": [
+        {"en": "it's big orchestration stuff, a lot of moving parts.", "zh": "这个编配比较费劲 有太多动态数据"},
+        {"en": "shoplifting machine oil from an auto parts store in Turlock.", "zh": "偷机油时被逮捕了"},
+        {"en": "when I have her dismantled and sold off for parts.", "zh": "可以让我获得最大的收益"}
+      ]
+    },
+    {
+      "title": "分开/离别——part (ways), parting",
+      "structure": "part ways / parted / parting + 名词",
+      "note": "part 作动词表示\"分手、分离\"，parting 作形容词修饰\"离别的（礼物等）\"。",
+      "examples": [
+        {"en": "Richard, now that Mia and I have parted ways,", "zh": "理查德 既然我和米娅已经彻底分了"},
+        {"en": "Consider it a little parting gift.", "zh": "你就当是离别礼物吧"},
+        {"en": "and one never parts, shouldn't one return the said gift?", "zh": "而你没走 你不应该还给我吗"}
+      ]
+    },
+    {
+      "title": "低频固定搭配（就我而言/角色/合伙人等）",
+      "note": "以下均为语料中仅出现一次的独立用法，各自成立，未归入以上四类。",
+      "examples": [
+        {"phrase": "on my part（就我而言/我方的）", "en": "so you're the one who enabled this action on my part.", "zh": "所以是你使我有条件采取这些手段"},
+        {"phrase": "on my part（就我而言/我方的）", "en": "Out loud? Okay. Well, mistake on my part.", "zh": "很大声吗 好吧 我的错"},
+        {"phrase": "for the most part（大体上）", "en": "And for the most part, you're right, I do.", "zh": "很大程度上你是对的 我确实如此"},
+        {"phrase": "act the part（演好角色/戏做足）", "en": "Essentially, it means you have to continue to act the part.", "zh": "简单来说就是戏要做足"},
+        {"phrase": "part owner（部分所有者/合伙人）", "en": "I'm a part owner in Pied Piper.", "zh": "我是魔笛手的股东"},
+        {"phrase": "part X, part Y（一半...一半...）", "en": "Part denim, part leather.", "zh": "部分牛仔布 部分皮革"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "part of", "meaning": "……的一部分"},
+    {"phrase": "be a part of", "meaning": "加入/成为……的一员"},
+    {"phrase": "the best/worst part", "meaning": "最好/最糟的一点"},
+    {"phrase": "for the most part", "meaning": "总的来说，大体上"},
+    {"phrase": "on one's part", "meaning": "就某人而言，某人方面的"},
+    {"phrase": "part ways (with)", "meaning": "（与……）分道扬镳"},
+    {"phrase": "parting gift", "meaning": "离别礼物"},
+    {"phrase": "act the part", "meaning": "扮好角色，把戏做足"},
+    {"phrase": "moving parts", "meaning": "活动部件；引申指变动因素"},
+    {"phrase": "part owner", "meaning": "部分所有者，合伙人"}
+  ]
+}

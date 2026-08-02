@@ -1,0 +1,24 @@
+{
+  "word": "sector",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料仅2例，均为可数用法：一例复数 'business sectors'（泛指多个行业），一例单数加定冠词 'the hair transplant sector'（特指某一具体行业），未见不可数用法。"
+  },
+  "core_meaning": "本源含义是'（被切分出的）一部分、区域'（源自拉丁语'切割'），几何上指圆的扇形、地理/军事上指划定的区域，引申到经济领域即指国民经济或市场中划分出的某一'行业/领域'；语料中出现的均为这一经济行业引申义。",
+  "categories": [
+    {
+      "title": "行业/领域",
+      "structure": "the [industry] sector / business sector(s)",
+      "note": "指经济活动中按业务类型划分出的某一行业或领域，可单数特指某行业，也可复数泛指多个行业。",
+      "examples": [
+        {"en": "what those in dying business sectors call failure,", "zh": "那些夕阳产业眼中所谓的失败"},
+        {"en": "in the hair transplant sector.", "zh": "投资了植发行业"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "business sector(s)", "meaning": "商业行业/产业界"},
+    {"phrase": "the ... sector", "meaning": "……行业/领域（特指某一行业）"}
+  ],
+  "sample_note": "语料仅命中2条例句，均为'行业/领域'这一经济学引申义，未出现sector的几何本义（如扇形）或地理/军事划区义，样本量小，结论存在局限性。"
+}

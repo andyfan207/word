@@ -1,0 +1,50 @@
+{
+  "word": "stairs",
+  "grammar": {
+    "countability": "可数（通常只用复数形式）",
+    "note": "stairs 指楼梯/一段台阶时习惯用复数形式（stairs），语料中未出现单数 stair 单独使用的例子；常与 a flight of 搭配，用 flight 来做可数的量词单位。"
+  },
+  "core_meaning": "stairs 本源指连接不同楼层、供人上下行走的一级级台阶，即\"楼梯\"。",
+  "categories": [
+    {
+      "title": "本义：楼梯（常与 a flight of 搭配）",
+      "structure": "(go down/up) the stairs / a flight of stairs",
+      "note": "指具体的楼梯或某一段楼梯",
+      "examples": [
+        {
+          "en": "I just tried to go down the stairs eight steps at a time.",
+          "zh": "我下楼的时候想一步迈八级台阶"
+        },
+        {
+          "en": "down a flight of stairs after a presentation,",
+          "zh": "把一只树懒扔下了楼梯"
+        },
+        {
+          "en": "Since you threw yourself down a flight of stairs",
+          "zh": "自从你把自己摔下楼梯"
+        }
+      ]
+    },
+    {
+      "title": "低频用法：构成外号（catch-all）",
+      "examples": [
+        {
+          "phrase": "Stairs guy",
+          "en": "Oh. Stairs guy.",
+          "zh": "原来是\"楼梯男\""
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "a flight of stairs",
+      "meaning": "一段/一层楼梯"
+    },
+    {
+      "phrase": "throw someone/something down the stairs",
+      "meaning": "把某人/某物扔下楼梯"
+    }
+  ],
+  "sample_note": "全语料仅命中4条，样本很小；其中2条\"a flight of stairs\"分别来自S04E03、S04E09，语境高度相似（都与\"扔下楼梯\"有关，后者疑似呼应前者的剧情梗）；第4条\"Stairs guy\"是由该剧情衍生出的一次性外号，不具备普遍搭配意义，未计入固定搭配表。"
+}

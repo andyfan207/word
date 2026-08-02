@@ -1,0 +1,46 @@
+{
+  "word": "favor",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "在'do/ask sb a favor'结构中favor作可数名词，指具体的一次帮忙（a favor）；在'in favor (of)'和'in sb's favor'结构中则作不可数抽象名词，表支持/有利的状态，均不加冠词。"
+  },
+  "core_meaning": "favor本义指出于善意给予的帮助或好感，由此衍生出'do sb a favor（帮个忙）'的具体行为义，以及'in favor (of)（赞成，支持）''in sb's favor（对…有利）'等表达态度倾向或利害关系的抽象用法。",
+  "categories": [
+    {
+      "title": "赞成/支持（表态、投票）",
+      "structure": "in favor (of sth)",
+      "examples": [
+        {"en": "That's like a hand of blackjack. All in favor?", "zh": "简直白给 同意的举手"},
+        {"en": "in favor of the consumer platform version of Pied Piper", "zh": "让'魔笛手'转做用户平台"},
+        {"en": "Simple majority ratifies the agreement, all in favor.", "zh": "少数服从多数 同意的举手"},
+        {"en": "I am now obligated to vote in favor of it.", "zh": "使我有义务投票通过协议"}
+      ]
+    },
+    {
+      "title": "请求/给予帮忙",
+      "structure": "do sb a favor; ask sb for a favor",
+      "examples": [
+        {"en": "But you have to do me a favor, Richard,", "zh": "但你得帮我个忙 理查德"},
+        {"en": "Can you do me a favor?", "zh": "你能帮我个忙吗"},
+        {"en": "and you're here at 3:00 A.M. asking me for a favor?", "zh": "而你还凌晨三点来请我帮忙"},
+        {"en": "Do me a favor and don't tell the guys.", "zh": "帮我个忙 别告诉大家"}
+      ]
+    },
+    {
+      "title": "低频固定短语",
+      "examples": [
+        {"en": "but-- but I could call in a personal favor", "zh": "但我可以找朋友帮忙", "phrase": "call in a favor（讨回人情，动用人情）"},
+        {"en": "works in our favor. All of our code is hidden.", "zh": "其实对我们有利 我们所有的代码都是隐藏的", "phrase": "in sb's favor（对…有利）"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "do sb a favor", "meaning": "帮某人一个忙"},
+    {"phrase": "ask sb for a favor", "meaning": "请求某人帮忙"},
+    {"phrase": "in favor (of)", "meaning": "赞成，支持"},
+    {"phrase": "vote in favor of", "meaning": "投票赞成"},
+    {"phrase": "call in a favor", "meaning": "讨回人情"},
+    {"phrase": "in sb's favor", "meaning": "对某人有利"}
+  ],
+  "sample_note": "语料共命中16条，均为名词用法（未出现favor作动词'偏爱/支持'的用例）；其中'in favor(of)'投票/表态类7条、'do/ask sb a favor'请求帮忙类7条，其余两类各仅1条，样本偏少。"
+}

@@ -1,0 +1,51 @@
+{
+  "word": "unit",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中既有单数（an actual unit、every GPS unit）也有复数（cooling units），属可数名词，常与 a/an、every 或数量词搭配。"
+  },
+  "core_meaning": "unit 本义指某个独立的个体或装置，也可指用于计量事物的基本量度单位。",
+  "categories": [
+    {
+      "title": "设备/装置个体",
+      "structure": "a/every ... unit / ... units",
+      "note": "指具体的机器或装置个体，如冷却设备、GPS定位装置。",
+      "examples": [
+        {
+          "en": "from the washer/dryer for all the cooling units.",
+          "zh": "扯220 伏电压跑冷却设备"
+        },
+        {
+          "en": "and fucking up every GPS unit for miles.",
+          "zh": "还会让所有定位设备错位几里地"
+        }
+      ]
+    },
+    {
+      "title": "计量单位",
+      "structure": "a unit of X",
+      "note": "指计量某种量的基本单位，此处指算力的计量单位。",
+      "examples": [
+        {
+          "en": "since you provide an actual unit of compute.",
+          "zh": "因为你要提供的是真正的算力"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "unit of X",
+      "meaning": "X的计量单位"
+    },
+    {
+      "phrase": "GPS unit",
+      "meaning": "GPS定位装置"
+    },
+    {
+      "phrase": "cooling unit(s)",
+      "meaning": "冷却设备/装置"
+    }
+  ],
+  "sample_note": "样本量较小（仅3条），两个义项（装置个体 vs. 计量单位）各有例证但数量有限，可能未覆盖该词在剧中的全部用法。"
+}

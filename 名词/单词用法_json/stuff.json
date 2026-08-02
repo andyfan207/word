@@ -1,0 +1,69 @@
+{
+  "word": "stuff",
+  "grammar": {
+    "countability": "不可数",
+    "note": "stuff 作名词时始终不可数，没有复数形式 stuffs，前面常用 all/some/this/that 等限定词而非不定冠词 a。语料中另有 stuffed/stuffing 作动词过去式/现在分词（stuff sth with sth，塞满）的用法，已排除，只保留名词 stuff。"
+  },
+  "core_meaning": "stuff 本源是口语中对具体\"物品/东西\"的泛称，由此进一步虚化为对抽象\"事情/内容/事务\"的泛指，是英语口语里最万能的填充型名词之一，常与形容词或名词连用构成\"某类东西/某方面的事\"。",
+  "categories": [
+    {
+      "title": "泛指具体物品/东西",
+      "structure": "get/take/move (one's) stuff",
+      "note": "指代实体物件的集合，相当于中文\"东西\"。",
+      "examples": [
+        {"en": "I'm going to go get the stuff out of my cube at Hooli", "zh": "我现在去互利收拾下我的东西"},
+        {"en": "All our stuff is on there.", "zh": "我们所有的东西都在里面"},
+        {"en": "So, I will come back and get my stuff when you're gone.", "zh": "等你走了我再来拿我的东西吧"}
+      ]
+    },
+    {
+      "title": "泛指抽象事情/事务",
+      "structure": "this/that stuff / do stuff",
+      "note": "指代不特指的一件件\"事儿\"，比 thing 更口语化、更随意。",
+      "examples": [
+        {"en": "You can't make me do stuff. You're not the boss of me.", "zh": "你没法命令我 你又不是我的上司"},
+        {"en": "realized how seriously Richard takes this stuff.", "zh": "理查德有多在乎这码事"},
+        {"en": "The clock is ticking, though, right? We have stuff to do.", "zh": "时间不等人 对吗 我们有工作要做"}
+      ]
+    },
+    {
+      "title": "X + stuff：某领域/某类事物",
+      "structure": "[名词/形容词] + stuff",
+      "note": "前面加限定词构成\"某方面的东西/事情\"，是本词最能产的结构，覆盖技术、媒体、情感等各种领域。",
+      "examples": [
+        {"en": "I did a lot of machine learning stuff.", "zh": "我学了不少机器学习的东西"},
+        {"en": "told you that he can handle all the technical stuff.", "zh": "告诉你他能处理所有的技术问题"},
+        {"en": "Do we have to keep prefacing it with all this nice-guy stuff?", "zh": "但是非得这么冠冕堂皇地夸他吗"},
+        {"en": "about upper level management stuff.", "zh": "管理层的上级决定"}
+      ]
+    },
+    {
+      "title": "\"等等/之类\"（口语归纳用法）",
+      "structure": "and stuff / that kind/sort of stuff",
+      "note": "放在句末或作补足语，表示\"诸如此类\"，功能类似 and so on。",
+      "examples": [
+        {"en": "I gotta, like, pack and stuff.", "zh": "我还得打包东西"},
+        {"en": "I don't do this kind of stuff.", "zh": "这不是我该干的活"},
+        {"en": "if you're into that sort of stuff.", "zh": "如果你喜欢这类东西的话"}
+      ]
+    },
+    {
+      "title": "精华/重点部分",
+      "structure": "the good stuff / the interesting stuff",
+      "note": "特指一堆内容里最值得关注的部分。",
+      "examples": [
+        {"en": "I can't hold this smile forever, Jared. Get to the good stuff.", "zh": "我不能一直保持这笑容 贾里德 说重点"},
+        {"en": "Yeah, they try and keep it just to the interesting stuff.", "zh": "是啊 他们一般只留下人们会感兴趣的部分"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "and stuff", "meaning": "……等等、之类的"},
+    {"phrase": "that kind/sort of stuff", "meaning": "那种事/那类东西"},
+    {"phrase": "the good stuff", "meaning": "精华部分/重点内容"},
+    {"phrase": "have stuff to do", "meaning": "有事要做"},
+    {"phrase": "[领域] stuff", "meaning": "某方面的东西/事情（如 tech stuff, media stuff）"},
+    {"phrase": "get/move one's stuff", "meaning": "收拾/搬走某人的东西"}
+  ],
+  "sample_note": "共86条命中，其中2条（stuffed animal / I stuffed it with...）为动词过去式/形容词用法，已排除；\"Butt Stuff\"为剧中虚构公司名的玩笑，未单独归类，仅作背景说明。"
+}

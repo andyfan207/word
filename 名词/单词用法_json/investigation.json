@@ -1,0 +1,35 @@
+{
+  "word": "investigation",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以单数形式出现，前接不定冠词或指示代词（an investigation、this investigation），是典型的可数名词单数用法，语料未见复数形式。"
+  },
+  "core_meaning": "investigation 指为查明真相、事实而进行的正式、系统性的'调查、审查'过程，常用于司法、监管或公司内部场景。",
+  "categories": [
+    {
+      "title": "发起/呼吁调查",
+      "structure": "launch / call for an investigation",
+      "note": "指主动启动或要求启动一项调查，语料中多次出现，是最高频的用法。",
+      "examples": [
+        {"en": "of the state of California to launch an immediate investigation", "zh": "州检察长立即启动审查"},
+        {"en": "The AG just told me they're launching an investigation", "zh": "州检察长刚告诉我 他们要启动审查了"},
+        {"en": "So, by calling for an investigation", "zh": "他申请对自己的行为"}
+      ]
+    },
+    {
+      "title": "调查进行中/处于被调查状态",
+      "structure": "under investigation / until the investigation concludes",
+      "note": "指调查已经启动、正在进行或尚未结束的状态。",
+      "examples": [
+        {"en": "until this investigation concludes,", "zh": "直至此次审查结束"},
+        {"en": "He is under investigation, right?", "zh": "他正接受调查对吧"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "launch an investigation", "meaning": "发起/启动调查"},
+    {"phrase": "call for an investigation", "meaning": "呼吁/要求进行调查"},
+    {"phrase": "be under investigation", "meaning": "正在接受调查"},
+    {"phrase": "the investigation concludes", "meaning": "调查结束"}
+  ]
+}

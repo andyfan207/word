@@ -1,0 +1,45 @@
+{
+  "word": "mustaches",
+  "grammar": {
+    "countability": "可数：单数 a mustache 指某一个人自己的胡子；复数 mustaches 指多个胡子（多人或给多个对象都加上胡子）",
+    "note": "语料7例中单复数交替出现，如 'I have a mustache'（单数，特指说话人自己的胡子）与 'putting mustaches on cats and dogs'（复数，指多个不同对象各自的胡子），符合具体可数实物名词的一般规律。"
+  },
+  "core_meaning": "本义指嘴唇上方蓄留的一撮毛发，即'胡子/髭'，是具体可数的实物名词。语料中全部为字面本义，未见明显引申或比喻用法。",
+  "categories": [
+    {
+      "title": "个人蓄的胡子（单数 a mustache）",
+      "structure": "have a mustache / that mustache",
+      "note": "指某个人自己脸上具体的那撮胡子，可用不定冠词或指示代词限定。",
+      "examples": [
+        {"en": "Oh. I-- I have a mustache. (mustache)", "zh": "我长胡子了"},
+        {"en": "You turn too fast, that mustache is on your ear. (mustache)", "zh": "头转得太快的话 胡子会挂到耳朵上"},
+        {"en": "so finding an anchor point for that mustache is actually... (mustache)", "zh": "所以要给胡子找个定位点会比较..."}
+      ]
+    },
+    {
+      "title": "多个/多对象的胡子（复数 mustaches）",
+      "structure": "put mustaches on ... / 3-D holographic mustaches",
+      "note": "指同时涉及多个胡子实例，常见于给不同对象（宠物、猫狗等）逐一加上胡子的语境，语料集中于同一集的一款胡子AR特效应用剧情。",
+      "examples": [
+        {"en": "Compositing perfect 3-D holographic mustaches", "zh": "完美的3D 全息合成影像胡"},
+        {"en": "They can put mustaches on their pets, too.", "zh": "他们还可以给宠物也加上胡子"},
+        {"en": "So, soon you'll be putting mustaches on cats and dogs and...", "zh": "所以不久之后你就能给猫猫狗狗还有蛇"}
+      ]
+    },
+    {
+      "title": "作话题词单独提及",
+      "structure": "Mustaches?",
+      "note": "作为对话中被单独提及、确认话题的裸词形式，无冠词无修饰。",
+      "examples": [
+        {"en": "- Mustaches? - Yes.", "zh": "-胡子 -没错"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a mustache", "meaning": "长/蓄有胡子"},
+    {"phrase": "put mustaches on ...", "meaning": "给……加上/戴上胡子"},
+    {"phrase": "3-D holographic mustache(s)", "meaning": "3D全息合成胡子（特效术语）"},
+    {"phrase": "anchor point for a mustache", "meaning": "胡子（图像合成）的定位点"}
+  ],
+  "sample_note": "语料仅命中7条例句，且全部集中在S03E01同一集、同一条'胡子AR特效应用'的剧情线中，用法高度语境化，可能不能代表 mustache/mustaches 在其他语境下的完整用法分布。"
+}

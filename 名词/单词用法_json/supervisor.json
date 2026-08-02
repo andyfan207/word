@@ -1,0 +1,27 @@
+{
+  "word": "supervisor",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均为单数形式（a/my/your supervisor），未出现复数 supervisors，指代某一具体的上级/主管。"
+  },
+  "core_meaning": "supervisor 指负责监督、管理下属工作的人，即“上级/主管”，语料中多用于客服电话转接语境和自我介绍身份语境。",
+  "categories": [
+    {
+      "title": "客服/职场语境中的上级、主管",
+      "structure": "my/your supervisor / as your supervisor",
+      "note": "常用于电话客服“转接给上级”的场景，或说话人自称身份时使用。",
+      "examples": [
+        {"en": "I would transfer people to \"My supervisor,\"", "zh": "我会把电话转给我的上级"},
+        {"en": "In fact, could I transfer you to my supervisor?", "zh": "实际上 我可以把电话转给我的上级吗"},
+        {"en": "- Who? - My fictional supervisor.", "zh": "-谁 -我虚构的上级"},
+        {"en": "As your supervisor, I wanted to inform you", "zh": "作为你们的领导 我想要告诉你们"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "my supervisor", "meaning": "我的上级/主管"},
+    {"phrase": "transfer someone to my supervisor", "meaning": "把某人的电话转给我的上级"},
+    {"phrase": "as your supervisor", "meaning": "作为你们的领导/上级"}
+  ],
+  "sample_note": "语料仅命中4条，全部为同一“上级/主管”义项，无法进一步细分小类，样本量偏小。"
+}

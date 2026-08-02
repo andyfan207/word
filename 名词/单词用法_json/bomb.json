@@ -1,0 +1,44 @@
+{
+  "word": "bomb",
+  "grammar": {
+    "countability": "可数",
+    "note": "6例均为可数：a fork bomb / a zip bomb / a ticking time bomb / the atom bomb / Bombs away（复数形式，习语）。"
+  },
+  "core_meaning": "本义指能爆炸的武器/装置（炸弹）；语料中除字面爆炸装置外，还引申出两个计算机领域的比喻性专业术语（fork bomb、zip bomb），均借用'炸弹'突然造成大规模破坏的意象。",
+  "categories": [
+    {
+      "title": "字面爆炸装置",
+      "structure": "a/the [atom/time] bomb",
+      "note": "指真实的爆炸性武器。",
+      "examples": [
+        {"en": "building the atom bomb and died in despair,", "zh": "他说自己后悔制造原子弹 并在绝望中死去"},
+        {"en": "who built a ticking time bomb", "zh": "设计了一种定时炸弹"}
+      ]
+    },
+    {
+      "title": "计算机攻击术语（比喻用法）",
+      "structure": "a fork bomb / a zip bomb",
+      "note": "借用'炸弹'的破坏性比喻计算机领域的攻击手段：fork bomb指利用无限调用fork进程耗尽系统资源的攻击，zip bomb指解压后体积暴涨、意图瘫痪系统的压缩包。",
+      "examples": [
+        {"en": "Now it's basically a fucking fork bomb,", "zh": "根本就是个FORK 炸弹"},
+        {"en": "It looks like a zip bomb. They must know it's us.", "zh": "像是压缩包炸弹 他们一定发现我们了"}
+      ]
+    },
+    {
+      "title": "习语 Bombs away（口语感叹语）",
+      "structure": "Bombs away.",
+      "note": "字面指飞机投弹时的口令，口语中也用作'开始行动/来了'的感叹语，语料中2例语境均较简短，未见更多上下文明确其引申义。",
+      "examples": [
+        {"en": "Bombs away.", "zh": "投弹完成"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "atom bomb", "meaning": "原子弹"},
+    {"phrase": "ticking time bomb", "meaning": "定时炸弹（比喻：潜伏的危机）"},
+    {"phrase": "fork bomb", "meaning": "（计算机）fork炸弹攻击"},
+    {"phrase": "zip bomb", "meaning": "（计算机）压缩包炸弹攻击"},
+    {"phrase": "Bombs away", "meaning": "投弹完成/口语感叹（要来了/开始了）"}
+  ],
+  "sample_note": "语料中仅命中6条例句，样本偏低；'Bombs away'2例内容重复（S05E08、S06E01各1次），已合并为1条代表性例句展示。"
+}

@@ -1,0 +1,21 @@
+{
+  "word": "felon",
+  "grammar": {
+    "countability": "可数",
+    "note": "指具体的一个人（重罪犯），可数名词，语料中出现的是单数形式 a felon。"
+  },
+  "core_meaning": "法律用语，指犯有重罪（felony）的人，即\"重罪犯\"，与 misdemeanor（轻罪）对应的犯罪严重程度相对。",
+  "categories": [
+    {
+      "title": "重罪犯（法律身份名词）",
+      "structure": "a (convicted) felon",
+      "examples": [
+        {"en": "a convicted felon to paint a mural on their garage?", "zh": "雇有案底的人去车库画壁画这么酷的事"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "convicted felon", "meaning": "已定罪的重罪犯"}
+  ],
+  "sample_note": "语料中仅命中1条例句，样本量极小，不足以归纳完整的用法分类，仅供参考，未编造额外例句。"
+}

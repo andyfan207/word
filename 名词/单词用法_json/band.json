@@ -1,0 +1,44 @@
+{
+  "word": "band",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中'乐队'与'频段'两个名词义项均可数（a band / bands / the band）；另有一例是动词短语 band together（团结/联合），非名词用法。"
+  },
+  "core_meaning": "本义指一条带状/环状的东西（如带子、环），由此引申出两个常见方向：一是一群人组成的团体（尤指乐队），二是保留字面'带状范围'含义、用于技术领域的'频段/波段'；动词短语 band together 则由'用带子捆在一起'引申为'联合起来、团结一致'。",
+  "categories": [
+    {
+      "title": "乐队（一群人组成的音乐团体）",
+      "structure": "a/the band",
+      "note": "语料中出现频率最高的义项，均指音乐乐队。",
+      "examples": [
+        {"en": "So, if you're a song writer or a band...", "zh": "所以如果你是写歌的 或者是个乐队"},
+        {"en": "I can't front a band without knowing what we're playing?", "zh": "如果不知道乐队要弹什么我还怎么唱"},
+        {"en": "Would you want to go from being a rock band", "zh": "你愿意从一支摇滚乐队"},
+        {"en": "to being... A Christian rock band?", "zh": "变成一支...福音摇滚乐队吗"}
+      ]
+    },
+    {
+      "title": "频段/波段（技术语境）",
+      "structure": "communication band(s)",
+      "note": "保留'带状范围'的字面义，用于信号/通信领域，指特定的频率范围。",
+      "examples": [
+        {"en": "across common communication bands, (bands)", "zh": "信号带宽广播噪音"}
+      ]
+    },
+    {
+      "title": "动词短语 band together：团结/联合起来（非名词用法，附带记录）",
+      "structure": "band together",
+      "note": "非名词用法，但因语料中出现且与band本义（带子→捆绑→联合）关联紧密，一并附上供参考，不计入名词分类主体。",
+      "examples": [
+        {"en": "we all band together and each contribute $20,000.", "zh": "如果我们团结起来 每家拿出两万美元"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "rock band / Christian rock band", "meaning": "摇滚乐队/基督教摇滚乐队"},
+    {"phrase": "front a band", "meaning": "担任乐队主唱/领队"},
+    {"phrase": "communication band(s)", "meaning": "通信频段"},
+    {"phrase": "band together", "meaning": "（动词短语）团结起来、联合行动"}
+  ],
+  "sample_note": "语料共9条，其中1条为动词短语 band together（非名词用法），已在分类中单独标注说明，未计入名词义项统计。"
+}

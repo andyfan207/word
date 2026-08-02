@@ -1,0 +1,19 @@
+{
+  "word": "acronym",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均以 an acronym 单数可数形式出现，符合首字母缩写词作为可数名词的常规用法；样本太少，未见复数 acronyms 的实际使用场景。"
+  },
+  "core_meaning": "acronym 指把一个词组中各个单词的首字母组合而成的缩写词/首字母缩略词本身，强调“用首字母拼成的简短代号”这一构词方式。",
+  "categories": [
+    {
+      "title": "首字母缩写词",
+      "structure": "an acronym",
+      "examples": [
+        {"en": "Like an acronym.", "zh": "变成缩写那样"},
+        {"en": "whatever acronym is most economical.", "zh": "总之越短越好"}
+      ]
+    }
+  ],
+  "sample_note": "语料中仅命中2条例句，样本量极少，未见其固定搭配用法，以上分类仅供参考。"
+}

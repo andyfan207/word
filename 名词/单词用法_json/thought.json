@@ -1,0 +1,69 @@
+{
+  "word": "thought",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "作\"一个想法/念头\"时可数，常见 a thought（单数）或 thoughts（复数，指多条意见/看法）；与 give 搭配表示\"给予重视/认真考虑\"时更接近不可数用法（give it serious thought 不加冠词），但也可用 another thought 这种带限定词的可数形式。整体以可数为主，不可数用法只出现在 give...thought 这个固定搭配里。"
+  },
+  "core_meaning": "thought 本源指头脑中浮现出的\"一次思维活动的产物\"，即一个具体的念头/想法（可数）；引申后既可指多条想法/意见的集合（thoughts 复数），也可抽象为对某事\"给予的重视、思考量\"（不可数，常与 give 搭配），并派生出 thought experiment（思想实验）等固定学术用语。",
+  "categories": [
+    {
+      "title": "一个想法/念头",
+      "structure": "have a...thought",
+      "note": "指某一次具体浮现的念头，可数，常与 have/a 搭配。",
+      "examples": [
+        {"en": "Hey, guys, I just had a thought. OK, so this is it, right?", "zh": "各位 我有个想法 现在是时候了"},
+        {"en": "Sorry, just-- just one second. I just had a quick thought.", "zh": "对不起 马上就好 只是突然有个想法"},
+        {"en": "Did you have a thought?", "zh": "你有什么想法吗"},
+        {"en": "I had the same thought.", "zh": "我也这么想"}
+      ]
+    },
+    {
+      "title": "（复数）想法/意见",
+      "structure": "thoughts",
+      "note": "指多条想法或对某事的一系列看法，恒用复数。",
+      "examples": [
+        {"en": "I think Erlich had a few thoughts.", "zh": "我觉得埃利希大概有些想法"},
+        {"en": "All joking aside, I actually have a few thoughts", "zh": "说真的 对于你们的视频平台"},
+        {"en": "Well, here are some of my thoughts in no particular order.", "zh": "我就随意说说我的想法"},
+        {"en": "I see. Well, our thoughts and prayers, obviously,", "zh": "懂了 很明显 我们为他沉痛哀悼"}
+      ]
+    },
+    {
+      "title": "给予考虑/重视",
+      "structure": "give...thought",
+      "note": "固定搭配 give sth thought，表示\"认真考虑/在意某事\"，视限定词不同可偏不可数（serious thought）或可数（another thought）。",
+      "examples": [
+        {"en": "Dick, I've given it serious thought,", "zh": "迪克 我已经认真考虑过了"},
+        {"en": "would actually give this rational thought", "zh": "至少能给我点理性建议"},
+        {"en": "Honestly, don't give it another thought.", "zh": "说真的 别再挂心了"}
+      ]
+    },
+    {
+      "title": "思想实验（固定学术术语）",
+      "structure": "a/the...thought experiment",
+      "note": "thought 作定语修饰 experiment，构成科学/哲学中的固定说法。",
+      "examples": [
+        {"en": "It's a quantum mechanics thought experiment", "zh": "这是个量子力学的思想实验"},
+        {"en": "Are you familiar with the thought experiment", "zh": "你熟悉这个思想实验吗"}
+      ]
+    },
+    {
+      "title": "引人深思的事物（习语）",
+      "structure": "food for thought",
+      "examples": [
+        {"en": "Food for thought...", "zh": "值得深思..."},
+        {"en": "Quite scary to think. It's food for thought.", "zh": "想想还挺吓人的 值得深思"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a thought", "meaning": "有个想法/念头"},
+    {"phrase": "a few thoughts", "meaning": "一些想法/意见"},
+    {"phrase": "give sth (serious) thought", "meaning": "认真考虑某事"},
+    {"phrase": "don't give it another thought", "meaning": "别再挂心了"},
+    {"phrase": "thought experiment", "meaning": "思想实验"},
+    {"phrase": "food for thought", "meaning": "引人深思的东西"},
+    {"phrase": "thoughts and prayers", "meaning": "（表达哀悼/慰问的套话）心系、祈福"}
+  ],
+  "sample_note": "\"think/thought\"相关词形在语料中共命中835条，但绝大多数是动词think的现在时/过去式/进行时；真正作名词thought(s)的用法仅约16条，数量偏少，以上分类基于这有限的例句归纳，未发现deep in thought/lost in thought一类描述\"沉思状态\"的不可数用法。"
+}

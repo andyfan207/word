@@ -1,0 +1,75 @@
+{
+  "word": "report",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词时可数，可用不定冠词或复数：a report / reports / the report。语料中还出现固定复数搭配 direct reports（下属），本身即以复数形式使用。"
+  },
+  "core_meaning": "report（名词）本源指对某事进行整理后形成的书面或口头陈述——把观察、调查、统计等信息汇总呈现给他人，由此引申出「报告文件」「（新闻）消息/传闻」以及「向自己汇报工作的下属」（direct reports）等具体用法。",
+  "categories": [
+    {
+      "title": "报告/报告文件（书面记录）",
+      "structure": "a report / status report(s) / file reports",
+      "examples": [
+        {
+          "en": "uh, file reports, or attend any Nucleus meetings.",
+          "zh": "文件报告 或参加任何'纽核力'会议"
+        },
+        {
+          "en": "Okay, so 409A valuation report and new ESOPs.",
+          "zh": "好 先是409A 估值和职工持股计划书"
+        },
+        {
+          "en": "I'm gonna need status reports from every department.",
+          "zh": "我需要每个部门的统计报告"
+        },
+        {
+          "en": "Jean, do you have the report?",
+          "zh": "珍 你带了报告吗"
+        }
+      ]
+    },
+    {
+      "title": "（未经证实的）消息/传闻",
+      "structure": "unconfirmed reports (that) ...",
+      "examples": [
+        {
+          "en": "\"There are unconfirmed reports",
+          "zh": "\"据小道消息称"
+        }
+      ]
+    },
+    {
+      "title": "下属（直接汇报给自己的人）",
+      "structure": "one's direct reports（固定用复数）",
+      "examples": [
+        {
+          "en": "if you sit near your direct reports,",
+          "zh": "会对办公室凝聚力有好处"
+        },
+        {
+          "en": "I pressured my direct reports",
+          "zh": "我还曾经胁迫我的直接下属"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "file a report",
+      "meaning": "提交/递交报告"
+    },
+    {
+      "phrase": "status report",
+      "meaning": "情况/进度报告"
+    },
+    {
+      "phrase": "unconfirmed reports",
+      "meaning": "未经证实的消息/传闻"
+    },
+    {
+      "phrase": "direct reports",
+      "meaning": "直属下属"
+    }
+  ],
+  "sample_note": "共命中15条，其中约6条为动词用法（report bugs/report sb to sb/reports an assault/anything to report 等）已剔除；另有2条为电影专有名词标题《Minority Report》（少数派报告），非普通名词用法，也未计入分类例句。"
+}

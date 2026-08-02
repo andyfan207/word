@@ -1,0 +1,96 @@
+{
+  "word": "option",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 option 始终可数，可加不定冠词（an option, another option）或用复数（options, stock options），未见不可数用法。"
+  },
+  "core_meaning": "option 本源指\"可供挑选的一种可能性\"，核心是\"选择/选项\"，在金融语境中特化为\"（购买股票的）期权\"这一具体权利。",
+  "categories": [
+    {
+      "title": "选择/选项（一般用法，最高频）",
+      "structure": "no/another/other option(s), out of options, have the option to do sth",
+      "examples": [
+        {
+          "en": "What other options do we have?",
+          "zh": "我们还有别的选择吗"
+        },
+        {
+          "en": "he's right-- you have but one option.",
+          "zh": "但他说的没错 你们别无选择"
+        },
+        {
+          "en": "The way I see it, you've got about two options.",
+          "zh": "依我看 你有两个选择"
+        },
+        {
+          "en": "You're out of options.",
+          "zh": "你没选择了"
+        }
+      ]
+    },
+    {
+      "title": "股票期权（金融术语）",
+      "structure": "stock option(s), option pool/grant/package",
+      "note": "在剧中常出现在薪酬、创业公司股权语境。",
+      "examples": [
+        {
+          "en": "with top pay and vested stock options.",
+          "zh": "还发最高的工资和股票期权而已"
+        },
+        {
+          "en": "Any unvested stock would return to the company option pool.",
+          "zh": "未行权的股票将重新回到公司的期权池中"
+        },
+        {
+          "en": "The bulk of my compensation here would be options,",
+          "zh": "我薪酬的一大部分都是期权"
+        },
+        {
+          "en": "Well, we have a good option package.",
+          "zh": "我们给雇员的期权挺丰厚的"
+        }
+      ]
+    },
+    {
+      "title": "低频用法：编号选项",
+      "structure": "option one/two（指列出的多个方案中的第几个）",
+      "examples": [
+        {
+          "en": "Go with option one, and I'm not gonna feel shitty about it.",
+          "zh": "就选第一套了 我绝对不会后悔的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "stock option(s)",
+      "meaning": "股票期权"
+    },
+    {
+      "phrase": "have the option to do sth",
+      "meaning": "有权选择做某事"
+    },
+    {
+      "phrase": "out of options",
+      "meaning": "没有选择了/走投无路"
+    },
+    {
+      "phrase": "no other option / no option but to do sth",
+      "meaning": "别无选择/只能……"
+    },
+    {
+      "phrase": "option pool",
+      "meaning": "期权池"
+    },
+    {
+      "phrase": "option package",
+      "meaning": "期权方案"
+    },
+    {
+      "phrase": "explore other options",
+      "meaning": "研究/寻找其他选择"
+    }
+  ],
+  "sample_note": "共命中45条例句，样本量充足，通读全部后归纳。"
+}

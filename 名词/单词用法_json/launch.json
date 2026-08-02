@@ -1,0 +1,147 @@
+{
+  "word": "launch",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "launch 在语料中兼具动词和名词两种词性，且是全剧核心创业语境高频词（共 68 条例句，动词、名词用法各占相当比例）。作动词时既可及物（launch a product/company/investigation），也可不及物（we launch, launching at 81 miles per hour）。作名词时为可数名词，几乎总搭配冠词/限定词（a launch party, the launch, our launch, the official launch），语料中未见作不可数名词裸用的情况。"
+  },
+  "core_meaning": "launch 本源指\"发射、使……下水/升空\"（如船只下水、火箭发射），强调把某物从静止状态送入运动或公开状态的动作。在创业剧的商业语境中，这一意象被隐喻延伸为\"发布新产品/公司上线\"，并进一步抽象为\"启动\"某项非物质的事务（如调查、项目）。",
+  "categories": [
+    {
+      "title": "动词：发布/推出产品或公司",
+      "structure": "launch a product/company/platform",
+      "examples": [
+        {
+          "en": "which means Pied Piper is officially launched.",
+          "zh": "也就是说'魔笛手'正式启动了"
+        },
+        {
+          "en": "I'm here helping my friend launch his new company.",
+          "zh": "我来这里帮我的朋友发布他的新公司"
+        },
+        {
+          "en": "launches a new software update to fix the phones,",
+          "zh": "发布新软件升级来修复这些手机"
+        },
+        {
+          "en": "Gavin, what if you launched a new product",
+          "zh": "盖文 也许你可以启动一个新产品开发项目"
+        },
+        {
+          "en": "launching his Box Three.",
+          "zh": "发布他的盒子三代"
+        }
+      ],
+      "note": "语料中最高频用法，指将产品、公司或平台正式推向市场。"
+    },
+    {
+      "title": "名词：发布/上市这一动作或事件",
+      "structure": "the launch, launch party, official launch",
+      "examples": [
+        {
+          "en": "I heard you were having a launch party.",
+          "zh": "我听说你正在办开业派对"
+        },
+        {
+          "en": "to the official launch of Pied Piper.",
+          "zh": "来到魔笛网官方发布会"
+        },
+        {
+          "en": "Don't let me anywhere near that launch.",
+          "zh": "千万不要让我接近你们的发布会"
+        },
+        {
+          "en": "I wanna make sure I am not on the list for the launch today.",
+          "zh": "我想确认下今天发布会的宾客名单没有我"
+        },
+        {
+          "en": "We're seriously doing this? We're canceling the launch?",
+          "zh": "我们真的要这么做吗 我们不启动了"
+        }
+      ],
+      "note": "将\"发布\"这一动作本身名词化，指代产品上线的时间点或作为一场活动的发布会。"
+    },
+    {
+      "title": "动词：启动（抽象、非产品类事务）",
+      "structure": "launch an investigation",
+      "examples": [
+        {
+          "en": "to launch an immediate investigation",
+          "zh": "立即启动审查"
+        },
+        {
+          "en": "The AG just told me they're launching an investigation",
+          "zh": "州检察长刚告诉我 他们要启动审查了"
+        },
+        {
+          "en": "before you launch your firm.",
+          "zh": "就能签下硅谷最大一条鱼（在你启动公司前）"
+        }
+      ],
+      "note": "把\"发射/发布\"的抽象义进一步延伸到调查、公司成立等非实体事务的\"启动\"。"
+    },
+    {
+      "title": "动词：发射（物理意义，物体离开地面）",
+      "structure": "launch off a ramp",
+      "examples": [
+        {
+          "en": "Launching potatoes.",
+          "zh": "发射土豆"
+        },
+        {
+          "en": "Blaine is gonna launch off this ramp.",
+          "zh": "布莱恩会从这个斜坡出发"
+        },
+        {
+          "en": "he's gonna launch at 81 miles per hour,",
+          "zh": "他要81 迈起步飞跃"
+        }
+      ],
+      "note": "回归本源的字面用法，指物体或人借助外力腾空/弹射而出。"
+    },
+    {
+      "title": "固定搭配：launch codes（发射密码）",
+      "structure": "",
+      "examples": [
+        {
+          "en": "the nuclear launch codes for every single nuclear weapon.",
+          "zh": "每一个核武器的密码"
+        }
+      ],
+      "note": "军事语境下的专有固定搭配，语料中仅 1 条，用法独立。"
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "launch a product/company",
+      "meaning": "发布产品/创立并推出公司"
+    },
+    {
+      "phrase": "launch party",
+      "meaning": "开业/发布派对"
+    },
+    {
+      "phrase": "official launch",
+      "meaning": "正式发布"
+    },
+    {
+      "phrase": "launch an investigation",
+      "meaning": "启动调查"
+    },
+    {
+      "phrase": "launch strategy",
+      "meaning": "发布策略"
+    },
+    {
+      "phrase": "launch codes",
+      "meaning": "发射密码"
+    },
+    {
+      "phrase": "move up the launch",
+      "meaning": "提前发布日期"
+    },
+    {
+      "phrase": "before/at launch",
+      "meaning": "发布前/发布时"
+    }
+  ]
+}

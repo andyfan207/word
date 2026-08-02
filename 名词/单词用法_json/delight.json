@@ -1,0 +1,25 @@
+{
+  "word": "delight",
+  "grammar": {
+    "countability": "两者皆有（语料样本极少，仅体现可数用法）",
+    "note": "delight 作抽象情感（\"喜悦\"本身）时通常不可数；作\"令人愉悦的人/事物\"讲时是可数名词，常见结构 a/the delight。语料中唯一命中例即为可数用法 \"a delight\"。"
+  },
+  "core_meaning": "delight 本义指发自内心的强烈愉悦、欣喜之情；由此可引申指\"使人产生这种愉悦感的具体人或事物\"（a delight）。",
+  "categories": [
+    {
+      "title": "可数：某事物/经历是一件乐事",
+      "structure": "a/the delight",
+      "note": "指某件具体的事让人感到愉快，语料中仅此一例。",
+      "examples": [
+        {"en": "it makes the whole trip a delight.", "zh": "整趟旅程就变成了一件乐事"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a delight", "meaning": "一件乐事/一个讨人喜欢的人或物（语料实例）"},
+    {"phrase": "to sb's delight", "meaning": "令某人高兴的是（通用搭配，语料未出现）"},
+    {"phrase": "in delight", "meaning": "欣喜地（通用搭配，语料未出现）"},
+    {"phrase": "take delight in (doing) sth", "meaning": "以……为乐（动词用法，语料未出现，注意与名词用法区分）"}
+  ],
+  "sample_note": "语料中「delight」作名词仅命中1例；另检索到1例\"delightful\"（形容词形式，未计入）。语料中未发现该词的动词用法（如\"delight in sth\"），故本条仅保留、也只能提供1条名词例句，样本量极低，第2类以后的固定搭配均为通用词典知识补充，非语料归纳所得。"
+}

@@ -1,0 +1,27 @@
+{
+  "word": "planning",
+  "grammar": {
+    "countability": "不可数",
+    "note": "planning 作真正名词时是抽象/动名词性名词，不可数，不加冠词或复数，语料中两处均为“做计划这件事本身/这一职能领域”的抽象说法。"
+  },
+  "core_meaning": "planning 本源于动词 plan（制定计划）的动名词形式，抽象名词化后指“制定计划、统筹安排”这一行为或职能本身，可指个人事务的规划，也可指城市/社区管理中的专业规划职能。",
+  "categories": [
+    {
+      "title": "职能/领域名称中的规划",
+      "structure": "(department of) Planning",
+      "note": "作为政府部门/职能名称的一部分，指城市或社区管理中的“规划”这一专业领域。",
+      "examples": [
+        {"en": "to the department of Planning and Community Environment", "zh": "规划和社区环境部投诉"}
+      ]
+    },
+    {
+      "title": "个人事务的规划安排",
+      "structure": "personal planning",
+      "note": "与 scheduling 并列，指对个人事务的统筹安排。",
+      "examples": [
+        {"en": "that automates personal planning and scheduling.", "zh": "可以自动完成日程规划"}
+      ]
+    }
+  ],
+  "sample_note": "脚本按词形自动展开共命中60条含 plan/plans/planned/planning 的例句，但绝大多数是动词 plan 的原形/过去式/进行时（如 was planning、are planning to build 等动词性用法），逐条甄别后仅有以上2条是 planning 作真正名词的用法，样本极少，分类判断基于有限证据。"
+}

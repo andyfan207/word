@@ -1,0 +1,148 @@
+{
+  "word": "moment",
+  "grammar": {
+    "countability": "可数",
+    "note": "常与a/one/this/that等限定词搭配（a moment, one moment），复数moments表示“几个瞬间/片刻”（如a few moments ago, finer moments）；也常见于介词短语at the moment/in this moment中表“此刻/目前”的固定用法。"
+  },
+  "core_meaning": "moment本义指“极短暂的时间点/瞬间”，由这一具体的时间概念延伸出日常交际中“请求占用他人片刻时间”的礼貌用语，以及“具有特殊意义或转折性的时刻”等抽象用法。",
+  "categories": [
+    {
+      "title": "礼貌请求占用时间：Do you have a moment?",
+      "structure": "have a moment; give sb a moment",
+      "note": "高频礼貌用语，询问对方是否有空/请求对方给自己一点时间。",
+      "examples": [
+        {
+          "en": "Richard, do you have a moment?",
+          "zh": "理查德 你有时间吗"
+        },
+        {
+          "en": "Gavin, do you have a moment?",
+          "zh": "盖文 你有时间吗"
+        },
+        {
+          "en": "Give us a moment, please?",
+          "zh": "我们单独聊聊可以吗"
+        },
+        {
+          "en": "Excuse me, sir, do you have a moment?",
+          "zh": "打扰一下 先生 你有时间吗"
+        }
+      ]
+    },
+    {
+      "title": "请稍候：One moment / Just a moment",
+      "structure": "one moment; just a moment; a moment, please",
+      "note": "用于请对方稍等片刻的固定礼貌表达。",
+      "examples": [
+        {
+          "en": "Sorry, one second. Just-- just one moment.",
+          "zh": "抱歉 等一下 很快"
+        },
+        {
+          "en": "Excuse me for a moment.",
+          "zh": "失陪一下"
+        },
+        {
+          "en": "One moment please.",
+          "zh": "稍等一下"
+        },
+        {
+          "en": "Uh, G-Gavin. A moment, please.",
+          "zh": "盖文 来一下"
+        }
+      ]
+    },
+    {
+      "title": "特殊/关键时刻",
+      "structure": "moment of truth; defining/eureka/teachable moment",
+      "note": "指具有特殊意义、转折性或教育意义的时刻。",
+      "examples": [
+        {
+          "en": "And now, for the moment of truth.",
+          "zh": "现在 见证奇迹的时刻到了"
+        },
+        {
+          "en": "could look back at a defining moment early on",
+          "zh": "可以回头看看之前的关键时刻"
+        },
+        {
+          "en": "and his eureka moment when it turned out",
+          "zh": "还有突然顿悟他的"
+        },
+        {
+          "en": "that was a teachable moment, huh?",
+          "zh": "很有教育意义的一刻吧"
+        }
+      ]
+    },
+    {
+      "title": "介词短语：此刻/目前",
+      "structure": "at the moment; in this moment",
+      "note": "表示“当下/此刻”的固定介词短语用法。",
+      "examples": [
+        {
+          "en": "G-man, you busy at the moment?",
+          "zh": "老吉 你这会儿忙吗"
+        },
+        {
+          "en": "are at this moment awaiting execution?",
+          "zh": "此刻正在死刑牢里等待行刑吗"
+        },
+        {
+          "en": "In this moment, on this phone call.",
+          "zh": "就现在 电话上定"
+        }
+      ]
+    },
+    {
+      "title": "短暂瞬间/花点时间",
+      "structure": "take a moment; for a/one brief moment",
+      "note": "强调时间的短暂，或“花一点时间做某事”。",
+      "examples": [
+        {
+          "en": "I hope you took a little time out to enjoy this moment",
+          "zh": "我希望你能花点时间享受这一刻"
+        },
+        {
+          "en": "let's-- let's take a moment to let it soak in, right?",
+          "zh": "让我们 让我们花点时间消化一下好吗"
+        },
+        {
+          "en": "and for one brief moment,",
+          "zh": "有那么短暂的一刻"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "Do you have a moment?",
+      "meaning": "你有空/有时间吗（礼貌用语）"
+    },
+    {
+      "phrase": "One moment / Just a moment",
+      "meaning": "请稍等"
+    },
+    {
+      "phrase": "moment of truth",
+      "meaning": "见分晓的关键时刻"
+    },
+    {
+      "phrase": "defining moment",
+      "meaning": "决定性/关键时刻"
+    },
+    {
+      "phrase": "at the moment",
+      "meaning": "此刻，目前"
+    },
+    {
+      "phrase": "take a moment",
+      "meaning": "花点时间"
+    },
+    {
+      "phrase": "for a brief moment",
+      "meaning": "短暂片刻"
+    }
+  ],
+  "sample_note": "语料中moment及其词形（moment/moments）共命中41条，均为名词用法，样本充足；本文档五个分类各挑选3-4条代表性例句，其余重复或同类例句已省略。"
+}

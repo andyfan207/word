@@ -1,0 +1,49 @@
+{
+  "word": "demo",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中全部以单数 demo 出现（可加不定冠词 a demo、定冠词 the demo，也可被 this/that 修饰），脚本自动展开出复数形式 demos 但语料中未实际命中，未见复数用法。"
+  },
+  "core_meaning": "demo 是 demonstration 的缩略，本义指“演示/展示”这一行为或场合，并由此引申为“用来展示的产品/程序/样机本身”，具体所指（活动 vs. 实物）需结合语境判断。",
+  "categories": [
+    {
+      "title": "demo 指“现场展示活动/环节”",
+      "structure": "a live demo / have a demo / the demo（活动本身）",
+      "examples": [
+        {"en": "So like it or not, you are presenting a live demo", "zh": "所以不管你愿不愿意 八周以后"},
+        {"en": "We have a live demo in one week", "zh": "我们一星期后要做展示程序"},
+        {"en": "have six minutes for presentation and demo,", "zh": "都有六分钟进行概要介绍和功能演示"},
+        {"en": "Mia just texted me \"Good luck with the demo.\"", "zh": "米娅给我发短信说\"祝程序运行展示顺利\""}
+      ]
+    },
+    {
+      "title": "demo 指“用来展示的软件/程序本身”",
+      "structure": "a/the demo（可运行的程序，即“展示程序”）",
+      "examples": [
+        {"en": "Besides, I'm not even done with the demo.", "zh": "况且 展示程序还没完工呢"},
+        {"en": "I told you, there's no demo.", "zh": "我告诉过你 没有展示程序"},
+        {"en": "but it's all contingent on a working demo,", "zh": "但除非他们能提供可运行的展示程序"},
+        {"en": "Yes, Erlich Bachman showed me a demo,", "zh": "对 埃利希·巴赫曼给我看了展示程序"},
+        {"en": "But it does. He showed me the demo.", "zh": "但他成功了 他给我看了展示程序"}
+      ]
+    },
+    {
+      "title": "demo 指“具体的实体样机/原型设备”",
+      "structure": "sb.'s demo / try/handle the demo（指手机等硬件样机）",
+      "note": "S04E08集中出现的一组例句，语境是给手机硬件做演示样机，中文多译为“样品/样机”，与前一类的软件语义不同。",
+      "examples": [
+        {"en": "Hey, have you seen Keenan's demo?", "zh": "你看过基南的样品展示了吗"},
+        {"en": "Dude. This demo is insane.", "zh": "伙计 这样品酷毙了"},
+        {"en": "and there's no phone on Earth that could handle that demo,", "zh": "地球上没有一部手机能跑得动那样品"},
+        {"en": "No. No, no. Keenan's demo was built to run on a $10,000 rig.", "zh": "不 基南的演示得1 万美元的设备才跑得动"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a live demo", "meaning": "现场演示"},
+    {"phrase": "a working demo", "meaning": "可运行的演示程序/样机"},
+    {"phrase": "spin up a demo", "meaning": "赶制/搭建一个演示程序"},
+    {"phrase": "dazzle sb. with a demo", "meaning": "用演示程序震慑/惊艳到某人"}
+  ],
+  "sample_note": "共命中27条例句，均已通读；另有1条 \"We're past that part! Just demo it.\" 中 demo 用作动词（“演示/运行一下”），属动词用法而非名词，已排除在本总结之外，不计入以上分类。"
+}

@@ -1,0 +1,22 @@
+{
+  "word": "grass",
+  "grammar": {
+    "countability": "不可数（本例中作物质/集合名词，前面无冠词，无复数形式）",
+    "note": "唯一例句中“grass”与“leaves”并列，泛指草这种植物/物质整体，不加冠词、不用复数，属于典型的不可数用法。"
+  },
+  "core_meaning": "本源指地面生长的绿色草本植物，作物质名词统称草地上的草。",
+  "categories": [
+    {
+      "title": "草（物质/集合名词，不可数）",
+      "structure": "grass (uncountable)",
+      "note": "语料中仅有的1条例句即属此类，与 leaves 并列出现。",
+      "examples": [
+        {"en": "The green is for grass and leaves.", "zh": "绿桶是用来放草和落叶的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "grass and leaves", "meaning": "草和落叶（并列泛指绿化垃圾）"}
+  ],
+  "sample_note": "语料中“grass”及其词形（grassed/grasses/grassing）合计仅命中1条例句，样本量极小。该词常见的其他义项或俚义（如“大麻”的俚语用法）在本语料中并未出现，以上结论仅基于这唯一1条真实例句，未做延伸编造。"
+}

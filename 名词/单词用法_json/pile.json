@@ -1,0 +1,35 @@
+{
+  "word": "pile",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中全部为可数名词，以 \"a pile of + 名词\" 结构出现（a pile of money / a pile of shit / a pile of trash）。脚本自动展开的词形中 \"piling\" 一例（seed funds are piling onto this thing）实为动词 pile onto 的现在分词，已排除，不计入名词用法。"
+  },
+  "core_meaning": "本义指堆叠在一起的一堆东西（一堆物品），在语料中除表示数量多之外，更常被用作贬义比喻，把某物骂作\"一堆垃圾/废物\"。",
+  "categories": [
+    {
+      "title": "贬义比喻：废物、破烂（骂人/贬损事物）",
+      "structure": "a pile of shit / a pile of trash",
+      "note": "\"pile of X\" 中 X 为贬义词（shit, trash）时，整体是骂人或贬损事物的固定说法，相当于中文\"一堆垃圾/废物\"。",
+      "examples": [
+        {"en": "Spoken by a 280-pound pile of shit.", "zh": "一个280 磅的死肥说道"},
+        {"en": "Richard? Gilfoyle parked his electric pile of trash", "zh": "理查德 吉尔弗约尔把他那坨电动垃圾"},
+        {"en": "Hateful pile of trash.", "zh": "一文不值的烂货"}
+      ]
+    },
+    {
+      "title": "字面意义：一堆（数量多）",
+      "structure": "a pile of + 名词",
+      "note": "表示数量客观地多，不带贬义色彩。",
+      "examples": [
+        {"en": "and I make that fuck pile of intersite money.", "zh": "我将拥有的钱数"},
+        {"en": "you were rubbing VR's face in a pile of its own make--", "zh": "你还打了一堆虚拟现实的产品的脸"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a pile of money", "meaning": "一大堆钱"},
+    {"phrase": "a pile of shit", "meaning": "一堆屎（骂人/贬损事物，废物）"},
+    {"phrase": "a pile of trash", "meaning": "一堆垃圾（骂人/贬损事物，破烂）"}
+  ],
+  "sample_note": "样本量很小（6条中1条为动词pile onto已排除，实际名词用法仅5条），且例句4字幕被截断（\"a pile of its own make--\"），具体宾语不明，语境不完整，分类仅供参考。"
+}

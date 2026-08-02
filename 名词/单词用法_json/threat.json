@@ -1,0 +1,48 @@
+{
+  "word": "threat",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指某个具体的“危险/隐患”对象时可数（a growing threat, an existential threat, a potential threat）；指反复的“威胁/恐吓言语”时常用复数 threats（through extortion or threats）。"
+  },
+  "core_meaning": "threat 的核心含义是“可能造成伤害或损失的事物/迹象”，既可以指抽象的危险/隐患，也可以指具体说出口的恐吓话语。",
+  "categories": [
+    {
+      "title": "构成危险的事物/隐患（抽象）",
+      "structure": "a/an ... threat",
+      "note": "指某人、某事或某种趋势所构成的潜在危险。",
+      "examples": [
+        {"en": "There is talk that in the face of a growing threat", "zh": "有人说 理查德·亨德里克斯和'魔笛手'"},
+        {"en": "and an existential threat to the powers that be?", "zh": "并对现有当权派存在威胁的吗"},
+        {"en": "if there's a national security threat.", "zh": "以防出现国家安全威胁"},
+        {"en": "that Gwart was a potential threat,", "zh": "格瓦特是一个潜在的威胁"},
+        {"en": "\"Weaknesses,\" \"Opportunities,\" And \"Threats.\"", "zh": "\"劣势\" \"机会\"和\"威胁\""}
+      ]
+    },
+    {
+      "title": "威胁性的话语、恐吓",
+      "structure": "take ... as a threat / threats",
+      "note": "指说出口的、带有威胁/恐吓意味的言语，常与 take kindly to、extortion 等搭配。",
+      "examples": [
+        {"en": "and I don't take kindly to threats, Mr. Hendricks.", "zh": "而我不怎么喜欢被威胁 亨德里克斯先生"},
+        {"en": "That is to say through extortion or threats.", "zh": "也就是说敲诈勒索威逼利诱"},
+        {"en": "I mean, don't take this as any kind of threat,", "zh": "不要以为我在威胁你们"}
+      ]
+    },
+    {
+      "title": "固定搭配（catch-all）",
+      "examples": [
+        {"phrase": "threat level", "en": "and clearly you don't understand the threat level", "zh": "显然你不清楚对你性失望的人（威胁等级）"},
+        {"phrase": "death threat", "en": "No, it's not a real death threat, sir.", "zh": "不 他不是真的在威胁您 先生"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "existential threat", "meaning": "生存性威胁（关乎存亡的威胁）"},
+    {"phrase": "national security threat", "meaning": "国家安全威胁"},
+    {"phrase": "potential threat", "meaning": "潜在威胁"},
+    {"phrase": "threat level", "meaning": "威胁等级"},
+    {"phrase": "death threat", "meaning": "死亡威胁"},
+    {"phrase": "take ... as a threat", "meaning": "把……当作威胁"}
+  ],
+  "sample_note": "共命中10条，全部通读后均为名词用法，样本量不大但均已纳入分类，未做额外筛除。"
+}

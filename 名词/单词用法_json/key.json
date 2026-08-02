@@ -1,0 +1,64 @@
+{
+  "word": "key",
+  "grammar": {
+    "countability": "可数",
+    "note": "key作名词时（无论指实体钥匙、计算机加密/访问密钥、键盘按键，还是抽象的\"关键、秘诀\"）均为可数名词，有单复数形式（a key / keys）。作形容词（key + n. 或系表结构be key）表示\"关键的、重要的\"，不涉及可数性。"
+  },
+  "core_meaning": "key本义指\"钥匙\"这一具体物品（用于开锁），由此在计算机语境中引申为\"密钥/访问密钥\"（用于加密或解锁数据）、\"键盘按键\"（触发功能的物理键），并进一步抽象为\"关键、要素\"（喻指解决问题的钥匙）；同源形容词用法key表示\"关键的、重要的\"，修饰在整体中起决定性作用的人或事物。",
+  "categories": [
+    {
+      "title": "名词：密钥/访问密钥（计算机、加密领域，可数）",
+      "structure": "a/the key, SSH key, encryption key, access keys",
+      "note": "语料出自科技剧集，此义在剧中出现频率最高，涉及加密、权限、SSH等技术场景。",
+      "examples": [
+        {"en": "Dinesh, I think you accidentally disabled my access keys", "zh": "迪尼希 你好像不小心取消了"},
+        {"en": "Yes, I have a SSH key in my house,", "zh": "是的 安全外壳协议密钥现在就在我家"},
+        {"en": "with providing me your TLS encryption key,", "zh": "向我提供你的TLS 密钥"},
+        {"en": "Without a key from us,", "zh": "没有我们授权的密钥"}
+      ]
+    },
+    {
+      "title": "名词：钥匙（实体物品，可数）",
+      "structure": "my/the/car keys",
+      "examples": [
+        {"en": "Why is he knocking? He has my keys.", "zh": "他为什么要敲门 他有钥匙啊"},
+        {"en": "Okay, so I'll just get the car keys", "zh": "好吧 我去拿车钥匙"},
+        {"en": "My key doesn't work.", "zh": "我的钥匙开不开"}
+      ]
+    },
+    {
+      "title": "形容词：关键的/重要的",
+      "structure": "key + n. / be key (in/to)",
+      "examples": [
+        {"en": "I make sure that one bad config on one key component", "zh": "我保证了整个公司不会因为"},
+        {"en": "We just lost our key engineers.", "zh": "我们的核心工程师走了"},
+        {"en": "And I'm sorry that I wasn't key in those meetings,", "zh": "很遗憾在那些会议中我并不关键"}
+      ]
+    },
+    {
+      "title": "名词：键盘按键（可数）",
+      "structure": "the (delete) key",
+      "examples": [
+        {"en": "The Tres Comas bottle was on the delete key.", "zh": "三逗号的瓶子压在删除键上了"},
+        {"en": "In fact, the tapping of the keys", "zh": "实际上 是键盘的敲击声"}
+      ]
+    },
+    {
+      "title": "名词：关键，秘诀（抽象，可数）",
+      "structure": "the key to sth",
+      "examples": [
+        {"en": "will be the key to our survival as an industry.", "zh": "将是我们维系这个行业的关键"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "key component", "meaning": "关键组成部分"},
+    {"phrase": "access key / encryption key / SSH key", "meaning": "访问密钥/加密密钥/SSH密钥"},
+    {"phrase": "car keys", "meaning": "车钥匙"},
+    {"phrase": "delete key", "meaning": "删除键"},
+    {"phrase": "the key to sth", "meaning": "……的关键/秘诀"},
+    {"phrase": "key man clause", "meaning": "关键人条款（商业术语，指核心人物离职触发的条款）"},
+    {"phrase": "key card", "meaning": "门禁卡/身份卡"},
+    {"phrase": "key-value store", "meaning": "键值存储（计算机数据结构术语）"}
+  ]
+}

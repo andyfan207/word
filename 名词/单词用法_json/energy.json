@@ -1,0 +1,107 @@
+{
+  "word": "energy",
+  "grammar": {
+    "countability": "不可数为主",
+    "note": "作\"能量/精力/气场\"讲时不可数，不加不定冠词单独使用（wasting energy, low energy, a wellspring of energy 中 energy 本身不可数，wellspring 才是可数中心词）。语料中未见 energies 复数形式实际出现。energy 也常作前置定语构成复合名词 energy drink（此时 drink 才是可数中心词）。"
+  },
+  "core_meaning": "energy 本源指物理学意义上的\"能量\"，引申为人体/生理上的\"精力、体力\"，进一步隐喻为情绪或人际互动中的\"气场、氛围\"（vibe），也可作定语构成\"能量饮料（energy drink）\"等复合名词。",
+  "categories": [
+    {
+      "title": "能量饮料（复合名词）",
+      "structure": "energy drink",
+      "note": "energy 作前置定语修饰 drink，指代品牌\"Homicide Energy Drink\"，剧中反复提及。",
+      "examples": [
+        {
+          "en": "Double-A? The guy who owns Homicide Energy Drink?",
+          "zh": "双A 开'天杀能量饮料'的那个"
+        },
+        {
+          "en": "Uh, is Homicide the extra douchey energy drink?",
+          "zh": "是'天杀的额外娘娘腔能量饮料'吗"
+        },
+        {
+          "en": "Homicide is an energy drink,",
+          "zh": "'天杀'是一款能量饮料"
+        }
+      ]
+    },
+    {
+      "title": "情绪/心理层面被压抑的能量",
+      "structure": "pent-up sexual/emotional energy",
+      "note": "隐喻用法，指长期压抑未释放的情绪或欲望，常与 pent-up 搭配。",
+      "examples": [
+        {
+          "en": "Clearly, she has a lot of pent-up sexual energy,",
+          "zh": "很明显 她的性生活压抑很久了"
+        },
+        {
+          "en": "you've got some pent-up emotional energy",
+          "zh": "你有些压抑着的情感能量无处发泄"
+        },
+        {
+          "en": "to release some of that pent-up emotional energy",
+          "zh": "释放一些之前压抑着的情感能量"
+        }
+      ]
+    },
+    {
+      "title": "体力/精力（生理状态）",
+      "structure": "waste/have low/a wellspring of energy",
+      "examples": [
+        {
+          "en": "So when you stroke up you're not wasting any energy.",
+          "zh": "这样再往上撸回去的时候就不是无用功了"
+        },
+        {
+          "en": "Been pretty low energy.",
+          "zh": "情绪不怎么高"
+        },
+        {
+          "en": "and I'm suddenly feeling a wellspring of energy.",
+          "zh": "我突然觉得充满无限力量"
+        }
+      ]
+    },
+    {
+      "title": "抽象力量/气场（物理学引申义）",
+      "structure": "a strange energy / Power means energy",
+      "examples": [
+        {
+          "en": "There's a very strange energy.",
+          "zh": "有种很奇怪的能量"
+        },
+        {
+          "en": "and \"Power\" means energy.",
+          "zh": "而\"支持\"就是指提供能量"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "energy drink",
+      "meaning": "能量饮料"
+    },
+    {
+      "phrase": "pent-up energy",
+      "meaning": "压抑已久未释放的能量/情绪"
+    },
+    {
+      "phrase": "low energy",
+      "meaning": "无精打采、状态低迷"
+    },
+    {
+      "phrase": "waste energy",
+      "meaning": "浪费力气/做无用功"
+    },
+    {
+      "phrase": "a wellspring of energy",
+      "meaning": "源源不断的活力"
+    },
+    {
+      "phrase": "sexual/emotional energy",
+      "meaning": "性/情感方面的能量（隐喻）"
+    }
+  ],
+  "sample_note": "命中12条，均为名词用法，覆盖能量饮料/情绪隐喻/生理精力/抽象气场四类。"
+}

@@ -1,0 +1,32 @@
+{
+  "word": "instance",
+  "grammar": {
+    "countability": "可数",
+    "note": "instance 本身是可数名词，语料中2条为固定短语 for instance（instance 作介词 for 的宾语），1条为 in this instance（表'这种情况'），均属可数名词的用法体现，未见复数 instances 或技术语境下'an instance of a class'等其他用法。"
+  },
+  "core_meaning": "本义指'实例、情况、事例'；语料中最高频的用法是固定短语 for instance，作插入语表示'例如、比如'，此外也有 in this instance 表示'在这种情况/这件事上'的独立名词用法。",
+  "categories": [
+    {
+      "title": "for instance：插入语，表'例如、比如'",
+      "structure": "for instance, ...",
+      "note": "插入在句中，用于举例说明。",
+      "examples": [
+        {"en": "I mean, for instance, there's something called mansplaining?", "zh": "比如 现在有个说法叫\"直男癌说教\""},
+        {"en": "Like, for instance, if I had to hack the Hooli app servers,", "zh": "比如 如果我想黑了互利的服务器"}
+      ]
+    },
+    {
+      "title": "in this instance：表'在这种情况/这件事上'",
+      "structure": "in this instance",
+      "note": "低频用法，仅1条命中。",
+      "examples": [
+        {"en": "But do you think in this instance,", "zh": "但你有没有觉得 在这件事上"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for instance", "meaning": "例如，比如"},
+    {"phrase": "in this instance", "meaning": "在这种情况下/就此事而言"}
+  ],
+  "sample_note": "语料仅命中3条，样本量较小，其中2条为固定短语 for instance，1条为 in this instance，未见 instance 表示'实例/样本'（如技术语境 an instance of a class）等其他独立名词用法，未编造补充。"
+}

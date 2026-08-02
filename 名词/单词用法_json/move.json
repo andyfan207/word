@@ -1,0 +1,78 @@
+{
+  "word": "move",
+  "grammar": {
+    "countability": "可数",
+    "note": "move 作名词“举动/一步”义时为可数名词，常见 a/an + 形容词 + move（评价性）结构，或 make a move（采取行动）、sb's every move（某人的一举一动，固定用 every 修饰）等短语；语料中未见明显不可数用法。"
+  },
+  "core_meaning": "move 本源为动词“移动”，作名词后指“（移动般的）一次具体行动/举措”，引申出口语中评价他人行为的“一种举动”（含大量贬义俚语用法）、棋类/策略语境中的“一步”，以及 make a move（出手/采取行动）、sb's every move（某人的一举一动）等固定搭配。",
+  "categories": [
+    {
+      "title": "评价性举动（口语俚语，多含贬义）",
+      "structure": "a/an + adj + move",
+      "note": "口语中用来评价某人的某个具体行为，常与粗俗形容词搭配，表达“这是一种...的举动”，多为负面评价（愚蠢、卑鄙、懦弱等）。",
+      "examples": [
+        {"en": "No, that's an asshole move.", "zh": "不 这么做太混蛋了"},
+        {"en": "Yeah, it's a pussy move.", "zh": "确实弱爆"},
+        {"en": "It'd be a real dickhead move to bail on Richard now, right?", "zh": "现在背叛理查德简直就是禽兽吧"},
+        {"en": "What a dick move.", "zh": "这招太贱了"}
+      ]
+    },
+    {
+      "title": "举动/抉择评价（中性偏褒）",
+      "structure": "a/the + adj + move",
+      "note": "同样是“a/the + 形容词 + move”结构，但形容词转为中性或褒义，用来评价某个决策/行动是否明智、勇敢或具有职业意义。",
+      "examples": [
+        {"en": "It was a courageous move.", "zh": "这是个大胆的举动"},
+        {"en": "Are we sure taking on all 30 of Kira's guys is the right move?", "zh": "你确定全盘接收三十人是正确的抉择吗"},
+        {"en": "He said it was his only career move left.", "zh": "他说他只剩这一步棋了"},
+        {"en": "It's a classic chick break-up move,", "zh": "这是典型的分手把戏"}
+      ]
+    },
+    {
+      "title": "棋局/策略中的“一步”",
+      "structure": "opening/first move; every move",
+      "note": "借用棋类术语，指策略博弈或行动方案中的具体一步，常带有“深谋远虑、走一步看多步”的意味。",
+      "examples": [
+        {"en": "Opening move?", "zh": "开局的第一步"},
+        {"en": "the first move is to file an injunction against", "zh": "显然他们首先就得下禁止令"},
+        {"en": "I could see every move I was going to make 12 steps ahead.", "zh": "我能清楚地看到未来要做的12 个步骤"}
+      ]
+    },
+    {
+      "title": "习语：make a move / making moves 采取行动，出手",
+      "structure": "make a move",
+      "note": "表示“开始行动、出手做某事”，常见于商业博弈或对峙情境。",
+      "examples": [
+        {"en": "I'm gonna make a move.", "zh": "我要出手了"},
+        {"en": "Ed Chen has been making moves behind your back", "zh": "爱德·陈背着你联合其他合伙人"},
+        {"en": "I can't make a move that would benefit you.", "zh": "我不能做对你有益的事"}
+      ]
+    },
+    {
+      "title": "习语：track/watch sb's every move 掌握某人一举一动",
+      "structure": "sb's every move",
+      "note": "表示密切监视、掌握某人的所有行踪或行为，常用于监控/警惕语境。",
+      "examples": [
+        {"en": "They track our every move,", "zh": "他们跟踪我们的每一步"},
+        {"en": "they have tracked our every move.", "zh": "他们掌握了我们的一言一行"}
+      ]
+    },
+    {
+      "title": "其他独立固定搭配（低频）",
+      "structure": "",
+      "note": "仅出现1次但用法独立：“That's my move”指“那是我的招数/风格”。",
+      "examples": [
+        {"en": "That's my move.", "zh": "那是我的特色"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make a move", "meaning": "采取行动，出手"},
+    {"phrase": "sb's every move", "meaning": "某人的一举一动/所有行踪"},
+    {"phrase": "a dick/pussy/asshole/dickhead move", "meaning": "（俚语）形容某人做的混蛋/懦弱举动"},
+    {"phrase": "the right move", "meaning": "正确的选择/举措"},
+    {"phrase": "career move", "meaning": "职业生涯上的一步棋"},
+    {"phrase": "opening/first move", "meaning": "开局的/首要的一步"}
+  ],
+  "sample_note": "move/moved/moves/moving 语料共命中144条，但绝大多数是动词“移动/搬家/继续（move on）”等用法（如 move out, move on, keep moving, move forward），已逐条排除；确认的名词用法约21条，主要集中在口语评价性“a/an ... move”俚语结构、棋局策略比喻，以及 make a move / sb's every move 两类固定搭配，未见 dance move、chess move（棋类术语原生用法）等更专业语境下的丰富义项。"
+}

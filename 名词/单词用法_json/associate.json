@@ -1,0 +1,39 @@
+{
+  "word": "associate",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中命中的10条例句在核实后全部为名词用法（无 associate with 等动词用法出现），均为可数名词：单数搭配 my/an/a 等限定词（an associate, a young associate），复数 associates（business associates, Coleman Blair and Associates）。"
+  },
+  "core_meaning": "源自动词 associate（联合、结交），作名词指'与某人联合/共事的人'，即同事、伙伴；在商业/专业语境中常特指某机构里资历较浅或与主事人平级搭档的职位头衔（如律所/投行的'合伙人助理、协理'）。",
+  "categories": [
+    {
+      "title": "职业头衔（机构内的初级/协理职位）",
+      "structure": "an associate / associate partner / (Firm) and Associates",
+      "note": "特指律所、投行等专业机构中的正式职位名称，或以'某某 and Associates'作为公司名的一部分。",
+      "examples": [
+        {"en": "Monica, as an associate partner.", "zh": "在本公司事业也将受影响"},
+        {"en": "You're a young associate here, so I'm gonna help you out, okay?", "zh": "你是个年轻的合伙人 让我来帮你一把"},
+        {"en": "Coleman Blair and Associates just offered us", "zh": "科曼-布莱尔合资公司刚刚为我们"},
+        {"en": "and I wanted to offer my services as an associate.", "zh": "而我想成为你们的合作伙伴 为你们服务"}
+      ]
+    },
+    {
+      "title": "泛指同事/伙伴",
+      "structure": "my associate / business associates",
+      "note": "不限定正式职位，泛指一起共事或有业务往来的人；剧中也戏仿出'transfusion associate（输血伙伴）'这类临时自造搭配。",
+      "examples": [
+        {"en": "Just wanted you to know I had my associate", "zh": "我就是想通知你 我已经让同事"},
+        {"en": "In addition to being business associates,", "zh": "除了是商业伙伴之外"},
+        {"phrase": "transfusion associate", "en": "No, of course not. He's my transfusion associate.", "zh": "当然不是 他是我的输血伙伴"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "associate partner", "meaning": "协理合伙人/合伙人助理"},
+    {"phrase": "a young associate", "meaning": "（机构内）资历较浅的职员"},
+    {"phrase": "business associate(s)", "meaning": "商业伙伴/生意上的同事"},
+    {"phrase": "offer one's services as an associate", "meaning": "以合伙人/协理身份提供服务"},
+    {"phrase": "X and Associates", "meaning": "（公司名中）XX及其合伙人事务所"}
+  ],
+  "sample_note": "共命中 10 条例句，已逐条甄别，均为名词用法（未出现 'associate with' 等动词短语，尽管脚本自动扩展了 associated/associating 词形，但这两种词形在本剧语料中未实际命中），故无需额外剔除动词例句。"
+}

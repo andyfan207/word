@@ -1,0 +1,70 @@
+{
+  "word": "morning",
+  "grammar": {
+    "countability": "可数：单数 morning 可被 this/tomorrow/every/all 等限定，也可用不定冠词修饰（语料中未出现 a morning 但有复数 mornings）；复数 mornings 用于泛指反复发生的多个早晨",
+    "note": "语料中 'I've been here for some mornings' 一例使用复数 mornings，表示反复发生、非特指的多个早晨，证明该词作普通可数名词使用；其余绝大多数例句为 this/every/all/tomorrow + morning 的限定结构，属单数可数名词的常规用法。"
+  },
+  "core_meaning": "本义指一天中从日出到中午前的时间段，即'早晨/上午'。语料中绝大多数用法都是这一本义的具体所指（说话当天、前一天或次日的早晨），未见明显的比喻或引申义。",
+  "categories": [
+    {
+      "title": "this morning：特指当天早晨",
+      "structure": "this morning",
+      "note": "语料中出现频率最高的用法，指说话当时那一天的早晨，可位于句首或句末。",
+      "examples": [
+        {"en": "This morning you rudely reminded me", "zh": "今天早晨你还毫不客气地提醒我"},
+        {"en": "We each ripped through a full module this morning.", "zh": "我们俩早上各创建了一整个模块"},
+        {"en": "and, as of this morning, I now work at Amazon.", "zh": "而且 从今早起 我是亚马逊的员工了"},
+        {"en": "So this morning, Colin cut a new build", "zh": "今早 科林将新版的"}
+      ]
+    },
+    {
+      "title": "Good morning / Morning：问候语",
+      "structure": "(Good) morning",
+      "note": "作为独立感叹语/问候语使用，不带任何限定词。",
+      "examples": [
+        {"en": "Good morning. Whoops, that was weird.", "zh": "早上好 咦 奇怪"},
+        {"en": "Morning, roomie. I made you a half-caff.", "zh": "早上好 室友 我帮你泡了混合咖啡"},
+        {"en": "Morning, Mr. Bachman.", "zh": "早上好 巴赫曼先生"}
+      ]
+    },
+    {
+      "title": "in the morning：泛指上午/清晨时段",
+      "structure": "in the morning",
+      "note": "不特指某一天，泛指'早上/清晨'这一时段，常与具体时刻搭配表达凌晨几点。",
+      "examples": [
+        {"en": "It is 4:00 in the morning! What the--", "zh": "现在是凌晨四点 搞什么..."},
+        {"en": "7:30 in the morning, but...", "zh": "七点半就喝酒 不过"},
+        {"en": "before we open in the morning.", "zh": "-恢复好就行 -当然可以"}
+      ]
+    },
+    {
+      "title": "tomorrow morning：次日早晨",
+      "structure": "tomorrow morning",
+      "note": "指未来的、次日的早晨，常用于约定或计划。",
+      "examples": [
+        {"en": "Just pick this back up tomorrow morning?", "zh": "明早再继续吧"},
+        {"en": "Never mind. Uh, see you tomorrow morning.", "zh": "算了 明早见"},
+        {"en": "Dinesh is actually heading out there first thing tomorrow morning,", "zh": "迪尼希明天一早就会过去"}
+      ]
+    },
+    {
+      "title": "every morning / all morning / mornings：频率或持续时长",
+      "structure": "every morning / all morning / some mornings",
+      "note": "强调早晨这一时段的重复性（every morning）、持续性（all morning）或泛指多个早晨（mornings，复数）。",
+      "examples": [
+        {"en": "Every morning I-- I get up, and it's vidchat.", "zh": "每天早晨我醒来 就面对视频聊天"},
+        {"en": "It's been doing that all morning.", "zh": "一早上一直在响"},
+        {"en": "and then I've been here for some mornings, (mornings)", "zh": "有的早上也在这里"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "this morning", "meaning": "今天早上"},
+    {"phrase": "good morning", "meaning": "早上好（问候语）"},
+    {"phrase": "in the morning", "meaning": "在早上/清晨（泛指）"},
+    {"phrase": "every morning", "meaning": "每天早晨"},
+    {"phrase": "tomorrow morning", "meaning": "明天早上"},
+    {"phrase": "see you in the morning", "meaning": "明早见"},
+    {"phrase": "first thing tomorrow morning", "meaning": "明天一早/第一件事就"}
+  ]
+}

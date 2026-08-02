@@ -1,0 +1,23 @@
+{
+  "word": "agenda",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一一例为可数单数用法'the agenda'（特指某次会议的议程表），复数agendas及其他用法未出现，无法据此判断完整的可数性规律。"
+  },
+  "core_meaning": "本源含义是会议或活动的'议程表/日程安排清单'，引申可指个人或组织私下的计划、目的（如hidden agenda），但该引申义在本语料中未出现。",
+  "categories": [
+    {
+      "title": "会议议程/日程表",
+      "structure": "item on the agenda",
+      "note": "指会议中列出的具体讨论事项。",
+      "examples": [
+        {"en": "The only item on the agenda is,", "zh": "议程表上的唯一项目就是"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "item on the agenda", "meaning": "议程上的事项"},
+    {"phrase": "on the agenda", "meaning": "在议程之中/被列入议程"}
+  ],
+  "sample_note": "语料仅1条，样本量极小，仅能确认'会议议程表'这一基本义项的可数单数用法，无法覆盖agenda常见的引申义（如'hidden agenda'私下目的）及复数用法，结论存在很大局限性。"
+}

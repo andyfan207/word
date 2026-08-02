@@ -1,0 +1,50 @@
+{
+  "word": "fish",
+  "grammar": {
+    "countability": "可数（单复同形）",
+    "note": "作动物/食物概念的可数名词，单复数同形（a fish / two fish），语料中未见规则复数 fishes 的实际命中；作食材泛称时（eat the fish, a piece of fish）也不加 -s。"
+  },
+  "core_meaning": "fish 本源指水生、用鳃呼吸、通常有鳍和鳞的脊椎动物（鱼），核心具体义即该动物本身；由此延伸出作为食物/菜肴的用法，也出现在机构名称、游戏名等固定搭配中。",
+  "categories": [
+    {
+      "title": "字面本义——鱼（动物本身，含剧中虚构鱼类梗）",
+      "structure": "the/a (real) fish",
+      "note": "S02E07 有一段关于“某种鱼是否真实存在”的荒诞对白梗，fish 在其中仍取字面动物义，并非引申用法。",
+      "examples": [
+        {"en": "I eat the fish.", "zh": "我吃了鱼"},
+        {"en": "But when you clean the fish", "zh": "但你清理完鱼之后"},
+        {"en": "You're like the fish that swim into other fish's mouths", "zh": "就像一种鱼 通过游进别的鱼嘴里"},
+        {"en": "There's no such fish. You made that fish up.", "zh": "根本没那种鱼 都是你瞎编的"}
+      ]
+    },
+    {
+      "title": "食物义——作为菜肴/食材",
+      "structure": "a piece of fish; the fish guy",
+      "examples": [
+        {"en": "They have other things. Chicken, fish.", "zh": "他们还卖别的 鸡肉 鱼"},
+        {"en": "A nice piece of fish?", "zh": "一条好鱼的粉丝"},
+        {"en": "Could you call the fish guy and see what kind of warranty", "zh": "麻烦你联系一下卖鱼的 看看这玩意"},
+        {"en": "Which is one who eats solely fish who eat other fish.", "zh": "也就是说 我只吃用其他鱼饲养长大的鱼"}
+      ]
+    },
+    {
+      "title": "专有名词/固定名称",
+      "structure": "California Fish and Game Code; Go Fish",
+      "note": "这几例中 fish 是机构名/游戏名/临时合成词的一部分，不是自由搭配的普通名词用法，收录以便查阅。",
+      "examples": [
+        {"phrase": "California Fish and Game Code", "en": "Noah, are you familiar with the California Fish and Game Code,", "zh": "诺亚 你知道《加州垂钓与狩猎条例》"},
+        {"phrase": "Go Fish", "en": "- Do you have any nines? - Go fish.", "zh": "-你有九吗 -没有"},
+        {"phrase": "fish-man", "en": "No, you look like a fish-man.", "zh": "不 你看起来像长了张鱼嘴"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "clean the fish", "meaning": "清理/处理鱼（去内脏鳞片等）"},
+    {"phrase": "a piece of fish", "meaning": "一块/一份鱼（食材）"},
+    {"phrase": "the fish guy", "meaning": "卖鱼的人/鱼贩"},
+    {"phrase": "Go Fish", "meaning": "纸牌游戏“钓鱼”"},
+    {"phrase": "California Fish and Game Code", "meaning": "加州渔猎法规"},
+    {"phrase": "fish-man", "meaning": "（戏谑临时合成词）长着鱼脸的人"}
+  ],
+  "sample_note": "共19条命中，已排除2条动词用法（\"I'll just fish it out of the trash\" = 捞出；\"wasn't fishing for compliments\" = 博取夸奖），仅保留17条名词相关用法进行分类。"
+}

@@ -1,0 +1,45 @@
+{
+  "word": "image",
+  "grammar": {
+    "countability": "可数",
+    "note": "作\"图像/图片\"具体义时可数（an image/images，如still image、food images）；作\"形象\"义时也可数但常搭配物主代词单数使用（one's own image）；image quality、image recognition中作不可数抽象概念、直接作定语。"
+  },
+  "core_meaning": "image本义指视觉上呈现出来的\"图像/图片\"（照片、画面、影像等具体视觉媒介），由\"视觉呈现\"这一核心引申出人或组织对外呈现的\"形象/印象\"（如自我形象），以及spitting image这类固定搭配，表示\"与某人一模一样的翻版\"。",
+  "categories": [
+    {
+      "title": "图像/图片（视觉媒介，照片/画面/影像）",
+      "structure": "an image / still image / image quality/recognition",
+      "note": "语料中最高频，多出现在压缩、识别、画质等技术语境，与剧中\"图像压缩\"主线相关。",
+      "examples": [
+        {"en": "but I'm thinking of ways to compress images, video...", "zh": "但我正在想方法压缩图片 视频"},
+        {"en": "Is that a still image?", "zh": "这是张静止图像吗"},
+        {"en": "This new video chat protocol is making your image crystal clear.", "zh": "这个新的视频聊天协议让你的图像超清晰"},
+        {"en": "I actually did some image recognition stuff on Nip Alert,", "zh": "我其实在'乳报'中用了些图像识别的技术"}
+      ]
+    },
+    {
+      "title": "形象/印象（自我或公众形象）",
+      "structure": "one's (own) image",
+      "note": "仅1例，由\"视觉画面\"引申为一个人对外呈现的整体印象。",
+      "examples": [
+        {"en": "And besides, I have a lifelong aversion to my own image.", "zh": "再说了 我一直很厌恶自己的形象"}
+      ]
+    },
+    {
+      "title": "spitting image（固定搭配，一模一样的翻版）",
+      "structure": "be sb's spitting image",
+      "note": "仅1例，字面直译\"极其相似的翻版\"，剧中该句被意译为\"替身\"，语境略带调侃。",
+      "examples": [
+        {"en": "Jay! Jay You are my spitting image.", "zh": "你来当我的替身", "phrase": "spitting image"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "image quality", "meaning": "画质/图像质量"},
+    {"phrase": "image recognition", "meaning": "图像识别"},
+    {"phrase": "still image", "meaning": "静止图像"},
+    {"phrase": "one's own image", "meaning": "自我形象"},
+    {"phrase": "spitting image", "meaning": "一模一样的翻版"}
+  ],
+  "sample_note": "共命中15条例句，均已通读；其中\"形象\"义和spitting image固定搭配各仅1例，样本量偏低，已如实标注，未编造更多例句凑数。"
+}

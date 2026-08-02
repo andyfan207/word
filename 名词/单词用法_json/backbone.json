@@ -1,0 +1,22 @@
+{
+  "word": "backbone",
+  "grammar": {
+    "countability": "样本不足未充分判定，但语料中的唯一用例呈不可数化的抽象用法",
+    "note": "backbone 本义（脊柱/骨干网）通常可数，但语料中唯一例句是抽象引申义'骨气/胆量'，前面搭配 the，不加复数，此时更接近不可数用法；因样本仅1条，无法验证其字面/可数用法在本剧语料中的表现。"
+  },
+  "core_meaning": "本义指人体的'脊柱'，即支撑身体的中轴骨骼；引申为支撑系统运转的'骨干/主干'（如网络backbone），并进一步抽象为一个人做出正确/艰难选择所需的'骨气、胆量、原则性'。",
+  "categories": [
+    {
+      "title": "抽象引申义：骨气/胆量（做出艰难或正确选择的勇气）",
+      "structure": "have the backbone to do sth",
+      "note": "语料中唯一例句取此引申义，强调道德勇气而非字面骨骼。",
+      "examples": [
+        {"en": "that you have the fucking backbone to say that.", "zh": "你有骨气说出这种话"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have the backbone to do sth", "meaning": "有骨气/胆量做某事"}
+  ],
+  "sample_note": "语料中仅命中1条例句（backbone/backbones 词形均已展开检索），样本量极低，无法覆盖该词的其他常见义项（如字面'脊柱'、'网络骨干'等），仅供参考，不代表该词在剧中的完整用法分布。"
+}

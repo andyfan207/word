@@ -1,0 +1,75 @@
+{
+  "word": "boy",
+  "grammar": {
+    "countability": "可数",
+    "note": "作字面'男孩/年轻男性'义时可数（a boy/boys）；但语料中'Oh, boy'/'Boy,'这一用法是感叹词，不指代具体的人，不参与可数性讨论；'good boy'称赞小孩或狗时也可数。"
+  },
+  "core_meaning": "boy本源指男孩、年轻男性；由此引申出：①感叹词'Oh, boy'表达惊讶/无奈/感叹；②复数boys在口语中泛指'一群男性/哥们儿/团队/手下'，不严格限于'男孩'年龄；③与其他词构成描述性复合词（boy genius、blood boy等）。",
+  "categories": [
+    {
+      "title": "复数boys：非正式指称一群男性（哥们儿/团队/手下）",
+      "structure": "the boys / my boys / boys（呼语）",
+      "note": "语料中占比最高的用法，涵盖三种语境：直接称呼一群人、'my/your boys'指手下或团队成员、泛指某个男性群体",
+      "examples": [
+        {"en": "We're trending up, boys. We are trending up.", "zh": "我们渐入佳境了 伙计们 渐入佳境"},
+        {"en": "I'll have to freeze out one of my boys,", "zh": "当然 只不过我得去掉我的一个朋友"},
+        {"en": "so we can figure out just where your boys are at.", "zh": "所以我们可以查出你们的人都在哪"},
+        {"en": "It's a big win for the Piper boys.", "zh": "今天是魔笛手的好日子"}
+      ]
+    },
+    {
+      "title": "感叹词：Oh, boy / Boy,（表惊讶、无奈、感叹）",
+      "structure": "Oh, boy. / Boy, ...",
+      "note": "此时boy不指代具体的人，是固化的感叹词，相当于'天啊/老天/唉'",
+      "examples": [
+        {"en": "Boy, is she on the spectrum.", "zh": "老天 她还真是敢写"},
+        {"en": "Oh, boy.", "zh": "不是吧"},
+        {"en": "And, boy, they tried. They tried.", "zh": "费了他们老大的劲也没成功"},
+        {"en": "Boy, some people. - What a creep.", "zh": "唉 有些人啊"}
+      ]
+    },
+    {
+      "title": "单数boy：字面指男孩/儿子/年轻男性，及口语'your boy X'（自己人/欣赏的人）",
+      "structure": "my boy / boy genius / your boy X",
+      "note": "'your/my boy + 人名'是口语中表示亲近欣赏而非字面父子关系的用法",
+      "examples": [
+        {"en": "Just like my boy.", "zh": "跟我儿子一样一样的"},
+        {"en": "One of the boys at my group home always said that.", "zh": "我福利院里的一个男孩总说这句话"},
+        {"en": "Your boy, Jian-Yang.", "zh": "你家杨建"},
+        {"en": "Even my boy Blake Kang?", "zh": "甚至是我的宝贝布雷克·姜"}
+      ]
+    },
+    {
+      "title": "'Good boy'：夸奖/呼唤（孩子听话或狗）",
+      "structure": "good boy / come here, boy",
+      "note": "常用于夸赞小孩或呼唤/夸奖狗",
+      "examples": [
+        {"en": "Good boy. - What the hell is that?", "zh": "好孩子"},
+        {"en": "Come here, Agamemnon. Come here, boy.", "zh": "过来 阿伽门农 来 乖乖"},
+        {"en": "Who's a good boy? Who's a good boy.", "zh": "谁最乖 谁最乖"}
+      ]
+    },
+    {
+      "title": "低频catch-all：描述性复合词",
+      "structure": "boy genius / pretty boy / blood boy / lady boy / buddy boy",
+      "note": "与其他词构成固定描述性称呼的低频独立用法",
+      "examples": [
+        {"phrase": "boy genius", "en": "Boy genius, what's up?", "zh": "小天才 怎么样啊"},
+        {"phrase": "pretty boy", "en": "of that stupid, little pretty boy over me?", "zh": "傻逼小白脸的意见远胜于我"},
+        {"phrase": "blood boy", "en": "And he has a real, live blood boy.", "zh": "另外还有一个活生生的血小主"},
+        {"phrase": "lady boy", "en": "a leatherman, a lady boy.", "zh": "皮衣男 人妖"},
+        {"phrase": "buddy boy", "en": "Hey, buddy boy.", "zh": "你好啊 小伙子"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "Oh, boy", "meaning": "天啊/老天（感叹惊讶或无奈）"},
+    {"phrase": "the boys / my boys", "meaning": "哥们儿/团队/手下"},
+    {"phrase": "good boy", "meaning": "乖孩子/好孩子（夸奖小孩或狗）"},
+    {"phrase": "boy genius", "meaning": "少年天才"},
+    {"phrase": "blood boy", "meaning": "（剧中梗）为富豪供血的年轻血奴"},
+    {"phrase": "pretty boy", "meaning": "小白脸"},
+    {"phrase": "your boy + 人名", "meaning": "口语中表亲近/欣赏，非字面父子关系"}
+  ],
+  "sample_note": "共命中71条，已通读全部。其中'Oh, boy/Boy,'感叹词用法与'boys'指代团队/手下的用法合计占比超过一半；'blood boy'为S04贯穿全季的剧情梗（Gavin Belson输年轻人血液续命），非字面'男孩'义，已单独归类说明。"
+}

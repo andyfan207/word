@@ -1,0 +1,27 @@
+{
+  "word": "evidence",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中3条例句均无不定冠词a/an，也未见复数evidences，均以不可数名词形式出现（concrete evidence, no evidence that, the evidence），与词典对该词的一般描述一致。"
+  },
+  "core_meaning": "evidence 指用以证明或支持某一说法/事实为真的'证据、证明材料'，是对相关信息/材料的整体性称呼，本质上是不可数名词。",
+  "categories": [
+    {
+      "title": "证据/证明材料",
+      "structure": "evidence of sth / evidence that... / the evidence",
+      "note": "语料中该词的搭配结构多样（of短语、that从句、定冠词限定），但核心义项单一，均指'能证明某事的材料或迹象'。",
+      "examples": [
+        {"en": "Now so far, concrete evidence of that is thin.", "zh": "迄今为止 决定性证据不够"},
+        {"en": "I see... I see no evidence that we are not in Hawaii.", "zh": "我们简直就是在夏威夷"},
+        {"en": "Well, that is supported by the evidence.", "zh": "那是有证据证明过的"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "evidence of/that", "meaning": "……的证据／证明……的证据"},
+    {"phrase": "concrete evidence", "meaning": "确凿证据"},
+    {"phrase": "no evidence", "meaning": "没有证据"},
+    {"phrase": "supported by the evidence", "meaning": "有证据支持"}
+  ],
+  "sample_note": "该词命中仅3条，样本较小，但用法高度一致，均体现不可数用法，未见其他引申义或可数用法，暂不做超出语料的补充。"
+}

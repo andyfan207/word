@@ -1,0 +1,76 @@
+{
+  "word": "reason",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中绝大多数例句里 reason 作可数名词使用，前面搭配不定冠词 a/an 或定冠词 the，或以复数 reasons 形式出现表示'多个原因'；未见明显不可数用法。"
+  },
+  "core_meaning": "reason 本源指促使某事发生或某人做出某项决定/行为的原因、理由，强调可解释、可论证的因果依据。",
+  "categories": [
+    {
+      "title": "指具体的\"原因\"本身，常接 why/that 从句",
+      "structure": "the reason (why/that)...",
+      "examples": [
+        {"en": "He's the reason why I'm quitting!", "zh": "就是因为他我才辞职的"},
+        {"en": "The reason I pushed Peter to seed you is,", "zh": "我之所以说服彼得给你投资"},
+        {"en": "The whole reason we're doing this,", "zh": "我们之所以做这个"},
+        {"en": "But the biggest reason is that", "zh": "但最重要的原因是"},
+        {"en": "There's a reason Jared tried to ditch this guy.", "zh": "贾里德想摆脱这人是有原因的"}
+      ]
+    },
+    {
+      "title": "\"出于某种/无缘无故\"的介词短语",
+      "structure": "for a/some/no reason",
+      "examples": [
+        {"en": "for some weird reason, Chuy took a look at you", "zh": "但楚伊看了你一眼 出于某种诡异的原因"},
+        {"en": "for some inexplicable reason.", "zh": "也不知道因为什么"},
+        {"en": "So he's getting fired for no reason.", "zh": "所以他是不明不白地被解雇了"},
+        {"en": "I had Jared put that in there for a reason, Richard!", "zh": "我让贾里德定这个规矩是有原因的理查德"}
+      ]
+    },
+    {
+      "title": "索要理由（祈使/反问句型）",
+      "structure": "give sb a/one reason",
+      "examples": [
+        {"en": "So give me one reason why I don't fire you right now,", "zh": "给我一个不解雇你们的理由"},
+        {"en": "one goddamn reason!", "zh": "给我个理由啊"},
+        {"en": "Come on. Give me one good reason.", "zh": "来嘛 给我一个拒绝的理由"}
+      ]
+    },
+    {
+      "title": "\"有理由做某事\"",
+      "structure": "have (a/no) reason to do sth",
+      "examples": [
+        {"en": "he must've had a reason.", "zh": "但他放弃了这个 肯定有他的原因"},
+        {"en": "looks like I have a reason to find", "zh": "看起来我有理由去找个"},
+        {"en": "Can you think of any reason why you don't deserve a promotion?", "zh": "你说说看我有什么理由不升你职呢"},
+        {"en": "And I see no reason you", "zh": "我觉得你不该"}
+      ]
+    },
+    {
+      "title": "复数 reasons，表示多种/笼统原因",
+      "structure": "reasons",
+      "examples": [
+        {"en": "but for numerous reasons,", "zh": "但出于很多理由"},
+        {"en": "Primarily for other reasons,", "zh": "考虑到其他一些重要原因"},
+        {"en": "and everybody else for all kinds of stupid reasons.", "zh": "其他人你们不喜欢也都是因为各种愚蠢的原因"},
+        {"en": "In fairness, there are a lot of reasons not to trust him,", "zh": "坦白说 他不可信的理由太多了"}
+      ]
+    },
+    {
+      "title": "固定习语",
+      "note": "此类中 reason 已高度固化在习语结构中。",
+      "examples": [
+        {"phrase": "with good reason", "en": "With good reason.", "zh": "很合理"},
+        {"phrase": "it stands to reason that...", "en": "well it stands to reason that when they take power,", "zh": "可以想见 等人工智能掌权的时候"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "for some reason", "meaning": "出于某种（说话人自己也说不清的）原因"},
+    {"phrase": "for no reason", "meaning": "无缘无故"},
+    {"phrase": "with good reason", "meaning": "合情合理地/不无道理"},
+    {"phrase": "it stands to reason that...", "meaning": "从道理上讲/可想而知"},
+    {"phrase": "give sb a reason", "meaning": "给某人一个理由"}
+  ],
+  "sample_note": "语料共命中 59 条例句，均为名词用法（未出现 reasoned/reasoning 等动词形式），样本充足，以上为按语义分类挑选的代表性例句。"
+}

@@ -1,0 +1,24 @@
+{
+  "word": "basement",
+  "grammar": {
+    "countability": "可数",
+    "note": "3条例句均以 the basement / that basement 形式出现，指具体的一处地下室空间，为可数名词的单数用法。"
+  },
+  "core_meaning": "指建筑物地面以下的房间或楼层，即'地下室'。",
+  "categories": [
+    {
+      "title": "字面义：地下室（建筑内地面以下的房间/空间）",
+      "structure": "the/that basement",
+      "note": "3条例句均指具体某处的地下室；其中2条（S04E02）语境带有把人'扔进/困在地下室'的贬义色彩，暗示被边缘化、雪藏，但基础词义仍是字面的'地下室'这一空间。",
+      "examples": [
+        {"en": "Richard, the Maleant basement.", "zh": "理查德 还有蚁穴的地下室"},
+        {"en": "I thought Barker would crack after one day in that basement.", "zh": "我以为巴克在地下室待一天就能开窍"},
+        {"en": "When you stuck me in that basement,", "zh": "你把我扔进地下室时"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "stick/stuck someone in the basement", "meaning": "把某人打发/困在地下室（引申：把人雪藏、不受重视地打发到边缘岗位）"}
+  ],
+  "sample_note": "语料共3条，均来自S03E04/S04E02，未见'地下室'字面义之外的其他引申用法（如经济学'触底'等），本次分类基于该语料范围。"
+}

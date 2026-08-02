@@ -1,0 +1,34 @@
+{
+  "word": "basketball",
+  "grammar": {
+    "countability": "不可数（指该项运动本身）；作定语修饰其他名词时不涉及数",
+    "note": "5条例句中，指运动项目本身时（hate basketball / It's basketball）为不可数用法；其余为 basketball 作定语构成复合名词（basketball hoop/team/dunker），未见 a basketball 指'一个篮球（球体）'的可数用法。"
+  },
+  "core_meaning": "指'篮球'这项球类运动；亦可作定语修饰其他名词，构成与篮球相关的复合词（如球架、球队、球员动作等）。",
+  "categories": [
+    {
+      "title": "指运动项目本身",
+      "structure": "(hate/love/play) basketball / It's basketball",
+      "note": "泛指篮球这项运动，不可数。",
+      "examples": [
+        {"en": "- But you hate basketball. - I'll concede that spending all", "zh": "-但是你不喜欢篮球 -我承认"},
+        {"en": "- Football. - It's basketball.", "zh": "-橄榄球 -是篮球"}
+      ]
+    },
+    {
+      "title": "作定语修饰其他名词（复合名词）",
+      "structure": "basketball + 名词",
+      "note": "与篮球相关的具体事物：球架、球队、扣篮动作等。",
+      "examples": [
+        {"en": "help a pal throw a basketball hoop on the old garage?", "zh": "帮哥们我在旧车库顶装一个篮球架吗", "phrase": "basketball hoop"},
+        {"en": "You can run for president or buy a fuckin' basketball team,", "zh": "去竞选个总统 去买只篮球队", "phrase": "basketball team"},
+        {"en": "Like a basketball dunker.", "zh": "就像灌篮高手一样", "phrase": "basketball dunker"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "basketball hoop", "meaning": "篮球架/篮筐"},
+    {"phrase": "basketball team", "meaning": "篮球队"}
+  ],
+  "sample_note": "语料共5条，未出现 'a basketball' 指代篮球实体球体的可数用法，该义项在本剧语料中未被覆盖。"
+}

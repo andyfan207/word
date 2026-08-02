@@ -1,0 +1,36 @@
+{
+  "word": "ability",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示泛指的'做某事的能力'时通常用不可数单数形式，后接 to 不定式（our ability to enjoy it）；表示统称自己所有的能力/尽力而为时可用复数 abilities（to the best of our abilities）。语料中未见与具体个别技能对应的可数单数用法（如 a special ability）。"
+  },
+  "core_meaning": "ability 指具备做某事的能力/才能，强调主体是否有能力完成某个具体动作或达成某个具体结果，几乎总是与 to 不定式搭配指明具体所指的能力。",
+  "categories": [
+    {
+      "title": "做某事的能力/才能",
+      "structure": "ability to do sth",
+      "note": "语料中9条例句里有8条都是此结构，是该词在语料中最主要的用法，常作动词（affect/hamper/maximize/give）的宾语。",
+      "examples": [
+        {"en": "But our ability to enjoy it is an opportunity.", "zh": "但我们能借此乐在其中是机会"},
+        {"en": "did hamper our ability to get funding,", "zh": "确实妨碍了我们筹资"},
+        {"en": "I gave you the ability to spin gold,", "zh": "我给你点石成金的能力"},
+        {"en": "And he's even using our ability to track sentiment.", "zh": "他甚至还用我们的技术监测情绪"}
+      ]
+    },
+    {
+      "title": "固定短语：尽己所能",
+      "structure": "to the best of one's ability/abilities",
+      "note": "唯一一条以复数形式出现的例句，是固定短语而非泛指多种具体技能。",
+      "examples": [
+        {"en": "we will do what they say to the best of our abilities.", "zh": "我们会尽力照他说的做"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "ability to do sth", "meaning": "做某事的能力"},
+    {"phrase": "to the best of one's ability(ies)", "meaning": "尽自己所能"},
+    {"phrase": "hamper/affect one's ability", "meaning": "妨碍/影响某人的能力"},
+    {"phrase": "maximize one's ability", "meaning": "最大化某人的能力"}
+  ],
+  "sample_note": "9条例句里8条都是'ability to do sth'的固定结构，句式高度重复，未见语料中出现表示具体单项技能的可数用法（如 a leadership ability），可能是语料覆盖面窄导致。"
+}

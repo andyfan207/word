@@ -1,0 +1,49 @@
+{
+  "word": "human",
+  "grammar": {
+    "countability": "可数",
+    "note": "单数用法为 a human（常搭配形容词，如 a female human、a fat human），复数为 humans 泛指人类整体或群体；也可加's 构成所有格（another human's contributions）。语料中 human 更高频的是充当形容词、修饰其后名词（如 human being、human error、human hair），这些结构中 human 不是名词中心词，已排除，不计入本文件的名词例句。"
+  },
+  "core_meaning": "指人、人类，即人类物种的一名成员；作为名词时，语料中的用法多出现在与机器人/AI/动物相对照的语境中，强调'这是一个人/是人类'的身份，以及复数形式泛指人类整体。",
+  "categories": [
+    {
+      "title": "单数 a human：指'一个人类个体'，多见于与AI/机器人/动物对照的语境",
+      "structure": "a human / as a human / a fat human / a female human",
+      "note": "常出现在'测试是否被认成人类'或与动物类比的场景中，human 本身是被修饰或独立使用的名词中心词。",
+      "examples": [
+        {"en": "it forces the assailant to acknowledge you as a human.", "zh": "会强迫对手意识到你是个人"},
+        {"en": "Maybe he is a human, after all.", "zh": "或许他还是有人性的"},
+        {"en": "A female human.", "zh": "女性人类啊"},
+        {"en": "because a pig is most like a fat human.", "zh": "因为猪最像一个胖子"},
+        {"en": "Well, we fooled a human.", "zh": "我们骗过了一个人类"},
+        {"en": "Almost a human.", "zh": "勉强算是个人类吧"}
+      ]
+    },
+    {
+      "title": "复数 humans：泛指人类整体/群体",
+      "structure": "humans",
+      "note": "多用于泛指整个人类物种，或与'人类共事/组成的网络'等群体性表达搭配。",
+      "examples": [
+        {"en": "Humans. Consumers.", "zh": "人 消费者"},
+        {"en": "but... we've leapt from bat saliva to humans", "zh": "但终于不用再自己跟自己玩了"},
+        {"en": "Humans are shit.", "zh": "人类是狗屎"},
+        {"en": "to an entire network of other humans.", "zh": "一个由人类组成的网络"},
+        {"en": "This is the cost of working with humans, Richard.", "zh": "这就是和人类共事的代价 理查德"}
+      ]
+    },
+    {
+      "title": "所有格 human's：'某个人的……'",
+      "structure": "another human's + 名词",
+      "note": "低频用法，仅1条命中。",
+      "examples": [
+        {"en": "another human's contributions to mankind?", "zh": "一个人对于整个人类的贡献"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "acknowledge (someone) as a human", "meaning": "承认/意识到（某人）是一个人"},
+    {"phrase": "fool a human", "meaning": "骗过一个人类（多见于AI/图灵测试语境）"},
+    {"phrase": "network of humans", "meaning": "由人类组成的网络/群体"}
+  ],
+  "sample_note": "脚本共命中34条，但绝大多数（21条）实为 human 修饰后面名词构成的形容词+名词结构（如 human being、human error、human hair、human history、human resource、human anatomy、human name、human body 等）或 human 作表语形容词（more human），均已排除，不计入名词例句。另有1条 'That's a human... Just fucking put that back!' 因字幕被截断、疑似后接 tooth 等名词（即形容词修饰结构），存在歧义，为避免误判也已排除。最终保留 human 本身作名词中心词的12条真实用法。"
+}

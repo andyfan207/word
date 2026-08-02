@@ -1,0 +1,151 @@
+{
+  "word": "property",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "以不可数用法为主：表示抽象的\"所有权/归属\"（the property of X）或\"不动产/地产、知识产权\"整体概念时（property values, private property, intellectual property）不加冠词，不可数。当具体化为某一处房产、某项资产或数学中的某条性质时可数，可加不定冠词或用复数（a vacation property, one of its properties, all of our properties, the transitive property）。"
+  },
+  "core_meaning": "property 源自\"属于某人自己的东西\"这一核心概念（所有），由此一方面具体化为\"不动产、财产\"等被拥有的实物，另一方面抽象化为事物本身固有的\"性质、特征\"（如数学、化学中的 property）。",
+  "categories": [
+    {
+      "title": "归属/所有权",
+      "structure": "(become/stamped) the property of X",
+      "examples": [
+        {
+          "en": "becomes the property of your giant, soulless corporation.",
+          "zh": "会归你那个庞大无情的企业所有"
+        },
+        {
+          "en": "And you are stamped \"Property of Hooli.\"",
+          "zh": "你会被打上'互利'作品的印记"
+        },
+        {
+          "en": "I mean, it's all gonna be property of Gavin Belson",
+          "zh": "一个小时之后 这些都将会成为（盖文·贝尔森的财产）"
+        },
+        {
+          "en": "are now officially the property of Bachmanity, LLC.",
+          "zh": "现在正式属于'巴赫头有限责任公司'了"
+        }
+      ],
+      "note": "语料中最高频用法，强调某物\"归属于\"某人或机构。"
+    },
+    {
+      "title": "知识产权",
+      "structure": "intellectual property",
+      "examples": [
+        {
+          "en": "because all we care about are the intellectual-property claims.",
+          "zh": "因为我们关心的只有知识产权的归属问题"
+        },
+        {
+          "en": "over the company's intellectual property, and it's untenable.",
+          "zh": "知识产权结合起来综合考虑 就不可接受了"
+        },
+        {
+          "en": "So Hooli's entire intellectual property claim",
+          "zh": "'互利'的整个知识产权诉讼"
+        },
+        {
+          "en": "to the underlying intellectual property that makes up Pied Piper.",
+          "zh": "'魔笛手'公司拥有的知识产权"
+        }
+      ]
+    },
+    {
+      "title": "不动产/地产/场所",
+      "structure": "real property, premises",
+      "examples": [
+        {
+          "en": "just houses full of renters aren't great for property values.",
+          "zh": "只是出租房太多会影响社区形象"
+        },
+        {
+          "en": "I have to get his permission to enter my property.",
+          "zh": "我得获得他的允许才能进自家大门"
+        },
+        {
+          "en": "You're on private property, back to the sidewalk.",
+          "zh": "你们进入了私人领地 退到人行道上去"
+        },
+        {
+          "en": "to... escort you off the property...",
+          "zh": "要陪你走出公司"
+        }
+      ]
+    },
+    {
+      "title": "数学性质/定律",
+      "structure": "mathematical property",
+      "examples": [
+        {
+          "en": "So by the transitive property,",
+          "zh": "没错 所以根据传递性法则"
+        },
+        {
+          "en": "but the reflexive property states everything's equal to itself.",
+          "zh": "但根据自反性原则 一个元素等价于它自己"
+        },
+        {
+          "en": "It's the additive inverse property.",
+          "zh": "这就是个加法逆元"
+        }
+      ]
+    },
+    {
+      "title": "财产/资产（其他）",
+      "structure": "property/properties as assets or possessions",
+      "examples": [
+        {
+          "en": "Richard, she's stolen property.",
+          "zh": "理查德 她是赃物"
+        },
+        {
+          "en": "From this point on, all of our properties will be rebranded.",
+          "zh": "从今往后 我们所有的财产都要更名"
+        },
+        {
+          "en": "I own a vacation property just off the coast in Bermuda.",
+          "zh": "我在百慕大海岸边就有一处度假别墅"
+        },
+        {
+          "en": "and one of its properties",
+          "zh": "它们业务里有一项"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "the property of X",
+      "meaning": "属于 X 所有"
+    },
+    {
+      "phrase": "intellectual property",
+      "meaning": "知识产权"
+    },
+    {
+      "phrase": "private property",
+      "meaning": "私人领地/私产"
+    },
+    {
+      "phrase": "property values",
+      "meaning": "房地产价值"
+    },
+    {
+      "phrase": "stolen property",
+      "meaning": "赃物"
+    },
+    {
+      "phrase": "transitive/reflexive property",
+      "meaning": "传递性/自反性（数学性质）"
+    },
+    {
+      "phrase": "vacation property",
+      "meaning": "度假房产"
+    },
+    {
+      "phrase": "off the property",
+      "meaning": "离开场地"
+    }
+  ]
+}

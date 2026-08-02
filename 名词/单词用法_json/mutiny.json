@@ -1,0 +1,22 @@
+{
+  "word": "mutiny",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中为 \"a mutiny\"，加不定冠词，指具体一次哗变/反抗事件；样本仅1条，无法验证其不可数用法（泛指哗变状态时）在剧中是否也存在。"
+  },
+  "core_meaning": "mutiny 本义指士兵、水手等下属集体违抗上级、公开反叛权威的行为（尤指军队或船员哗变）；引申可比喻团队/下属对领导的集体不满与反抗总爆发。语料中的例子正是这种比喻用法。",
+  "categories": [
+    {
+      "title": "（比喻）团队/下属集体反抗、哗变",
+      "structure": "have a mutiny on one's hands",
+      "note": "字面指船员/士兵哗变，此处比喻担心团队集体反抗自己（管理语境）。",
+      "examples": [
+        {"en": "I risk having a mutiny on my hands.", "zh": "可能会有一场叛乱"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have a mutiny on one's hands", "meaning": "（团队/下属）面临集体反抗、哗变的局面"}
+  ],
+  "sample_note": "语料中仅命中1条例句（S04E08），为比喻义，未见'船员/士兵哗变'的字面本义用法，也未见 mutiny 作动词（如 mutiny against）的用法，样本极小仅供参考。"
+}

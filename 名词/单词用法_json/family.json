@@ -1,0 +1,83 @@
+{
+  "word": "family",
+  "grammar": {
+    "countability": "可数（单复数均常见）",
+    "note": "单数family指'一个家庭/一家人'这一整体单位，常与my/a/one's连用（my family、a family）；复数families指多个家庭（mostly families、victims' families）；作比喻义'情同一家人'时（we're like family、the Hooli family）则不带冠词、不用复数，接近不可数的抽象用法。"
+  },
+  "core_meaning": "本义指由血缘、婚姻或收养关系组成的一家人（家庭），核心是'因亲缘关系联结在一起的人群单位'；由此引申出两个方向：一是扩大到有共同血统/产业的家族，二是比喻义上泛指像家人一样亲密、有归属感的团体（如公司、社群）。",
+  "categories": [
+    {
+      "title": "家人/自己的家庭（核心义）",
+      "structure": "my/a/one's family",
+      "note": "指说话人自己或某人所属的家庭整体，是语料中最基础、最高频的用法。",
+      "examples": [
+        {"en": "I'll have some money left for my family.", "zh": "还能给我的家人留点钱"},
+        {"en": "Hey, I have a family, asshole.", "zh": "我是有家室的人 混蛋"},
+        {"en": "to only be able to rescue half your family,", "zh": "觉得你只能拯救你一半的家人"}
+      ]
+    },
+    {
+      "title": "比喻义：情同一家人的团体",
+      "structure": "the [组织名] family / like family",
+      "note": "不再指真正有血缘关系的家庭，而是借用family表达团体内部的亲密、归属感，常见于公司文化语境，不带复数、不带冠词。",
+      "examples": [
+        {"en": "one has come to expect from the Hooli family.", "zh": "互利产品所具备的简便性"},
+        {"en": "We're like family,", "zh": "我们就像个大家庭"},
+        {"en": "Patrice, I'd like to welcome you back to the Hooli family.", "zh": "帕特莉斯 欢迎你回到'互利'大家庭"}
+      ]
+    },
+    {
+      "title": "family作定语修饰名词",
+      "structure": "family + n.",
+      "note": "直接修饰后面的名词，表示'家庭性质的/家传的'，语料中常见于餐厅、酿酒厂、食谱、聚餐等场景。",
+      "examples": [
+        {"en": "400-year-old family-run distillery.", "zh": "四百年家酿"},
+        {"en": "Senior citizen discounts at Perkins Family restaurants?", "zh": "珀金斯家庭餐厅老年折扣的粉丝"},
+        {"en": "My grandmother gave me a family recipe", "zh": "我祖母惨死之前"},
+        {"en": "- We have a family dinner. - We have a dinner.", "zh": "-我们有个家庭晚餐 -我们得去吃晚餐"}
+      ]
+    },
+    {
+      "title": "家族（血缘世系/产业）",
+      "structure": "the family / [sb's] family",
+      "note": "指范围更大的家族整体，尤指有共同祖先、世代传承或共同产业的家族，而非仅指核心小家庭。",
+      "examples": [
+        {"en": "I was always like the cool cousin of the family.", "zh": "一直以来我都是我家族孩子辈的榜样"},
+        {"en": "Richard, you have some concerns because of my family.", "zh": "理查德 你对我的家族生意有顾虑"},
+        {"en": "used to work for my father in my family's mines.", "zh": "从前都在我家的矿上为我父亲工作"}
+      ]
+    },
+    {
+      "title": "families（复数）：多个家庭",
+      "structure": "families",
+      "note": "指多个独立的家庭单位，常用于描述社区住户构成或统称多个受害者/相关方的家人。",
+      "examples": [
+        {"en": "This neighborhood is mostly families.", "zh": "这片大多是住家"},
+        {"en": "Neighborhood's for families, pets.", "zh": "这片街区是给住家和宠物的"},
+        {"en": "and make restitution to my victims' families.", "zh": "我不能说自己是上庭律师"}
+      ]
+    },
+    {
+      "title": "低频固定搭配",
+      "structure": "（各短语独立记忆）",
+      "note": "以下为语料中各自独立出现、频次较低但值得单独记忆的固定用法，用phrase标注短语本身。",
+      "examples": [
+        {"phrase": "starting a family", "en": "And starting a family!", "zh": "还说要组建家庭"},
+        {"phrase": "feed an entire family", "en": "feed an entire family like this.", "zh": "改变像这样的一个大家庭"},
+        {"phrase": "foster family", "en": "and every subsequent foster family I've ever had.", "zh": "外加后来的每一个领养家庭"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "my family", "meaning": "我的家人"},
+    {"phrase": "we're like family", "meaning": "我们情同一家人"},
+    {"phrase": "the [company] family", "meaning": "（比喻）某公司/团体大家庭"},
+    {"phrase": "family-run", "meaning": "家族经营的"},
+    {"phrase": "family recipe", "meaning": "家传食谱"},
+    {"phrase": "family dinner", "meaning": "家庭聚餐"},
+    {"phrase": "starting a family", "meaning": "组建家庭（开始生育子女）"},
+    {"phrase": "foster family", "meaning": "领养/寄养家庭"},
+    {"phrase": "victims' families", "meaning": "受害者家属"}
+  ],
+  "sample_note": "语料共命中19条例句，覆盖较全面，六个分类均有语料实证支撑。"
+}

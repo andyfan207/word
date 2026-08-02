@@ -1,0 +1,35 @@
+{
+  "word": "handbook",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中两例均以 the (employee) handbook 形式出现，指某一本具体的手册，为可数名词的典型单数用法。"
+  },
+  "core_meaning": "handbook 指某个领域、机构或产品配套的规章/操作说明手册，通常特指一本具体、可数的书籍或文件。",
+  "categories": [
+    {
+      "title": "规章/说明手册",
+      "structure": "the (employee) handbook",
+      "examples": [
+        {
+          "en": "According to the employee handbook,",
+          "zh": "根据雇员手册"
+        },
+        {
+          "en": "You-- you read the handbook?",
+          "zh": "你 你看了那本手册"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "employee handbook",
+      "meaning": "员工手册"
+    },
+    {
+      "phrase": "read the handbook",
+      "meaning": "阅读/查阅手册"
+    }
+  ],
+  "sample_note": "语料库仅命中2条例句，且均出自同一集（S04E10）同一情节的连续对话，样本量低，未见 handbook 的其他搭配或语境，仅供参考。"
+}

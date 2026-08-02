@@ -1,0 +1,46 @@
+{
+  "word": "upside",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中例句极少（仅3条，且其中2条其实是固定短语 upside down，并非独立名词用法）。唯一一条独立名词用法以'an upside'的形式出现，带不定冠词，判断为可数名词。"
+  },
+  "core_meaning": "upside 本源指方位上'朝上的一面'，由此引申为事物（尤其是负面情境）中'积极的一面、潜在的好处'；'upside down'则是由方位义固化而成的独立固定短语，表示物理状态或局面上的'颠倒'。",
+  "categories": [
+    {
+      "title": "好处/积极的一面",
+      "structure": "an upside (to sth)",
+      "examples": [
+        {
+          "en": "If there's an upside to any of this,",
+          "zh": "如果非要找个好处的话"
+        }
+      ]
+    },
+    {
+      "title": "固定短语：颠倒",
+      "structure": "upside down",
+      "note": "属于与 upside 高度绑定的固定短语，作形容词/副词表示'颠倒的/倒着'，与上一类'好处'义在词性和用法上都不同，但同属该词形，一并如实收录。",
+      "examples": [
+        {
+          "en": "It's an upside down cross.",
+          "zh": "这是倒十字架"
+        },
+        {
+          "en": "Anyway, my stomach was upside down,",
+          "zh": "但反正突然胃特别不舒服"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "an upside to sth",
+      "meaning": "……的好处/积极的一面"
+    },
+    {
+      "phrase": "upside down",
+      "meaning": "颠倒的/倒着"
+    }
+  ],
+  "sample_note": "语料中命中数极少：'upside'作独立名词（好处/优势义）仅出现1条例句；另外2条为固定短语'upside down'（颠倒），与该核心名词义不同，收录仅为如实反映语料全貌，可数性判断主要依据唯一的名词例证，样本量非常有限。"
+}

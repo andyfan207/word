@@ -1,0 +1,35 @@
+{
+  "word": "shoes",
+  "grammar": {
+    "countability": "可数",
+    "note": "shoe 为可数名词，日常多以复数 shoes（一双鞋）出现；语料中也有 shoe 单数形式，用于强调\"一只鞋\"（如 I have your shoe）。--exact 对 shoe（2条）与 shoes（4条）核实一致。未见 shoe 作动词（钉马掌）用法。"
+  },
+  "core_meaning": "shoe(s) 本义指\"穿在脚上的鞋\"，由此引申出习语 in someone's shoes，喻指\"站在某人的角度、设身处地为其考虑\"。",
+  "categories": [
+    {
+      "title": "习语：站在他人的处境/角度",
+      "structure": "put yourself in sb's shoes",
+      "note": "shoes 在该习语中不再指实体鞋，而是喻指\"某人的处境/立场\"",
+      "examples": [
+        {"en": "Well, I mean, put yourself in their shoes.", "zh": "我意思是 你替他们想想"}
+      ]
+    },
+    {
+      "title": "字面义：脚上穿的鞋（实体衣物）",
+      "structure": "my/your/funny shoe(s)",
+      "note": "指实际存在的鞋子，第一条虽出自比喻性整句，但\"shoe\"本身仍是字面意义的鞋",
+      "examples": [
+        {"en": "at taking the shape of whatever shoe was pressed down upon me,", "zh": "挺逆来顺受的", "phrase": "shoe（字面指鞋，整句为比喻自己顺从/被塑形）"},
+        {"en": "Richard, you gotta let me in. I have your shoe.", "zh": "理查德 让我进来 你的鞋在我这"},
+        {"en": "with funny shoes--", "zh": "穿着可笑的鞋子"},
+        {"en": "Hey, let's take some without my shoes,", "zh": "我们拍一些我不穿鞋子的照片"},
+        {"en": "Not the kind of house you wanna take your shoes off in.", "zh": "你不会赤脚进那栋房子"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in sb's shoes", "meaning": "站在某人的处境/角度设身处地"},
+    {"phrase": "take one's shoes off", "meaning": "脱鞋"}
+  ],
+  "sample_note": "全语料仅命中6条（shoe单数2条+shoes复数4条，--exact核实与自动展开结果一致），样本量偏低，除1条习语用法外均为字面义，未见其他引申义项，结论仅供参考，未编造额外例句凑数。"
+}

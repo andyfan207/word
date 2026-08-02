@@ -1,0 +1,29 @@
+{
+  "word": "convictions",
+  "grammar": {
+    "countability": "可数",
+    "note": "两个义项均为可数名词：表\"定罪/前科\"时可加数量（three assault convictions）；表\"信念\"时可用 a conviction 指一条具体的信念，也可整体不加冠词表抽象的\"坚定\"（如 speak with conviction，语料中未出现此不可数用法）。"
+  },
+  "core_meaning": "conviction 本源指\"被认定/确认为真\"，法律语境中具体化为\"被判定有罪\"（定罪、前科），心理/思想语境中抽象化为\"内心确信、坚定的信念\"。",
+  "categories": [
+    {
+      "title": "定罪/犯罪前科（法律用语）",
+      "structure": "(assault/criminal) conviction(s)",
+      "examples": [
+        {"en": "and tell a guy with three assault convictions", "zh": "敢告诉那个有三次暴力犯罪前科的人"}
+      ]
+    },
+    {
+      "title": "坚定的信念/确信",
+      "structure": "conviction that ...",
+      "examples": [
+        {"en": "detailing Peter's conviction that (conviction)", "zh": "详细阐述了彼得如何深信"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "assault conviction(s)", "meaning": "暴力犯罪前科/定罪"},
+    {"phrase": "conviction that ...", "meaning": "深信……的信念"}
+  ],
+  "sample_note": "样本量极小（仅2条），且两条分别对应两个不同义项（法律定罪 vs 信念），各义项均只有单例佐证，无法进一步细分或归纳更多搭配。"
+}

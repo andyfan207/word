@@ -1,0 +1,46 @@
+{
+  "word": "capacity",
+  "grammar": {
+    "countability": "多数不可数",
+    "note": "语料中\"storage capacity\"\"at capacity\"\"maximum capacity\"\"100% capacity\"\"network capacity\"等均不加冠词、不用复数，是最主要的不可数用法（表示容量/产能/上限）。仅\"managerial capacities\"以复数形式出现，表示'管理方面的才能/资质种类'这一可数义项，此时可加复数-s。"
+  },
+  "core_meaning": "capacity 本源指容器或空间所能容纳的最大数量（即“容量”），由此抽象引申出系统/设备能承受或处理的最大限度（“产能”“上限”），以及人所具备的能力/才干。",
+  "categories": [
+    {
+      "title": "容量/系统上限",
+      "structure": "storage capacity / at capacity / (数字)% capacity / network capacity",
+      "note": "最高频义项，指物理存储或系统能承载的最大数量，常用\"at capacity\"表示\"已满/达到上限\"",
+      "examples": [
+        {"en": "At the current rate, the world's data storage capacity", "zh": "按照这个速度 这个世界的数据储存能力"},
+        {"en": "If it's more popcorn, tell 'em we're at capacity.", "zh": "如果还是爆米花 告诉他们吃不了了"},
+        {"en": "We should be way closer to 100% capacity by now.", "zh": "我们现在应该接近100%的容量了"},
+        {"en": "Pied Piper's network capacity is degrading steadily.", "zh": "魔笛手网络承载力在稳步降低"}
+      ]
+    },
+    {
+      "title": "产能（单位时间产出量）",
+      "structure": "capacity of + 数量 + per 时间单位",
+      "note": "引申指工厂/系统的生产或处理能力，强调具体数值",
+      "examples": [
+        {"en": "up to a capacity of two million per day,", "zh": "日产量才200 万部"}
+      ]
+    },
+    {
+      "title": "能力/才干",
+      "structure": "managerial capacities / working at maximum capacity",
+      "note": "抽象化为人的能力、才干或努力程度",
+      "examples": [
+        {"en": "managerial capacities.", "zh": "管理能力", "phrase": "managerial capacities"},
+        {"en": "that you are all working at maximum capacity", "zh": "你们都已经竭尽全力地工作了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "storage capacity", "meaning": "储存容量"},
+    {"phrase": "at capacity", "meaning": "达到/处于满负荷（上限）"},
+    {"phrase": "maximum capacity", "meaning": "最大产能/竭尽全力"},
+    {"phrase": "network capacity", "meaning": "网络承载力"},
+    {"phrase": "managerial capacities", "meaning": "管理能力/管理方面的才干"},
+    {"phrase": "capacity of X per day", "meaning": "日产能为X"}
+  ]
+}

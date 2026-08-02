@@ -1,0 +1,67 @@
+{
+  "word": "power",
+  "grammar": {
+    "countability": "不可数为主",
+    "note": "power 在'电力/能源''（计算/处理）能力''权力/支配权''影响力'这几个核心义项下都作不可数名词使用，常与 the/some/how much/too much 等限定词连用；语料中唯一的复数固定搭配是习语 the powers that be（指'当权者/掌权的人'），并非普通意义上的'多种权力'。语料未见 a power / powers 表示可数个体义项的用法，也未出现数学中'幂/次方'的义项。"
+  },
+  "core_meaning": "power 的核心含义是使某物运转、或使某人能够完成某事、支配他人和资源所具备的能量或能力，由此引申出电力/能源、（计算）处理能力、政治权力/支配权、以及抽象的影响力/感染力等多个义项。",
+  "categories": [
+    {
+      "title": "电力/供电（能源）",
+      "structure": "turn on/cut/lose the power; a power strip/cord/panel",
+      "note": "指日常生活或建筑物中的电力供应，常搭配 turn on/off、cut、lose 等动词，也大量出现在 power strip（插线板）、power cord（电源线）、power panel（电源板）等复合名词中。",
+      "examples": [
+        {"en": "or build a generator for power.", "zh": "或者为了电造一个发电机"},
+        {"en": "The power's out.", "zh": "停电了"},
+        {"en": "just one, and so I turned the power on", "zh": "就一个 所以我打开电源"},
+        {"en": "It's a brick with a power cord.", "zh": "他们家的是块接了电线的砖头"},
+        {"en": "Cut the power to the building! Cut the power to the building!", "zh": "切断全楼供电 切断全楼供电"},
+        {"en": "Laugh it up, but, uh, the fact that they still have low power,", "zh": "随便你笑 但它们拥有低功率全方向的天线"}
+      ]
+    },
+    {
+      "title": "（计算/处理）能力",
+      "structure": "computing/processing/compute power; the power to do sth",
+      "note": "指设备的运算能力，或泛指某主体做成某事的能力，常见于'X power'复合结构，或'the power to do sth'句式。",
+      "examples": [
+        {"en": "sounds like it would take incredible processing power.", "zh": "听起来需要非常强大的运算能力"},
+        {"en": "That gentleman next door has the power to ruin us.", "zh": "那位邻居先生有能力毁了我们"},
+        {"en": "\"The power to destroy a thing", "zh": "\"毁灭事物的能力"},
+        {"en": "a bunch of free compute power on our network?", "zh": "免费分配我们网络上的计算资源"},
+        {"en": "When we get home, I'm going to do everything in my power", "zh": "等我们到家 我一定尽我所能"}
+      ]
+    },
+    {
+      "title": "权力/支配权（政治、法律层面）",
+      "structure": "take power; signing power; the powers that be",
+      "note": "指对他人、机构或事务的支配权、统治权，常见于政治语境（掌权）或法律语境（签字权），the powers that be 是固定习语，指'当权者'。",
+      "examples": [
+        {"en": "You gave him signing power on your personal checking account?", "zh": "你把你私人支票账户的签字权给了他"},
+        {"en": "well it stands to reason that when they take power,", "zh": "可以想见 等人工智能掌权的时候"},
+        {"en": "and an existential threat to the powers that be?", "zh": "并对现有当权派存在威胁的吗"},
+        {"en": "Pure violence will become the only basis of power.", "zh": "纯粹的暴力会变成唯一的权力"}
+      ]
+    },
+    {
+      "title": "（抽象的）力量/影响力",
+      "structure": "the power of sth",
+      "note": "指非具体的、抽象层面的力量或感染力，常以'the power of X'结构出现，强调某事物带来的影响或震撼。",
+      "examples": [
+        {"en": "the power of us.", "zh": "我们大家有力量"},
+        {"en": "it's the power of just listening.", "zh": "那就是倾听的力量"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "turn on/off the power", "meaning": "打开/关闭电源"},
+    {"phrase": "cut the power", "meaning": "切断电源/断电"},
+    {"phrase": "power strip/cord/panel", "meaning": "插线板/电源线/电源板"},
+    {"phrase": "computing/processing/compute power", "meaning": "运算能力/计算资源"},
+    {"phrase": "the power to do sth", "meaning": "做某事的能力"},
+    {"phrase": "do everything in one's power", "meaning": "尽某人所能"},
+    {"phrase": "take power", "meaning": "掌权/夺权"},
+    {"phrase": "the powers that be", "meaning": "当权者/掌权的人（固定习语）"},
+    {"phrase": "the power of sth", "meaning": "某事物的力量/影响力"}
+  ],
+  "sample_note": "词形展开命中46条，但存在明显噪音：约11条是动词短语 power up/down/by 的被动式或进行式（如'powered by Nucleus'、'you powered down all the computers'），已按要求排除，不计入名词用法；另有1条'ka-pow'为拟声词、1条'Power Point'为软件专有名词，均是词形匹配误伤，也已排除；1条元语言解说句（'Power'means energy，剧中角色在解释这个词本身）因非自然语境例句也未采用。剔除后可靠的名词用法约30条，已按语义分为电力/能力/权力/影响力四类，语料中始终未出现数学'幂/次方'的义项。"
+}

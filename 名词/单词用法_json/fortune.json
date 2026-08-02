@@ -1,0 +1,98 @@
+{
+  "word": "fortune",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "在\"a fortune\"（一大笔钱/巨额财富，可数，几乎总带不定冠词 a）以及\"a great fortune\"（一份产业/家财）中可数；指抽象的\"运气/命运\"（our fortune is rising）或\"fortunes\"作复数指\"（多年间的）境遇变化\"时接近习语化用法。语料未出现 fortune 作纯不可数用法（如 tell sb's fortune 中的抽象用法）。"
+  },
+  "core_meaning": "fortune 本源指\"命运、运气\"，由\"好运带来的巨大财富\"这一联想固化出最常见的用法——\"a fortune\"表示\"一大笔钱\"；同时也保留了\"运势/境遇\"的本义。",
+  "categories": [
+    {
+      "title": "一大笔钱（固定搭配 a fortune）",
+      "structure": "cost/lose/save/worth a fortune",
+      "note": "全语料最高频用法，几乎不指抽象命运，而是夸张地形容金额巨大。",
+      "examples": [
+        {
+          "en": "Jack Barker is costing the shareholders of this company a fortune,",
+          "zh": "杰克·巴克浪费了我们公司股东们不少钱"
+        },
+        {
+          "en": "and now he's about to lose a fortune.",
+          "zh": "现在他要失去一大笔财富了"
+        },
+        {
+          "en": "Well, that kind of data traffic is costing us a fortune.",
+          "zh": "这种数据流量会花我们一大笔钱"
+        },
+        {
+          "en": "Do you want to save a fortune or not?",
+          "zh": "你们到底想不想省一笔钱"
+        },
+        {
+          "en": "And she's worth a fortune.",
+          "zh": "而且她价值不菲"
+        },
+        {
+          "en": "we can save a fortune and get a further investment.",
+          "zh": "我们就能省下一笔钱做长远投资"
+        },
+        {
+          "en": "and, I mean, whoever we rope into that is gonna lose a fortune.",
+          "zh": "而且 那个人一定会亏一大笔"
+        },
+        {
+          "en": "a fucking fortune to get the infrastructure out there.",
+          "zh": "搭基建的话要花一大笔钱"
+        }
+      ]
+    },
+    {
+      "title": "财富/家产",
+      "structure": "build a fortune",
+      "note": "指积累起来的资产/家业本身，而非泛指某笔花费。",
+      "examples": [
+        {
+          "en": "We'll both wield the heft of our considerable fortunes",
+          "zh": "我们会动用各自可观的财富"
+        },
+        {
+          "en": "Yes. My grandfather, he built a great fortune,",
+          "zh": "哦 我祖父发迹赚了一大笔钱"
+        }
+      ]
+    },
+    {
+      "title": "运势/境遇",
+      "structure": "one's fortune(s) rise / turn around",
+      "note": "回归本义\"命运、运气\"，指处境、局面的好转或变化。",
+      "examples": [
+        {
+          "en": "Yes, that. So, while our fortune is rising,",
+          "zh": "没错 所以我们正峰回路转的时候"
+        },
+        {
+          "en": "and then your fortunes turned around. Is that right?",
+          "zh": "然后你们就咸鱼翻身了 对吗"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "cost/lose/save/worth a fortune",
+      "meaning": "花费/损失/省下/价值一大笔钱"
+    },
+    {
+      "phrase": "build a fortune",
+      "meaning": "积累一笔财富/家产"
+    },
+    {
+      "phrase": "one's fortune(s) turn around",
+      "meaning": "运势好转，咸鱼翻身"
+    },
+    {
+      "phrase": "Fortune 500",
+      "meaning": "《财富》世界500强（专有名词固定搭配）"
+    }
+  ],
+  "sample_note": "共命中 15 条，已全部通读。其中 \"Every single Fortune 500 company.\" 属专有名词\"财富500强\"，与 fortune 本身的\"运气/财富\"义关联较弱，未计入分类例句，仅列入固定搭配供参考。"
+}

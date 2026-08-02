@@ -1,0 +1,35 @@
+{
+  "word": "aspect",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词可数，语料中均以单数形式出现（an/every/the (most important) aspect），常搭配 of 引出所属事物。"
+  },
+  "core_meaning": "aspect 指看待或考察某一事物时其中的一个特定方面、层面或角度，强调事物是由多个侧面构成的，aspect 即其中之一。",
+  "categories": [
+    {
+      "title": "事物的某一方面/层面",
+      "structure": "aspect of sth. / the (adj.) aspect",
+      "examples": [
+        {
+          "en": "All of it? I mean, every aspect of it?",
+          "zh": "都看开了吗 所有方面"
+        },
+        {
+          "en": "But the most important aspect",
+          "zh": "不过最重要的条款"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "every aspect of",
+      "meaning": "……的方方面面"
+    },
+    {
+      "phrase": "the most important aspect",
+      "meaning": "最重要的方面"
+    }
+  ],
+  "sample_note": "全库仅命中2条，样本量极小，两条均为名词用法且已全部收录；分类和搭配仅基于这2条例句归纳，不足以覆盖 aspect 的完整用法谱系，仅供参考。"
+}

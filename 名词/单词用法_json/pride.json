@@ -1,0 +1,34 @@
+{
+  "word": "pride",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中 pride 均作抽象名词，不加冠词/不用复数（如 swallow your pride、a matter of pride），符合英语中该词多作不可数抽象名词的通用用法。"
+  },
+  "core_meaning": "自豪、自尊——对自己或与自己相关的人/事产生的满足感、荣誉感，也可指过度自视、自尊心过强。",
+  "categories": [
+    {
+      "title": "自尊心、自视甚高",
+      "structure": "swallow your pride / a matter of pride / a man of ~ pride",
+      "note": "指个人的自尊、体面感，常见于\"放下身段\"或\"自尊心强\"的语境。",
+      "examples": [
+        {"en": "Swallow your pride,", "zh": "收起你的自尊"},
+        {"en": "it's just a matter of pride and, like, self-respect.", "zh": "这事关自尊心"},
+        {"en": "Richard, Gilfoyle is a man of intense pride.", "zh": "理查德 吉尔弗约尔是个很傲娇的人"}
+      ]
+    },
+    {
+      "title": "引以为豪的对象",
+      "structure": "sb's pride and joy",
+      "note": "固定搭配，指某人最引以为傲、最珍视的人或事物。",
+      "examples": [
+        {"en": "Ariel's pride and joy, Fiona, began to improve.", "zh": "阿里尔的骄傲和乐趣所在菲奥娜开始成长了", "phrase": "pride and joy"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "swallow your pride", "meaning": "放下自尊/忍气吞声"},
+    {"phrase": "a matter of pride", "meaning": "关乎自尊/面子的事"},
+    {"phrase": "sb's pride and joy", "meaning": "某人最引以为傲的人/物"}
+  ],
+  "sample_note": "extract_sentences_v3.py 共命中 5 条，其中 1 条\"Pride Fighting\"为专有名词（一档格斗赛事名称），与目标词义无关，已排除；实际有效例句仅 4 条，样本量较小，分类基于有限证据。"
+}

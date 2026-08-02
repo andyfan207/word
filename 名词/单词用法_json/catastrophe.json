@@ -1,0 +1,23 @@
+{
+  "word": "catastrophe",
+  "grammar": {
+    "countability": "样本不足未完全判定，本例中作可数名词使用（a catastrophe，带不定冠词a）"
+  },
+  "core_meaning": "catastrophe本源指突发的重大灾难/彻底的失败，语气比problem、trouble更强烈，常用于强调事态已到最坏地步。",
+  "categories": [
+    {
+      "title": "重大灾难/彻底失败",
+      "structure": "nothing short of a catastrophe",
+      "examples": [
+        {
+          "en": "It will be nothing short of a catastrophe.",
+          "zh": "那将是一场大灾难"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "nothing short of a catastrophe", "meaning": "完全就是一场灾难/彻头彻尾的灾难"}
+  ],
+  "sample_note": "语料仅命中1条，样本极少，未见其他常见搭配（如natural catastrophe、catastrophe theory等），分类判断基于单一例句。"
+}

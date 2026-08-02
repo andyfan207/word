@@ -1,0 +1,20 @@
+{
+  "word": "sample",
+  "grammar": {
+    "countability": "样本不足未判定（唯一例句为可数单数 \"a sample\"）",
+    "note": "唯一命中是单数可数形式 \"a sample\"（样品），未出现复数 samples 或不可数用法，also 未出现动词用法（sample/sampled/sampling 在本语料中均未命中）。"
+  },
+  "core_meaning": "指从整体中取出用于展示、试用或检验的一小部分/样品，本例中特指订购/展示用的样品件。",
+  "categories": [
+    {
+      "title": "样品/样件（可数单数）",
+      "structure": "a sample",
+      "note": "指作为展示或试用而单独订购/提供的一件实物样品。",
+      "examples": [
+        {"en": "Now, I only ordered one as a sample,", "zh": "我只订了一件样品"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "全语料仅命中1条（经grep核实原始语料 \"sample\" 确实只出现这1次），样本量极低，仅能确认单数可数\"样品\"这一用法，其余义项（如统计学\"样本\"、动词\"试吃/取样\"）在本语料中均无证据，未收录动词用法。"
+}

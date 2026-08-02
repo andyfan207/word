@@ -1,0 +1,22 @@
+{
+  "word": "ring",
+  "grammar": {
+    "countability": "样本不足未判定（仅1例，为可数用法）",
+    "note": "语料中仅命中1条，该例呈现的是可数名词典型形式（前面带指示限定词 that），如 that ring；无法据此判断该词在本语料中是否存在不可数或其他义项。"
+  },
+  "core_meaning": "本源指圆形环状物，语料中唯一例句用来指套在手指上的首饰——戒指。",
+  "categories": [
+    {
+      "title": "戒指（珠宝饰品）",
+      "structure": "that/the ring",
+      "note": "语料中仅有的1条例句即属此类。",
+      "examples": [
+        {"en": "Hey, give me that ring back!", "zh": "把戒指还给我"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "give the ring back", "meaning": "把戒指还回去"}
+  ],
+  "sample_note": "语料中“ring”及其词形（rang/ringing/rings/rung）合计仅命中1条例句，样本量极小。该词常见的高频义项（如动词“打电话”“按门铃/敲响”）在本剧字幕语料的检索结果中并未出现，因此以上分类仅基于这唯一1条真实例句，未做任何延伸编造。"
+}

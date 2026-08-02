@@ -1,0 +1,38 @@
+{
+  "word": "promotion",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中 promotion 均作可数名词使用：单数须加冠词（a promotion, a huge promotion, a big promotion），也可用复数计数（three promotions in a month/year, these impressive promotions）。"
+  },
+  "core_meaning": "promotion 本源指\"提升、推广\"，最高频指职位或职级上的\"晋升\"（get/receive/deserve a promotion），也可指对产品、活动的\"宣传推广\"。",
+  "categories": [
+    {
+      "title": "职位晋升",
+      "structure": "a promotion / promotions（可数，get/offer/deserve a promotion）",
+      "examples": [
+        {"en": "and a promotion to go with it.", "zh": "并提拔你到相应的职位"},
+        {"en": "Gavin Belson just offered me a huge promotion", "zh": "盖文·贝尔森刚刚为了把我挖走"},
+        {"en": "And surely these impressive promotions", "zh": "当然这些令人印象深刻的升职", "phrase": "promotions"},
+        {"en": "the more praise and promotion we heap on this person,", "zh": "我们给这人越多的赞誉和升职机会"},
+        {"en": "Haven't you received three Hooli promotions in a month?", "zh": "你是否在一个月内被'互利'提拔了三次", "phrase": "promotions"},
+        {"en": "I mean, three promotions in a year?", "zh": "一年之内升三次职啊", "phrase": "promotions"},
+        {"en": "Can you think of any reason why you don't deserve a promotion?", "zh": "你说说看我有什么理由不升你职呢"},
+        {"en": "It's also a big promotion", "zh": "同时也是大好的晋升机会"}
+      ]
+    },
+    {
+      "title": "产品/活动宣传推广",
+      "structure": "the promotion of sth.（对产品/活动的推广）",
+      "examples": [
+        {"en": "and I look forward to a successful promotion of our legitimate space-saving app.", "zh": "期待我们正当的节省空间应用可以成功推广"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "get/receive a promotion", "meaning": "获得晋升"},
+    {"phrase": "deserve a promotion", "meaning": "该获得晋升"},
+    {"phrase": "offer sb. a promotion", "meaning": "给某人升职机会"},
+    {"phrase": "the promotion of sth.", "meaning": "对……的宣传推广"}
+  ],
+  "sample_note": "共命中9条，其中8条为\"职位晋升\"义，1条为\"产品推广\"义，两类占比悬殊，产品推广义样本极少，如实说明。"
+}

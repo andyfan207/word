@@ -1,0 +1,72 @@
+{
+  "word": "group",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中group绝大多数作可数名词使用，既可指一批人/物的整体（a group, this group），也可指数量单位（groups of five）。另有一例\"Equation Group\"是黑客组织的专有名词（方程式组），属专名，不计入普通可数用法统计。"
+  },
+  "core_meaning": "group 本源指因某种共同特征或目的而聚在一起的一批人或物，即一个\"集合体\"；引申后可指企业/机构内部划分出的团队、部门，也可作定语修饰名词，表示\"集体的、群发的\"。",
+  "categories": [
+    {
+      "title": "人群/团体（一群人）",
+      "structure": "a group of...",
+      "examples": [
+        {"en": "so you can send my church group to camp?", "zh": "这样我们教堂小组才能凑够钱去野营"},
+        {"en": "then that's a whole 'nother group of people I gotta worry about.", "zh": "我又要操心那一大帮人怎么想了"},
+        {"en": "Bear in mind, this group is representative", "zh": "记住 这一组人代表了现有用户的"},
+        {"en": "a group of male friends.", "zh": "一群男性友人"}
+      ]
+    },
+    {
+      "title": "小组/团队（组织内部划分）",
+      "structure": "the/a...group",
+      "examples": [
+        {"en": "she's gonna set up a focus group for the platform,", "zh": "会帮你的平台组织焦点小组"},
+        {"en": "'cause we had some focus groups and there were some issues.", "zh": "因为我们开了几次讨论会 还存在一些问题"},
+        {"en": "Well, reactions to this from our testing groups were mixed,", "zh": "我们的测试组对这个的反应有好有坏"},
+        {"en": "Um, anyway, let's introduce you to the group.", "zh": "不管怎样 介绍一下这个团队吧"}
+      ]
+    },
+    {
+      "title": "数量单位：一批/一组",
+      "structure": "groups of+数字",
+      "examples": [
+        {"en": "They always travel in groups of five.", "zh": "这些程序员 他们总是五人同行"}
+      ]
+    },
+    {
+      "title": "定语用法：group+名词",
+      "structure": "group+noun",
+      "note": "group直接修饰名词，表示\"集体的/团体的/群发的\"。",
+      "examples": [
+        {"en": "The platform, you know, it's sort of a group project,", "zh": "平台算是团队合作的结果"},
+        {"en": "One of the boys at my group home always said that.", "zh": "我福利院里的一个男孩总说这句话"},
+        {"en": "I got a group text from Dinesh.", "zh": "我收到迪尼希发的群消息"}
+      ]
+    },
+    {
+      "title": "行业/机构统称（复数）",
+      "structure": "(...) groups",
+      "examples": [
+        {"en": "Medical groups, sales groups, insurance companies,", "zh": "医疗集团 销售集团 保险公司"},
+        {"en": "of the ownership group of the Warriors.", "zh": "勇士队的股东"}
+      ]
+    },
+    {
+      "title": "专有名词（组织名，不计入普通用法统计）",
+      "structure": "the...Group",
+      "note": "此处Group是黑客组织的专有名称的一部分，属专名而非普通可数名词用法。",
+      "examples": [
+        {"en": "No, if you look at what happened with the Equation Group,", "zh": "不 如果你看看方程式组[黑客组织]的做法"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a group of people", "meaning": "一群人"},
+    {"phrase": "focus group", "meaning": "焦点小组"},
+    {"phrase": "group project", "meaning": "团队合作/小组项目"},
+    {"phrase": "group home", "meaning": "（福利）集体寄养家庭"},
+    {"phrase": "group text", "meaning": "群发短信"},
+    {"phrase": "in groups of five", "meaning": "五人一组"},
+    {"phrase": "testing group", "meaning": "测试组"}
+  ]
+}

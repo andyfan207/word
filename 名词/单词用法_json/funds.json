@@ -1,0 +1,42 @@
+{
+  "word": "funds",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "表示'资金、钱财'这一泛指义时，语料中一律以复数集合形式 funds 出现（如 have/lack the funds），不与数词连用，接近不可数的用法习惯；表示'（风险投资）基金实体'这一具体义时是普通可数名词，有单数 a/one's fund 和复数 several funds 的形式。"
+  },
+  "core_meaning": "fund(s) 本源指为特定用途储备/汇集起来的钱；作复数集合概念时泛指'资金、钱财'，作单数或可数复数时则指专门用于投资/资助目的的资金实体，尤其是风险投资基金。",
+  "categories": [
+    {
+      "title": "资金/钱财（不指具体基金实体，泛指可支配的钱）",
+      "structure": "the funds / have/lack the funds / unlimited funds",
+      "note": "语料中最常见的名词义，指公司或个人当下可支配、或被冻结/耗尽的资金，恒用复数形式。",
+      "examples": [
+        {"en": "Litigation wipes out half our funds right off the bat.", "zh": "打官司就能迅速耗掉一半的资金"},
+        {"en": "Uh, they said the funds are on hold for some reason?", "zh": "他们说资金因为某些原因被冻结了"},
+        {"en": "a spiteful and vindictive megalomaniac with unlimited funds.", "zh": "一个心狠手辣妄自尊大手里有的是钱的人"},
+        {"en": "And so, we do not have the funds", "zh": "所以我们没有资金"}
+      ]
+    },
+    {
+      "title": "（风险投资）基金实体",
+      "structure": "a/one's (VC/venture) fund / several funds / X Capital Fund",
+      "note": "指具体的投资基金这一实体或机构，可数，常见于风投行业术语和基金公司命名（XX Capital Fund 是常见的基金专有名词命名模式）。",
+      "examples": [
+        {"en": "other seed funds are piling onto this thing.", "zh": "种子基金都想要砸钱"},
+        {"en": "Let Stern-Taylor Capital Fund in on your series A financing,", "zh": "让斯坦恩·泰勒基金为你们注入第一轮融资"},
+        {"en": "Oh, Bachmanity was my VC fund.", "zh": "巴赫头是我的风投基金"},
+        {"en": "bought by a venture fund in Mountain View.", "zh": "直到最后被山景城的一家风险资金买下"},
+        {"en": "agreed to participate in our second fund.", "zh": "都同意加入我们第二项基金"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "seed funds", "meaning": "种子基金（早期投资）"},
+    {"phrase": "VC fund / venture fund", "meaning": "风险投资基金"},
+    {"phrase": "have/lack the funds", "meaning": "有/没有资金"},
+    {"phrase": "funds are on hold", "meaning": "资金被冻结"},
+    {"phrase": "unlimited funds", "meaning": "无限的资金"},
+    {"phrase": "XX Capital Fund", "meaning": "（专有名词命名模式）某某资本基金"}
+  ],
+  "sample_note": "脚本对 funds 做词形展开后混入了大量动词用法（fund/funded/funding 作'投资、注资、资助'讲），这部分已按名词用法要求排除；最终归入名词分类的有效例句共13条（其中3条为含专有名词基金名称的句子，如 Galveston Capital Fund、Wood Opal Fund，用于展示'XX Fund'这一命名搭配，未逐条列出）。"
+}

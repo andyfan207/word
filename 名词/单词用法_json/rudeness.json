@@ -1,0 +1,27 @@
+{
+  "word": "rudeness",
+  "grammar": {
+    "countability": "不可数",
+    "note": "抽象性质名词，指\"粗鲁、无礼\"这一整体态度或行为方式，不加冠词、不用复数。"
+  },
+  "core_meaning": "rudeness 是形容词 rude（粗鲁的、无礼的）对应的抽象名词，表示言行举止上缺乏礼貌、令人不悦的态度或方式。",
+  "categories": [
+    {
+      "title": "粗鲁/无礼的态度或行为",
+      "structure": "hostility and rudeness / with rudeness",
+      "examples": [
+        {
+          "en": "If they want to negotiate using hostility and rudeness...",
+          "zh": "如果他们想来硬的"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "hostility and rudeness",
+      "meaning": "敌意与粗鲁（谈判/交涉中的强硬无礼态度）"
+    }
+  ],
+  "sample_note": "语料中仅命中 1 条例句，样本量极低，仅能确认该词作\"粗鲁、无礼\"这一抽象不可数名词使用，无法据此判断更多义项或搭配。"
+}

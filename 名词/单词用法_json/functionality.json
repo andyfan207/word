@@ -1,0 +1,27 @@
+{
+  "word": "functionality",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中4条命中全部以不可数形式出现，常与 a lot of / new / massive 等修饰语搭配，未见 a functionality 或 functionalities 这类可数用法。"
+  },
+  "core_meaning": "指系统、软件或产品所具备的功能、机能特性，多用于科技/产品语境。",
+  "categories": [
+    {
+      "title": "系统/软件的功能特性",
+      "structure": "(a lot of / new / massive) functionality",
+      "note": "统称产品或系统整体的功能性，不强调具体某一项功能。",
+      "examples": [
+        {"en": "multi-platform-functionality!", "zh": "多平台功能整合体验"},
+        {"en": "Massive functionality, inter-connectivity,", "zh": "海量功能 内部交互性"},
+        {"en": "That's a lot of functionality.", "zh": "功能可不少啊"},
+        {"en": "you've suddenly added new functionality.", "zh": "你又添加了个新功能吧"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "multi-platform functionality", "meaning": "多平台功能"},
+    {"phrase": "add new functionality", "meaning": "添加新功能"},
+    {"phrase": "a lot of functionality", "meaning": "很多功能"}
+  ],
+  "sample_note": "样本量较小，仅4条命中，但语义高度一致（均指产品/系统的功能性），无需进一步细分。"
+}

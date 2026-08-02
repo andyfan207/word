@@ -1,0 +1,23 @@
+{
+  "word": "composure",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中均为 'your composure'/'my composure' 单数形式，无复数、无不定冠词 'a composure'，为典型不可数抽象名词。"
+  },
+  "core_meaning": "指遇事沉着冷静、情绪稳定的状态，即'镇定、沉着'。",
+  "categories": [
+    {
+      "title": "失去/恢复镇定",
+      "structure": "lose/regain (one's) composure",
+      "examples": [
+        {"en": "You lost your composure and ruined our entire case.", "zh": "你当时情绪失控 搞砸了仲裁"},
+        {"en": "and a green bean and regained my composure.", "zh": "一颗绿豆 就恢复了我平时的沉着冷静"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "lose one's composure", "meaning": "情绪失控/失去镇定"},
+    {"phrase": "regain one's composure", "meaning": "恢复镇定"}
+  ],
+  "sample_note": "语料仅命中2条例句，均围绕 'lose/regain composure' 这一固定搭配，样本量小，未见 'keep/maintain composure' 等其他常见搭配是否出现。"
+}

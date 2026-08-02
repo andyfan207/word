@@ -1,0 +1,54 @@
+{
+  "word": "paper",
+  "grammar": {
+    "countability": "兼有",
+    "note": "作“纸张/材料”整体概念时通常不可数（toilet paper, a lot of paper, butt paper, cotton paper）；指具体一张纸/一份文件时可数，常与量词搭配（a piece of paper, a sheet of paper）。"
+  },
+  "core_meaning": "paper 本源指用纤维制成的薄片材料（纸），核心具体义为书写/包装等用途的纸张本身；由此延伸出“一张纸/一份文件”的可数用法，以及卫生纸、猜拳游戏名、纸币戏称等多种固定搭配。",
+  "categories": [
+    {
+      "title": "材料义——纸张本身（不可数）",
+      "structure": "toilet paper; butt paper; cotton paper",
+      "examples": [
+        {"en": "and he didn't get any toilet paper?", "zh": "他居然还没放厕纸"},
+        {"en": "happened to walk off with the rest of our toilet paper, so that...", "zh": "顺走了我所有剩下的厕纸 这样..."},
+        {"en": "I drew the exact same thing on my doctor's butt paper.", "zh": "我在我医生的垫屁股纸上画了一样的"},
+        {"en": "the silly pieces of green cotton paper in their wallets?", "zh": "他们钱包中愚蠢的绿色棉纸"}
+      ]
+    },
+    {
+      "title": "文件/一张纸——可数个体",
+      "structure": "a piece of paper; a sheet of paper",
+      "examples": [
+        {"en": "Right, uh, but why don't you just write it down on a piece of paper?", "zh": "没错 但你为什么不记在纸上呢"},
+        {"en": "I saw a piece of paper on her desk.", "zh": "在她办公桌上看到一张纸"},
+        {"en": "He said that he found it on a piece of paper in Laurie's office.", "zh": "他说他在劳里的办公室看到一张纸"},
+        {"en": "that were on that little sheet of paper that Jian‐Yang swallowed.", "zh": "就写在靳阳刚吞下的那张小纸条上"}
+      ]
+    },
+    {
+      "title": "文书/文件工作——不可数集合义",
+      "structure": "(a) lot of paper (to get through)",
+      "examples": [
+        {"en": "Lot of paper to get through.", "zh": "要签的文件可不少"},
+        {"en": "and sign that piece of paper.", "zh": "签个字就万事大吉了"}
+      ]
+    },
+    {
+      "title": "固定游戏名——猜拳",
+      "structure": "rock, paper, scissors",
+      "examples": [
+        {"en": "Rock, paper, scissors, shoot.", "zh": "石头 剪子 布"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "toilet paper", "meaning": "卫生纸/厕纸"},
+    {"phrase": "a piece of paper", "meaning": "一张纸"},
+    {"phrase": "a sheet of paper", "meaning": "一张纸"},
+    {"phrase": "rock, paper, scissors", "meaning": "石头剪刀布"},
+    {"phrase": "(a) lot of paper (to get through)", "meaning": "一堆要处理的文件"},
+    {"phrase": "(green) cotton paper", "meaning": "（戏称）纸币/美元"}
+  ],
+  "sample_note": "共12条命中，全部为名词用法。其中“rock, paper, scissors”和“green cotton paper”各仅1例，样本较少，已如实标注，不代表高频固定用法。"
+}

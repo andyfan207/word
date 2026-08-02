@@ -1,0 +1,34 @@
+{
+  "word": "festival",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中均带冠词或作为可数个体出现，如 the festival、my festival、a bad festival，是典型可数名词。"
+  },
+  "core_meaning": "定期举办的、围绕某一主题的公众庆祝或展示活动（如电影节、音乐节），也可泛指某种大型主题活动/庆典。",
+  "categories": [
+    {
+      "title": "真实/正式主题的节日、影展",
+      "structure": "the + (领域) + festival",
+      "examples": [
+        {"en": "Did you get my link to the Catalan animation festival?", "zh": "收到我发你的加泰罗尼亚电影节链接了吗"},
+        {"en": "Well, we should probably head to the festival, so...", "zh": "我们现在该去电影节了 所以"}
+      ]
+    },
+    {
+      "title": "剧中角色自创/虚构的主题活动节",
+      "structure": "my/your + festival（专有名 RussFest）",
+      "note": "剧中角色 Russ 自创了一个名为 RussFest 的活动，用 festival 泛指他自己筹办的这场大型主题活动/派对性质庆典，衍生出 festival-goers（参加者）一词。",
+      "examples": [
+        {"en": "It's the trailer for my festival, RussFest.", "zh": "这是我的节庆预告片 罗斯节"},
+        {"en": "Or your festival,", "zh": "也没空参加你的节日"},
+        {"en": "and I wanna have a bad festival!", "zh": "而且我不想让这个节过好"},
+        {"en": "and the number of hours left before the festival,", "zh": "和节前的工时数"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "animation festival", "meaning": "动画节/动画影展"},
+    {"phrase": "festival-goer(s)", "meaning": "节日/影展的参加者"}
+  ],
+  "sample_note": "共命中8条，其中5条集中在同一条剧情支线（Russ 筹办 RussFest），样本分布不均，但两种典型用法（真实影展、虚构自创活动）均有语料支撑。"
+}

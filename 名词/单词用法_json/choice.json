@@ -1,0 +1,51 @@
+{
+  "word": "choice",
+  "grammar": {
+    "countability": "可数为主，兼有惯用的零冠词短语",
+    "note": "指具体的某项选择/决定时是可数名词，可加冠词、修饰语或复数（a choice / your choice / career choice / thousands of choices）；但在\"have no choice\" \"have a choice\"等固定表达\"选择的余地\"义上，choice常不加复数、语义上更接近不可数的\"可选空间\"，属习语用法而非独立的不可数词性。"
+  },
+  "core_meaning": "choice指在若干可能性中做出的选择或决定，既可指选择这一行为/结果本身（一个具体的choice），也可指\"选择的余地/可能性\"（have (no) choice）。",
+  "categories": [
+    {
+      "title": "具体的选择/决定",
+      "structure": "a/one's/形容词 + choice",
+      "note": "指某一次具体做出的选择、决定或被选中的对象，常与形容词（best/better/popular）或所有格连用。",
+      "examples": [
+        {"en": "might not be the best choice for the meeting?", "zh": "是不是不太适合参加会议呢"},
+        {"en": "empty fucking chair is a better choice than I am.", "zh": "杰克那破空椅子都比我强"},
+        {"en": "It was my choice to leave the company,", "zh": "是我自己决定离开公司"},
+        {"en": "Yeah, actually, she... complimented your choice.", "zh": "实际上 她说你选得很好"},
+        {"en": "we mean no disrespect to you or your career choice. Okay?", "zh": "我们无意冒犯你的职业 好吗"},
+        {"en": "Popular choice. Later, Daniel.", "zh": "热门车型啊 回见 丹尼尔"}
+      ]
+    },
+    {
+      "title": "\"别无选择\"固定表达",
+      "structure": "have (no/not much of a) choice",
+      "note": "表示是否有选择的余地，几乎总以have (no) choice的固定搭配出现，choice在此不加复数。",
+      "examples": [
+        {"en": "Oh, and also, we don't seem to have a choice.", "zh": "而且我们好像也别无选择"},
+        {"en": "What choice do we have? Barker is the CEO.", "zh": "我们能怎么着呢 巴克是首席执行官"},
+        {"en": "You've got no choice, Richard.", "zh": "你没的选 理查德"},
+        {"en": "He sent in a professional headshot. We had no choice.", "zh": "他发给了我们专业头像 我们别无选择"},
+        {"en": "I don't really have a choice in this, do I?", "zh": "我没得选择 对吧"},
+        {"en": "You're not really giving me much of a choice.", "zh": "你真的没留给我什么选择的余地"}
+      ]
+    },
+    {
+      "title": "复数：可选项集合",
+      "structure": "choices",
+      "note": "低频，指多个可选项组成的集合，仅1例。",
+      "examples": [
+        {"en": "A simple Hooli search would yield thousands of choices.", "zh": "用互利引擎随便搜一下就有成千上万的结果", "phrase": "thousands of choices"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "have no choice / have a choice", "meaning": "别无选择／有选择的余地"},
+    {"phrase": "career choice", "meaning": "职业选择"},
+    {"phrase": "best/better/popular choice", "meaning": "最佳/更好/热门的选择"},
+    {"phrase": "give sb a choice", "meaning": "给某人选择的余地"}
+  ],
+  "sample_note": "共18条例句，其中约10条集中于\"have no choice\"这一固定表达，复数choices仅1例，样本对该义项覆盖有限。"
+}

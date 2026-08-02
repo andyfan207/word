@@ -1,0 +1,22 @@
+{
+  "word": "timer",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料样本仅1条，用法为\"the countdown timer\"，加定冠词the，可数名词典型用法；样本太少无法验证复数timers或不加定语的裸用timer等其他形式。"
+  },
+  "core_meaning": "本源含义是用来计时/倒计时的装置或机制（计时器），此处特指为某个流程设定的倒计时装置。",
+  "categories": [
+    {
+      "title": "计时/倒计时装置",
+      "structure": "start/set + the countdown timer",
+      "note": null,
+      "examples": [
+        {"en": "I have started the countdown timer", "zh": "已开启了倒计时"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "countdown timer", "meaning": "倒计时器"}
+  ],
+  "sample_note": "语料中仅命中1条例句（--exact精确匹配核实；auto词形展开曾因把timer与time误判为同源词根而带出336条无关噪音，已弃用，仅保留exact结果），样本量极低，无法覆盖timer表示'计时员（人）'等其他义项在剧中的使用情况。"
+}

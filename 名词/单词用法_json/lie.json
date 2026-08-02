@@ -1,0 +1,113 @@
+{
+  "word": "lie",
+  "grammar": {
+    "countability": "可数",
+    "note": "作名词的 lie 为可数名词，单数常带不定冠词'a lie'，复数'lies'表示多个谎言或笼统的'谎言'概念；语料中未见不可数用法。"
+  },
+  "core_meaning": "作名词的 lie 指'谎言'，即故意说出的不真实的话或误导性的陈述。lie 在英语里同时对应多个不同的词：不及物动词 lie（说谎）、不及物动词 lie（平躺，过去式为 lay）、及物动词 lay（放置），本文件仅保留名词'谎言'义项的用法，逐条排除了动词用法。",
+  "categories": [
+    {
+      "title": "'谎言'作表语/宾语，判定某话/某事为谎言",
+      "structure": "be/is/was (not) a lie",
+      "note": "常用 It's/That's/This was a lie 等结构直接判定某话为谎言，是最高频的名词用法",
+      "examples": [
+        {
+          "en": "It's not technically a lie.",
+          "zh": "理论上来讲不是骗他"
+        },
+        {
+          "en": "that comes out of your mouth is a lie.",
+          "zh": "都是谎言"
+        },
+        {
+          "en": "That's a lie.",
+          "zh": "你在骗人"
+        },
+        {
+          "en": "- That's a fuckin' lie. - Yeah.",
+          "zh": "-这绝对是谎话 -是的"
+        },
+        {
+          "en": "This was not a lie?",
+          "zh": "你不是在骗我"
+        },
+        {
+          "en": "And obviously, that was a lie.",
+          "zh": "很明显那就是谎言"
+        }
+      ]
+    },
+    {
+      "title": "复数 lies 表示'一系列谎言'",
+      "structure": "spread/be built on/caught in lies",
+      "note": "复数形式常与'散布、陷入、建立在'等动词搭配，表示笼统的、多个谎言构成的状态",
+      "examples": [
+        {
+          "en": "spreading lies about you. Right?",
+          "zh": "有种被侮辱的感觉 不是吗"
+        },
+        {
+          "en": "But if this company is built on lies,",
+          "zh": "但如果这公司只有通过撒谎才能存活"
+        },
+        {
+          "en": "I've caught you in a web of your own lies, haven't I?",
+          "zh": "我立马就抓到你撒谎了 对吧"
+        }
+      ]
+    },
+    {
+      "title": "动词 + a lie 结构，表示散布/兜售/说出一个谎言",
+      "structure": "spread/sell/say a lie",
+      "note": "lie 作及物动词的直接宾语，强调'制造/传播'谎言这一具体行为",
+      "examples": [
+        {
+          "en": "What if she's spreading this lie to everyone at this conference?",
+          "zh": "万一她把这胡话告诉所有参加会议的人怎么办"
+        },
+        {
+          "en": "to sell your lie!",
+          "zh": "能够三思"
+        },
+        {
+          "en": "You said a lie to Congress,",
+          "zh": "你对国会说了一个谎言"
+        }
+      ]
+    },
+    {
+      "title": "固定搭配（低频）",
+      "note": "低频但语义固定的复合搭配",
+      "examples": [
+        {
+          "phrase": "a lie of omission",
+          "en": "that your entire relationship is based on a lie of omission,",
+          "zh": "你们的爱情是建立在一长串谎言之上"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "tell/say a lie",
+      "meaning": "说谎/撒一个谎"
+    },
+    {
+      "phrase": "spread a lie/lies",
+      "meaning": "散布谎言"
+    },
+    {
+      "phrase": "be built on lies",
+      "meaning": "建立在谎言之上"
+    },
+    {
+      "phrase": "a web of lies",
+      "meaning": "谎言编织的网，弥天大谎"
+    },
+    {
+      "phrase": "a lie of omission",
+      "meaning": "隐瞒式谎言（通过省略真相而非直接说假话进行的欺骗）"
+    }
+  ],
+  "sample_note": "提取脚本按 lay/lie/lied/lies/lying 词形自动展开，共命中72条，其中混杂了三种不同的词：不及物动词 lie（说谎，如 lying to me/I lied）、不及物动词 lie（平躺，过去式 lay，如 lay down/lying around/he lay there）、及物动词 lay（放置/给出，如 lay out/lay claim/lay it on you），以及个别无关误收（如 lay-out 实为名词 layout 的连字符拼写，与动词 lay 无关）和分词作形容词的用法（a lying fuck）。逐条人工判断后，仅约13条为名词'谎言'用法，已据此归类；其中4条'Lie.'单字感叹句为猜谜/对质场景中'（那是个）谎言'的省略说法，示例中只保留代表性的1条，未逐条列出重复项。"
+}

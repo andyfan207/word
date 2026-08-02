@@ -1,0 +1,43 @@
+{
+  "word": "behalf",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中5条例句全部出现在固定介词短语\"on behalf of sb\"或\"on one's behalf\"中，不加冠词、不加复数，是典型的不可数、且几乎只在固定短语中使用的名词。"
+  },
+  "core_meaning": "behalf 本源指\"（代表某人利益而）行事的立场\"，几乎只出现在固定介词短语on behalf of / on one's behalf中，表示\"代表某人、为了某人的利益\"。",
+  "categories": [
+    {
+      "title": "代表某人（利益/立场）",
+      "structure": "on behalf of sb / on one's behalf",
+      "examples": [
+        {
+          "en": "I'm calling a behalf of Gavin Belson.",
+          "zh": "我代表盖文·贝尔森先生打电话给你"
+        },
+        {
+          "en": "On behalf of the entire Disrupt conference,",
+          "zh": "我代表本次创业展会的组委会"
+        },
+        {
+          "en": "I'm here on behalf of Twen-X recruiting,",
+          "zh": "我代表'二十几'招聘方前来"
+        },
+        {
+          "en": "Can I‐I take one out against myself on his behalf?",
+          "zh": "我能代表他给我自己搞一个吗"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "on behalf of sb",
+      "meaning": "代表某人"
+    },
+    {
+      "phrase": "on one's behalf",
+      "meaning": "代表某人（sb's放在behalf前）"
+    }
+  ],
+  "sample_note": "5条例句用法高度单一，全部是on behalf of的变体，故只归为一类；已选取4条代表性例句，1条重复的\"Also, on behalf of Jared,\"（S04E05）省略未收录。"
+}

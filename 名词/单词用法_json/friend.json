@@ -1,0 +1,65 @@
+{
+  "word": "friend",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中142条例句全部为可数名词用法，单数 a/one's friend 与复数 friends 均大量出现（如 best friend / friends of friends），未见任何名词化的不可数用法；另外语料中未出现 friend 作动词（如社交网络'加好友'的 to friend sb）的用例。"
+  },
+  "core_meaning": "friend 指与自己有情谊、相互喜爱信任的人，即'朋友'；可指现实中的挚友知己，也可引申指社交/网络语境中较松散的'联系人、好友'关系。",
+  "categories": [
+    {
+      "title": "朋友关系（核心义，泛指各类亲密程度的朋友）",
+      "structure": "a/one's (best/close/old) friend / friends",
+      "note": "语料中数量最多的用法，涵盖挚友、密友、工作认识的朋友、老朋友等各种程度的友谊关系。",
+      "examples": [
+        {"en": "He's my best friend.", "zh": "他是我最好的朋友"},
+        {"en": "I just got a text from my friend at TechCrunch.", "zh": "我在'科技博客'的一个朋友刚给我发了短信"},
+        {"en": "What? I have a lot of elderly friends.", "zh": "-什么 -我有很多忘年交"},
+        {"en": "imaginary friends to meet their emotional needs.", "zh": "假想的朋友来满足自己的情感需求"},
+        {"en": "a group of male friends.", "zh": "一群男性友人"}
+      ]
+    },
+    {
+      "title": "称呼语/呼语用法（直接称呼对方）",
+      "structure": "(Hello,/Hey,) friend / ..., my friend",
+      "note": "friend 不加冠词，直接用作称呼对方的呼语，多带亲近或江湖气的语气，常见于打招呼、告别或强调关系时。",
+      "examples": [
+        {"en": "Hello, friend.", "zh": "你好啊 朋友"},
+        {"en": "Eh, friend? We came here together.", "zh": "哥们 咱可是一起来的"},
+        {"en": "Greetings, friend, I'm not available right now.", "zh": "朋友你好 我现在有事不在"},
+        {"en": "That is one lucky mug, Holden, my friend.", "zh": "多么幸运的杯子 霍尔登 亲爱的朋友"}
+      ]
+    },
+    {
+      "title": "反讽/委婉/贬义引申用法",
+      "structure": "fake friend / \"friend\"（加引号）/ asshole friends",
+      "note": "friend 被反用或加引号，暗指并非真心朋友（如虚假的粉丝/用户），或作委婉说法替代更亲密的关系（如男朋友）。",
+      "examples": [
+        {"en": "You will now have one less fake friend.", "zh": "你又少了个假朋友"},
+        {"en": "\"My friend.\" He's actually my boyfriend.", "zh": "\"我的朋友\"其实是我的男朋友"},
+        {"en": "All my asshole friends keep getting", "zh": "我所有的狐朋狗友"}
+      ]
+    },
+    {
+      "title": "科技/社交软件语境中的'好友'（联系人，非真实友谊）",
+      "structure": "add a friend / control the friends",
+      "note": "剧中围绕聊天/视频通话App的情节里，friend 指软件中添加的联系人/好友关系，呼应本剧科技创业的主题，与前几类真实人际友谊的用法不同。",
+      "examples": [
+        {"en": "Hey, should we add another friend?", "zh": "我们要不要再加一个朋友进来"},
+        {"en": "How many friends can we conference at the same time?", "zh": "我们同时可以和多少人对话呢"},
+        {"en": "\"And control all of the friends.", "zh": "\"管理所有的朋友"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "best friend", "meaning": "最好的朋友"},
+    {"phrase": "close/personal friend", "meaning": "密友、私交好的朋友"},
+    {"phrase": "old friend", "meaning": "老朋友"},
+    {"phrase": "fake friend", "meaning": "虚假的朋友"},
+    {"phrase": "imaginary friend", "meaning": "假想的朋友"},
+    {"phrase": "make friends (with sb)", "meaning": "（与某人）交朋友"},
+    {"phrase": "friends with benefits", "meaning": "有性关系但非恋人的朋友（炮友）"},
+    {"phrase": "add a friend", "meaning": "（社交软件语境）添加好友/联系人"},
+    {"phrase": "Words with Friends", "meaning": "（专有名词）一款填字社交手游名称，双关friend本义"}
+  ],
+  "sample_note": null
+}

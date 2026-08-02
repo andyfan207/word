@@ -1,0 +1,116 @@
+{
+  "word": "view",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "可数名词。语料中\"views/viewing numbers\"（观看次数）、\"a view\"（界面/视角/景色）均可数，可加不定冠词或用复数；\"in one's view\"等固定表达虽不加冠词，仍属可数名词的习惯搭配，未见真正不可数用法。（语料中另有4处\"Mountain View\"为专有地名\"山景城\"，与普通名词 view 的词义无关，不计入以下分类。）"
+  },
+  "core_meaning": "view 本源指\"看/望\"这一视觉动作及其所见的景象，由此向两个方向抽象延伸：一是技术/媒体语境下\"呈现给人看的画面\"（软件界面、视频观看次数），二是心理认知上的\"看法、见解\"（如何看待某事）。",
+  "categories": [
+    {
+      "title": "界面/视角",
+      "structure": "settings view, god-view（软件UI术语）",
+      "examples": [
+        {
+          "en": "Hey, when you check out the settings view,",
+          "zh": "等你检查设置界面时"
+        },
+        {
+          "en": "Um, you added a god-view? When did you do that?",
+          "zh": "你加了上帝视角吗 什么时候干的"
+        },
+        {
+          "en": "Should we beta test the god-view?",
+          "zh": "我们要不要测试一下这个上帝视角"
+        },
+        {
+          "en": "Well, we have god-view on the beta,",
+          "zh": "我们可以监控测试版本"
+        }
+      ]
+    },
+    {
+      "title": "观看次数/点击量",
+      "structure": "views, viewing numbers（网络媒体语境）",
+      "examples": [
+        {
+          "en": "Oh, hey, we're up to 17 views.",
+          "zh": "我们有十七位观众了"
+        },
+        {
+          "en": "drew their attention to their low viewing numbers",
+          "zh": "让他们意识到浏览人数很低"
+        },
+        {
+          "en": "Hey, Gilfoyle, we're up to 50,000 views.",
+          "zh": "吉尔弗约尔 在线观看人数突破五万了"
+        },
+        {
+          "en": "I am getting so many paid views on your tell-all.",
+          "zh": "有许多读者付费看了你那篇大爆料"
+        }
+      ]
+    },
+    {
+      "title": "观点/看法",
+      "structure": "in one's view, views",
+      "examples": [
+        {
+          "en": "informing me that in his view this incident is...",
+          "zh": "告知我在他看来 他可以对此次事件"
+        },
+        {
+          "en": "No matter how repugnant their views are.",
+          "zh": "不论他们的观点多么惹人生厌"
+        },
+        {
+          "en": "suggested that you might have a different view.",
+          "zh": "认为你可能有不同的见解"
+        }
+      ]
+    },
+    {
+      "title": "景色/景观",
+      "structure": "breathtaking view",
+      "examples": [
+        {
+          "en": "at historical Pier Three, with a breathtaking view",
+          "zh": "第三港口富有历史性"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "in one's view",
+      "meaning": "依某人看来"
+    },
+    {
+      "phrase": "a different view",
+      "meaning": "不同的见解"
+    },
+    {
+      "phrase": "views（点击量）",
+      "meaning": "观看次数"
+    },
+    {
+      "phrase": "viewing numbers",
+      "meaning": "浏览/收看人数"
+    },
+    {
+      "phrase": "settings view",
+      "meaning": "设置界面"
+    },
+    {
+      "phrase": "god-view",
+      "meaning": "上帝视角（全局监控视角）"
+    },
+    {
+      "phrase": "rear-view mirror",
+      "meaning": "后视镜"
+    },
+    {
+      "phrase": "breathtaking view",
+      "meaning": "令人惊叹的景色"
+    }
+  ]
+}

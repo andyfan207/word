@@ -1,0 +1,106 @@
+{
+  "word": "girl",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，单数 a/this girl，复数 girls；语料中单复数均大量出现，未见不可数用法。"
+  },
+  "core_meaning": "girl 本源指年轻的女性/女孩，由此一方面保留字面本义（具体的某个女孩/年轻女性），另一方面在口语俚语中引申为\"女友/约会对象\"，复数 girls 还可泛指\"女性群体\"（与 guys 对举）。",
+  "categories": [
+    {
+      "title": "字面本义：（一个）女孩/年轻女性",
+      "structure": "a/this/that girl",
+      "note": "最常见的用法，指代具体的某一个女孩或年轻女性。",
+      "examples": [
+        {
+          "en": "It's weird having a girl in the house.",
+          "zh": "家里来了个女的感觉怪怪的"
+        },
+        {
+          "en": "There's this girl who's walking around,",
+          "zh": "有个姑娘到处说"
+        },
+        {
+          "en": "This girl is gonna kill me or get me killed.",
+          "zh": "这姑娘早晚会弄死我"
+        },
+        {
+          "en": "Is there a girl in there?",
+          "zh": "里面是有个姑娘吗"
+        }
+      ]
+    },
+    {
+      "title": "俚语引申：女友/约会对象",
+      "structure": "meet/find/get a girl",
+      "note": "口语中 girl 常特指恋爱/约会对象，相当于\"女友\"或\"搭讪到的女生\"，而非单纯的年龄描述。",
+      "examples": [
+        {
+          "en": "I actually, uh, I met a girl.",
+          "zh": "我...额...遇到了个妹子"
+        },
+        {
+          "en": "you have a girlfriend, Jared is getting laid with a girl.",
+          "zh": "你有女友 贾里德也能约到炮 跟妹子"
+        },
+        {
+          "en": "And yet, no girls.",
+          "zh": "然而你并没有女朋友"
+        },
+        {
+          "en": "Speaking of, I got this girl at the bar,",
+          "zh": "说到这个 我在吧台泡到这个妞"
+        }
+      ]
+    },
+    {
+      "title": "复数泛指：女性群体（与 guys 对举）",
+      "structure": "girls / guys or girls",
+      "note": "复数 girls 不特指年龄，泛指女性这一群体，常与 guys（男性）并列或对比使用，如搭讪、性别话题等语境。",
+      "examples": [
+        {
+          "en": "Not even the Goolybib guys were talking to girls.",
+          "zh": "连顾利拜的那些人都没去跟女人搭讪"
+        },
+        {
+          "en": "This house talks to girls.",
+          "zh": "这栋房子就足以搭讪了"
+        },
+        {
+          "en": "Or guys, or girls,",
+          "zh": "或者男人们 或是女人们"
+        }
+      ]
+    },
+    {
+      "title": "定语用法：girl(s) + 名词，特指未成年女孩/女子专属",
+      "structure": "girls' coding camp / underage girls",
+      "note": "此类用法强调年龄小或性别专属的群体，与前述\"约会对象\"义明显不同，常见于剧中涉及未成年编程营的争议情节。",
+      "examples": [
+        {
+          "en": "about a Pied Piper girls' coding camp.",
+          "phrase": "girls' coding camp",
+          "zh": "女子编程营一无所知"
+        },
+        {
+          "en": "You're using underage girls",
+          "phrase": "underage girls",
+          "zh": "你在利用未成年女孩"
+        },
+        {
+          "en": "of 50,000 little girls,",
+          "phrase": "little girls",
+          "zh": "的合法权益"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "meet a girl", "meaning": "遇到/结识一个女孩（多指约会对象）"},
+    {"phrase": "talk to girls", "meaning": "跟女生搭讪"},
+    {"phrase": "no girls", "meaning": "没有女朋友（口语引申）"},
+    {"phrase": "guys or girls", "meaning": "男人们或女人们（性别对举）"},
+    {"phrase": "girls' coding camp", "meaning": "女子编程营"},
+    {"phrase": "underage/little girls", "meaning": "未成年/年幼女孩"}
+  ],
+  "sample_note": null
+}

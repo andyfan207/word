@@ -1,0 +1,34 @@
+{
+  "word": "suggestion",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中suggestion均以可数名词形式出现，可加不定冠词（a suggestion）、物主限定词（this suggestion）或以复数形式出现（suggestions），未见不可数用法。"
+  },
+  "core_meaning": "建议、提议，指主动提出的想法或意见，供他人参考采纳。",
+  "categories": [
+    {
+      "title": "提出/给出建议",
+      "structure": "make a suggestion / give a suggestion",
+      "note": "以\"提建议\"这一动作为核心，常见于\"我能提个建议吗\"这类征询式表达。",
+      "examples": [
+        {"en": "Can I make a suggestion:?", "zh": "我能提个建议吗"},
+        {"en": "might I make a suggestion?", "zh": "我能提个建议吗"},
+        {"en": "I know it's probably not my place to give this suggestion,", "zh": "我知道可能不该由我来提这个建议"}
+      ]
+    },
+    {
+      "title": "建议（作为主语/宾语的实体）",
+      "structure": "one's suggestion(s)",
+      "note": "指代已提出的建议本身，作句子主语或前置成分。",
+      "examples": [
+        {"en": "My suggestions could actually help you beat me in this argument.", "zh": "我的建议反而能帮你们打败我"},
+        {"en": "One other suggestion--", "zh": "还有一个建议"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "make a suggestion", "meaning": "提出一个建议"},
+    {"phrase": "give a suggestion", "meaning": "给出建议"}
+  ],
+  "sample_note": "语料仅5条例句，样本量较小，均为\"建议/提议\"这一核心含义的常规用法，未见\"a suggestion of...\"（一丝迹象/暗示）这类引申义。"
+}

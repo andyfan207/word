@@ -1,0 +1,24 @@
+{
+  "word": "destiny",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中2条例句均为 \"(our) destiny\" 的单数形式，未出现冠词变化或复数形式，无法判断可数性全貌；一般认为该词多作不可数抽象名词使用。"
+  },
+  "core_meaning": "指注定要发生或达成的人生归宿/命运，强调一种超出偶然、带有必然性的走向；引申用法常与“自主掌控”搭配，强调把原本被动的“命运”变为主动可控的东西。",
+  "categories": [
+    {
+      "title": "命运/归宿（常与掌控义搭配）",
+      "structure": "our / one's (own) destiny",
+      "note": "语料中两例都强调“自己选择、自己掌握”的命运，带有主动色彩。",
+      "examples": [
+        {"en": "We chose this. This is our destiny.", "zh": "这是我们的选择 这就是我们的归宿"},
+        {"en": "Just us controlling our own destiny.", "zh": "我们完全掌握了自己的命运"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "control one's own destiny", "meaning": "掌握自己的命运"},
+    {"phrase": "this is our destiny", "meaning": "这就是我们的命运/归宿"}
+  ],
+  "sample_note": "语料中仅命中2条例句，均为 \"(our) destiny\" 的固定搭配，未见 destined to 等其他常见形式，样本量极少，仅供参考。"
+}

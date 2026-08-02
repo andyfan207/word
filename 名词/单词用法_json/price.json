@@ -1,0 +1,63 @@
+{
+  "word": "price",
+  "grammar": {
+    "countability": "可数名词，常以单数出现（the price / a price / prices），比喻义\"代价\"也是可数单数（the price of X）；其动名词/派生形式 pricing 在语料中作不可数名词使用（表示\"定价（行为/策略）\"，如 surge pricing、Russ's pricing）。",
+    "note": "32条命中中有3条是动词/形容词用法：#1「futures priced so low」（被动语态动词\"定价\"）、#9「being priced out」（动词短语\"因价高被挤出\"）、#18「an absurdly over-priced electric car」（形容词 over-priced 修饰名词），均已排除，不计入名词分类；其余29条为名词用法（含4条 pricing 动名词-复合名词用法）。"
+  },
+  "core_meaning": "price 的本源含义是\"价格/价钱\"，即为获得某物所需支付的金钱数额；由此隐喻引申出\"为达成某事所付出的代价\"这一抽象义，是语料中另一高频用法。",
+  "categories": [
+    {
+      "title": "字面：价格/价钱",
+      "structure": "the price of X / a...price",
+      "note": "最常见用法，指商品、服务或货币的具体价格。",
+      "examples": [
+        {"en": "And now, if the shortage spikes the global price", "zh": "那么 如果短缺使得全球价格上涨"},
+        {"en": "does anyone-- does anyone know the price of a Domino's pizza?", "zh": "有人 有人知道达美乐披萨的价格吗"},
+        {"en": "Whenever the price of Bitcoin dips below a certain value,", "zh": "当比特币价格跌破某个值时"},
+        {"en": "that our price just shot up.", "zh": "让我们的价格飙升"}
+      ]
+    },
+    {
+      "title": "隐喻引申：代价",
+      "structure": "the price of X / put a price on X",
+      "note": "由\"价格\"隐喻延伸为为达成某事、坚持某种立场所付出的代价，常与 ethics、dignity、leadership 等抽象名词搭配。",
+      "examples": [
+        {"en": "But that is the price of leadership.", "zh": "但这就是领导的代价"},
+        {"en": "Hard work is the price of greatness,", "zh": "付出才能成就伟大"},
+        {"en": "but can you put a price on dignity?", "zh": "但尊严有价格吗"},
+        {"en": "I mean, you can't put a price on ethics.", "zh": "我是说道德是无价的"}
+      ]
+    },
+    {
+      "title": "商业固定搭配：定价/议价",
+      "structure": "set a price / price point / name your price",
+      "note": "涉及商业谈判、定价策略的固定搭配。",
+      "examples": [
+        {"en": "then I can set my own price.", "zh": "这样我就能自己定价"},
+        {"en": "You don't have a price point, I do,", "zh": "你给不出实际的价格 可我有"},
+        {"en": "Just name your price.", "zh": "你报个价吧"},
+        {"en": "into Gavin's price fixing and anti-competitive behavior", "zh": "调查盖文在'互利'期间的价格垄断"}
+      ]
+    },
+    {
+      "title": "派生动名词：pricing（定价行为/策略）",
+      "structure": "pricing / ...pricing strategy",
+      "note": "price 的动名词形式，在语料中已固化为独立名词，表示\"定价\"这一行为或策略，作不可数名词。",
+      "examples": [
+        {"en": "Well, with preconstruction pricing,", "zh": "按照期房的价格算"},
+        {"en": "Damn it. Surge pricing.", "zh": "该死 高峰溢价"},
+        {"en": "with a moving average pricing strategy when you launch.", "zh": "费心采用移动平均定价策略"},
+        {"en": "Russ's pricing keeps tripping us up.", "zh": "罗斯的定价一直拖我们后退"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the price of X", "meaning": "X的价格/代价"},
+    {"phrase": "put a price on X", "meaning": "给X标价（常用于反问\"X是无价的\"）"},
+    {"phrase": "price point", "meaning": "价位"},
+    {"phrase": "name your price", "meaning": "开个价吧"},
+    {"phrase": "price fixing", "meaning": "价格垄断/操纵定价"},
+    {"phrase": "surge pricing", "meaning": "（需求高峰期的）动态涨价"}
+  ],
+  "sample_note": "32条命中中有3条经核实为动词/形容词用法（priced so low的被动语态、being priced out的动词短语、over-priced的形容词），已排除；剩余29条名词用法中含4条pricing动名词-名词化用法，一并纳入分类。"
+}

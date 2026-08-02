@@ -1,0 +1,37 @@
+{
+  "word": "weather",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中'some weather'（不加复数、泛指）及'the weather channel'均体现weather作不可数名词的典型用法；未见复数形式weathers。"
+  },
+  "core_meaning": "指某地某时的气象状况（气温、降水、风等），为不可数名词；同形的动词weather（经受住、挺过）不属于本词条统计范围。",
+  "categories": [
+    {
+      "title": "字面：天气状况",
+      "structure": "some/the weather",
+      "examples": [
+        {
+          "en": "Hey, there's some weather over the ocean",
+          "zh": "海上天气不太好"
+        }
+      ]
+    },
+    {
+      "title": "复合词：天气频道",
+      "structure": "the weather channel",
+      "examples": [
+        {
+          "en": "Well, aren't you-- aren't you watching the weather channel?",
+          "zh": "难道你没看气象频道吗"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "weather the storm/challenges",
+      "meaning": "挺过难关/经受住考验（动词用法，非本词条名词用法，附带提示避免混淆）"
+    }
+  ],
+  "sample_note": "'weather'共命中4条：其中2条为动词'weather the storm/challenges'（挺过、经受住，已排除），真正的名词用法仅2条（分别是'some weather'和'the weather channel'）。样本量极小，无法充分归纳其名词用法全貌。"
+}

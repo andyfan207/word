@@ -1,0 +1,103 @@
+{
+  "word": "thing",
+  "grammar": {
+    "countability": "可数",
+    "note": "thing 单复数规则变化（thing/things），是英语中最泛化的可数代称名词，几乎可指代任何具体物品、抽象事件或情境。注：脚本自动词形展开对 \"thing\" 存在已知bug，会误加\"the\"\"thy\"两个不相关词形导致命中数虚高至6000+条，已改用精确匹配 thing/things 重新提取，实际有效命中376条。"
+  },
+  "core_meaning": "thing 本源泛指任何具体的\"物品/东西\"，由此高度虚化为对不特定事件、话题、情况、能力特长等一切事物的万能替代词，是英语口语中使用频率最高的泛指名词，功能上常与代词化的\"这个/那个/这事\"对应。",
+  "categories": [
+    {
+      "title": "泛指具体物品/东西",
+      "structure": "this/that thing",
+      "note": "指代某个说话人懒得或不便具体命名的物件，如设备、产品原型等。",
+      "examples": [
+        {"en": "and we'll see whether this thing can do what you say it does.", "zh": "测试下你的引擎是否真如你所说的那么好"},
+        {"en": "Well, then we're fucked. This thing is gonna crash any second.", "zh": "那我们完蛋了 这玩意随时都可能崩溃"},
+        {"en": "Hmm. How the hell does this thing work?", "zh": "这玩意到底是怎么换的"}
+      ]
+    },
+    {
+      "title": "泛指事情/情况（不特指某物）",
+      "structure": "this/that thing, a [adj] thing",
+      "note": "指代某件正在讨论的事情，往往可用\"这事/那事\"直接对应翻译。",
+      "examples": [
+        {"en": "You say that like it's a bad thing.", "zh": "你说的好像这是什么坏事"},
+        {"en": "Gavin, is it possible that this is a good thing?", "zh": "盖文 这有没有可能是一件好事"},
+        {"en": "That was the gutsiest thing I've ever seen.", "zh": "我第一次见这么勇敢的行为"}
+      ]
+    },
+    {
+      "title": "话题/事件代称：X thing",
+      "structure": "the [专有名词/话题] thing",
+      "note": "口语中把某个具体话题、公司、新闻事件简化为\"XX那事/那件事\"，是极高频的口语简化结构。",
+      "examples": [
+        {"en": "this whole Peter Gregory, Gavin Belson thing.", "zh": "彼得·格里高利 盖文·贝尔森的事"},
+        {"en": "you know, the TechCrunch thing", "zh": "我知道 但是\"科技信息汇\"这事刚完"},
+        {"en": "This file sync thing is confusing.", "zh": "搞不懂什么 文件同步 之类的"}
+      ]
+    },
+    {
+      "title": "固定句式：here's/that's the thing",
+      "structure": "here's the thing / that's the thing / the thing is...",
+      "note": "口语中引出重点、转折或问题所在的高频固定说法，几乎每季反复出现。",
+      "examples": [
+        {"en": "- That's fine. - So here's the thing.", "zh": "-没关系 -事情是这样的"},
+        {"en": "Well, the thing is we agreed on a thousand.", "zh": "咱们不是说好一千吗"},
+        {"en": "The thing is, Peter tended to cling to things,", "zh": "彼得一向很坚持"}
+      ]
+    },
+    {
+      "title": "do the right/wrong thing（固定短语）",
+      "structure": "do the right thing / a good thing to do",
+      "note": "\"做正确的事\"是全剧反复出现的道德判断句式。",
+      "examples": [
+        {"en": "I'm just trying to do the right thing here.", "zh": "我只是想做我应做的"},
+        {"en": "But I think it's the right thing to do.", "zh": "但我觉得就该这么做"},
+        {"en": "For once, I wanna do the right thing!", "zh": "就一次 我想做正确的事"}
+      ]
+    },
+    {
+      "title": "things（复数）：泛指局势/情况",
+      "structure": "things are/have + adj./ways",
+      "note": "复数 things 常整体表示\"事态、局势\"，而非若干件具体的东西。",
+      "examples": [
+        {"en": "Things are just really different at Raviga,", "zh": "'拉维加'的情况发生了一些变化"},
+        {"en": "Things have changed.", "zh": "世道不一样了"},
+        {"en": "so let's try to keep things brief.", "zh": "所以请大家尽量长话短说"}
+      ]
+    },
+    {
+      "title": "one's thing：某人的特长/风格",
+      "structure": "sb's thing / it's sb's thing",
+      "note": "指某人擅长或典型代表性的行为特质。",
+      "examples": [
+        {"en": "That's like your thing.", "zh": "就好像你的超能力一样"},
+        {"en": "Yeah, it's sort of his thing.", "zh": "是啊 他就是这种人"},
+        {"en": "That's a... that's a Jared thing.", "zh": "是贾里德说的"}
+      ]
+    },
+    {
+      "title": "固定短语：no such thing / first thing / next thing (I knew)",
+      "structure": "no such thing / first thing (tomorrow) / next thing I knew",
+      "note": "三个独立但低频的习语，分别表示\"没有这种事\"\"一早/首先\"\"转眼间\"。",
+      "examples": [
+        {"en": "There's no such thing.", "zh": "才不会有这种事"},
+        {"en": "I'll send them over first thing tomorrow.", "zh": "我明天一早就带他们过去"},
+        {"en": "Next thing I knew, I was 70 miles away,", "zh": "结果等我醒过来 我已经跑出70 英里了"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "here's the thing / that's the thing", "meaning": "问题/重点是这样的"},
+    {"phrase": "do the right thing", "meaning": "做正确的事"},
+    {"phrase": "a good/bad thing", "meaning": "好事/坏事"},
+    {"phrase": "one more thing", "meaning": "还有一件事"},
+    {"phrase": "no such thing", "meaning": "没有这种事"},
+    {"phrase": "first thing (tomorrow)", "meaning": "一大早/首先做的事"},
+    {"phrase": "next thing I knew", "meaning": "转眼间/紧接着就"},
+    {"phrase": "it's sb's thing", "meaning": "是某人的特长/风格"},
+    {"phrase": "the [话题] thing", "meaning": "……那件事（口语简化指代某话题）"},
+    {"phrase": "all things considered", "meaning": "综合考虑/总的来说"}
+  ],
+  "sample_note": "thing/things 在语料中共命中376条（脚本默认词形展开因lemminflect对\"thing\"的bug误报6030条，已用--exact精确匹配thing/things人工核实为376条有效例句），是极高频泛指代词化名词。因数量庞大，采用通读全部命中后归纳固定搭配、每类只挑3条代表性例句的方式呈现，未逐条穷举高度重复的同类句子。"
+}

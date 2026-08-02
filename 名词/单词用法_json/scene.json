@@ -1,0 +1,47 @@
+{
+  "word": "scene",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中所有例句均作可数名词使用，前面加 the/a 或以固定短语形式出现（the scene of the crime, cause a scene, the food scene），未见不可数用法。"
+  },
+  "core_meaning": "scene 本义指戏剧、电影中的一个\"场景/情节片段\"，由此引申出\"（事件发生的）现场\"（scene of the crime）、\"（吵闹或引人注目的）场面\"（cause a scene）以及\"（某个领域/行业的）圈子、氛围\"（the food scene）等用法。",
+  "categories": [
+    {
+      "title": "（案发）现场",
+      "structure": "the scene of the crime",
+      "examples": [
+        {"en": "if the criminal returns to the scene of the crime.", "zh": "设下埋伏等这犯罪分子自投罗网"},
+        {"en": "Fleeing the scene of the crime? Crime?", "zh": "要负罪潜逃了吗 什么罪"}
+      ]
+    },
+    {
+      "title": "（戏剧/电影）场景，目击的画面",
+      "structure": "a/that...scene",
+      "examples": [
+        {"en": "Every day here has been like that shopping-spree scene.", "zh": "在这里的每一天都好似电影里那购物情节"},
+        {"en": "I'm sorry that you had to witness that scene in there.", "zh": "很抱歉让你目睹了里面的场景"}
+      ]
+    },
+    {
+      "title": "吵闹/引人注目的场面",
+      "structure": "cause a scene",
+      "examples": [
+        {"en": "of phony dietary restrictions just to cause a scene.", "zh": "一份假的饮食限制清单 就为了出点风头"}
+      ]
+    },
+    {
+      "title": "（行业/领域的）圈子，氛围",
+      "structure": "the...scene",
+      "examples": [
+        {"en": "the food scene in the Dirty South.", "zh": "说那边吃的不错"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "the scene of the crime", "meaning": "犯罪现场"},
+    {"phrase": "cause a scene", "meaning": "当众大吵大闹，出洋相"},
+    {"phrase": "witness a scene", "meaning": "目睹一个场面"},
+    {"phrase": "the ... scene", "meaning": "……圈子/……界（如美食界）"}
+  ],
+  "sample_note": "该词命中例句较少（仅6条），\"行业圈子\"这一引申义仅有1条例句支撑，代表性有限。"
+}

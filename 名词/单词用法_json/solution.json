@@ -1,0 +1,38 @@
+{
+  "word": "solution",
+  "grammar": {
+    "countability": "可数",
+    "note": "solution在表示\"解决办法\"时为可数名词，常见a/the solution (to sth)的用法；在科技行业作产品/公司命名用语时（如XX Solutions）通常首字母大写、以复数形式出现，接近专有名词化用法，但本质上仍是可数名词。"
+  },
+  "core_meaning": "solution本义指针对某个问题（problem）想出或找到的解决办法/方案，强调\"解开、解答\"的结果；在科技/商业语境中也常被直接用作产品或服务的营销称谓，表示\"技术解决方案\"，此时常见于公司名或产品描述中。",
+  "categories": [
+    {
+      "title": "解决办法/解决方案（常与介词to搭配）",
+      "structure": "a/the solution (to sth)",
+      "examples": [
+        {"en": "It doesn't matter. I have a solution.", "zh": "这无关紧要 我有办法了"},
+        {"en": "We have a solution for these problems", "zh": "也找到了解决方案"},
+        {"en": "And your solution to that was to go into business with him?", "zh": "而你的解决办法就是和他合作"},
+        {"en": "Ignore them? What the fuck kind of solution is that?", "zh": "无视他们 这算是什么解决方案"},
+        {"en": "It developed a general solution", "zh": "它开发出了多项式时间内的通用解"}
+      ]
+    },
+    {
+      "title": "科技产品/公司命名中的固定用语",
+      "structure": "[限定词/形容词] + Solution(s)",
+      "note": "常用于公司名或产品宣传语，搭配限定形容词（digital、enterprise、multi-platform等），首字母通常大写，属专有名词化的复合名词用法。",
+      "examples": [
+        {"en": "SysBit Digital Solutions.", "zh": "系统比特数字解决方案"},
+        {"en": "a cloud based multi-platform solution", "zh": "我们是一个基于云端的多平台解决方案"},
+        {"en": "The ultimate enterprise data storage solution.", "zh": "企业数据存储的终极解决方案"},
+        {"en": "with Maleant Data Systems Solutions.", "zh": "（公司名：Maleant数据系统解决方案）"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "a solution to sth", "meaning": "针对某问题的解决办法"},
+    {"phrase": "have/find a solution", "meaning": "想出/找到解决办法"},
+    {"phrase": "[Adj] Solution(s)（公司/产品命名）", "meaning": "XX解决方案（科技行业常见命名方式）"}
+  ],
+  "sample_note": "语料共命中16条，均为名词用法。其中约10条为一般\"解决办法\"类用法，6条为科技产品/公司命名中的\"Solution(s)\"，已分类挑选代表性例句，未逐条收录全部命中。"
+}

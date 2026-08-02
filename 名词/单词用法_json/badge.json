@@ -1,0 +1,32 @@
+{
+  "word": "badge",
+  "grammar": {
+    "countability": "可数",
+    "note": "语料中三例均为可数用法：your employee badge / my Hooli badge / your badge，均可加物主限定词，指代具体的一枚工牌/徽章。"
+  },
+  "core_meaning": "本义指佩戴或出示的一枚身份标识牌（工作证、警徽、会员徽章等），核心是'证明身份/所属机构或职权'的实物凭证。",
+  "categories": [
+    {
+      "title": "员工/机构身份证件（工牌）",
+      "structure": "employee badge / [公司名] badge",
+      "note": "指代表个人隶属某公司或机构的身份证件。",
+      "examples": [
+        {"en": "So, which one do you want on your employee badge?", "zh": "你员工牌上的照片想用哪种胡子呢"},
+        {"en": "Here's my Hooli badge.", "zh": "这是我的'互利'胸牌"}
+      ]
+    },
+    {
+      "title": "被收回badge = 被解除职务/开除的委婉说法",
+      "structure": "relieve sb of their badge",
+      "note": "以'收回工牌/徽章'象征剥夺某人的职位或权力，是英语中常见的委婉表达（类似警察被收缴警徽=被停职/开除）。",
+      "examples": [
+        {"en": "...and relieve you of your badge.", "zh": "并收回你的胸牌"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "employee badge", "meaning": "员工工牌"},
+    {"phrase": "relieve sb of their badge", "meaning": "收回某人的工牌（委婉指解职/开除）"}
+  ],
+  "sample_note": "语料中仅命中3条例句，样本量偏低，但3条分别对应'持有badge'与'被收回badge'两个方向，分类相对清晰，未做过度引申。"
+}

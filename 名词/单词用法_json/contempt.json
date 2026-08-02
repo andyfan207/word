@@ -1,0 +1,24 @@
+{
+  "word": "contempt",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中均为抽象不可数用法，常见于介词固定搭配(out of contempt / with contempt)，不加冠词、不加复数。"
+  },
+  "core_meaning": "contempt 指对某人或某事强烈的轻蔑、鄙视之情，属抽象不可数名词。",
+  "categories": [
+    {
+      "title": "轻蔑/鄙视之情",
+      "structure": "with/out of contempt",
+      "note": "均出现于介词短语中，描述以轻蔑态度对待某人或因轻蔑而做某事。",
+      "examples": [
+        {"en": "I shan't be attending out of contempt,", "zh": "我不会去白白受辱的"},
+        {"en": "with someone who treats support staff with such contempt?", "zh": "如此轻蔑的人一起做生意呢"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "out of contempt", "meaning": "出于轻蔑"},
+    {"phrase": "treat sb with contempt", "meaning": "以轻蔑态度对待某人"}
+  ],
+  "sample_note": "脚本共命中2条，样本量极小；法律术语'contempt of court'（藐视法庭）等常见搭配未见于本剧语料，故未列出，也未编造例句凑数。"
+}

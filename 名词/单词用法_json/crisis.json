@@ -1,0 +1,35 @@
+{
+  "word": "crisis",
+  "grammar": {
+    "countability": "可数（复数形式为 crises）",
+    "note": "语料中出现单数 a crisis 用法（an existential crisis, the Great...Crisis of 1894）及裸单数用于固定短语 crisis mode/crisis averted，也出现复数 crises（the next crises 语境中脚本自动匹配到的词形之一），整体表现为标准可数名词。"
+  },
+  "core_meaning": "crisis 本义指情况急转直下、局势危急、需要紧急应对的关键转折点，既可指抽象的心理/情感危机，也可指具体的历史事件（常大写作专有名词，如 the ... Crisis of 1894）。",
+  "categories": [
+    {
+      "title": "危机状态/紧急局面",
+      "structure": "in crisis (mode); the next crisis; crisis averted",
+      "examples": [
+        {"en": "We were in crisis mode, okay?", "zh": "我们本来身处危机之中 好吗"},
+        {"en": "but crisis averted,", "zh": "但现在危机解除了"},
+        {"en": "What about the next crisis, Richard?", "zh": "那下次危机来临时怎么办 理查德"}
+      ]
+    },
+    {
+      "title": "具体（历史/心理）危机事件",
+      "structure": "the [专有名词] Crisis; an existential crisis",
+      "note": "可作专有名词化的历史事件名（首字母大写），也可与 existential 等形容词搭配指具体的心理危机。",
+      "examples": [
+        {"en": "the Great London Horse Manure Crisis of 1894.", "zh": "1984 年伦敦马粪大危机"},
+        {"en": "It's some kind of existential crisis he's having.", "zh": "就好像他的存在感受到了威胁"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "in crisis mode", "meaning": "处于危机应对状态"},
+    {"phrase": "crisis averted", "meaning": "危机已解除"},
+    {"phrase": "the next crisis", "meaning": "下一场危机"},
+    {"phrase": "existential crisis", "meaning": "存在主义危机/自我怀疑的心理危机"}
+  ],
+  "sample_note": "全语料仅命中5条，样本量偏少，分类基于这5条例句如实归纳，未做额外扩展。"
+}

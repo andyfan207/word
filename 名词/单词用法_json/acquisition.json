@@ -1,0 +1,36 @@
+{
+  "word": "acquisition",
+  "grammar": {
+    "countability": "两者皆有",
+    "note": "指具体某一笔收购/交易时是可数名词，常见 an acquisition / the acquisition of X 结构，可加不定冠词、可加 of 短语限定；作为泛指的抽象行为或活动（如 customer acquisition 获客）时不加冠词、不用复数，接近不可数用法。"
+  },
+  "core_meaning": "acquisition 源自动词 acquire（获得、取得），核心含义是“取得某物（尤指所有权）的行为或结果”。语料中几乎全部用于商业语境，绝大多数指“收购（一家公司/一笔资产）”这一交易本身，也有一处指“获取（客户等资源）”这一抽象过程。",
+  "categories": [
+    {
+      "title": "企业并购/收购（具体交易）",
+      "structure": "an acquisition of $X / the acquisition of X / acquisition offer, deal",
+      "note": "语料中最主要的用法，指公司间的收购交易本身，可以是具体金额、具体标的公司，也可以泛指“一桩收购”。",
+      "examples": [
+        {"en": "so they shoved an acquisition down my throat.", "zh": "他们就随便出个收购价打发了我"},
+        {"en": "Yeah, an acquisition of $200 million, right?", "zh": "对 出价两亿美元收购 不是吗"},
+        {"en": "This is an acquisition offer,", "zh": "这是一份收购合同"},
+        {"en": "‐ the acquisition of Hooli? ‐ Yes, I am aware.", "zh": "-刚刚主导合并了互利 -我知道"}
+      ]
+    },
+    {
+      "title": "获客/招揽（抽象活动，不指具体交易）",
+      "structure": "customer acquisition (strategy)",
+      "note": "作为固定搭配 customer acquisition，指“获取用户”这一持续性的抽象活动，不加冠词，语料中仅1条。",
+      "examples": [
+        {"en": "So, um, I ironed out our customer acquisition strategy,", "zh": "我已经写完了吸引用户策略"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "acquisition offer", "meaning": "收购要约/收购报价"},
+    {"phrase": "acquisition deal", "meaning": "收购交易"},
+    {"phrase": "the acquisition of X", "meaning": "对X（公司/资产）的收购"},
+    {"phrase": "customer acquisition", "meaning": "获客（获取用户）"},
+    {"phrase": "finalize an acquisition", "meaning": "敲定一桩收购"}
+  ]
+}

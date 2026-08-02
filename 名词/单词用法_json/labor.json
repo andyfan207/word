@@ -1,0 +1,43 @@
+{
+  "word": "labor",
+  "grammar": {
+    "countability": "不可数",
+    "note": "语料中 labor 均作不可数集合名词，指\"劳动力/劳工整体\"，或作定语修饰其他名词（labor pool, labor practices, Labor Code），不加冠词、不用复数。脚本按词形展开还查询了 labored/laboring 等动词形式，但语料中没有对应命中句，即本批语料未见 labor 作动词（如 labor over something）的用法。"
+  },
+  "core_meaning": "labor 本源指\"体力/工作意义上的劳动\"，由此集合化为对\"劳动者/劳工群体\"的统称（与 management 资方相对），并常作定语构成 labor pool、labor practices、Labor Code 等复合表达。",
+  "categories": [
+    {
+      "title": "劳工/劳动力（集合名词，与资方相对）",
+      "structure": "labor（作workforce整体）",
+      "examples": [
+        {"en": "and his negotiations with labor were extremely delicate.", "zh": "他跟工人方谈判的时候还非常有技巧"},
+        {"en": "have used unfair trade and labor practices", "zh": "用不公平的贸易和劳工政策"},
+        {"en": "as slave labor for a fake Amazon review farm?", "zh": "像奴隶一样做亚马逊的假评论"}
+      ]
+    },
+    {
+      "title": "固定搭配：labor pool（劳动力储备/资源）",
+      "structure": "cheap/skilled labor pool",
+      "examples": [
+        {"en": "in this part of the world with cheap labor pools.", "zh": "还有其他国家有大量廉价劳动力"},
+        {"en": "They've got a skilled labor pool", "zh": "他们有技术熟练的劳动力储备"}
+      ]
+    },
+    {
+      "title": "作定语：法律/政策术语",
+      "structure": "Labor Code",
+      "examples": [
+        {"en": "then pursuant to California Labor Code,", "zh": "那么根据《加利佛尼亚州劳动法》"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "labor pool", "meaning": "劳动力储备/资源"},
+    {"phrase": "cheap labor", "meaning": "廉价劳动力"},
+    {"phrase": "skilled labor", "meaning": "技术熟练劳动力"},
+    {"phrase": "slave labor", "meaning": "奴隶劳动/血汗劳工"},
+    {"phrase": "labor practices", "meaning": "劳工政策/用工做法"},
+    {"phrase": "Labor Code", "meaning": "劳动法"}
+  ],
+  "sample_note": "仅6条命中，均为\"劳动力/劳工\"集合名词或其定语用法，未出现 labor 作动词（如 labored over something）或表示\"分娩\"（go into labor）等其他常见义项；虽然脚本自动展开了 labored/laboring 词形，但语料中未命中相应例句，已确认排除动词用法。"
+}

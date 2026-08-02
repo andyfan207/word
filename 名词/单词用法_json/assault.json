@@ -1,0 +1,46 @@
+{
+  "word": "assault",
+  "grammar": {
+    "countability": "可数为主（样本较少）",
+    "note": "作\"（一次）攻击/侵犯行为\"讲时可数，可加不定冠词或用作可数事件（an assault，reports an assault）；作罪名/复合修饰语时（assault convictions、sexual assault）常不加冠词，接近不可数用法。样本量小，判断仅供参考。"
+  },
+  "core_meaning": "assault 本源指\"对他人身体或言语上的攻击行为\"，法律语境下常指人身侵犯/暴力犯罪行为，也可构成复合名词修饰其他词（assault convictions）。该词也高频作及物动词使用（assault sb），本文件已排除动词用例，只收名词。",
+  "categories": [
+    {
+      "title": "攻击/侵犯行为（名词，事件或罪名）",
+      "structure": "an assault / sexual assault / assault convictions",
+      "examples": [
+        {
+          "en": "and tell a guy with three assault convictions",
+          "zh": "敢告诉那个有三次暴力犯罪前科的人",
+          "phrase": "assault convictions"
+        },
+        {
+          "en": "I'm pretty sure that's sexual assault.",
+          "zh": "我很确定那算性骚扰",
+          "phrase": "sexual assault"
+        },
+        {
+          "en": "until a Richard Hendricks reports an assault,",
+          "zh": "理查德·亨德里克斯报案之前",
+          "phrase": "an assault"
+        }
+      ]
+    }
+  ],
+  "collocations": [
+    {
+      "phrase": "assault convictions",
+      "meaning": "暴力犯罪前科"
+    },
+    {
+      "phrase": "sexual assault",
+      "meaning": "性侵犯"
+    },
+    {
+      "phrase": "report an assault",
+      "meaning": "报案称遭到侵犯/攻击"
+    }
+  ],
+  "sample_note": "自动展开命中6条（含 assaulted/assaulting 词形），其中2条（was brutally assaulted）为被动语态动词用法、1条（verbally assault my transfusion associate）为及物动词用法，均已排除；仅剩3条为真正名词用法，样本较小，未编造额外例句凑数。"
+}

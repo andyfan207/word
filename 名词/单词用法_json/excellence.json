@@ -1,0 +1,20 @@
+{
+  "word": "excellence",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "语料中唯一例句'except excellence'未加冠词或复数，倾向不可数用法，与词典对该词（抽象性质名词，通常不可数）的一般描述一致，但仅凭1条例句无法给出确定结论。"
+  },
+  "core_meaning": "excellence 指'卓越、优异'这一抽象品质或达到的最高水准，是对某种品质程度的性质性描述。",
+  "categories": [
+    {
+      "title": "卓越/优秀（抽象品质）",
+      "structure": "excellence（不加冠词）",
+      "note": "语料中该句为对话片段，缺乏完整上下文，仅能确认其作为抽象性质名词使用。",
+      "examples": [
+        {"en": "- Yeah, except excellence. - Okay.", "zh": "-只有优秀的工作 -好吧"}
+      ]
+    }
+  ],
+  "collocations": [],
+  "sample_note": "该词在语料中仅命中1条例句，且为对话片段，缺乏完整语境，无法据此归纳出稳定的固定搭配，固定搭配表暂空，未做超出语料的编造补充。"
+}

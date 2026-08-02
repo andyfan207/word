@@ -1,0 +1,22 @@
+{
+  "word": "logistics",
+  "grammar": {
+    "countability": "样本不足未判定",
+    "note": "唯一命中例句中 logistics 作定语修饰 teams（logistics teams），未出现其独立作主语/宾语的用例。英语中该词本身以 -s 结尾但通常按不可数/单数概念处理（类似 mathematics、economics），语料样本太少，无法就此进一步验证。"
+  },
+  "core_meaning": "logistics 指为完成某项复杂任务（尤指商业运营、活动组织、军事行动）而进行的整体规划与资源协调工作，即人员、物资、时间等方面的统筹安排，对应中文“物流/后勤（保障）”。",
+  "categories": [
+    {
+      "title": "作定语修饰名词，表示“负责物流/后勤的（团队等）”",
+      "structure": "logistics + team(s)",
+      "note": "语料中唯一例句为此结构，指公司内负责协调各项事务的团队。",
+      "examples": [
+        {"en": "logistics teams, they're all ready to go.", "zh": "还有物流团队 都已经准备就绪"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "logistics team", "meaning": "物流/后勤团队"}
+  ],
+  "sample_note": "该词在语料中仅命中1条例句，样本量极低，无法覆盖其完整用法（如作独立主语/宾语、与 logistical 等衍生词的对比），仅供参考。"
+}

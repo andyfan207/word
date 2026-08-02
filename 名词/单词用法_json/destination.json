@@ -1,0 +1,36 @@
+{
+  "word": "destination",
+  "grammar": {
+    "countability": "可数",
+    "note": "可数名词，语料中单数 destination（GPS导航场景）与复数 destinations（引申义）均有出现。"
+  },
+  "core_meaning": "destination 的核心含义是旅行/路线的“目的地、终点”，最初用于具体的地理位置（尤其是导航语境），后可引申指代人们经常前往或喜爱去的场所（如网站、旅游胜地等），表示“常去之处”。",
+  "categories": [
+    {
+      "title": "GPS/导航语境下的具体地理目的地",
+      "structure": "(the) destination",
+      "note": "语料中最常见的用法，集中出现在车载导航系统的提示语中。",
+      "examples": [
+        {"en": "Select destination.", "zh": "请选择目的地"},
+        {"en": "Route guidance calibrated. Distance to destination:", "zh": "校准行车路线 距目的地距离"},
+        {"en": "Destination override. New destination.", "zh": "目的地重写 新目的地"},
+        {"en": "103 hours to destination. Entering sleep mode.", "zh": "103 小时后到达目的地 进入睡眠模式"}
+      ]
+    },
+    {
+      "title": "引申义：常去的场所/去处",
+      "structure": "primary destination(s)",
+      "note": "由具体地理目的地引申为人们经常访问或偏爱的场所（如网站）。",
+      "examples": [
+        {"en": "your sites are some of my primary destinations.", "zh": "是我的首选网站之一"}
+      ]
+    }
+  ],
+  "collocations": [
+    {"phrase": "select destination", "meaning": "选择目的地（GPS操作指令）"},
+    {"phrase": "distance to destination", "meaning": "距目的地的距离"},
+    {"phrase": "new destination", "meaning": "新的目的地（重新设定路线）"},
+    {"phrase": "primary destination", "meaning": "首选去处/常去的地方"}
+  ],
+  "sample_note": "命中7条中有5条集中于S01E06同一场景的GPS导航语境（属于同一情境下的重复用法），另有1条为引申义“常去之处”，样本分布较集中，供参考。"
+}
